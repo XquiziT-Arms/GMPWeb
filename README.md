@@ -4,6 +4,9 @@ GMP Web is GRTMultiPlatform (GMP) in a web browser. GMP is a program for Windows
 rifle and pistol loads and reads the load files of Gordon's Reloading Tool. A small ASP.NET Core server runs GMP's own
 engine, so every number matches GMP. The browser only gets what's on screen.
 
+**Use it in your browser: https://xquizit-arms.github.io/GMPWeb/** (nothing to install). That version runs GMP's
+engine inside the browser itself, so your loads stay on your computer and nothing is sent anywhere.
+
 Its results are calculations, not load data: check every load against a published source and work up from its start charge.
 
 ## Build

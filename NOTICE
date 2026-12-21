@@ -1,0 +1,47 @@
+GMP Web — Copyright © 2026 XquiziT Arms
+
+The code written for GMP Web is free software: you can redistribute it and/or
+modify it under the terms of the GNU General Public License, version 3, as
+published by the Free Software Foundation (see LICENSE). It comes with no
+warranty. That licence covers our code only; see "Not covered" below.
+
+GMP Web is GRTMultiPlatform (GMP) in a web browser. It runs GMP's own code,
+which is under the same licence, and GMP's NOTICE applies to all of GMP Web as
+well: its credits, what the GPL does not cover (the material of Gordon's
+Reloading Tool and the book data) and its third-party components. GMP's NOTICE
+follows this one wherever GMP Web is shipped (NOTICE.txt, Help ▸ About ▸
+Notice).
+
+The powder pictures are John Perry's: he made them for Gordon's Reloading Tool
+and gave them to the public domain. Never use the pictures to identify an
+unknown powder.
+
+
+Not covered by the GPL
+----------------------
+Everything GMP's NOTICE lists. In GMP Web that also means:
+  - the database of Gordon's Reloading Tool and the data in it (shipped as the
+    Database folder, in the package and in the site, kept up to date by
+    Charlie; GordonsReloadingTool.db itself is not shipped). The powder
+    pictures in it are John Perry's, in the public domain;
+  - the short UI labels and messages in GMP Web's pages (src/GmpWeb/wwwroot)
+    that come from Gordon's Reloading Tool through GMP.
+
+
+Third-party components
+----------------------
+Besides GMP's components, GMP Web ships with these, each under its own
+licence (as stated by its NuGet package or its source):
+  ASP.NET Core runtime (server build) - MIT, .NET Foundation and Contributors
+  .NET WebAssembly runtime (static build) - MIT, .NET Foundation and
+    Contributors; with Emscripten's system libraries - MIT and University of
+    Illinois/NCSA Open Source License, Emscripten authors
+  SkiaSharp.NativeAssets.WebAssembly 3.119.4 - MIT, Microsoft
+  HarfBuzzSharp.NativeAssets.WebAssembly 8.3.1.3 - MIT, Microsoft
+  SQLite 3.54.1 (compiled into the static build from its amalgamation) -
+    public domain
+
+GMP Web's tests (not shipped) also use:
+  xunit 2.9.2, xunit.runner.visualstudio 2.8.2 - Apache-2.0, .NET Foundation
+    and Contributors
+  Microsoft.NET.Test.Sdk 17.14.1 - MIT, Microsoft

@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Golden view-model tests: GMP's own view models driven directly and GMP Web's HTTP API hosted
+       in-process (WebApplicationFactory), the same steps on both, the numbers and texts compared. -->
+  <PropertyGroup>
+    <!-- GmpWeb's framework (the server is a net8.0 web project) -->
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>12</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <RootNamespace>GmpWeb.Golden.Tests</RootNamespace>
+    <IsPackable>false</IsPackable>
+    <!-- Grt.App and GmpWeb are executable projects -->
+    <ValidateExecutableReferencesMatchSelfContained>false</ValidateExecutableReferencesMatchSelfContained>
+    <!-- GMP's source, given on the command line (-p:GmpRoot=…) or in the environment: the copy of the pinned tag that
+         tools/pages/gmp-src.sh makes (dist/gmp-src/<tag>/), or a GMP worktree. Never left to GmpWeb.csproj's default (GMP's
+         checkout beside this repo): the restore reads GmpWeb with the global properties only and would write into it. -->
+    <GmpTag Condition="'$(GmpTag)' == ''">$([System.IO.File]::ReadAllText('$(MSBuildThisFileDirectory)../../sync/gmp-version').Trim())</GmpTag>
+    <GmpRootGiven>$(GmpRoot)</GmpRootGiven>
+    <GmpRoot Condition="'$(GmpRoot)' != ''">$([MSBuild]::EnsureTrailingSlash('$(GmpRoot)'))</GmpRoot>
+    <NuGetAuditMode>direct</NuGetAuditMode>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+    <AssemblyMetadata Include="GmpRoot" Value="$(GmpRoot)" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- the same GmpRoot on both, so Grt.App is built once (GmpWeb passes it on to its own reference) -->
+    <ProjectReference Include="$(GmpRoot)src/Grt.App/Grt.App.csproj" AdditionalProperties="GmpRoot=$(GmpRoot)" />
+    <ProjectReference Include="../../src/GmpWeb/GmpWeb.csproj" AdditionalProperties="GmpRoot=$(GmpRoot)" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" Version="8.0.11" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+  </ItemGroup>
+  <Target Name="NeedGmpSource" BeforeTargets="_GenerateRestoreGraph;_GenerateRestoreProjectPathWalk;CollectPackageReferences;ResolveProjectReferences">
+    <Error Condition="'$(GmpRootGiven)' == ''"
+           Text="Give GMP's source: dotnet test tests/GmpWeb.Golden.Tests -p:GmpRoot=$(MSBuildThisFileDirectory)../../dist/gmp-src/$(GmpTag)/ (tools/pages/gmp-src.sh $(GmpTag) makes it)" />
+    <Error Condition="!Exists('$(GmpRoot)src/Grt.App/Grt.App.csproj')" Text="No GMP source at $(GmpRoot): run tools/pages/gmp-src.sh $(GmpTag)" />
+  </Target>
+</Project>

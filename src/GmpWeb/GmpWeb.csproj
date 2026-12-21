@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>12</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <RootNamespace>GmpWeb</RootNamespace>
+    <!-- GMP's checkout: next to this repo by default; set GmpRoot to build against another copy. -->
+    <GmpRoot Condition="'$(GmpRoot)' == ''">$(MSBuildThisFileDirectory)../../../GRT/</GmpRoot>
+    <GmpRoot>$([MSBuild]::EnsureTrailingSlash('$(GmpRoot)'))</GmpRoot>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- The page is served from the build folder, so it runs the same from bin/ as from dotnet run. -->
+    <Content Update="wwwroot/**" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(GmpRoot)src/Grt.App/Assets/Bullets/*.png" Link="wwwroot/img/bullets/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <!-- GMP's toolbar icons: the coloured set and the mono set (View ▸ Mono icons tints the mono picture in the text colour). -->
+    <Content Include="$(GmpRoot)src/Grt.App/Assets/Icons/*.png" Link="wwwroot/icons/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(GmpRoot)src/Grt.App/Assets/Icons/mono/*.png" Link="wwwroot/icons/mono/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- GMP Web's NOTICE for Help ▸ About (Features/Reports.cs) -->
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)../../NOTICE" LogicalName="GmpWeb.NOTICE" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- GMP's own code: the same fields, parsing, linked values, results and chart data as the desktop app. -->
+    <ProjectReference Include="$(GmpRoot)src/Grt.App/Grt.App.csproj" />
+  </ItemGroup>
+</Project>

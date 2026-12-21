@@ -1,0 +1,1067 @@
+/* Copyright © 2026 XquiziT Arms. Licensed under the GNU General Public License v3.0; see LICENSE and NOTICE. */
+
+:root {
+  color-scheme: light;   /* the browser's own parts (scrollbars, dropdown lists) follow the theme */
+  --gui: 1; --dia: 1; --tb: 1;   /* View ▸ Size of text and toolbar..: GUI text, diagram text and toolbar factors */
+  --bg: #f4f5f7; --panel: #ffffff; --ink: #1d2127; --ink2: #545b66; --muted: #5f6670; --line: #d9dde3; --input-line: #767d88;   /* text and control colours measured: muted 5.8:1 on the panel, input border 4.2:1 on the input */
+  --accent: #2d6cdf; --on-accent: #ffffff; --danger: #c62828; --good: #2e7d32; --orange: #d9822b; --orange-text: #a85d12; --warnbg: #fff4e0; --derived: #686f7a;
+  --pressure: #c8382e; --velocity: #2d6cdf; --energy: #1f8f8f; --time: #8a7d3a; --energy-text: #167272; --time-text: #6e6330; --compare: #8a919c; --input: #ffffff; --head: #e3e6ea; --list-title: #dde2e8; --list-charge: #e3e8ee; --list-charge-alt: #e8ecf1; --list: #ffffff; --list-alt: #f4f6f8; --list-stat: #eef2f6; --list-stat-alt: #f1f4f8; --shot: #2e9d47; --shot-x: #d43c37;
+  --yellow: #ffe97a; --on-yellow: #222222;   /* the headline's highlight marker, the same in both themes */
+  --note-num: #5b3fb5; --note-dec: #a3369e;   /* GMP's GrtNoteNumber / GrtNoteDecimal: the Default preset's doku code number / float colours */
+  --note-link: #1a5fb4;   /* GMP's GrtLink (AppLook light; dark #4ea1ff): a note's pasted link */
+  --tab-border: #2979d6;   /* GMP's GrtTabBorder: the Default preset's color_tabpanel_border_selected */
+  --menu-line: #4a4f57;   /* GMP's MenuFlyoutPresenterBorderBrush (AppLook light; dark #c8cdd4): a menu's 2 px frame */
+  --measure-line: #8f5200;   /* GMP's GrtMeasure (AppLook light): the outline of a measured value the user typed in */
+  --seg-on: #1f6bc4; --seg-on-text: #ffffff;   /* GMP's GrtSelectedBg / Text: AppLook light = the Default preset's ladder selection; dark #4fa3e0 / #10141a */
+}
+/* the skip link (GMP's Web_SkipToContent): out of view until the keyboard reaches it */
+.skip { position: absolute; left: 8px; top: -100px; z-index: 100; padding: 6px 12px; background: var(--accent); color: var(--on-accent); border-radius: 4px; text-decoration: none; }
+.skip:focus { top: 8px; }
+#main:focus { outline: none; }
+/* a text for screen readers only (the load's name as the page's h1) */
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+/* a11y fixer: keyboard states for the menus, lists and ladder made operable by keyboard */
+.popup button:focus-visible { background: color-mix(in srgb, var(--accent) 14%, transparent); }
+.popup .filter { position: sticky; top: -4px; z-index: 1; margin: 0 0 4px; }
+.db-list tr.active td { background: color-mix(in srgb, var(--accent) 22%, transparent); }
+.ladder .step { background: none; color: inherit; border-radius: 0; }   /* the step buttons drop the button look; .selected / :hover (more specific) keep theirs */
+.trow > .terror { grid-column: 1 / -1; font-size: calc(12px * var(--gui)); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #15181c; --panel: #1e2227; --ink: #e6e8eb; --ink2: #b0b6bf; --muted: #a0a7b1; --line: #343a42; --input-line: #737c88;
+    --accent: #6b9cf0; --on-accent: #0f1720; --danger: #ef6b5f; --good: #63b968; --orange: #e8a052; --orange-text: #e8a052; --warnbg: #3a2e1c; --derived: #9aa3ae;
+    --pressure: #ef6b5f; --velocity: #6b9cf0; --energy: #50c0c0; --time: #d8d0a0; --energy-text: #50c0c0; --time-text: #d8d0a0; --compare: #7d8590; --input: #15181c; --head: #353c47; --list-title: #353c47; --list-charge: #1d2128; --list-charge-alt: #20252c; --list: #262b33; --list-alt: #2a3038; --list-stat: #2c323b; --list-stat-alt: #2f353f; --shot: #5fd068; --shot-x: #ff6b66;
+    --note-num: #7cc6d6; --note-dec: #e6a0dc; --note-link: #4ea1ff;
+    --tab-border: #4fa3e0;
+    --menu-line: #c8cdd4;
+    --measure-line: #f2a93b;
+    --seg-on: #4fa3e0; --seg-on-text: #10141a;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #15181c; --panel: #1e2227; --ink: #e6e8eb; --ink2: #b0b6bf; --muted: #a0a7b1; --line: #343a42; --input-line: #737c88;
+  --accent: #6b9cf0; --on-accent: #0f1720; --danger: #ef6b5f; --good: #63b968; --orange: #e8a052; --orange-text: #e8a052; --warnbg: #3a2e1c; --derived: #9aa3ae;
+  --pressure: #ef6b5f; --velocity: #6b9cf0; --energy: #50c0c0; --time: #d8d0a0; --energy-text: #50c0c0; --time-text: #d8d0a0; --compare: #7d8590; --input: #15181c; --head: #353c47; --list-title: #353c47; --list-charge: #1d2128; --list-charge-alt: #20252c; --list: #262b33; --list-alt: #2a3038; --list-stat: #2c323b; --list-stat-alt: #2f353f; --shot: #5fd068; --shot-x: #ff6b66;
+  --note-num: #7cc6d6; --note-dec: #e6a0dc; --note-link: #4ea1ff;
+  --tab-border: #4fa3e0;
+  --menu-line: #c8cdd4;
+  --measure-line: #f2a93b;
+  --seg-on: #4fa3e0; --seg-on-text: #10141a;
+}
+* { box-sizing: border-box; }
+/* The page is the size query container (page): its em is the root font size (13 px × the GUI factor), so the layout
+   breakpoints below, written as 13 px ems, follow View ▸ Size of text and toolbar.. as a narrower window would: 200 % on a
+   1400 px window lays out like 100 % on 700 px, and the panels stack instead of shrinking under doubled text.
+   A media query can't do this: its em is the browser's 16 px, never the root font size. */
+html { font-size: calc(13px * var(--gui)); container: page / inline-size; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.35 system-ui, -apple-system, "Segoe UI", sans-serif; }
+button, select, input, .button { font: inherit; color: inherit; }
+/* GMP's buttons follow the preset's button colours with Colored Window Background (--btn*, Features/Appearance.cs Chrome) */
+button, .button { background: var(--btn, var(--panel)); color: var(--btn-text, inherit); border: 1px solid var(--btn-line, var(--line)); border-radius: 5px; padding: 3px 9px; cursor: pointer; }
+button:hover, .button:hover { border-color: var(--btn-line-hover, var(--accent)); background: var(--btn-hover, var(--btn, var(--panel))); }
+button:disabled { opacity: .45; cursor: default; }
+select, input[type=text], input[type=search] { background: var(--input); border: 1px solid var(--input-line); border-radius: 4px; padding: 2px 5px; }
+
+.bar { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; padding: 4px 16px; background: var(--panel); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 5; }
+.brand { font-size: calc(15px * var(--gui)); font-weight: 600; display: inline-flex; align-items: center; gap: 6px; margin-right: 6px; }
+.brand small { font-weight: 400; font-size: calc(11px * var(--gui)); }
+.brand img { border-radius: 6px; }
+.menus { display: flex; flex: 1; gap: 2px; }
+.menu, .flat { border: none; background: none; padding: 4px 8px; border-radius: 4px; }
+.menu:hover, .flat:hover { background: color-mix(in srgb, var(--accent) 14%, transparent); }
+.tools { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.tools button, .tools select { font-size: calc(13px * var(--tb)); }
+/* GMP's toolbar (MainWindow's WrapPanel under the menu bar): 32 px buttons with 24 px icons, scaled by the toolbar size
+   factor. A coloured icon is GMP's PNG as a background; with View ▸ Mono icons the mono PNG masks the text colour, as
+   GMP fills its OpacityMask with GrtText. */
+.toolbar { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 2px; min-height: calc(32px * var(--tb)); }   /* its row is held while /api/info (the model) is read */
+.toolbar button { display: inline-flex; align-items: center; justify-content: center; width: calc(32px * var(--tb)); height: calc(32px * var(--tb)); padding: 0; border-color: transparent; background: none; }
+.toolbar button:hover:not(:disabled) { border-color: var(--accent); }
+.toolbar button[aria-pressed=true] { background: color-mix(in srgb, var(--accent) 18%, transparent); border-color: var(--accent); }
+.toolbar .ico { display: block; width: calc(24px * var(--tb)); height: calc(24px * var(--tb)); background: var(--ico) center / contain no-repeat; }
+:root[data-icons=mono] .toolbar .ico { background: currentColor; -webkit-mask: var(--mono) center / contain no-repeat; mask: var(--mono) center / contain no-repeat; }
+.toolbar button.units svg.ico { fill-rule: evenodd; color: var(--ink); }
+.toolbar button.bnp1 { width: auto; min-width: calc(32px * var(--tb)); padding: 0 calc(8px * var(--tb)); white-space: nowrap; color: var(--ink); font-weight: 600; font-size: calc(13px * var(--tb)); }   /* GMP's Model button (Button.label): as wide as its words, never narrower than a picture button */
+/* An outlined chip (GrtTheme's Button.model): a 1.5 px line in the selection colour (--seg-on =
+   GrtSelectedBg) round its 14 % tint (GrtSelectedTint), 28 % under the pointer (GrtSelectedTintHover), filled like a segment
+   that is on while the Model panel is open (aria-expanded), dimmed when disabled; a small down chevron after the words in
+   the text's colour (MenuBuilder.ModelChipTemplate, 6 px apart); a ::after because updateToolbar rewrites the words */
+.toolbar button.bnp1 { gap: 6px; border: 1.5px solid var(--seg-on); border-radius: 4px; background: color-mix(in srgb, var(--seg-on) 14%, transparent); }
+.toolbar button.bnp1:hover:not(:disabled), .toolbar button.bnp1:active:not(:disabled) { border-color: var(--seg-on); background: color-mix(in srgb, var(--seg-on) 28%, transparent); }
+.toolbar button.bnp1[aria-expanded=true], .toolbar button.bnp1[aria-expanded=true]:hover:not(:disabled) { border-color: var(--seg-on); background: var(--seg-on); color: var(--seg-on-text); }
+.toolbar button.bnp1:disabled { opacity: .5; }
+.toolbar button.bnp1::after { content: ""; flex: none; width: 5px; height: 5px; margin: -3px 1px 0; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); }
+:root[data-icons=mono] .toolbar svg.ico { background: none; -webkit-mask: none; mask: none; }   /* the vector icon is drawn in the text colour either way, like GMP's PathIcon */
+.toolbar hr { border: none; border-left: 1px solid var(--line); height: calc(22px * var(--tb)); margin: 0 4px; }
+#loads { max-width: 260px; }
+/* GMP's menu popup (Avalonia Fluent MenuFlyout): square corners, tall rows, a wide check column, lines inset on both sides */
+.popup { position: fixed; z-index: 30; background: var(--panel); border: 2px solid var(--menu-line); border-radius: 2px; box-shadow: 0 6px 20px rgb(0 0 0 / .22); padding: .25em 0; min-width: 220px; display: flex; flex-direction: column; }
+.popup { max-height: calc(100vh - 16px); overflow-y: auto; }   /* a long menu scrolls at high zoom */
+.popup.list { max-height: 70vh; overflow: auto; }
+/* GMP's Model panel (Views/ModelPanel.cs + GrtTheme's ToggleButton.segment): a 400 px card, small caps
+   headings, rows of joined segment buttons (the one that is on in the accent with the window colour as its text),
+   Kolbe's options only while Kolbe's model runs, a faint note under each row.
+   A section (heading, row, note) 4 px apart inside, the sections and separators 10 px apart
+   (ModelPanel's SectionGap / GroupGap); off segments the text colour on the card, hover the accent at 25 %, the one that is on
+   GrtSelectedBg / Text (--seg-on) */
+.popup.modelpanel { width: calc(400px * var(--gui)); max-width: calc(100vw - 16px); padding: 10px 12px; overflow-y: auto; gap: 10px; }
+.modelpanel .msec { display: flex; flex-direction: column; gap: 4px; }
+.modelpanel .mhead { font-size: calc(11px * var(--gui)); font-weight: 600; letter-spacing: .6px; color: var(--derived); }
+.modelpanel .mtitle { font-weight: 600; }
+.modelpanel .mnote { font-size: .9em; color: var(--derived); }
+.popup.modelpanel hr { margin: 0; }
+.modelpanel .kolbeoptions { display: flex; flex-direction: column; gap: 10px; }
+.modelpanel .segs { display: flex; }
+.popup.modelpanel .segs .seg { flex: 1 1 0; justify-content: center; text-align: center; white-space: normal; margin: 0 0 0 -1px; padding: 5px 6px;
+  min-height: 30px; border: 1px solid var(--input-line); border-radius: 0; background: transparent; color: var(--ink); position: relative; }
+.popup.modelpanel .segs .seg:first-child { margin-left: 0; border-radius: 4px 0 0 4px; }
+.popup.modelpanel .segs .seg:last-child { border-radius: 0 4px 4px 0; }
+.popup.modelpanel .segs .seg:hover:not(:disabled) { background: color-mix(in srgb, var(--accent) 25%, transparent); }
+.popup.modelpanel .segs .seg.on { background: var(--seg-on); border-color: var(--seg-on); color: var(--seg-on-text); font-weight: 600; z-index: 1; }
+.popup.modelpanel .segs .seg:focus-visible { z-index: 2; outline: 2px solid var(--accent); outline-offset: 1px; }
+/* GMP's "Kolbe powders…" (class inpanel): a normal button in the panel, not a menu row */
+.popup.modelpanel .inpanel { align-self: flex-start; margin: 0; padding: 3px 9px; white-space: normal; background: var(--btn, var(--panel)); color: var(--btn-text, inherit);
+  border: 1px solid var(--btn-line, var(--line)); border-radius: 5px; }
+.popup.modelpanel .inpanel:hover { border-color: var(--btn-line-hover, var(--accent)); background: var(--btn-hover, var(--btn, var(--panel))); }
+.modelpanel .mfoot { display: flex; gap: 6px; align-items: flex-start; }
+.modelpanel .mfoot .shield { flex: none; width: 14px; height: 14px; color: var(--derived); }
+.popup hr { border: none; border-top: 1px solid var(--line); margin: .3em .9em; }
+.popup button { display: flex; align-items: center; gap: 0; border: none; background: none; color: inherit; text-align: left; padding: .45em .9em .45em 0; margin: 0 .25em; border-radius: 2px; white-space: nowrap; }
+.popup button:hover:not(:disabled) { background: color-mix(in srgb, var(--accent) 14%, transparent); }
+.popup .check { flex: none; width: 2.6em; text-align: center; font-size: 1.15em; line-height: 1; color: inherit; }
+.popup .text { flex: 1; }
+.popup .key { color: var(--muted); font-size: .9em; margin-left: 2.5em; }
+.popup .key.sub { color: inherit; font-size: 1.35em; line-height: .8; margin-left: 1.5em; }
+.popup { max-width: calc(100vw - 16px); }
+.popup.sub .text { overflow: hidden; text-overflow: ellipsis; }
+/* GMP's ShrinkTabPanel row: one row, the tabs sized by app.js layoutTabs, a solid scroll bar under them while tabs are hidden */
+/* The row (.tabrow) carries the project's name, the tab list and "+"; the list scrolls, "+" stays after it */
+.tabrow { display: flex; align-items: flex-start; gap: 2px; padding: 0 16px; background: var(--panel); border-bottom: 1px solid var(--line); }
+.tabrow > .tab.proj, .tabrow > .tab.add { margin-top: 4px; }
+.tabs { display: flex; gap: 2px; padding: 4px 0 0; flex: 0 1 auto; min-width: 0; margin-bottom: -1px; border-bottom: 1px solid var(--line); overflow-x: auto; overflow-y: hidden; }
+/* a styled WebKit bar is a classic one that stays (GMP's AllowAutoHide = False); Chromium ignores it once the standard
+   properties are set, so those go to the browsers without the pseudo-element */
+.tabs::-webkit-scrollbar { height: 8px; }
+.tabs::-webkit-scrollbar-track { background: transparent; }
+.tabs::-webkit-scrollbar-thumb { background: var(--muted); border-radius: 4px; }
+@supports not selector(::-webkit-scrollbar) { .tabs { scrollbar-width: thin; scrollbar-color: var(--muted) transparent; } }
+.tabs:empty { display: none; }
+.tab { flex: none; display: inline-flex; align-items: center; gap: 6px; padding: 5px 8px 5px 12px; border: 1px solid var(--line); border-bottom: none; border-radius: 6px 6px 0 0; background: var(--tab-inactive, var(--bg)); color: var(--tab-text-inactive, var(--ink2)); cursor: pointer; white-space: nowrap; }   /* GMP's tab colours with Colored Tabpanel (--tab-*) */
+.tab .fi { flex: none; width: calc(12px * var(--gui)); height: calc(12px * var(--gui)); fill: var(--derived); }
+.tab .t { min-width: 0; max-width: calc(280px * var(--gui)); overflow: hidden; text-overflow: ellipsis; }   /* GMP's TabTitle MaxWidth */
+.tab .t.changed { color: var(--danger); font-style: italic; }
+.tab .t.changed::before { content: "\2022  "; }   /* and a dot: unsaved is not shown by colour alone */   /* A load with unsaved changes has its name in red */
+.tab.on { background: var(--tab-bg, var(--panel)); color: var(--tab-text, var(--ink)); font-weight: 600; margin-bottom: -1px; border-bottom: 1px solid var(--tab-bg, var(--panel)); }
+/* GMP's selected file tab: a 2 px top border in GrtTabBorder (MainWindow's TabItem BorderThickness 0,2,0,0); the
+   padding gives the extra pixel back so the tab keeps its height; a project tab's is GrtTabProjectBorder (below) */
+.tab.on { border-top: 2px solid var(--tab-border); padding-top: 4px; }
+/* GMP's ModelTag: a small "Kolbe" chip after the title, a 1 px line in GrtSelectedBg (--seg-on) round its tint,
+   radius 3, padding 0 4, small text in the text colour */
+.tab .mtag { flex: none; padding: 0 4px; border: 1px solid var(--seg-on); border-radius: 3px; background: color-mix(in srgb, var(--seg-on) 14%, transparent); color: var(--ink); font-size: calc(11px * var(--gui)); font-weight: normal; line-height: 1.4; }
+.tab .x { display: inline-flex; align-items: center; justify-content: center; padding: 0; min-width: 24px; min-height: 24px; margin: -4px -4px -4px -4px; color: var(--muted); font-size: calc(11px * var(--gui)); cursor: pointer; }
+.tab .x:hover { color: var(--danger); }
+.tab.add { padding: 5px 10px; min-height: 24px; min-width: 30px; }
+/* GMP's TabSlideDrag (js/tabdrag.js): the grabbed tab slides with the pointer over the others, the passed ones slide aside */
+.tab, .atab { user-select: none; }
+.tab.dragging, .atab.dragging { position: relative; z-index: 1; }
+.tabdrag .tab:not(.dragging), .tabdrag .atab:not(.dragging) { transition: transform .12s ease-out; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
+/* GMP's project window: the project's name first, every tab in the preset's project colours (Tabs_PrepareTabColors) */
+.tab.proj { background: var(--proj-bg, var(--panel)); border-color: var(--proj-border, var(--line)); color: var(--proj-text, var(--ink)); font-weight: 600; cursor: default; }
+.tab.project { background: var(--proj-inactive, var(--bg)); color: var(--proj-text, var(--ink2)); }
+.tab.project .x { color: var(--proj-text, var(--muted)); opacity: .7; }
+.tab.project.on { background: var(--proj-bg, var(--panel)); color: var(--proj-text, var(--ink)); border-color: var(--proj-border, var(--line)); border-bottom-color: var(--proj-bg, var(--panel)); }
+.off { display: none !important; }
+#dbwarn { background: var(--warnbg); padding: 8px 16px; border-bottom: 1px solid var(--line); }
+/* GMP's info line: the expert mark, the ◇ "i" while a help shows, the help in GrtInfo (two lines at most, then "…"),
+   the measure note in GrtMeasure when none shows; always two lines tall so the panels below never move. */
+.infobar { display: flex; align-items: center; gap: 6px; padding: 3px 16px 0; min-height: calc(2 * 1.35em + 3px); box-sizing: border-box; --info: #8a6100; --measure: #8f5200; }
+:root:not([data-theme="light"]) .infobar { --info: #f2c94c; --measure: #f2a93b; }
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .infobar { --info: #8a6100; --measure: #8f5200; } }
+:root[data-theme="dark"] .infobar { --info: #f2c94c; --measure: #f2a93b; }
+.infobar .expert-mark { flex: none; fill: var(--info); width: calc(16px * var(--gui)); height: calc(14px * var(--gui)); }
+.infobar .iicon { flex: none; width: calc(11px * var(--gui)); height: calc(11px * var(--gui)); margin: 0 8px 0 3px; background: var(--accent); border: 1px solid var(--accent); transform: rotate(45deg); display: grid; place-items: center; visibility: hidden; }
+.infobar .iicon > span { transform: rotate(-45deg); color: var(--on-accent); font-weight: 700; font-size: calc(10px * var(--gui)); line-height: 1; }
+.infobar.has .iicon { visibility: visible; }
+.infobar .itext { color: var(--info); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.35; }
+.infobar .mnote { color: var(--measure); }
+.infobar.has .mnote, .infobar:not(.has) #infotext { display: none; }
+[hidden] { display: none !important; }   /* the hidden attribute wins over display rules (#main's grid, the propellant image) */
+.empty { text-align: center; color: var(--muted); margin: 80px 16px; }
+.empty p { margin: 8px; }
+
+/* GMP's panel columns (compact list, caliber over the drawing, projectile over propellant, results) with a splitter
+   between each shown pair: app.js (applyPanels) builds the tracks (--cols) from View ▸ Show property fields and the
+   mode's saved shares; a divider is dragged in initSplits */
+#main { display: grid; grid-template-columns: var(--cols, minmax(calc(280px * var(--gui)), 1fr) 8px minmax(calc(280px * var(--gui)), 1fr) 8px minmax(calc(380px * var(--gui)), 2fr)); gap: 4px; padding: 12px 16px; align-items: start; }
+.split { align-self: stretch; cursor: col-resize; border-radius: 4px; position: relative; }
+.split::after { content: ""; position: absolute; inset: 0 3px; border-radius: 2px; background: transparent; transition: background .15s; }
+.split::before { content: ""; position: absolute; inset: 0 -8px; z-index: 1; }   /* 24 px to grab, the line stays 8 */
+.split:hover::after, .split.dragging::after { background: var(--accent); opacity: .5; }
+.split:focus-visible::after, .vsplit:focus-visible::after { background: var(--accent); opacity: .8; }   /* Moved by keyboard */
+body.splitting { cursor: col-resize; user-select: none; }
+body.vsplitting { cursor: row-resize; user-select: none; }
+body.winmoving { cursor: move; user-select: none; }
+/* GMP's windows move by their title bar (app.js hookWinDrag) */
+dialog header, dialog .dw-zoom-bar { cursor: move; }
+dialog header button, dialog header input, dialog header select, dialog header a { cursor: auto; }
+/* GMP's DocumentView fills the window: on a wide screen the load screen takes the height under the header, every pane
+   scrolls inside, and the two stacked panels of a column (caliber over the drawing, projectile over propellant) share
+   the height by GMP's row splits (--rt / --rb, PaneSplits.LeftTop… ) with the drag gutter between them (LeftSplit / MiddleSplit). */
+@container page (width > 84.6154em) {
+  body { height: 100vh; display: flex; flex-direction: column; --wide: 1; }   /* --wide: app.js reads which layout is on */
+  .bar, .tabrow, #dbwarn, #infobar { flex: none; }   /* a tall main shrinks itself, not the strip above it */
+  #page { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }   /* the landmark passes the height on */
+  #main { flex: 1 1 auto; min-height: 0; align-items: stretch; }
+  .col { min-height: 0; }
+  .col > .grid, .col.results { min-height: 0; overflow: auto; }
+  .col > .grid { flex: 1 1 auto; }
+  /* GMP's ResultsPane VerticalScrollBarVisibility="Visible": the results' scroll bar is always there, so one coming
+     with a ladder step's warning doesn't narrow the results and push the big muzzle velocity onto the next line */
+  .col.results { overflow-y: scroll; }
+  .col.stack { display: grid; gap: 0; grid-template-rows: minmax(0, var(--rt, 1fr)) 8px minmax(0, var(--rb, 1fr)); }
+  .col.stack.single { grid-template-rows: minmax(0, 1fr); }
+  .vsplit { cursor: row-resize; border-radius: 4px; position: relative; }
+  .vsplit::after { content: ""; position: absolute; inset: 3px 0; border-radius: 2px; background: transparent; transition: background .15s; }
+  .vsplit::before { content: ""; position: absolute; inset: -8px 0; z-index: 1; }
+  .vsplit:hover::after, .vsplit.dragging::after { background: var(--accent); opacity: .5; }
+}
+@container page (width <= 84.6154em) { #main { grid-template-columns: 1fr 1fr; gap: 12px; } .results { grid-column: 1 / -1; } .split, .vsplit { display: none; } }
+@container page (width <= 53.8462em) { #main { grid-template-columns: 1fr; } }
+@media (max-height: 500px) { .bar { position: static; } }   /* at 400 % zoom the sticky header would fill the screen */
+/* In one column the toolbar wraps to three rows (198 px of a phone's 812): the header scrolls away with the page */
+@container page (width <= 53.8462em) { .bar { position: static; } }
+@container page (width <= 46.1538em) { .row { grid-template-columns: minmax(0, 1fr) minmax(calc(44px * var(--gui)), calc(56px * var(--gui))) auto; } .row .label { grid-column: 1 / -1; white-space: normal; overflow-wrap: anywhere; } }   /* narrow: the label wraps over its box */
+.col { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.grid, .results { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
+
+/* the label keeps the room: the value and unit boxes give way first */
+.row { display: grid; grid-template-columns: minmax(7em, 1fr) minmax(calc(60px * var(--gui)), calc(84px * var(--gui))) minmax(calc(44px * var(--gui)), calc(56px * var(--gui))) auto; align-items: center; gap: 4px 6px; padding: 1px 0; min-height: calc(25px * var(--gui)); }
+.row.child .label { padding-left: 16px; }
+.row .label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink2); }
+.row .value input[type=text], .row .value select { width: 100%; text-align: right; }
+.row .value select { text-align: left; }
+/* A list box with no unit beside it takes the unit's column too, so "1 (disabled)" (Loading ladder steps) shows whole */
+.row:has(> .value > select):has(> .unit:empty) > .value { grid-column: span 2; }
+.row:has(> .value > select) > .unit:empty { display: none; }
+/* GMP's stand-in (Classes="standin"): a square, full-width button with the word left-aligned in place of the box */
+.row .value .standin { width: 100%; text-align: left; padding: 0 4px; border-radius: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* GMP's PropertyGrid "Default" button (Classes="standard"): a small flat button in the unit column of a field that holds its own value */
+.row .unit .standard { padding: 0 4px; height: calc(20px * var(--gui)); border: 1px solid var(--line); background: var(--head); color: var(--ink2); font-size: calc(11px * var(--gui)); border-radius: 0; text-decoration: none; margin-right: 3px; }
+.row .unit .standard:hover { color: var(--accent); }
+.row .unit { color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: calc(12px * var(--gui)); }
+.row .unit button { min-height: calc(24px * var(--gui)); padding: 0 4px; border: none; background: none; color: var(--muted); font-size: calc(12px * var(--gui)); text-decoration: underline dotted; }
+.row .unit button:hover { color: var(--accent); }
+.row .mark { white-space: nowrap; min-width: 22px; }
+.row .mark button { min-width: 24px; min-height: 24px; padding: 0; text-align: center; border: none; background: none; font-size: calc(13px * var(--gui)); color: var(--muted); }
+.row .mark .star { color: var(--orange-text); }
+.row .mark button:hover { color: var(--accent); }
+.tone-Danger .label { color: var(--danger); }
+.tone-Good .label { color: var(--good); }
+.tone-Dim .label, .tone-Dim input { color: var(--muted); }
+.muted .label, .muted input, .muted select { opacity: .5; }
+/* GMP's PropertyGrid measure states: a 2 px outline all round, red unverified (the value red too), GrtMeasure typed in by
+   the user, green verified; drawn as the 1 px border plus a 1 px inset shadow so the box keeps a plain box's room
+   and the focus outline stays; the ✓ / ✕ beside it and the tip tell the states apart beyond colour; a bad value's red wins */
+.m-Unverified input[type=text] { border-color: var(--danger); box-shadow: inset 0 0 0 1px var(--danger); color: var(--danger); }
+/* A second cue besides the colour: unverified is dashed (Gordon's red kept), user entered and verified solid; the
+   ✓ / ✕ beside the row tells those two apart */
+.m-Unverified input[type=text] { border-style: dashed; border-width: 2px; padding: 1px 4px; box-shadow: none; }   /* 2px dashed in place of 1px + the 1px inset: the same size */
+.m-Entered input[type=text] { border-color: var(--measure-line); box-shadow: inset 0 0 0 1px var(--measure-line); }
+.m-Verified input[type=text] { border-color: var(--good); box-shadow: inset 0 0 0 1px var(--good); }
+.flagged input[type=text] { border-color: var(--danger); box-shadow: inset 0 0 0 1px var(--danger); background: color-mix(in srgb, var(--danger) 10%, var(--input)); }
+.row .mark button.tick { color: var(--good); font-weight: 700; }   /* GMP's tick: ✓ bold in GrtGood */
+.row .mark button.untick { color: var(--derived); font-weight: 700; }   /* GMP's untick: ✕ bold in GrtDerived */
+.locked input[type=text] { background: transparent; border-style: dashed; }
+.fold { border: none; background: none; padding: 0 4px 0 0; color: var(--muted); min-width: 24px; min-height: 24px; margin: -4px 0 -4px -4px; text-align: center; }
+.info-row .text { text-align: right; padding-right: 6px; font-variant-numeric: tabular-nums; }
+.info-row .label { color: var(--muted); }
+/* A text with its unit spans the value and unit columns, left-aligned like GMP's TextBlock, the ruler at the right */
+.info-row .text.span { grid-column: span 2; display: flex; align-items: center; gap: 4px; text-align: left; padding: 0 0 0 4px; white-space: nowrap; min-width: 0; }
+.info-row .text.span > span { overflow: hidden; text-overflow: ellipsis; }
+.info-row .text.span .ruler { margin-left: auto; min-height: calc(24px * var(--gui)); padding: 0 4px; border: none; background: none; color: var(--muted); font-size: calc(12px * var(--gui)); }
+.info-row .text.span .ruler:hover { color: var(--accent); }
+/* A property pane's name at its top (PropertyGrid's header row: small text in GrtDerived over a line). It stays while
+   the pane's rows scroll under it, as GMP's is docked over them; the pane's top padding is the name's, so no row shows above it */
+.grid:has(> .pane-name) { padding-top: 0; isolation: isolate; scroll-padding-top: calc(26px * var(--gui)); }
+.pane-name { margin: 0 -10px 6px; padding: 0 10px; height: calc(25px * var(--gui)); line-height: calc(24px * var(--gui)); border-bottom: 1px solid var(--line); background: var(--panel); color: var(--derived); font-size: calc(11px * var(--gui)); font-weight: 400; letter-spacing: .4px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; border-radius: 8px 8px 0 0; }
+@container page (width > 84.6154em) { .pane-name { position: sticky; top: 0; z-index: 1; } }   /* only where the panes scroll by themselves */
+.section { font-weight: 600; margin: 10px 0 4px; padding-top: 6px; border-top: 1px solid var(--line); }
+.search { display: flex; align-items: center; gap: 6px; margin-bottom: 6px; }
+.search button { flex: 1; text-align: left; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.row.bnp1 .unit.note { font-size: calc(11px * var(--gui)); }
+.row.bnp1.gas .text { padding: 0 4px; color: var(--derived); align-self: center; white-space: nowrap; font-variant-numeric: tabular-nums; }   /* Kolbe γ / n, read-only like PropertyGrid's TextBlock */
+.row.bnp1.differs { display: flex; align-items: center; gap: 4px; padding: 2px 4px; }   /* The note wraps, its "Use …" button docked right */
+.row.bnp1.differs .note { flex: 1; min-width: 0; color: var(--derived); overflow-wrap: anywhere; }
+.row.bnp1.differs button { flex: none; padding: 0 6px; }
+.search .reason { color: var(--danger); font-size: calc(12px * var(--gui)); }
+
+.results { container-type: inline-size; gap: 6px; }
+.status:empty { display: none; }
+.results.stale > :not(.appendix) { opacity: .5; }   /* GMP dims out-of-date results */
+/* GMP's DiagramHeaderView: the summary with the propellant mini-chart beside it (ChartBesidePanel) */
+.rhead { display: flex; align-items: flex-start; gap: 6px; }
+.rhead .rtext { flex: 1; min-width: 0; }
+.pchart { flex: none; display: block; }
+.status { color: var(--muted); }
+.status.err { color: var(--danger); }
+.headline { margin-bottom: 2px; }
+.headline .model { font-weight: 600; }
+.headline .title { font-size: calc(22px * var(--gui)); font-weight: 600; line-height: 1.2; }
+.headline .part i { font-weight: 600; }
+.headline hr { border: none; border-top: 1px solid var(--line); margin: 4px 0; }
+/* GMP: both on one line; the size follows the column so they stay on one line */
+.headline .big { display: flex; flex-wrap: wrap; gap: 0 24px; font-size: clamp(calc(14px * var(--gui)), 3.7cqw, calc(21px * var(--gui))); line-height: 1.3; margin-top: 4px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+/* equal-width digits (GMP's FontFeatures="+tnum") keep the line's width the same on every ladder step,
+   so the muzzle velocity no longer jumps between beside the pressure and the next line */
+.headline .big b { font-weight: 600; }
+.summary { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 16px; margin-bottom: 8px; }
+/* beside the propellant chart the summary narrows: GMP's text wraps there, here the two columns become one */
+.rhead .rtext { container-type: inline-size; }
+@container (max-width: 380px) { .summary { grid-template-columns: minmax(0, 1fr); } }
+.summary .item { display: flex; justify-content: space-between; gap: 8px; padding: 2px 0; border-bottom: 1px solid var(--line); }
+.summary .item span:first-child { color: var(--ink2); flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.summary .item span:last-child { flex: none; font-variant-numeric: tabular-nums; white-space: nowrap; }
+/* GMP: label and value both in the quantity's color */
+.k-Pressure, .summary .item.k-Pressure span { color: var(--pressure); }
+.k-Velocity, .summary .item.k-Velocity span { color: var(--velocity); }
+.k-Energy, .summary .item.k-Energy span { color: var(--energy-text); }
+.k-Time, .summary .item.k-Time span { color: var(--time-text); }
+/* GMP's WarningBlock: a danger bar on the left, the pressure mark, the messages in red; the mark twice as tall as the
+   text's size (so it follows View ▸ Size of text) and the texts centred beside it */
+.banner.danger { display: flex; align-items: center; gap: 10px; border-left: 3px solid var(--danger); padding: 6px 10px; margin: 0 0 8px; color: var(--danger); }
+.banner.danger .pmark { flex: none; width: 2em; height: 2em; }
+.banner.danger .texts { flex: 1; min-width: 0; }
+/* GMP's standing caution: black on bright yellow in both themes, so it doesn't look like a warning about the load */
+.banner.caution { display: flex; align-items: center; gap: 8px; border-left: 3px solid #111; padding: 6px 10px; margin: 0 0 8px; background: #FFDE00; color: #111; font-weight: 700; }
+.banner.caution .texts { flex: 1; min-width: 0; }
+/* its ✕: black on the yellow in both themes, also under the mouse */
+.banner.caution button { flex: none; min-width: 24px; min-height: 24px; padding: 0 6px; color: #111; font-weight: 700; }
+.banner.caution button:hover { background: rgb(0 0 0 / .2); }
+.banner.caution button:focus-visible { outline: 2px solid #111; }
+.pmark { vertical-align: -2px; }
+
+.chart-head { display: flex; align-items: center; gap: 20px; min-height: 24px; }
+.chart-head .segs { display: flex; flex: none; }
+.chart-head .readout { color: var(--ink2); font-size: calc(12px * var(--gui)); white-space: pre; overflow: hidden; text-overflow: ellipsis; }
+.seg { border-radius: 0; padding: 1px 8px; }
+.seg:first-child { border-radius: 5px 0 0 5px; }
+.seg:last-child { border-radius: 0 5px 5px 0; border-left: none; }
+.seg.on { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+/* On a phone the unit links, the results strip's "+" and the axis buttons get WCAG 2.5.8's 24 x 24 px */
+@container page (width <= 53.8462em) { .row .unit button, .row button.ruler, .atab.add { min-width: 24px; justify-content: center; } .row .unit button, .row button.ruler, .atab.add, .seg { min-height: 24px; } }
+.chart { position: relative; margin-top: 2px; min-height: 250px; }
+.chart svg { width: 100%; height: auto; display: block; }
+.chart text { fill: var(--muted); font-size: calc(11px * var(--dia)); }
+.chart .titles text { fill: var(--ink2); font-size: calc(12px * var(--dia)); }
+.chart .grid line { stroke: var(--line); }
+.chart text.band { fill: var(--muted); font-size: calc(10px * var(--dia)); }
+.chart text.mark { fill: var(--ink); }
+.chart .legend text { fill: var(--ink); }
+
+.ladder { display: flex; align-items: center; gap: 6px; }
+.ladder:empty { display: none; }
+.ladder .order { padding: 1px 6px; color: var(--ink2); font-weight: 600; border: 1px solid var(--line); border-radius: 4px; }
+.ladder .steps { flex: 1; min-width: 0; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(max-content, 1fr); overflow-x: auto; }
+.ladder .step { border: 1px solid var(--line); padding: 1px 4px; text-align: center; cursor: pointer; line-height: 1.25; font-variant-numeric: tabular-nums; }
+.ladder .step + .step { border-left: none; }
+.ladder .step.load { border: 1px solid var(--accent); }   /* all four sides, as GMP's box; the next step keeps no left border */
+.ladder .step:hover { background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.ladder .step.selected { background: var(--accent); color: var(--on-accent); }
+.ladder .step .amount { white-space: nowrap; }
+.ladder .step .ratio { font-size: calc(10px * var(--gui)); color: var(--ink2); }
+.ladder .step.selected .ratio { color: var(--on-accent); }
+.ladder .step .pmark { margin-right: 3px; }
+/* GMP's TraceStrip: the overlaid file's name, then Avg / All / 1..n */
+.trace { display: flex; align-items: center; gap: 8px; }
+.trace:empty { display: none; }
+.trace .name { color: var(--ink2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 40%; }
+.trace .picks { display: flex; overflow-x: auto; }
+.trace .pick { border: 1px solid var(--line); background: none; padding: 1px 8px; color: inherit; cursor: pointer; }
+.trace .pick + .pick { border-left: none; }
+.trace .pick.on { background: var(--accent); color: var(--on-accent); }
+
+.notices { position: fixed; right: 16px; bottom: 16px; display: flex; flex-direction: column; gap: 8px; max-width: min(460px, calc(100vw - 32px)); z-index: 20; }
+.notice { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 6px; padding: 8px 30px 8px 10px; position: relative; white-space: pre-wrap; box-shadow: 0 3px 10px rgb(0 0 0 / .18); }
+.notice.err { border-left-color: var(--danger); }
+.notice button { position: absolute; top: 4px; right: 4px; border: none; background: none; }
+
+dialog { border: 1px solid var(--line); border-radius: 10px; padding: 0; background: var(--panel); color: var(--ink); width: min(820px, calc(100vw - 32px)); }
+dialog::backdrop { background: rgb(0 0 0 / .35); }
+.db { display: flex; flex-direction: column; gap: 8px; padding: 12px; height: 80vh; box-sizing: border-box; }   /* a fixed height like GMP's window: a short list must not move the dialog under an open filter panel */
+.db header { display: flex; justify-content: space-between; align-items: center; }
+.db header button { border: none; }
+.db-opts { display: flex; gap: 16px; flex-wrap: wrap; }
+.db-list { overflow: auto; flex: 1; min-height: 200px; border: 1px solid var(--line); border-radius: 6px; }
+.db-list table { width: 100%; border-collapse: collapse; }
+.db-list td { padding: 4px 8px; border-bottom: 1px solid var(--line); }
+.db-list tr { cursor: pointer; }
+/* In one column the document name (e.g. a long PDF name) wrapped a letter a line, about 4 rows a screen: one line
+   cut short with "…" (its tip has it whole) */
+@container page (width <= 53.8462em) { .db-list td.doc > span { display: block; max-width: 30cqi; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } }
+.db-list tr:hover td { background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.db-list .maker { color: var(--ink2); white-space: nowrap; }
+.badge { font-size: calc(11px * var(--gui)); color: var(--orange-text); border: 1px solid var(--orange-text); border-radius: 3px; padding: 0 3px; margin-left: 4px; }
+.dim { color: var(--muted); }
+
+/* Edit ▸ Find/Replace..: GMP's modeless window, top right over the page (js/find.js) */
+dialog.find { position: fixed; top: 44px; right: 16px; left: auto; margin: 0; width: min(460px, calc(100vw - 32px)); padding: 10px 12px; z-index: 25; box-shadow: 0 6px 24px rgb(0 0 0 / .25); }
+.find-body { display: flex; flex-direction: column; gap: 6px; }
+.find-body header { display: flex; justify-content: space-between; align-items: center; font-weight: 600; }
+.find-body header button { border: none; }
+.find-body input[type=text] { width: 100%; box-sizing: border-box; }
+.find-body .cb { display: flex; align-items: center; gap: 6px; }
+.find-foot { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 6px; margin-top: 6px; }
+.find-status { margin-top: 6px; color: var(--ink2); overflow-wrap: anywhere; }
+.find-status:empty { display: none; }
+/* GMP's InfoGjumpWindow (js/dokuwin.js): the framed doku text, the Read & understood box left of Unlock / Close */
+dialog.ask.gjump { width: min(820px, calc(100vw - 32px)); }
+.gjump-frame { border: 1px solid var(--line); border-radius: 6px; max-height: 62vh; overflow: auto; }
+.gjump-frame .rep-body { padding: 6px 16px 12px; }
+.gjump-foot { align-items: center; } .gjump-foot .check { display: flex; align-items: center; gap: 6px; } .gjump-foot .grow { flex: 1; }
+/* GMP's NotePreviewWindow (Open as a help page): a modeless window top right, the note as a doku page */
+dialog.preview { position: fixed; top: 44px; right: 16px; left: auto; margin: 0; width: min(700px, calc(100vw - 32px)); height: min(600px, calc(100vh - 60px)); padding: 0; z-index: 25;
+  display: flex; flex-direction: column; box-shadow: 0 6px 24px rgb(0 0 0 / .25); }
+dialog.preview:not([open]) { display: none; }
+dialog.preview header { display: flex; justify-content: space-between; align-items: center; padding: 8px 12px; border-bottom: 1px solid var(--line); font-size: calc(14px * var(--gui)); }
+dialog.preview header button { border: none; }
+dialog.preview .preview-body { flex: 1; min-height: 0; }
+.tabbar button.doku { margin-left: 8px; }
+/* GMP's dialog windows, drawn from the server's rows (Tools.cs) */
+/* GMP's windows resize by their corner (PromptWindow and TextSizeWindow don't): the browser's grip on the dialogs that stand for
+   them; a dragged height makes the body fill the window and its rows scroll like GMP's content in a smaller window */
+dialog.tool, dialog.report, dialog.find, dialog.preview, dialog.translate, dialog.trsearch, dialog.appearance { resize: both; overflow: hidden; max-width: calc(100vw - 32px); max-height: calc(100vh - 40px); min-width: 200px; min-height: 100px; }
+dialog.find, dialog.translate, dialog.trsearch, dialog.appearance { overflow: auto; }
+dialog.tool[open], dialog.report[open] { display: flex; flex-direction: column; }
+dialog.tool .tbody, dialog.report .rep-frame { flex: 1; min-height: 0; box-sizing: border-box; }
+dialog.tool[style*="height"] .tbody, dialog.report[style*="height"] .rep-frame { max-height: none; }
+dialog.tool { width: min(560px, calc(100vw - 32px)); }
+dialog.tool.wide { width: min(980px, calc(100vw - 32px)); }
+.tbody { display: flex; flex-direction: column; gap: 8px; padding: 12px 14px; max-height: 86vh; }
+.tbody header { display: flex; justify-content: space-between; align-items: center; font-size: calc(14px * var(--gui)); }
+.tbody footer { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; padding-top: 6px; border-top: 1px solid var(--line); }
+/* GMP's window menu bar under the title (ShotGroupWindow's File / Edit): the page's menu buttons over a line */
+.tbody .tmenus { display: flex; gap: 2px; margin-top: -4px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+.tbody .tmenus .menu { font-size: calc(13px * var(--gui)); padding: 2px 8px; }
+.trows { overflow: auto; display: flex; flex-direction: column; gap: 3px; }
+/* GMP's StackPanel of dialog buttons over a list (the powder search's Sort by / Results: Text / Results: HTML, Spacing 12) */
+.tbuttons { display: flex; flex-wrap: wrap; gap: 12px; padding-bottom: 4px; }
+.tbuttons .caret { opacity: .7; }
+/* GMP's column filters over the caliber list (DbWindow's FilterBar): 6 px apart, a long text cut at 200 px; the panel 380 px
+   high at most, All over the scrolling groups */
+.tbuttons.filters { gap: 6px; align-items: center; }
+.tbuttons.filters .filter { display: inline-flex; gap: 4px; }
+.tbuttons.filters .filter .text { max-width: calc(200px * var(--gui)); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tbuttons.filters > .dim { margin-left: 4px; }
+.popup.filterpanel { min-width: 160px; max-height: min(calc(380px * var(--gui)), calc(100vh - 16px)); overflow: hidden; padding: 8px 10px; }
+.filterpanel label { display: flex; align-items: center; gap: 6px; padding: 3px 0; font-size: calc(13px * var(--gui)); cursor: pointer; }
+.filterpanel label.all { flex: none; font-weight: 600; }
+.filterpanel .flist { overflow-y: auto; min-height: 0; padding-right: 16px; }
+.trows > *, .tpanel > * { flex-shrink: 0; }   /* a scrolling table / picture keeps its height in a tall dialog: the box scrolls, the rows don't squeeze */
+.tgroup { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 3px 16px; }
+.trow { display: grid; grid-template-columns: minmax(0, 1fr) 130px 70px; align-items: center; gap: 6px; min-height: 26px; }
+.trow.tcheck { grid-template-columns: minmax(0, 1fr) auto 70px; }
+.trow.tbtn { grid-template-columns: minmax(0, 1fr) 130px auto; }   /* a text button beside the box (GMP's RenameButton) */
+/* words, not a number (a User line's name and note in Kolbe powders, GMP's text columns): a wider box, read from the left */
+.trow.twide { grid-template-columns: minmax(0, 1fr) minmax(130px, calc(340px * var(--gui))) 70px; }
+.trow input[type=text][maxlength="1"] { width: 64px; justify-self: start; }   /* GMP's one-character DecimalsBox, Width 64, left */
+.tgroup.c2 { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+.tgroup.c3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.tgroup.c4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.tgroup.c5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.tgroup.c4 .trow { grid-template-columns: minmax(0, 1fr) 90px 44px; }
+.tgroup.c3 .trow.tcheck, .tgroup.c4 .trow.tcheck, .tgroup.c5 .trow.tcheck { grid-template-columns: minmax(0, 1fr) auto auto; }
+/* GMP's Pcd assistant (PcdWindow's ScaledGrid 40,110,110,110,110,110): the case number, three weight boxes and the
+   two net weights per line; a cell's label stays for screen readers only, a bad box shows red without its message line */
+.tgroup.c6 { grid-template-columns: calc(40px * var(--gui)) repeat(5, minmax(calc(70px * var(--gui)), calc(110px * var(--gui)))); gap: 2px 8px; align-items: center; }
+.tgroup.c6 > .tnote { margin: 0; }
+.tgroup.c6 > .tnote.pcdhead { align-self: end; text-align: right; }
+.tgroup.c6 > .tnote.pcdnum { text-align: right; white-space: nowrap; }
+.tgroup.c6 .trow.pcdcell { grid-template-columns: minmax(0, 1fr); min-height: 24px; }
+.tgroup.c6 .trow.pcdcell .text { color: var(--derived); }
+.tgroup.c6 .trow.pcdcell > .label, .tgroup.c6 .trow.pcdcell > .unit, .tgroup.c6 .trow.pcdcell > .terror, .trow.pcdbig > .label {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.trow.pcdbig { grid-template-columns: auto auto; justify-content: start; }
+.trow.pcdbig .text { color: var(--derived); font-size: calc(22px * var(--gui)); min-width: calc(110px * var(--gui)); }
+.trow.pcdbig .unit { font-size: calc(18px * var(--gui)); color: inherit; }
+@container page (width <= 84.6154em) { .tgroup.c2, .tgroup.c3, .tgroup.c4, .tgroup.c5, .tgroup.cdb { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); } }
+.trow .label { color: var(--ink2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.trow .text { text-align: right; font-variant-numeric: tabular-nums; }
+.trow.strong .label { font-weight: 600; color: var(--ink); }
+.trow.dim .label, .trow.dim .text { color: var(--derived); }   /* The database window's muted detail rows (GrtDerived) */
+.trow.sel { background: color-mix(in srgb, var(--accent) 14%, transparent); border-radius: 4px; }
+.trow.pick { cursor: pointer; border-radius: 4px; }
+.trow.pick:hover:not(.sel) { background: color-mix(in srgb, var(--accent) 7%, transparent); }
+.shots.drop { outline: 2px solid var(--accent); outline-offset: -2px; }
+.trow select:disabled { opacity: .6; }
+/* a slider under an input's box (GMP's Slider beside Powder Calibration's parameters): the row grows a second line */
+.trow.tslide { grid-template-rows: auto auto; row-gap: 0; }
+.trow.tslide input[type=range] { grid-column: 2; grid-row: 2; width: 100%; margin: 0; height: 14px; min-width: 0; }
+.trow.tslide input[type=range]:disabled { opacity: .5; }
+.ttabs { display: flex; gap: 2px; border-bottom: 1px solid var(--line); margin-bottom: 4px; }
+.tpanel { display: flex; flex-direction: column; gap: 3px; max-height: 72vh; overflow: auto; min-width: 0; }
+.tpanel .tsvg svg { width: 100%; height: auto; }
+.tsvg .tpic > svg { width: 100%; height: auto; display: block; }   /* a database window's drawing / vivacity chart drawn at the details column's width like GMP's control */
+/* "no Kolbe values yet" centred over the empty vivacity chart like DbWindow's TextBlock */
+.tsvg .tpic { position: relative; }
+.tpicnote { position: absolute; inset: 32px 24px 8px; display: flex; align-items: center; justify-content: center; text-align: center; pointer-events: none; }
+/* the Cartridge Designer: the sheet beside a 460 px field list like GMP's 1280 px window */
+dialog.tool.wide:has(.tgroup.ccad) { width: min(1340px, calc(100vw - 32px)); }
+.tgroup.ccad { grid-template-columns: minmax(0, 1fr) 460px; align-items: start; }
+/* the Report Designer: GMP's 200 / * / 260 columns; its button rows (lb / mb / ib groups) are buttons side by side */
+dialog.tool.wide:has(.tgroup.cdb) { width: min(1100px, calc(100vw - 32px)); }   /* GMP's DbWindow 1100 wide: the list 3* beside the details 2* */
+.tgroup.cdb { grid-template-columns: 3fr 2fr; align-items: start; }
+.tgroup.cdb .tpanel { max-height: none; overflow: visible; }
+.tgroup.cdb .ttable { height: 62vh; min-height: 10em; }   /* a fixed height like GMP's window: a filter or search that lists less must not move the dialog under an open filter panel */
+.ttable table[data-widths=caliber]:not(.sized) td:first-child { min-width: calc(220px * var(--gui)); }   /* the names keep GMP's readable width */
+.trow.tsearch { grid-template-columns: auto minmax(0, 1fr); }   /* GMP's search box is as wide as the list */
+.trow.tsearch > .unit { display: none; }
+.trow.tsearch input[type=text] { text-align: left; }
+.tgroup.cdb > .tpanel:last-child { max-height: calc(62vh + 6em); overflow: auto; }
+/* The detail names take the widest name's width (GMP's SharedSizeGroup), so none is cut; the value
+   gets the rest and ends in "…" */
+.tgroup.cdb > .tpanel:last-child { display: grid; grid-template-columns: max-content minmax(0, 1fr); column-gap: 12px; row-gap: 3px; align-content: start; }
+.tgroup.cdb > .tpanel:last-child > * { grid-column: 1 / -1; }
+.tgroup.cdb > .tpanel:last-child > .trow.pick { grid-template-columns: subgrid; }
+.tgroup.cdb > .tpanel:last-child > .trow.pick > .label { overflow: visible; }
+.tgroup.cdb > .tpanel:last-child > .trow.pick > .text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tgroup.cdb > .tpanel:last-child > .trow.pick > .unit { display: none; }
+dialog.tool.wide:has(.tgroup.crd) { width: min(1080px, calc(100vw - 32px)); }
+.tgroup.crd { grid-template-columns: 224px minmax(0, 1fr) 260px; align-items: start; }
+.tgroup.crd .tpanel { min-width: 0; }
+.tgroup.crd .tgroup.clb, .tgroup.crd .tgroup.cmb, .tgroup.crd .tgroup.cib { gap: 4px; margin: 4px 0; }
+.tgroup.crd .tgroup.clb { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.tgroup.crd .tgroup.cmb { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.tgroup.crd .tgroup.cib { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.tgroup.crd .tgroup.clb .trow, .tgroup.crd .tgroup.cmb .trow, .tgroup.crd .tgroup.cib .trow { display: block; }
+.tgroup.crd .tgroup.clb .trow .label, .tgroup.crd .tgroup.cmb .trow .label, .tgroup.crd .tgroup.cib .trow .label { display: none; }
+.tgroup.crd .tgroup.clb button, .tgroup.crd .tgroup.cmb button, .tgroup.crd .tgroup.cib button { width: 100%; min-width: 0; padding-inline: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* the name, heading and width boxes fill the column like GMP's; the search box the whole picker column */
+.tgroup.crd > .tpanel:nth-child(2) > .trow { grid-template-columns: 110px minmax(0, 1fr) 0; }
+.tgroup.crd > .tpanel:nth-child(2) > .trow.tbtn { grid-template-columns: 110px minmax(0, 1fr) auto; }
+.tgroup.crd > .tpanel:nth-child(2) > .trow input { text-align: left; }
+.tgroup.crd > .tpanel:last-child > .trow { grid-template-columns: auto minmax(0, 1fr) 0; }
+.tgroup.crd > .tpanel:last-child > .trow input { text-align: left; }
+.tgroup.crd > .tpanel:last-child > .trow:last-child { grid-template-columns: 1fr; }
+.tgroup.crd > .tpanel:last-child > .trow:last-child .label { display: none; }
+.tgroup.crd > .tpanel:last-child > .trow:last-child button { width: 100%; }
+.tgroup.crd .ttable { max-height: 24vh; min-height: 5em; }
+.tgroup.crd > .tpanel:first-child .ttable, .tgroup.crd > .tpanel:last-child .ttable { max-height: 52vh; min-height: 10em; }
+.tgroup.crd .ttable td { white-space: pre; }
+@container page (width <= 84.6154em) { .tgroup.crd { grid-template-columns: 1fr; } }
+@container page (width <= 76.9231em) { .tgroup.ccad { grid-template-columns: minmax(0, 1fr); } }
+/* Calculate shot groups: GMP's panel beside the target */
+dialog.tool.wide:has(.tgroup.csg) { width: min(1400px, calc(100vw - 32px)); }
+.tgroup.csg { grid-template-columns: 330px minmax(0, 1fr); align-items: start; }
+@container page (width <= 76.9231em) { .tgroup.csg { grid-template-columns: minmax(0, 1fr); } }
+.tgroup.csg > .tpanel:first-child { max-height: 76vh; overflow: auto; padding-right: 6px; }   /* GMP's panel scrolls beside the target */
+.tsvg.shots { position: relative; }
+/* GMP's burn rate chart (BurnRateChartWindow / BurnRateChartView): three full-width sort buttons, the chosen one lit; a
+   header on the listbox title background with a border per maker column; rows 2.5 lines tall, the value column shaded in
+   the preset's burn chart colours, the makers on the listbox's alternating backgrounds, a dotted line down an empty cell;
+   no name is cut (below). Colours come inline from the server (the active preset). */
+dialog.tool.wide:has(.burnchart) { width: min(1260px, calc(100vw - 32px)); }
+.burnchart .sort { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 4px; margin: 0 0 3px; }
+.burnchart .sort button { background: var(--head); color: var(--ink); border: 0; border-radius: 0; padding: 6px 4px; justify-content: center; text-align: center; white-space: normal; }   /* A long text wraps, the three stay equally high */
+.burnchart .sort button.on { background: var(--accent); color: var(--on-accent); }
+/* GMP's line of tools: the two views, the search filling the room, the maker filter with how many are listed,
+   the load's powder at the right; a narrow window (GMP's 900) gives the search a line of its own */
+.tgroup.cbrt { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-bottom: 3px; }
+.tgroup.cbrt > .trow.tsearch { flex: 1 1 calc(160px * var(--gui)); grid-template-columns: minmax(0, 1fr); position: relative; }
+.tgroup.cbrt > .trow.tsearch > .label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }   /* the placeholder says it; kept for screen readers */
+.tgroup.cbrt > .tbuttons { padding-bottom: 0; flex-wrap: nowrap; }
+.tgroup.cbrt .filter .text { max-width: calc(220px * var(--gui)); }
+.tgroup.cbrt > .tbuttons.filters > .dim { white-space: nowrap; }
+.tgroup.cbrt > .tbuttons:not(.filters) { margin-left: auto; }
+.tgroup.cbrt > .tbuttons:not(.filters) button { display: block; max-width: calc(260px * var(--gui)); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.burnview .views { display: flex; }
+.burnview button { white-space: nowrap; border-radius: 4px 0 0 4px; }
+.burnview button + button { border-radius: 0 4px 4px 0; margin-left: -1px; }
+.burnview button.on { background: var(--seg-on); border-color: var(--seg-on); color: var(--seg-on-text); }
+@container page (width <= 71.5385em) { .tgroup.cbrt > .trow.tsearch { order: 1; flex-basis: 100%; } }
+/* The ranked list: GMP's column widths, the position in what is left; a fixed height, so a search that lists less doesn't move
+   the dialog under an open filter panel. GMP hides the lot under 900 and the position under 800 px of window */
+.ttable.brlist, .burnchart .scroll, .burnempty { height: calc(86vh - 230px * var(--gui)); min-height: 160px; box-sizing: border-box; }
+.ttable.brlist { max-height: none; scrollbar-gutter: stable; }
+.burnempty { display: flex; align-items: center; justify-content: center; color: var(--muted); }
+.ttable.brlist table { table-layout: fixed; border-collapse: separate; border-spacing: 0; }
+.brlist col.n { width: calc(40px * var(--gui)); }
+.brlist col.l { width: calc(18px * var(--gui)); }
+.brlist col.u { width: 10px; }
+.brlist col.name { width: calc(210px * var(--gui)); }
+.brlist col.maker { width: calc(160px * var(--gui)); }
+.brlist col.lot { width: calc(100px * var(--gui)); }
+.brlist col.v { width: calc(60px * var(--gui)); }
+.brlist col.d { width: calc(120px * var(--gui)); }
+.ttable.brlist th, .ttable.brlist td { padding: 3px 4px; overflow: hidden; text-overflow: ellipsis; }
+.brlist th { z-index: 1; }
+.brlist .n, .brlist .d { text-align: right; }
+.brlist th.n, .brlist td.n { padding-left: 0; }
+.brlist th.v, .brlist td.v { text-align: center; padding: 3px 0; }
+.brlist td.v { color: var(--bc-text); }
+.brlist td.l, .brlist td.u { padding: 0; }
+.brlist td.l i { display: block; width: 8px; height: 8px; margin: auto; border-radius: 50%; background: currentColor; }
+.brlist td.u i { display: block; width: 4px; height: calc(16px * var(--gui)); background: var(--orange); }
+.brlist th.pos, .brlist td.pos { padding: 0 10px; }
+.brlist th.pos > div { display: flex; justify-content: space-between; gap: 8px; }
+.brlist td.pos > div { position: relative; height: calc(22px * var(--gui)); background: linear-gradient(color-mix(in srgb, currentColor 20%, transparent), color-mix(in srgb, currentColor 20%, transparent)) center / 100% 1px no-repeat; }
+.brlist td.pos i { position: absolute; }
+.brlist td.pos .ref { top: 0; bottom: 0; width: 1px; background: currentColor; opacity: .6; }
+.brlist td.pos .dot { top: calc(50% - 4px); width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; background: currentColor; }
+@container page (width <= 71.5385em) { .brlist .lot { display: none; } }
+@container page (width <= 63.8462em) { .brlist .pos { display: none; } }
+/* A maker column is never narrower than its widest name / lot (+ GMP's 8 px ColumnPad), equal shares
+   while all fit; past the window the rows scroll sideways with the header, the value column stays at the left */
+.burnchart .scroll { overflow: auto; scrollbar-gutter: stable; }
+.burnchart table { width: 100%; table-layout: auto; border-collapse: separate; border-spacing: 0; color: var(--bc-text); line-height: 1.2; }
+.burnchart col.v { width: 6em; }
+.burnchart th { position: sticky; top: 0; z-index: 1; height: calc(2.5 * 1.2em); padding: 0 4px; font-weight: 400; text-align: center; white-space: nowrap;
+  background-color: var(--bc-title); color: var(--bc-title-text); box-shadow: inset 1px 0 var(--bc-border); }
+.burnchart th:first-child, .burnchart td:first-child { position: sticky; left: 0; z-index: 1; width: 6em; min-width: 6em; box-shadow: inset -1px 0 var(--bc-border); }
+.burnchart th:first-child { z-index: 2; }
+.burnchart td { height: calc(2.5 * 1.2em); padding: 0 4px; text-align: center; white-space: nowrap; background-color: var(--bc-bg); font-variant-numeric: tabular-nums; }
+.burnchart tr.alt td { background-color: var(--bc-alt); }
+.burnchart td b, .burnchart td span { display: block; }
+.burnchart td.e { background-image: linear-gradient(var(--bc-line) 1px, transparent 1px); background-size: 1px 3px; background-repeat: repeat-y; background-position: center top; }
+.tpanel .tsvg.shots svg { width: auto; max-width: 100%; max-height: 72vh; display: block; margin: auto; background: #20252c; touch-action: none; cursor: crosshair; user-select: none; }
+.tsvg.shots [data-point], .tsvg.shots [data-refpt], .tsvg.shots [data-stats], .tsvg.shots [data-note] { cursor: move; }
+.tsvg.shots .grab { opacity: 0; cursor: nwse-resize; }
+/* GMP's ShotGroupView hint: a black 60 % band across the top of the view with the hint in white, 13 px, centred (left at 4 px when it is wider) */
+.tsvg.shots .sghint { position: absolute; left: 0; right: 0; top: 0; padding: 5px 4px; background: rgba(0, 0, 0, 0.6); color: #fff; font-size: 13px; line-height: 1.25; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; pointer-events: none; z-index: 1; }
+.tsvg.shots g:hover > .grab, .tsvg.shots .grab:hover { opacity: 1; }
+.tsvg.shots .sgfit { position: absolute; top: 6px; right: 6px; padding: 2px 8px; background: rgba(0,0,0,.5); color: #fff; border-radius: 4px; }
+.trow input[type=text], .trow select { width: 100%; text-align: right; }
+.trow.twide input[type=text] { text-align: left; }
+.trow select { text-align: left; }
+.trow .unit { color: var(--muted); font-size: calc(12px * var(--gui)); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.trow.bad input { border-color: var(--danger); background: color-mix(in srgb, var(--danger) 10%, var(--input)); }
+.tcheck { cursor: pointer; }
+.theading { font-weight: 600; margin-top: 8px; padding-top: 6px; border-top: 1px solid var(--line); }
+.theading:first-child { margin-top: 0; padding-top: 0; border: none; }
+.tnote { margin: 2px 0; white-space: pre-wrap; }   /* server notes align text with runs of spaces: keep them, and wrap */
+.tprogress { display: block; width: 100%; height: 6px; margin: 6px 0 0; accent-color: var(--accent, #3a7bd5); }
+.trow.tarea { align-items: start; }
+.trow.tarea textarea { width: 100%; font: inherit; font-family: ui-monospace, Menlo, monospace; font-size: 90%; resize: vertical; }
+/* GMP's PageEditWindow: an 820 × 720 window with one monospace, no-wrap source box */
+dialog.tool.wide:has(.tgroup.cpedit) { width: min(860px, calc(100vw - 32px)); }
+/* GMP's PowderSynthesisWindow results row: the result list (2*) beside the selected result's diagram (3*) */
+dialog.tool.wide:has(.tgroup.csynth) { width: min(1200px, calc(100vw - 32px)); }
+.tgroup.csynth { grid-template-columns: 2fr 3fr; align-items: start; }
+.tgroup.csynth .tpanel { max-height: none; }
+.tchart svg { width: 100%; height: auto; display: block; }
+.tchart .treadout { color: var(--ink2); font-size: calc(12px * var(--gui)); min-height: 1.3em; margin: 0 0 2px 20px; white-space: pre; overflow: hidden; text-overflow: ellipsis; }
+.tgroup.csynth .tgroup.c3 .trow { grid-template-columns: minmax(0, 1fr) auto 0; gap: 4px; min-height: 22px; }   /* GMP's WrapPanel of "label value" pairs */
+.tgroup.csynth .tgroup.c3 .trow .label { color: var(--ink2); }
+.tgroup.csynth .tgroup.c3 .trow .text { white-space: nowrap; }
+.tgroup.cpedit .trow.tarea { grid-template-columns: minmax(0, 1fr); }
+.tgroup.cpedit .trow.tarea .label, .tgroup.cpedit .trow.tarea .unit { display: none; }
+.tgroup.cpedit .trow.tarea textarea { min-height: min(560px, 65vh); white-space: pre; overflow: auto; font-size: calc(12px * var(--gui)); box-sizing: border-box; }
+#headline .hline { white-space: pre-wrap; }
+#headline .hline.rule { border-bottom: 1px solid var(--muted); margin-bottom: 4px; }
+#headline .hspan.b { font-weight: 600; }
+#headline .hspan.i { font-style: italic; }
+#headline .hspan.u { text-decoration: underline; }
+#headline .hspan.hl { background: var(--yellow); color: var(--on-yellow); }
+.tnote.err { color: var(--danger); }
+.tnote.warn { color: var(--orange-text); }
+.tnote.dim { color: var(--muted); }
+.tnote.good { color: var(--good); }
+.tnote.verdict { font-weight: 600; }   /* the OBT Auto Fit's verdict: SemiBold in GrtGood / GrtDanger */
+/* GMP's Edit database bar: GrtDanger (#F07272) with bold black text, in the main window under the toolbar
+   (#dbedit, its Turn off button at the right) and in the database windows over the tabs (.tnote.dbedit) */
+#dbedit, .tnote.dbedit { background: #f07272; color: #000; font-weight: bold; }
+#dbedit { display: flex; align-items: center; gap: 10px; padding: 4px 10px; flex: none; }
+#dbedit[hidden] { display: none; }
+#dbedit span { flex: 1; }
+.tnote.dbedit { padding: 3px 8px; margin: 0 0 4px; }
+.terror { color: var(--danger); }
+.ttable { overflow: auto; max-height: 50vh; border: 1px solid var(--line); border-radius: 6px; }
+.ttable table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.ttable th, .ttable td { padding: 3px 7px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+.ttable th { color: var(--ink2); font-weight: 600; position: sticky; top: 0; background: var(--panel); }
+.ttable tr.pick { cursor: pointer; }
+/* GMP's DbWindow column handles: a drag strip on a database list header's right edge */
+.ttable table.sized th, .ttable table.sized td { overflow: hidden; text-overflow: ellipsis; }
+.ttable .colgrip { position: absolute; top: 0; right: 0; bottom: 0; width: 6px; cursor: col-resize; touch-action: none; }
+.ttable .colgrip:hover { background: color-mix(in srgb, var(--accent) 35%, transparent); }
+.ttable tr.pick:hover td { background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.ttable tr.selected td { background: color-mix(in srgb, var(--accent) 18%, transparent); }
+.ttable:focus-visible tr.lead { outline: 1px dashed var(--accent); outline-offset: -1px; }   /* the database lists: where the arrow keys are among several selected rows */
+.ttable tr.bold td { font-weight: 600; }   /* GMP's highlighted row (Chrono vs Sim: the lowest SD) */
+.ttable tr.dim td { color: var(--muted); }   /* Powder Calibration: a charge ticked off */
+.ttable td.tick { width: 1px; padding-right: 0; }
+/* GMP's templated ListBox (the powder search's result list): the name 15 px semibold over the wrapped 12 px cells in GMP's
+   SynthTones = the deviation bands GrtSynthBand0..5 and the danger colour for a value out of its range, the pressure mark right */
+.tlist { overflow: auto; max-height: 50vh; border: 1px solid var(--line); border-radius: 6px; outline: none; }
+.tlist:focus-visible { box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--accent) 40%, transparent); }
+.tlist .titem { display: flex; align-items: center; gap: 8px; padding: 4px 7px; border-bottom: 1px solid var(--line); cursor: pointer; }
+.tlist .titem:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.tlist .titem.selected { background: color-mix(in srgb, var(--accent) 18%, transparent); }
+.tlist .tmain { flex: 1 1 auto; min-width: 0; }
+.tlist .ttitle { font-size: calc(15px * var(--gui)); font-weight: 600; }
+.tlist .tcells { display: flex; flex-wrap: wrap; font-size: calc(12px * var(--gui)); font-variant-numeric: tabular-nums; margin-top: 2px; }
+.tlist .tcell { white-space: pre; }
+.tlist .tcell.bold { font-weight: 600; }
+.tlist .tcell.out { color: #F07272; }
+.tlist .tcell.band0 { color: #8FE08C; } .tlist .tcell.band1 { color: #A3DC86; } .tlist .tcell.band2 { color: #C8DC8A; }
+.tlist .tcell.band3 { color: #E8C88C; } .tlist .tcell.band4 { color: #EC9A9A; } .tlist .tcell.band5 { color: #C9A3F2; }
+.tlist .pmark, .tlist .tmark { flex: none; width: 32px; margin-left: 8px; }
+dialog.tool footer label.tcheck { display: inline-flex; align-items: center; gap: 5px; font-size: calc(13px * var(--gui)); margin-right: 12px; cursor: pointer; }
+.ttable.wide td:first-child:not(.tick), .ttable.wide td.tick + td { white-space: normal; }   /* a long row head wraps (Powder Calibration's offsets) */
+.ttable td.tick input { margin: 0; vertical-align: middle; }
+.tsvg svg { max-width: 100%; height: auto; display: block; }
+/* Chrono vs Sim like GMP: every row shows (the dialog scrolls, no table cap) and the chart keeps its
+   MinWidth in a narrower dialog with a scroll bar */
+dialog[data-win="tool:chrono-vs-sim"] .ttable { max-height: none; }
+dialog[data-win="tool:chrono-vs-sim"] .tsvg { overflow-x: auto; }
+/* The calibration's offsets picture as wide as its widest line, its box scrolling sideways */
+dialog[data-win="tool:powder-calibration"] .tsvg[data-key="offsets"] { overflow-x: auto; }
+dialog[data-win="tool:powder-calibration"] .tsvg[data-key="offsets"] > svg { max-width: none; }
+dialog[data-win="tool:chrono-vs-sim"] .tsvg svg { max-width: none; }
+button.primary { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.appendix:empty { display: none; }
+
+.tsvg img { max-width: 100%; }
+.tsvg [data-pick] { cursor: pointer; }
+.tsvg [data-handle] { cursor: grab; touch-action: none; }
+.tsvg [data-handle].drag { cursor: grabbing; }
+
+/* ---------- the cartridge drawing pane (js/drawing.js) ---------- */
+.tabstrip.dw-head { margin: 0 0 6px; }
+.dw-head .atab { padding: 3px 10px; }
+.dw g.dw-export { cursor: pointer; }
+.dw-pic svg { display: block; max-width: 100%; height: auto; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+.dw g.dim { cursor: pointer; }
+.dw g.dim:hover .area { stroke: var(--dw-selected); stroke-dasharray: 3 2; }
+.dw g.dim.sel .area { stroke: var(--dw-selected); stroke-width: 1.5; }
+.dw g.dw-zoom { cursor: zoom-in; }
+/* GMP's large drawing window: a modeless, resizable window top right over the page; the sheet is laid out at the view's
+   size × zoom and shifted by the scroll; the navigator is GRT's: the sheet area at a tenth, the visible part in the highlight colour */
+dialog.dw-zoom { position: fixed; top: 44px; right: 16px; left: auto; margin: 0; padding: 0; width: 600px; height: 800px; max-width: calc(100vw - 32px); max-height: calc(100vh - 60px); min-width: 240px; min-height: 200px; display: flex; flex-direction: column; overflow: hidden; resize: both; z-index: 24; box-shadow: 0 6px 24px rgb(0 0 0 / .25); }
+dialog.dw-zoom:not([open]) { display: none; }
+.dw-zoom-bar { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 6px 12px; border-bottom: 1px solid var(--line); font-weight: 600; flex: none; }
+.dw-zoom-bar span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dw-view { position: relative; flex: 1; min-height: 0; overflow: hidden; background: var(--dw-bg); outline: none; }
+.dw-view:focus-visible, .mcbox:focus-visible { box-shadow: inset 0 0 0 2px var(--accent); }
+.dw-view.grab { cursor: grabbing; }
+.dw-sheet { position: absolute; left: 0; top: 0; will-change: transform; }
+.dw-sheet svg { display: block; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+.dw-nav-area { position: absolute; box-sizing: border-box; background: rgb(0 0 0 / .5); border: 1px solid var(--dw-text); pointer-events: none; }
+.dw-nav-draft { position: absolute; box-sizing: border-box; background: color-mix(in srgb, var(--dw-highlight) 50%, transparent); border: 1px solid var(--dw-highlight); pointer-events: none; }
+
+/* ---------- the appendix tabs under the results ---------- */
+.results.tab-open > :not(.appendix) { display: none; }
+.tabstrip { display: flex; align-items: stretch; border-bottom: 1px solid var(--line); margin: 0 0 6px; overflow: hidden; }
+.atab { border: none; border-bottom: 2px solid transparent; background: none; color: var(--ink2); padding: 5px 5px; border-radius: 0; display: inline-flex; align-items: center; gap: 3px; white-space: nowrap; cursor: pointer; font: inherit; font-size: calc(12px * var(--gui)); min-width: 0; flex: 0 1 auto; }
+.atablist { display: flex; align-items: stretch; min-width: 0; flex: 0 1 auto; overflow: hidden; }   /* The tabs; "+" follows the list */
+.atab:first-child, .atab.add { flex: none; }
+.atab:hover { color: var(--ink); }
+.atab.on { color: var(--ink); border-bottom-color: var(--accent); }
+.atab.add { color: var(--good); font-weight: 700; }
+.atab.add:disabled { color: var(--muted); }
+.atab .t { overflow: hidden; text-overflow: ellipsis; min-width: 1.5em; }
+.atab .ticon { width: 12px; height: 12px; fill: currentColor; flex: none; }
+.atab .x { display: inline-flex; align-items: center; justify-content: center; padding: 0; margin: -4px -3px -4px 1px; min-width: 24px; min-height: 24px; color: var(--muted); font-size: calc(12px * var(--gui)); cursor: pointer; flex: none; }
+.atab .x:hover { color: var(--danger); }
+.tabbar { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; background: var(--head); padding: 3px 6px; margin: 8px 0; }
+.tabbar .title { min-width: 160px; font-weight: 700; }
+.tabbar .count { border: 1px solid var(--line); border-radius: 3px; min-width: 32px; padding: 0 8px; text-align: center; font-weight: 700; align-self: stretch; display: inline-flex; align-items: center; justify-content: center; }
+/* the note editor: GMP's NoteNumberColorizer as a mirror layer under a box with transparent text (same metrics, so the colours sit
+   under the letters); the box keeps its class and data-key for Find/Replace and the doku preview */
+.notebox { position: relative; background: var(--input); border: 1px solid var(--line); }
+.notebox textarea.note, .notebox .note-hl { margin: 0; padding: 4px 6px; font: 13px/1.4 ui-monospace, Menlo, monospace; white-space: pre-wrap; overflow-wrap: break-word; tab-size: 8; scrollbar-gutter: stable; }
+.notebox textarea.note { position: relative; display: block; width: 100%; min-height: 240px; resize: vertical; background: transparent; color: transparent; caret-color: var(--ink); border: none; outline-offset: -2px; }
+.notebox textarea.note::placeholder { color: var(--muted); }
+.notebox .note-hl { position: absolute; inset: 0; overflow: hidden; color: var(--ink); pointer-events: none; }
+.note-hl .num { color: var(--note-num); }
+.note-hl .dec { color: var(--note-dec); }
+.note-hl .link { color: var(--note-link); text-decoration: underline; }   /* A pasted link in GrtLink, digits included */
+.subtabs { display: flex; align-items: flex-end; gap: 2px; margin-bottom: 4px; border-bottom: 1px solid var(--line); }
+.stab { border: none; border-bottom: 2px solid transparent; background: none; color: var(--ink2); padding: 3px 10px; font: inherit; cursor: pointer; }
+.stab.on { color: var(--ink); border-bottom-color: var(--accent); }
+.subtabs .menu { margin-left: auto; margin-bottom: 2px; color: var(--ink2); }
+/* GMP's measurement table: 4 sized columns with clipped text (240/150/130/200 scaled), 20px rows, column lines in GrtDerived */
+.measure { overflow: auto; }
+.measure table { width: 100%; min-width: 540px; border-collapse: collapse; table-layout: fixed; font-variant-numeric: tabular-nums; font-size: calc(12px * var(--gui)); }
+.measure col.c-prop { width: 33%; } .measure col.c-val { width: 21%; } .measure col.c-press { width: 18%; } .measure col.c-note { width: 28%; } .measure col.c-menu { width: 26px; }
+.measure th, .measure td { padding: 0 4px; height: 20px; text-align: left; white-space: nowrap; vertical-align: middle; overflow: hidden; text-overflow: ellipsis; border-right: 1px solid color-mix(in srgb, var(--muted) 45%, transparent); }
+.measure td.menu, .measure th:last-child { border-right: none; padding: 0; }
+.measure thead th { color: var(--ink); font-weight: 400; background: var(--head); }
+.measure tr.m-header td { background: var(--list-title); font-weight: 600; }
+.measure tr.m-charge td { background: var(--list-charge); } .measure tr.m-charge.odd td { background: var(--list-charge-alt); }
+.measure tr.m-part td { background: var(--list); } .measure tr.m-part.odd td { background: var(--list-alt); }
+.measure tr.m-stat td { background: var(--list-stat); } .measure tr.m-stat.odd td { background: var(--list-stat-alt); }
+.measure tr.m-stat td.prop .cell { justify-content: flex-end; color: var(--ink2); }
+.measure tr.m-track td.prop .txt { margin-left: 20px; }
+.measure tr.msel.msel td { background: color-mix(in srgb, var(--accent) 30%, var(--list)); }   /* GMP's selected lines (GrtListSelectedFocus) */
+.measure tr.m-diagram td.diag { height: auto; padding: 2px 4px 4px; white-space: normal; }   /* GMP's Diagram row: Margin 0,2,4,2 */
+.tdbox { width: 100%; overflow: hidden; line-height: 0; user-select: none; } .tdbox svg { display: block; }
+.measure tr.indent td.prop .cell { padding-left: 22px; }
+.measure tr.excluded .txt, .measure tr.excluded input { color: var(--muted); font-style: italic; }
+.measure tr.excluded .shotmark { background: var(--shot-x); }
+.measure tr.missing td.prop .txt { color: var(--orange-text); }
+.measure .cell { display: flex; align-items: center; gap: 2px; min-width: 0; }
+.measure .txt { overflow: hidden; text-overflow: ellipsis; }
+.measure .cell input { flex: 1; min-width: 2em; background: transparent; border: 1px solid transparent; color: inherit; font: inherit; padding: 0 2px; height: 18px; }
+.measure .cell input:focus { background: var(--input); border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); outline: none; }
+.measure td.num .cell input { text-align: left; }
+.measure .pen { color: var(--muted); font-size: calc(11px * var(--gui)); flex: none; }
+.measure .tog { display: inline-block; width: 16px; padding: 0; text-align: center; flex: none; font-size: calc(10px * var(--gui)); }
+.measure .shotmark { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--shot); margin: 0 4px 0 2px; flex: none; }
+.measure .ruler { padding: 0 3px; color: var(--muted); flex: none; }
+.measure button.add { font: inherit; padding: 0 8px 0 3px; margin: 1px 0; height: 18px; line-height: 16px; flex: none; }
+.measure button.add:disabled { opacity: .5; }
+.measure td.menu button { padding: 0 4px; }
+.measure .hint { text-align: center; margin: 24px; }
+.gallerypane { display: flex; flex-direction: column; min-height: 160px; }
+.gallery { display: flex; flex-direction: column; gap: 8px; padding: 4px; flex: 1; outline: none; border: 2px dashed transparent; border-radius: 4px; }
+.gallery:focus-visible { border-color: color-mix(in srgb, var(--accent) 40%, transparent); }
+.gallery.drop { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 8%, transparent); }
+.gallery figure { margin: 0; border: 1px solid var(--line); cursor: default; user-select: none; }
+.gallery figure.on { outline: 2px solid var(--accent); outline-offset: -1px; background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.gallery figcaption { font-size: calc(12px * var(--gui)); color: var(--ink); padding: 2px 4px; }
+.gallery img { display: block; max-width: 100%; max-height: 70vh; margin: 0 auto; }
+.gallery .file { display: flex; flex-direction: column; align-items: center; gap: 4px; height: 200px; justify-content: center; color: var(--ink2); }
+.gallery .file .ticon { width: 48px; height: 48px; fill: currentColor; }
+.gallery .hint { text-align: center; margin: 24px; }
+dialog.ask form { display: flex; flex-direction: column; gap: 10px; }
+dialog.ask form input { width: 100%; box-sizing: border-box; }
+/* GMP's Shot group tab: its panel beside the target, both as tall as the tab page allows (the window's layout) */
+.k-shotgroup .tgroup.sgtab { grid-template-columns: 300px minmax(0, 1fr); gap: 10px; }
+.k-shotgroup .tgroup.sgtab > .tpanel { max-height: none; }
+.k-shotgroup .tgroup.sgtab > .tpanel:first-child { max-height: calc(100vh - 220px); overflow: auto; padding-right: 6px; }
+.k-shotgroup .tgroup.sgtab > .tpanel:last-child { position: sticky; top: 0; }
+.k-shotgroup .tsvg.shots { position: relative; min-height: 320px; height: calc(100vh - 260px); max-height: 900px; }
+.k-shotgroup .tsvg.shots svg { width: 100%; height: 100%; max-height: none; display: block; }
+.k-shotgroup .sgmenu { position: absolute; left: 4px; top: 4px; }
+.k-shotgroup .tsvg .sgfit { right: 4px; top: 4px; }
+@container page (width <= 76.9231em) { .k-shotgroup .tgroup.sgtab { grid-template-columns: minmax(0, 1fr); } .k-shotgroup .tgroup.sgtab > .tpanel:first-child { max-height: 40vh; } .k-shotgroup .tgroup.sgtab > .tpanel:last-child { position: static; } }
+
+/* GMP's report and help windows (js/reports.js): a DokuWiki page as HTML */
+dialog.report { width: min(1000px, calc(100vw - 32px)); }
+.rep-frame { display: flex; flex-direction: column; max-height: 88vh; }
+/* the toolbar wraps in a narrow window or a long translation, so no button is cut off (GMP's WrapPanel) */
+.rep-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 8px 12px; border-bottom: 1px solid var(--line); }
+.rep-bar .rep-title { flex: 1 1 8em; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rep-nav, .rep-actions { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+/* On a phone the bar wraps; the ✕ stays on the first row with the title, the actions take the rows under it */
+@container page (width <= 53.8462em) { .rep-bar .rep-title { flex: 1 1 0; min-width: 0; } .rep-bar .rep-close { order: 1; } .rep-bar .rep-actions { order: 2; flex-basis: 100%; } }
+.rep-body { overflow: auto; padding: 10px 22px 18px; line-height: 1.45; }
+/* GMP's help search (HelpWindow): the box at the bar's right (260), the hit list left of the page (320) */
+.rep-main { display: flex; flex: 1 1 auto; min-height: 0; }
+.rep-main > .rep-body { flex: 1 1 auto; min-width: 0; }
+.rep-search { width: calc(260px * var(--gui)); max-width: 100%; }
+.rep-search[hidden], .rep-hits[hidden], .rep-none[hidden] { display: none; }
+.rep-hits { display: flex; flex-direction: column; flex: 0 0 calc(320px * var(--gui)); max-width: 45%; min-height: 0; margin: 0 0 4px 4px; border-right: 1px solid var(--line); }
+.rep-none { margin: 8px; }
+.rep-hitlist { overflow-y: auto; overflow-x: hidden; flex: 1 1 auto; min-height: 0; }
+.rep-hit { display: flex; flex-direction: column; gap: 2px; padding: 4px 8px; cursor: pointer; overflow-wrap: anywhere; }
+.rep-hit:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.rep-hit[aria-selected="true"] { background: color-mix(in srgb, var(--accent) 22%, transparent); }
+.rep-hit strong { font-weight: 600; }
+.rep-hit span { font-size: calc(12px * var(--gui)); }
+.rep-hit mark { font-weight: bold; background: rgba(255, 193, 7, 0.4); color: inherit; }
+.rep-body .blk { display: block; height: 0; }
+.rep-body h1 { font-size: calc(22px * var(--gui)); margin: 10px 0 8px; } .rep-body h2 { font-size: calc(18px * var(--gui)); margin: 16px 0 6px; }
+.rep-body h3 { font-size: calc(15px * var(--gui)); margin: 12px 0 4px; } .rep-body h4, .rep-body h5 { font-size: calc(13px * var(--gui)); margin: 10px 0 4px; }
+.rep-body p { margin: 6px 0; } .rep-body ul, .rep-body ol { margin: 4px 0; padding-left: 22px; }
+.rep-body a { color: var(--accent); } .rep-body code { font-family: ui-monospace, Menlo, monospace; font-size: calc(12px * var(--gui)); }
+.rep-body hr { border: 0; border-top: 1px solid var(--line); margin: 10px 0; }
+.rep-body table.doku { border-collapse: collapse; margin: 6px 0; font-size: calc(13px * var(--gui)); }
+.rep-body table.doku.full, .rep-body table.doku.stretch { width: 100%; }
+.rep-body table.doku th, .rep-body table.doku td { border: 1px solid var(--line); padding: 3px 8px; vertical-align: top; }
+.rep-body table.doku th { background: var(--head); text-align: left; font-weight: 600; }
+.rep-body table.doku .right { text-align: right; } .rep-body table.doku .center { text-align: center; }
+.rep-body figure { margin: 8px 0; text-align: center; }
+.rep-pic { display: inline-block; max-width: 100%; } .rep-pic.al { float: left; margin: 0 12px 6px 0; }
+.rep-pic.ar { float: right; margin: 0 0 6px 12px; } .rep-pic.ac { display: block; margin: 0 auto; }
+.rep-drawing svg { max-width: 100%; height: auto; } .rep-track { display: block; } .rep-chart { width: 100%; } .rep-chart .chart { display: block; }
+img.rep-pic { height: auto; }
+.rep-prop { display: inline-block; } .rep-prop svg { display: block; width: 100%; height: 100%; }
+.rep-shot svg { max-width: 100%; height: auto; display: block; } .rep-shot svg .grab { display: none; }
+.rep-body .pagebreak { break-after: page; border-top: 1px dashed var(--line); margin: 12px 0; }
+dialog.about { width: min(640px, calc(100vw - 32px)); }
+dialog.about .about-name { font-size: 1.5em; }
+dialog.about .tbody > p { margin: 6px 0; }
+dialog.about .about-text { height: 320px; overflow: auto; white-space: pre; font-size: .85em; }
+.rep-pre { white-space: pre-wrap; font-size: calc(11px * var(--gui)); max-height: 40vh; overflow: auto; }
+@media print { .rep-body.print table.doku th, .rep-body.print table.doku td { border-color: #999; } .rep-body.print .pagebreak { border: 0; } }
+
+/* ---------- the Measurement tab's Chart sub-tab (GMP's MeasurementChart) ---------- */
+.mchart { display: flex; flex-direction: column; gap: 4px; min-width: 240px; }
+.mcrow { display: flex; flex-wrap: wrap; align-items: center; gap: 2px; margin: 4px; }
+.mcrow .modes { display: inline-flex; gap: 2px; margin-right: 12px; }
+.mcrow .charges { display: inline-flex; flex-wrap: wrap; gap: 2px; }
+.mctog { padding: 1px 6px; border-radius: 3px; font-size: calc(12px * var(--gui)); line-height: 18px; }
+.mctog.on { background: color-mix(in srgb, var(--accent) 22%, var(--panel)); border-color: var(--accent); }
+.mcbox { position: relative; overflow: hidden; user-select: none; outline: none; }
+.mcbox .pic { line-height: 0; }
+.mcbox .pic svg { display: block; }
+.mcbox.zoomed .pic { cursor: grab; }
+.mcbox .info, .mcbox .readout { position: absolute; z-index: 2; border: 1px solid; padding: 4px; font-size: calc(12px * var(--gui)); line-height: 15px; pointer-events: none; white-space: nowrap; }
+.mcbox .info table { width: auto; min-width: 0; border-collapse: collapse; font-size: calc(12px * var(--gui)); }
+.mcbox .info td { padding: 0; height: 15px; border: none; text-align: right; font-variant-numeric: tabular-nums; overflow: visible; }
+.mcbox .info td + td { padding-left: 10px; }
+.mcbox .info td:first-child { text-align: left; }
+/* Help ▸ Translate Application..: GMP's translation editor (js/translate.js) and its Find and Replace window, modeless */
+dialog.translate { position: fixed; top: 36px; left: 50%; transform: translateX(-50%); margin: 0; width: min(1100px, calc(100vw - 32px)); z-index: 24; box-shadow: 0 8px 28px rgb(0 0 0 / .28); }
+dialog.trsearch { position: fixed; top: 150px; right: 24px; left: auto; margin: 0; width: min(600px, calc(100vw - 32px)); z-index: 26; box-shadow: 0 8px 28px rgb(0 0 0 / .28); }
+.tr-body { gap: 6px; }
+.tr-menus { display: flex; gap: 2px; margin: -4px 0 0 -6px; }
+.tr-menus .menu { border: none; background: none; padding: 2px 8px; border-radius: 4px; }
+.tr-menus .menu:hover { background: color-mix(in srgb, var(--accent) 14%, transparent); }
+.tr-langs { display: grid; grid-template-columns: auto minmax(120px, 1fr) auto minmax(120px, 1fr) auto minmax(80px, 2fr); align-items: center; gap: 6px 10px; }
+.tr-lang { text-align: left; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tr-file { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; direction: rtl; text-align: left; font-size: calc(12px * var(--gui)); color: var(--ink2); }
+.tr-main { display: grid; grid-template-columns: 2fr 3fr; gap: 10px; height: min(560px, calc(100vh - 230px)); min-height: 240px; }
+.tr-tree { overflow: auto; border: 1px solid var(--line); border-radius: 6px; padding: 4px 0; font-size: calc(13px * var(--gui)); outline: none; }
+.tr-tree:focus-visible { border-color: var(--accent); }
+.tr-grow, .tr-entry { padding: 2px 8px; cursor: default; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tr-grow { display: flex; align-items: center; gap: 4px; }
+.tr-chev { width: 12px; color: var(--muted); }
+.tr-pencil { color: var(--orange-text); }
+.tr-entry { padding-left: 32px; }
+.tr-entry.changed { font-style: italic; color: var(--accent); }
+.tr-grow:hover, .tr-entry:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.tr-grow.sel, .tr-entry.sel { background: color-mix(in srgb, var(--accent) 22%, transparent); }
+.tr-edit { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.tr-head { font-weight: 600; }
+.tr-key { font-weight: 600; min-height: 1.3em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tr-label { color: var(--ink2); }
+.tr-hint { font-style: italic; color: var(--accent); font-size: calc(12px * var(--gui)); }
+.tr-src, .tr-dst { width: 100%; box-sizing: border-box; resize: none; font: inherit; }
+.tr-src { flex: 2 1 0; min-height: 60px; }
+.tr-dst { flex: 3 1 0; min-height: 80px; }
+.tr-buttons { display: flex; flex-wrap: wrap; gap: 6px; }
+.tr-foot { display: flex; align-items: center; gap: 8px; }
+.tr-foot progress { flex: 1; height: 12px; }
+.tr-percent { min-width: 3.5em; text-align: right; font-variant-numeric: tabular-nums; }
+.tr-ask { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 6px 10px; border: 1px solid var(--accent); border-radius: 6px; background: color-mix(in srgb, var(--accent) 8%, var(--panel)); }
+.tr-ask input { flex: 1 1 200px; }
+.tr-askbtns { display: flex; gap: 6px; margin-left: auto; }
+.trsearch fieldset { border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px 8px; margin: 0; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.trsearch legend { color: var(--ink2); padding: 0 4px; }
+.tr-searchin, .tr-opts { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.tr-radios { display: flex; gap: 14px; flex-wrap: wrap; }
+.tr-findrow { display: flex; gap: 6px; align-items: center; }
+.tr-findrow input { flex: 1; min-width: 0; }
+.tr-rxhelp { font-size: calc(12px * var(--gui)); }
+.tr-resultset { flex: 1; }
+.tr-results { height: min(260px, 36vh); overflow: auto; border: 1px solid var(--line); border-radius: 4px; font-size: calc(13px * var(--gui)); }
+.tr-result { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 8px; padding: 2px 6px; white-space: nowrap; cursor: default; }
+.tr-result > * { overflow: hidden; text-overflow: ellipsis; }
+.tr-result:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.tr-result.sel { background: color-mix(in srgb, var(--accent) 22%, transparent); }
+@container page (width <= 58.4615em) { .tr-main { grid-template-columns: 1fr; height: auto; } .tr-tree { height: 200px; } .tr-result { grid-template-columns: 1fr; } }
+
+/* ---------- View ▸ Colors, Appearance.. (GMP's AppearanceWindow) ---------- */
+dialog.appearance { position: fixed; top: 36px; right: 24px; left: auto; margin: 0; width: min(600px, calc(100vw - 32px)); z-index: 24; box-shadow: 0 8px 28px rgb(0 0 0 / .28); }
+.ap-body { gap: 8px; max-height: calc(100vh - 60px); }
+.ap-preset { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 10px; }
+.ap-buttons { display: flex; flex-wrap: wrap; gap: 6px; }
+.ap-switches { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.ap-switches .cb { display: flex; align-items: center; gap: 6px; }
+.ap-error { color: var(--danger); }
+.ap-note { color: var(--ink2); }
+.ap-head { font-weight: 600; border-bottom: 1px solid var(--line); padding-bottom: 2px; }
+.ap-rows { overflow: auto; min-height: 160px; flex: 1 1 auto; display: flex; flex-direction: column; gap: 2px; }
+.ap-row { display: grid; grid-template-columns: 1fr 40px 90px; align-items: center; gap: 8px; padding: 1px 2px; }
+.ap-row:hover { background: color-mix(in srgb, var(--accent) 8%, transparent); }
+.ap-row.marked .ap-key { color: var(--accent); font-weight: 600; }
+.ap-row.ro .ap-hex { color: var(--ink2); }
+.ap-key { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: calc(12px * var(--gui)); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ap-swatch { width: 40px; height: 22px; padding: 0; border: 1px solid var(--line); border-radius: 3px; background: none; cursor: pointer; }
+.ap-swatch:disabled { cursor: default; opacity: .8; }
+.ap-hex { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: calc(12px * var(--gui)); width: 90px; }
+.ap-foot { display: flex; align-items: center; gap: 8px; }
+.ap-gap { flex: 1; }
+
+/* ---------- View ▸ Size of text and toolbar.. ---------- */
+/* the Preferred Arrangement window at start-up (GMP's ArrangementWindow: two clickable pictures of the arrangements) */
+dialog.arrangement { width: min(1000px, calc(100vw - 32px)); }
+.arr { display: flex; flex-direction: column; gap: 24px; padding: 20px; }
+.arr header { display: flex; justify-content: space-between; align-items: center; font-size: calc(14px * var(--gui)); }
+.arr header button { border: none; }
+.arr .text { font-size: calc(18px * var(--gui)); }
+.arr .choices { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.arr .choice { display: flex; flex-direction: column; gap: 12px; padding: 10px; background: none; border: 1px solid transparent; border-radius: 8px; color: inherit; font: inherit; cursor: pointer; }
+.arr .choice:hover, .arr .choice:focus-visible { border-color: var(--accent); }
+.arr .choice h3 { margin: 0; font-size: calc(20px * var(--gui)); font-weight: normal; text-align: center; }
+.arr .pic { display: grid; height: 230px; }
+.arr .pic.compact { grid-template-columns: 30fr 70fr; }
+.arr .pic.expert { grid-template-columns: 29fr 29fr 42fr; grid-template-rows: 1fr 1fr; }
+.arr .pic.expert .results { grid-column: 3; grid-row: 1 / 3; }
+.arr .pane { margin: 2px; padding: 4px 6px; background: var(--bg); border: 1px solid var(--ink2); font-size: calc(11px * var(--gui)); color: var(--ink2); text-align: left; }
+.arr footer { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.arr footer label { display: flex; align-items: center; gap: 6px; }
+.arr footer button { min-width: 140px; }
+@container page (width <= 53.8462em) { .arr .choices { grid-template-columns: 1fr; } .arr .pic { height: 160px; } }
+dialog.textsize { width: min(400px, calc(100vw - 32px)); }
+dialog.textsize .trow { grid-template-columns: minmax(0, 1fr) 80px 24px; }
+dialog.textsize footer button { min-width: 90px; }
+/* GMP's PromptWindow (a question with a button per answer): the imports' "Which units?" (app.js ask) */
+dialog.ask { width: min(520px, calc(100vw - 32px)); padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; }
+dialog.ask:not([open]) { display: none; }
+dialog.ask header { display: flex; justify-content: space-between; align-items: center; font-size: calc(14px * var(--gui)); }
+dialog.ask header button { border: none; }
+dialog.ask p { margin: 0; white-space: pre-line; }
+dialog.ask pre.ask-list { margin: 0; max-height: 40vh; overflow: auto; padding: 4px 6px; border: 1px solid var(--input-line); border-radius: 4px; font: calc(12px * var(--gui))/1.4 ui-monospace, Menlo, monospace; white-space: pre; }
+dialog.ask .buttons { display: flex; gap: 8px; justify-content: flex-end; flex-wrap: wrap; }
+dialog.ask label.check { display: flex; align-items: center; gap: 6px; }
+/* GMP's text editor dialogs (EditTextAsync: PromptWindow + AddTextEditor, ShotNoteEditWindow 620 × 400): a box over OK / Cancel */
+dialog.ask.edit { width: min(620px, calc(100vw - 32px)); }
+dialog.ask.edit textarea, dialog.ask.edit input[type=text] { width: 100%; box-sizing: border-box; font: inherit; font-size: calc(13px * var(--gui)); }
+dialog.ask.edit textarea { min-height: 260px; resize: vertical; }
+/* the "…" after a tool dialog's box (the designer's Datasheet URL / Description) and at the end of a measurement note */
+.trow .unit.tassist button.dots, .measure .cell button.dots { padding: 0 5px; min-width: 0; font-size: 0.9em; line-height: 1.5; flex: none; }
+/* GMP's HelpWindow credit line under the pages (FontSize 11, Opacity 0.7, centered) */
+.rep-credit { font-size: calc(11px * var(--gui)); opacity: 0.7; text-align: center; padding: 2px 8px 4px; border-top: 1px solid var(--line); }
+.rep-credit[hidden] { display: none; }
+/* the update window: GMP's PromptWindow with the version's text read-only under the heading */
+dialog.ask.update { width: min(640px, calc(100vw - 32px)); }
+dialog.ask.update textarea { width: 100%; box-sizing: border-box; resize: vertical; font: inherit; font-size: calc(12px * var(--gui)); }
+/* GMP's "New version … is available!" button on the toolbar, shown once a newer version is read, in the shipped
+   presets' color_button_update_bg / _text */
+.toolbar button.update { width: auto; padding: 0 10px; border-color: transparent; font-weight: 600; background: #6a5acd; color: #fff; }
+.toolbar button.update:hover { border-color: var(--ink); }
+.toolbar button.update[hidden] { display: none; }
+
+/* a ★ assistant / "…" editor button after a tool dialog's box (the database entry editor's tail type and UBCS rows) */
+.trow .unit.tassist { display: inline-flex; align-items: center; gap: 4px; }
+/* A text row with its … editor and no unit takes the unit column too, the … button (28 px) at its right end */
+.trow.teditor > input[type=text] { grid-column: 2 / 4; grid-row: 1; margin-right: calc(32px * var(--gui)); }
+.trow.teditor > .unit.tassist { grid-column: 3; grid-row: 1; justify-self: end; }
+.trow.teditor > .unit.tassist button.dots { width: calc(28px * var(--gui)); padding: 0; text-align: center; }
+.trow .unit.tassist button.assist { padding: 0 5px; min-width: 0; font-size: 0.9em; line-height: 1.5; }
+/* The Cartridge Designer's ruler docked right of the unit text, borderless in the derived colour like GMP's */
+.trow .unit.tassist button.ruler { margin-left: auto; padding: 0 3px; min-width: 0; border: none; background: none; color: var(--derived); font-size: 0.9em; line-height: 1.5; }
+.trow .unit.tassist button.ruler:hover { color: var(--accent); }
+/* GMP's sort buttons over the database lists: a clickable header */
+.ttable th.sort { cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px; }
+.ttable th.sort:hover { color: var(--accent, inherit); }
+/* the database window's picture of a propellant / its editor's picture */
+.tphoto { max-width: 100%; max-height: 260px; display: block; margin: 4px 0; border: 1px solid var(--line); }
+.tphoto.tshow { cursor: pointer; }   /* GMP's Cursor="Hand": a click shows the picture */
+
+/* GMP's print preview (js/printpreview.js): the bar, the grey page area with the pages as PNGs at the zoom */
+dialog.tool.wide:has(.tsvg.print) { width: min(1100px, calc(100vw - 32px)); }
+.tsvg.print { display: flex; flex-direction: column; gap: 8px; }
+.ppbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.ppbar input[type=text] { width: 5em; }
+.ppbar input[type=range] { width: 120px; }
+.ppbar .ppsp { flex: 1; }
+.pppages { height: calc(86vh - 150px); min-height: 240px; overflow: auto; background: #a9a9a9; display: flex; flex-wrap: wrap;
+  justify-content: center; align-content: flex-start; gap: 32px; padding: 32px; box-sizing: border-box; }
+.tsvg.print .pppages img { max-width: none; flex: none; display: block; background: #fff; box-shadow: 0 1px 4px rgba(0,0,0,.45); }
+
+/* the black powder graphs window (js/bpgraphs.js) */
+svg.bpgraphs { display: block; max-width: 100%; height: auto; touch-action: none; }
+.bpreadout { min-height: 1.4em; margin: 4px 0 0 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* The load screen's chart fills what the results pane leaves it in the wide layout (app.js chart() draws it
+   at the box's pixel size and redraws on a resize); narrower it keeps its scaled 640-wide default */
+@container page (width > 84.6154em) {
+  .col.results > .chart { flex: 1 1 0; min-height: 250px; overflow: hidden; }
+}

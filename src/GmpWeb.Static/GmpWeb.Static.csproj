@@ -1,0 +1,71 @@
+<Project Sdk="Microsoft.NET.Sdk.WebAssembly">
+  <!-- GMP Web as a static site: GmpWeb's /api handlers and GMP in multithreaded browser wasm (the Pages spike's
+       settings), answered by ApiRouter instead of ASP.NET. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>12</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <WasmEnableThreads>true</WasmEnableThreads>
+    <WasmBuildNative>true</WasmBuildNative>
+    <!-- GMP formats numbers per culture -->
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <!-- ApiRouter reads which parameters are nullable (string?), as minimal APIs do -->
+    <NullabilityInfoContextSupport>true</NullabilityInfoContextSupport>
+    <!-- Grt.App is itself an executable project -->
+    <ValidateExecutableReferencesMatchSelfContained>false</ValidateExecutableReferencesMatchSelfContained>
+    <!-- The handlers write JSON by reflection, as on the server (anonymous types, GMP's records): reflection stays on and
+         the assemblies those types live in are rooted below, so the trimmer keeps them whole. -->
+    <JsonSerializerIsReflectionEnabledByDefault>true</JsonSerializerIsReflectionEnabledByDefault>
+    <!-- IL2026/IL2062/IL2067: that reflection (JSON, WebDialogs' default answers) in the shared files. CA1416: threads,
+         locks and blocking waits work in this threaded build off the runtime's main thread, which the analyzer can't
+         know; the one real gap, Guard.PublicHttp's sockets, is the browser host's to answer. -->
+    <NoWarn>$(NoWarn);IL2026;IL2062;IL2067;CA1416</NoWarn>
+    <!-- WASM0001, the spike's three: SQLitePCLRaw's varargs sqlite3_config / sqlite3_db_config (Microsoft.Data.Sqlite
+         calls db_config only to load an extension, which GMP never does) and a Windows-only Avalonia P/Invoke. Shown as messages. -->
+    <MSBuildWarningsAsMessages>$(MSBuildWarningsAsMessages);WASM0001</MSBuildWarningsAsMessages>
+  </PropertyGroup>
+  <ItemGroup>
+    <TrimmerRootAssembly Include="$(AssemblyName)" />
+    <TrimmerRootAssembly Include="GRTMultiPlatform;Grt.Core;Grt.Engine;Grt.DbCodec;Grt.PluginHost" />
+  </ItemGroup>
+  <Import Project="Sources.props" />
+  <ItemGroup>
+    <!-- Grt.App's Avalonia.Skia / HarfBuzz depend on these with Build excluded; referenced here so the static libs link -->
+    <PackageReference Include="SkiaSharp.NativeAssets.WebAssembly" Version="3.119.4" />
+    <PackageReference Include="HarfBuzzSharp.NativeAssets.WebAssembly" Version="8.3.1.3" />
+  </ItemGroup>
+  <!-- SQLitePCLRaw's browser e_sqlite3.a has no shared memory: wasm-ld refuses it in a threaded link. Compile SQLite
+       from source in its place (dist/cache/e_sqlite3.c from tools/pages/sqlite.sh). -->
+  <PropertyGroup>
+    <ThreadedSqlite>$(MSBuildThisFileDirectory)../../dist/cache/e_sqlite3.c</ThreadedSqlite>
+  </PropertyGroup>
+  <Target Name="UseThreadedSqlite" BeforeTargets="_PrepareForBrowserWasmBuildNative">
+    <Error Condition="!Exists('$(ThreadedSqlite)')" Text="No $(ThreadedSqlite): run tools/pages/sqlite.sh" />
+    <ItemGroup>
+      <NativeFileReference Remove="@(NativeFileReference)" Condition="'%(Filename)%(Extension)' == 'e_sqlite3.a'" />
+      <NativeFileReference Include="$(ThreadedSqlite)" />
+    </ItemGroup>
+  </Target>
+  <!-- Emscripten's cross-thread calls, patched (the runtime's thread could wait on itself): see tools/pages/fix-proxying.py -->
+  <Target Name="FixProxying" BeforeTargets="_PrepareForBrowserWasmBuildNative">
+    <PropertyGroup>
+      <_FixedProxying>$(MSBuildProjectDirectory)/$(IntermediateOutputPath)proxying/</_FixedProxying>
+    </PropertyGroup>
+    <Exec Command="python3 -I &quot;$(MSBuildThisFileDirectory)../../tools/pages/fix-proxying.py&quot; &quot;$(EmscriptenUpstreamEmscriptenPath)&quot; &quot;$(_FixedProxying)&quot;" />
+    <ItemGroup>
+      <NativeFileReference Include="$(_FixedProxying)proxying.c" />
+    </ItemGroup>
+  </Target>
+  <!-- GMP's and SQLitePCLRaw's sqlite3 P/Invokes differ in signedness: see tools/pages/fix-pinvoke.py -->
+  <Target Name="FixPInvokeTable" AfterTargets="_GenerateManagedToNative">
+    <Exec Command="python3 -I &quot;$(MSBuildThisFileDirectory)../../tools/pages/fix-pinvoke.py&quot; &quot;$(_WasmPInvokeTablePath)&quot;" />
+  </Target>
+  <!-- .NET 10.0.14 threaded runtime fixes (worker start, Firefox jiterpreter): see tools/pages/fix-native.py -->
+  <Target Name="FixNativeJs" AfterTargets="Publish">
+    <Exec Command="python3 -I &quot;$(MSBuildThisFileDirectory)../../tools/pages/fix-native.py&quot; &quot;$(PublishDir)wwwroot/_framework&quot;" />
+  </Target>
+</Project>

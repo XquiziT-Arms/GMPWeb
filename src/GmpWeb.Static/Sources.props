@@ -1,0 +1,36 @@
+<Project>
+  <!-- What GmpWeb.Static and its desktop tests compile: GmpWeb's handler files as linked items (one source), the
+       ASP.NET stand-in in Shim/ and the router, against GMP's code from the copy tools/pages/gmp-src.sh makes. -->
+  <PropertyGroup>
+    <GmpWebDir>$(MSBuildThisFileDirectory)../GmpWeb/</GmpWebDir>
+    <!-- GMP's source: the copy of the pinned tag (never GMP's checkout: a browser-wasm restore would write into it) -->
+    <GmpTag Condition="'$(GmpTag)' == ''">$([System.IO.File]::ReadAllText('$(MSBuildThisFileDirectory)../../sync/gmp-version').Trim())</GmpTag>
+    <GmpRoot Condition="'$(GmpRoot)' == ''">$(MSBuildThisFileDirectory)../../dist/gmp-src/$(GmpTag)/</GmpRoot>
+    <GmpRoot>$([MSBuild]::EnsureTrailingSlash('$(GmpRoot)'))</GmpRoot>
+    <!-- the audit GMP and the server get as net8.0 projects: GMP's own packages, not what they bring along (SQLitePCLRaw's
+         e_sqlite3 has an advisory GMP answers; the browser build compiles a newer SQLite in its place) -->
+    <NuGetAuditMode>direct</NuGetAuditMode>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Program.cs is the server's host (Kestrel, middleware) and Login.cs its password; everything else is shared -->
+    <Compile Include="$(GmpWebDir)**/*.cs" Exclude="$(GmpWebDir)Program.cs;$(GmpWebDir)Login.cs;$(GmpWebDir)obj/**;$(GmpWebDir)bin/**"
+             Link="GmpWeb/%(RecursiveDir)%(Filename)%(Extension)" />
+    <!-- the Web SDK's implicit usings the shared files rely on (their types are the stand-in's) -->
+    <Using Include="Microsoft.AspNetCore.Builder" />
+    <Using Include="Microsoft.AspNetCore.Http" />
+    <Using Include="Microsoft.AspNetCore.Routing" />
+    <!-- GMP's SQLite image helper (internal in Grt.Core), for BrowserDb -->
+    <Compile Include="$(GmpRoot)src/Shared/SqliteImage.cs" Link="GmpShared/SqliteImage.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- GMP Web's NOTICE for Help ▸ About (Features/Reports.cs) -->
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)../../NOTICE" LogicalName="GmpWeb.NOTICE" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="$(GmpRoot)src/Grt.App/Grt.App.csproj" />
+  </ItemGroup>
+  <Target Name="NeedGmpSource" BeforeTargets="_GenerateRestoreGraph;CollectPackageReferences;ResolveProjectReferences"
+          Condition="!Exists('$(GmpRoot)src/Grt.App/Grt.App.csproj')">
+    <Error Text="No GMP source at $(GmpRoot): run tools/pages/gmp-src.sh $(GmpTag)" />
+  </Target>
+</Project>

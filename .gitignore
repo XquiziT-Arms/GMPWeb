@@ -1,0 +1,13 @@
+bin/
+obj/
+dist/
+
+# Your own loads, and the database of Gordon's Reloading Tool
+/loads/
+*.grtload
+/GordonsReloadingTool.*
+/Database/
+/grt-db.secret
+
+*.user
+.DS_Store

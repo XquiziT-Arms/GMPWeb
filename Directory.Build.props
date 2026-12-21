@@ -1,0 +1,9 @@
+<Project>
+  <PropertyGroup>
+    <!-- Ours: GPL-3.0-only like GMP, see LICENSE and NOTICE (GRT's material belongs to GRT's rights holders). Becomes
+         the assembly attributes. GMP's own projects keep GMP's Directory.Build.props (the nearest one wins). -->
+    <Company>XquiziT Arms</Company>
+    <Authors>XquiziT Arms</Authors>
+    <Copyright>Copyright © 2026 XquiziT Arms</Copyright>
+  </PropertyGroup>
+</Project>

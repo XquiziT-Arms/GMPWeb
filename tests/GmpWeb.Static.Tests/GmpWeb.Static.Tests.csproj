@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The static build's handlers, stand-in and router compiled for the desktop (no ASP.NET), against the same GMP copy. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>12</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <RootNamespace>GmpWeb.Static.Tests</RootNamespace>
+    <IsPackable>false</IsPackable>
+    <!-- Grt.App is itself an executable project -->
+    <ValidateExecutableReferencesMatchSelfContained>false</ValidateExecutableReferencesMatchSelfContained>
+  </PropertyGroup>
+  <Import Project="../../src/GmpWeb.Static/Sources.props" />
+  <PropertyGroup>
+    <StaticDir>$(MSBuildThisFileDirectory)../../src/GmpWeb.Static/</StaticDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- the static project's own files, without its browser host -->
+    <Compile Include="$(StaticDir)**/*.cs" Exclude="$(StaticDir)Program.cs;$(StaticDir)ApiHost.cs;$(StaticDir)obj/**;$(StaticDir)bin/**"
+             Link="GmpWeb.Static/%(RecursiveDir)%(Filename)%(Extension)" />
+    <Using Include="Xunit" />
+    <AssemblyMetadata Include="GmpRoot" Value="$(GmpRoot)" />
+    <AssemblyMetadata Include="WebRoot" Value="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)../../'))" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+  </ItemGroup>
+</Project>

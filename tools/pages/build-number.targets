@@ -1,0 +1,11 @@
+<Project>
+  <!-- tools/pages/build.sh imports this into every project of the static build (CustomAfterMicrosoftCommonTargets):
+       Grt.App's StampBuildNumber counts the commits of the folder it is built in, and GMP's copy sits inside GMP Web's
+       repo, so its count is GMP Web's. GmpBuildNumber (GMP's count for the tag, as its release stamps it) replaces it. -->
+  <Target Name="GmpWebBuildNumber" AfterTargets="StampBuildNumber" Condition="'$(GmpBuildNumber)' != ''">
+    <ItemGroup>
+      <AssemblyMetadata Remove="BuildNumber" />
+      <AssemblyMetadata Include="BuildNumber" Value="$(GmpBuildNumber)" />
+    </ItemGroup>
+  </Target>
+</Project>

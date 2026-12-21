@@ -1,0 +1,10 @@
+GRTMultiPlatform 1.0.0 build 4270
+======
+- First public release of GMP (GRTMultiPlatform), the XquiziT Arms rewrite of Gordon's Reloading Tool for Windows, macOS and Linux, with Charlie's databases built in. Thank you, Charlie
+- The database windows' first tab now reads "GMP Database" (was "User Selected Database"), in every language
+- When a new version is out, the check at start opens the Update Check window once for that version; after that the Update button shows it. GMP never downloads or installs anything itself
+- Help ▸ Discord and the update check now point at GMP's public Discord server and the GitHub releases page
+- Every zip comes with two plugins, Miller Stability and ShotMarker Import. FREESHOTER's Reloading Toolkit is left out of the Windows zip until its open bugs are fixed
+- ShotMarker Import 0.2.2: shot groups it writes into a load now show in Gordon's Reloading Tool too
+- Fixed: opening a project whose loads were already open in another window gave an empty window, and saving it emptied the project; those loads now move into the project's window (reported by BNP1)
+- Fixed: a project from Recently used projects or Open Project opened on its first tab; it now opens on the tab that was active when it was saved, and so do windows reopened at start

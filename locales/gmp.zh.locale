@@ -1,0 +1,1994 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<GordonsReloadingTool>
+ <localization isocode="zh">
+ <config name="lastEditGroup" value="" />
+ <config name="lastEditName" value="" />
+ <constant name="GMP.kAppTitle" value="GRTMultiPlatform" edited="false" />
+ <constant name="GMP.kCancel" value="取消(_C)" edited="false" />
+ <constant name="GMP.kChooseFromDb" value="从数据库中选择…" edited="false" />
+ <constant name="GMP.kNo" value="否" edited="false" />
+ <constant name="GMP.kOk" value="确定(_O)" edited="false" />
+ <constant name="GMP.kVersionLabel" value="版本 {0}" edited="false" />
+ <constant name="GMP.kYes" value="是" edited="false" />
+ <constant name="GMP_About.kBook" value="Kolbe 模型和黑火药模型基于 Geoffrey Kolbe 的著作《Classical Internal Ballistics: For the Digital Age》(Pisces Press,2025 年),经作者许可使用。" edited="false" />
+ <constant name="GMP_About.kLicense" value="我们的代码采用 GNU General Public License v3.0 许可。" edited="false" />
+ <constant name="GMP_About.kMade" value="由 XquiziT Arms 与 Charlie 共同制作。" edited="false" />
+ <constant name="GMP_About.kShowLicense" value="许可协议" edited="false" />
+ <constant name="GMP_About.kShowNotice" value="声明和致谢" edited="false" />
+ <constant name="GMP_About.kTitle" value="关于 GRTMultiPlatform" edited="false" />
+ <constant name="GMP_Alert.kChangeLanguageFailed" value="[2][更改语言失败][很遗憾，无法更改显示语言。][文件错误。访问被拒绝，或所需的语言文件不存在。][取消(&amp;C)][][]" edited="false" />
+ <constant name="GMP_Alert.kErrorRegEx" value="[2][错误][正则表达式有误|&quot;{expr}&quot;][{err}][取消(&amp;C)][][]" edited="false" />
+ <constant name="GMP_Alert.kLanguageChanged" value="[1][需要重新启动][当前语言:|{lang}][请重新启动 GRTMultiPlatform 以使用新语言。][确定(&amp;O)][][]" edited="false" />
+ <constant name="GMP_Alert.kLoadXmlError" value="[2][XML 错误][加载文件时出现 XML 错误:|&quot;{file}&quot;。][{err}][取消(&amp;C)][][]" edited="false" />
+ <constant name="GMP_Alert.kNewSearchResetUndo" value="[4][内容已更改][您已进行了更改。重新搜索|将清除撤消列表。][是否继续？][是(&amp;Y)][返回(&amp;B)][]" edited="false" />
+ <constant name="GMP_Alert.kNoSearchResults" value="[1][无结果][搜索未得到任何结果。][][确定(&amp;O)][][]" edited="false" />
+ <constant name="GMP_App.kDbUnavailable" value="{0}&#10;&#10;没有它，就无法使用火药、弹头、口径和枪支列表。数据库随 GRTMultiPlatform 一起提供，位于其 Database 文件夹中：请将该文件夹与程序放在一起，或重新下载 GRTMultiPlatform。" edited="false" />
+ <constant name="GMP_App.kNoName" value="未命名" edited="false" />
+ <constant name="GMP_App.kOldImportMoved" value="GMP 现在会打开 GMP 自带的 Charlie 的数据库。您之前导入的旧副本已保留在您的用户文件夹中，名为“{0}”。您自己的条目不受影响。" edited="false" />
+ <constant name="GMP_App.kProjectName" value="项目" edited="false" />
+ <constant name="GMP_App.kRecovered" value="GRTMultiPlatform 上次意外关闭。您未保存的装药已保存为:&#10;&#10;{0}" edited="false" />
+ <constant name="GMP_App.kStartFailed" value="启动时出错: {0}" edited="false" />
+ <constant name="GMP_App.kTranslocated" value="macOS 正在从临时副本运行 GRTMultiPlatform，因此无法找到应用旁边的数据库和插件。请退出，然后在 GRTMultiPlatform 文件夹中的终端里运行一次以下命令:&#10;&#10;    {0}&#10;&#10;然后重新打开应用。" edited="false" />
+ <constant name="GMP_Appendix.kAddCharge" value="装药量" edited="false" />
+ <constant name="GMP_Appendix.kAddShot" value="射击" edited="false" />
+ <constant name="GMP_Appendix.kAvg" value="平均" edited="false" />
+ <constant name="GMP_Appendix.kCard" value="{0} ({1} × {2} px, {3} KB)" edited="false" />
+ <constant name="GMP_Appendix.kChart" value="图表" edited="false" />
+ <constant name="GMP_Appendix.kClose" value="关闭" edited="false" />
+ <constant name="GMP_Appendix.kDelta" value="差值" edited="false" />
+ <constant name="GMP_Appendix.kEs" value="es" edited="false" />
+ <constant name="GMP_Appendix.kMax" value="最大" edited="false" />
+ <constant name="GMP_Appendix.kMin" value="最小" edited="false" />
+ <constant name="GMP_Appendix.kNote" value="备注" edited="false" />
+ <constant name="GMP_Appendix.kPressure" value="压力" edited="false" />
+ <constant name="GMP_Appendix.kProperty" value="属性" edited="false" />
+ <constant name="GMP_Appendix.kResults" value="测量结果" edited="false" />
+ <constant name="GMP_Appendix.kSd" value="sd" edited="false" />
+ <constant name="GMP_Appendix.kShot" value="射击 #{0}" edited="false" />
+ <constant name="GMP_Appendix.kShowAsDoku" value="作为帮助页面打开" edited="false" />
+ <constant name="GMP_Appendix.kShowInReport" value="在报告中显示" edited="false" />
+ <constant name="GMP_Appendix.kTable" value="表格" edited="false" />
+ <constant name="GMP_Appendix.kTrack" value="曲线 #{0}" edited="false" />
+ <constant name="GMP_Appendix.kUnknown" value="此标签页暂时无法显示。保存时会保留它。" edited="false" />
+ <constant name="GMP_Appendix.kValue" value="值" edited="false" />
+ <constant name="GMP_Arrangement.kCompact" value="紧凑" edited="false" />
+ <constant name="GMP_Arrangement.kDontShow" value="不再显示此消息" edited="false" />
+ <constant name="GMP_Arrangement.kDrawing" value="枪弹图纸" edited="false" />
+ <constant name="GMP_Arrangement.kExpert" value="专家模式" edited="false" />
+ <constant name="GMP_Arrangement.kInputs" value="主要值" edited="false" />
+ <constant name="GMP_Arrangement.kResults" value="结果 &amp; 图表" edited="false" />
+ <constant name="GMP_Arrangement.kSkip" value="跳过" edited="false" />
+ <constant name="GMP_Arrangement.kText" value="请选择您更喜欢的屏幕布局。之后可以在“视图”菜单的“专家模式”项中切换。" edited="false" />
+ <constant name="GMP_Arrangement.kTitle" value="首选布局" edited="false" />
+ <constant name="GMP_Assist.kAeff_Angle" value="阴线截面角" edited="false" />
+ <constant name="GMP_Assist.kAeff_B" value="阴线宽度 (b)" edited="false" />
+ <constant name="GMP_Assist.kAeff_Descr" value="此向导用于计算和/或检查有效截面积。&#10;&#10;重要: 此面积由标准机构（例如 CIP）规定。因此，口径规格中的值可能与按规格尺寸计算出的面积不同。如果您知道实际尺寸（例如多边形枪管的尺寸），或阴线数量不是标准数量，调整该值可以使结果更准确。" edited="false" />
+ <constant name="GMP_Assist.kAeff_F" value="阳线直径 (F)" edited="false" />
+ <constant name="GMP_Assist.kAeff_LandHeight" value="阳线高度" edited="false" />
+ <constant name="GMP_Assist.kAeff_LandWidth" value="阳线宽度" edited="false" />
+ <constant name="GMP_Assist.kAeff_N" value="阴线数 (N)" edited="false" />
+ <constant name="GMP_Assist.kAeff_Result" value="有效膛内截面积 (Aeff)" edited="false" />
+ <constant name="GMP_Assist.kAeff_Round" value="多边形（圆弧凸棱）" edited="false" />
+ <constant name="GMP_Assist.kAeff_Shape" value="形状" edited="false" />
+ <constant name="GMP_Assist.kAeff_Sided" value="多边形（平直边）" edited="false" />
+ <constant name="GMP_Assist.kAeff_Spec" value="（规范值: {0}）" edited="false" />
+ <constant name="GMP_Assist.kAeff_Standard" value="标准（阳线和阴线）" edited="false" />
+ <constant name="GMP_Assist.kAeff_Title" value="向导 - 有效膛内截面积 (Aeff)" edited="false" />
+ <constant name="GMP_Assist.kAeff_Z" value="阴线直径 (Z)" edited="false" />
+ <constant name="GMP_Assist.kMc_Apply" value="应用(_A)" edited="false" />
+ <constant name="GMP_Assist.kMc_BarrelTime" value="枪管时间，总计 (BT)" edited="false" />
+ <constant name="GMP_Assist.kMc_BulletLeadTime" value="自 10%25 Pmax 起的弹头在膛时间 (BLT)" edited="false" />
+ <constant name="GMP_Assist.kMc_Busy" value="正在计算…" edited="false" />
+ <constant name="GMP_Assist.kMc_Calculate" value="计算" edited="false" />
+ <constant name="GMP_Assist.kMc_Cancelled" value="已取消。" edited="false" />
+ <constant name="GMP_Assist.kMc_Clear" value="清除" edited="false" />
+ <constant name="GMP_Assist.kMc_Intro" value="使用此向导，您可以根据其他参数（例如装填密度或最大压力）计算火药质量。 " edited="false" />
+ <constant name="GMP_Assist.kMc_LoadRatio" value="装填比" edited="false" />
+ <constant name="GMP_Assist.kMc_MaxPressure" value="最大压力" edited="false" />
+ <constant name="GMP_Assist.kMc_Method" value="火药质量通过简单、粗略的极限值比较来确定，当达到任一指定的最大值时即结束。如需智能而精确的计算，请使用参数化火药搜索和通用公差合成功能。" edited="false" />
+ <constant name="GMP_Assist.kMc_MuzzleVelocity" value="初速" edited="false" />
+ <constant name="GMP_Assist.kMc_NoTarget" value="请至少设置一个目标。" edited="false" />
+ <constant name="GMP_Assist.kMc_NotReached" value="此装药无法达到任何目标。" edited="false" />
+ <constant name="GMP_Assist.kMc_Pmax15" value="Pmax −15%25" edited="false" />
+ <constant name="GMP_Assist.kMc_Pmax25" value="Pmax −25%25" edited="false" />
+ <constant name="GMP_Assist.kMc_ReachedAtSmallest" value="即使使用最小装药量也能达到目标。" edited="false" />
+ <constant name="GMP_Assist.kMc_Result" value="发射药质量结果" edited="false" />
+ <constant name="GMP_Assist.kMc_TakeCurrent" value="采用装药的当前值" edited="false" />
+ <constant name="GMP_Assist.kMc_Tip" value="使用助手填写" edited="false" />
+ <constant name="GMP_Assist.kMc_Title" value="向导 - 发射药质量" edited="false" />
+ <constant name="GMP_Assist.kMc_Warning" value="请注意，计算出的火药质量也可能导致装药无法使用，甚至十分危险！" edited="false" />
+ <constant name="GMP_Assist.kPcd_Count" value="{0} 个弹壳的平均值" edited="false" />
+ <constant name="GMP_Assist.kPcd_Current" value="装药中当前的 Pcd: {0}" edited="false" />
+ <constant name="GMP_Assist.kPcd_CurrentCaseVolume" value="装药中当前的弹壳容积: {0}" edited="false" />
+ <constant name="GMP_Assist.kPcd_Descr" value="使用在您自己的枪中击发过的弹壳，保留已击发的底火。每个弹壳按以下顺序称重三次: 空壳、倒入火药并与口部刮平、倒出火药后注水至口部，这样火药不会进入潮湿的弹壳。一个弹壳即可计算; 取最多 10 个弹壳的平均值更好。向导按 Pcd = 火药重量 ÷ 水重量 × 998 kg/m³（室温下的水）计算，并根据水重量得出弹壳容积。“应用”会将勾选的值写入装药并标记为已核实。" edited="false" />
+ <constant name="GMP_Assist.kPcd_Empty" value="空弹壳" edited="false" />
+ <constant name="GMP_Assist.kPcd_Powder" value="火药重量" edited="false" />
+ <constant name="GMP_Assist.kPcd_PowderFilled" value="装满火药的弹壳" edited="false" />
+ <constant name="GMP_Assist.kPcd_Result" value="堆积密度 (Pcd)" edited="false" />
+ <constant name="GMP_Assist.kPcd_Title" value="向导 - 通过称量弹壳求堆积密度 (Pcd)" edited="false" />
+ <constant name="GMP_Assist.kPcd_Units" value="所有重量的单位均为 {0}。" edited="false" />
+ <constant name="GMP_Assist.kPcd_Water" value="水重量" edited="false" />
+ <constant name="GMP_Assist.kPcd_WaterFilled" value="装满水的弹壳" edited="false" />
+ <constant name="GMP_Assist.kPs_BaseValue" value="来自弹头数据的基准值，仅供参考" edited="false" />
+ <constant name="GMP_Assist.kPs_CaliberType" value="口径类型" edited="false" />
+ <constant name="GMP_Assist.kPs_Descr" value="**初始压力**决定内弹道计算的起点。它主要代表弹头开始移动时的压力、将弹头压入膛线所需的力、弹壳颈部的夹持力、底火类型、火药批次差异及其他公差。&#10;&#10;**大多数情况下**，初始压力用于**使模拟与实测值相符**。您也可以使用 **OBT 工具**按测量值进行校准。但请注意，这样的匹配仅适用于所用的枪支和当前的装药。" edited="false" />
+ <constant name="GMP_Assist.kPs_Magnum" value="马格南" edited="false" />
+ <constant name="GMP_Assist.kPs_Pistol" value="手枪/左轮手枪" edited="false" />
+ <constant name="GMP_Assist.kPs_Pistol0" value="被甲弹头" edited="false" />
+ <constant name="GMP_Assist.kPs_Pistol1" value="铅弹头" edited="false" />
+ <constant name="GMP_Assist.kPs_Pistol2" value="铅弹头（软）" edited="false" />
+ <constant name="GMP_Assist.kPs_PrimerType" value="底火类型" edited="false" />
+ <constant name="GMP_Assist.kPs_ProjectileType" value="弹头类型" edited="false" />
+ <constant name="GMP_Assist.kPs_Result" value="估算的初始压力" edited="false" />
+ <constant name="GMP_Assist.kPs_Rifle" value="步枪" edited="false" />
+ <constant name="GMP_Assist.kPs_Rifle0" value="被甲弹头" edited="false" />
+ <constant name="GMP_Assist.kPs_Rifle1" value="铅弹头（软）" edited="false" />
+ <constant name="GMP_Assist.kPs_Rifle2" value="铅弹头（标准至偏脆）" edited="false" />
+ <constant name="GMP_Assist.kPs_Rifle3" value="铜/黄铜（实心）或厚壁" edited="false" />
+ <constant name="GMP_Assist.kPs_Rifle4" value="铜/黄铜（实心），带窄导带" edited="false" />
+ <constant name="GMP_Assist.kPs_Rifle5" value="铜/黄铜（实心），带宽导带" edited="false" />
+ <constant name="GMP_Assist.kPs_Select" value="选择…" edited="false" />
+ <constant name="GMP_Assist.kPs_Shotgun" value="霰弹枪" edited="false" />
+ <constant name="GMP_Assist.kPs_Shotgun0" value="铅砂/独头弹，带弹碗/弹托" edited="false" />
+ <constant name="GMP_Assist.kPs_Shotgun1" value="全膛径独头弹" edited="false" />
+ <constant name="GMP_Assist.kPs_Standard" value="标准" edited="false" />
+ <constant name="GMP_Assist.kPs_Title" value="向导 - 初始压力" edited="false" />
+ <constant name="GMP_Assist.kPt_Calculate" value="计算温度系数" edited="false" />
+ <constant name="GMP_Assist.kPt_Cold" value="冷" edited="false" />
+ <constant name="GMP_Assist.kPt_Descr" value="输入您用该火药在三个温度下测得的初速。向导将计算使模拟与之吻合的冷、热温度系数。" edited="false" />
+ <constant name="GMP_Assist.kPt_Hot" value="热" edited="false" />
+ <constant name="GMP_Assist.kPt_NeedResult" value="此装药尚无结果。请修正装药使其可以计算，然后重试。" edited="false" />
+ <constant name="GMP_Assist.kPt_NeedValues" value="请输入三个温度和速度（冷: 低于 21，热: 高于 21 且不超过 60 °C）。" edited="false" />
+ <constant name="GMP_Assist.kPt_New" value="新计算的系数:" edited="false" />
+ <constant name="GMP_Assist.kPt_NoCold" value="没有与低温速度相符的冷温度系数。" edited="false" />
+ <constant name="GMP_Assist.kPt_NoHot" value="没有与高温速度相符的热温度系数。" edited="false" />
+ <constant name="GMP_Assist.kPt_NoValidResult" value="此装药没有有效结果。" edited="false" />
+ <constant name="GMP_Assist.kPt_Normal" value="常温" edited="false" />
+ <constant name="GMP_Assist.kPt_Tcc" value="冷温度系数 (tcc)" edited="false" />
+ <constant name="GMP_Assist.kPt_Tch" value="热温度系数 (tch)" edited="false" />
+ <constant name="GMP_Assist.kPt_Temperature" value="温度" edited="false" />
+ <constant name="GMP_Assist.kPt_Title" value="发射药温度系数" edited="false" />
+ <constant name="GMP_Assist.kPt_Velocity" value="速度" edited="false" />
+ <constant name="GMP_Assist.kTail_A" value="直径 (A)" edited="false" />
+ <constant name="GMP_Assist.kTail_B" value="直径 (B)" edited="false" />
+ <constant name="GMP_Assist.kTail_Boattail" value="船尾型" edited="false" />
+ <constant name="GMP_Assist.kTail_Descr" value="使用此向导输入弹头尾部的尺寸。尾部主要可以在外侧或内侧成形。无论哪种方式，都会改变弹壳内的自由容积，从而影响内弹道。" edited="false" />
+ <constant name="GMP_Assist.kTail_Flatbase" value="平底" edited="false" />
+ <constant name="GMP_Assist.kTail_Hollowbase" value="空心底" edited="false" />
+ <constant name="GMP_Assist.kTail_HollowbaseRound" value="空心底（半球形）" edited="false" />
+ <constant name="GMP_Assist.kTail_L" value="长度 (L)" edited="false" />
+ <constant name="GMP_Assist.kTail_Title" value="向导 - 弹头尾部" edited="false" />
+ <constant name="GMP_AutoFit.kBack" value="返回(_B)" edited="false" />
+ <constant name="GMP_AutoFit.kBetter" value="有所改善，但并非每组都达到目标: 最大差值现在为 {0} {1} (之前: {2} {1}，目标: ±{3} {1})。您可以使用它，或返回更改勾选。" edited="false" />
+ <constant name="GMP_AutoFit.kChange" value="{0}: {1} → {2} ({3})" edited="false" />
+ <constant name="GMP_AutoFit.kChanges" value="更改内容:" edited="false" />
+ <constant name="GMP_AutoFit.kChargeHeader" value="装药量 ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kChecking" value="正在计算原始火药的预测…" edited="false" />
+ <constant name="GMP_AutoFit.kClose" value="拟合良好: 每个已勾选的组现在都在 ±{0} {1} 以内。拟合前的最大差值为 {2} {1}。" edited="false" />
+ <constant name="GMP_AutoFit.kDontUse" value="不使用(_D)" edited="false" />
+ <constant name="GMP_AutoFit.kFailed" value="无法运行计算: {0}" edited="false" />
+ <constant name="GMP_AutoFit.kFit" value="拟合(_F)" edited="false" />
+ <constant name="GMP_AutoFit.kFitWith" value="要拟合的模型：" edited="false" />
+ <constant name="GMP_AutoFit.kFromDb" value="从数据库中的原始火药开始: {0}。" edited="false" />
+ <constant name="GMP_AutoFit.kFromLoad" value="{0} 不在数据库中，因此工具从此装药中的火药开始。" edited="false" />
+ <constant name="GMP_AutoFit.kFromUser" value="从用户数据库中您自己的火药开始: {0}。" edited="false" />
+ <constant name="GMP_AutoFit.kGap" value="差值" edited="false" />
+ <constant name="GMP_AutoFit.kGapAfter" value="拟合后差值" edited="false" />
+ <constant name="GMP_AutoFit.kGapTip" value="预测初速减去实测初速。正值: 预测偏快。负值: 预测偏慢。" edited="false" />
+ <constant name="GMP_AutoFit.kHelp1" value="每一行是您射击并测量过的一组。表中显示原始火药对每一组的预测，工具已勾选它建议的组。用其他火药批次、其他枪管或在其他温度下射击的组，请取消勾选。勾选要拟合的模型，然后点击“拟合”。" edited="false" />
+ <constant name="GMP_AutoFit.kHelp2" value="在 Gordon's 模型中，工具会调整火药的 Ba、a0 和 k (若您的组有压力数据，还有 z1 和 z2)，在 Kolbe 模型中，调整其 Ba，直到预测速度与您的组相符。这可能需要几分钟。尚未保存任何内容。" edited="false" />
+ <constant name="GMP_AutoFit.kHelp3" value="比较拟合前后的预测。两个模型都拟合后，可在它们之间切换表格。如果满意，请点击“使用此火药”。您的原始火药保持不变。" edited="false" />
+ <constant name="GMP_AutoFit.kKolbeAdded" value="Kolbe 的拟合 Ba 已保存为 {1} 的用户线“{0}”。" edited="false" />
+ <constant name="GMP_AutoFit.kModelGordons" value="Gordon's" edited="false" />
+ <constant name="GMP_AutoFit.kModelKolbe" value="Kolbe" edited="false" />
+ <constant name="GMP_AutoFit.kMuzzleHeader" value="实测 ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kNeedModel" value="请至少勾选一个要拟合的模型。" edited="false" />
+ <constant name="GMP_AutoFit.kNeedTwo" value="请至少勾选两组。" edited="false" />
+ <constant name="GMP_AutoFit.kNoKolbe" value="无法拟合 Kolbe 模型：此火药没有可作为起点的 Kolbe Ba。" edited="false" />
+ <constant name="GMP_AutoFit.kNoStrings" value="此装药没有已测量的组。请先在测量结果选项卡中添加您的测速组，然后重试。" edited="false" />
+ <constant name="GMP_AutoFit.kNotSavedGordons" value="Gordon's 模型：拟合没有改善，因此不保存。" edited="false" />
+ <constant name="GMP_AutoFit.kNotSavedKolbe" value="Kolbe 模型：拟合没有改善，因此不保存。" edited="false" />
+ <constant name="GMP_AutoFit.kNotStraight" value="已勾选组的差值不在一条直线上，因此一种火药可能无法拟合所有组。请尝试取消勾选低端或高端的组。" edited="false" />
+ <constant name="GMP_AutoFit.kProgressModel" value="{0}：第 {1} 轮，最多 {2} 轮…" edited="false" />
+ <constant name="GMP_AutoFit.kRange" value="拟合后的火药仅在 {0} 到 {1} {2} 的装药量范围内可信，即您拟合的范围。" edited="false" />
+ <constant name="GMP_AutoFit.kSaveAs" value="Gordon's 模型：“使用此火药”会将拟合结果以“{0}”保存到您的用户数据库，并放入此装药 (撤消可再次移除)。Gordon's 数据库永远不会被更改。" edited="false" />
+ <constant name="GMP_AutoFit.kSaveAsKolbe" value="Kolbe 模型：“使用此火药”会将拟合后的 Ba 以用户线“{0}”（属于 {1}）保存到 Kolbe 火药列表，并放入此装药。" edited="false" />
+ <constant name="GMP_AutoFit.kShow" value="表格和图表显示：" edited="false" />
+ <constant name="GMP_AutoFit.kSimAfterHeader" value="拟合后 ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kSimHeader" value="预测 ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kStep1" value="第 1 步 (共 3 步): 选择要拟合的组" edited="false" />
+ <constant name="GMP_AutoFit.kStep2" value="第 2 步 (共 3 步): 正在拟合" edited="false" />
+ <constant name="GMP_AutoFit.kStep3" value="第 3 步 (共 3 步): 检查结果" edited="false" />
+ <constant name="GMP_AutoFit.kStop" value="停止(_S)" edited="false" />
+ <constant name="GMP_AutoFit.kStopped" value="拟合已停止。没有任何更改。" edited="false" />
+ <constant name="GMP_AutoFit.kSuggested" value="建议: 从 {1} 到 {2} {3} 的 {0} 组，在此范围内预测符合您数据的走势。您可以更改勾选。" edited="false" />
+ <constant name="GMP_AutoFit.kTicked" value="已勾选 {0} 组。平均差值 {1} {2}，最大差值 {3} {2}。目标是每个差值都在 ±{4} {2} 以内。" edited="false" />
+ <constant name="GMP_AutoFit.kTitle" value="自动拟合" edited="false" />
+ <constant name="GMP_AutoFit.kUse" value="使用此火药(_U)" edited="false" />
+ <constant name="GMP_AutoFit.kUse_Column" value="使用" edited="false" />
+ <constant name="GMP_AutoFit.kWorse" value="拟合没有帮助: 最大差值为 {0} {1} (之前: {2} {1})。请返回更改勾选，或保留原始火药。" edited="false" />
+ <constant name="GMP_Ballistic.kAeroJump" value="空气动力跳跃" edited="false" />
+ <constant name="GMP_Ballistic.kAzimuth" value="方位角" edited="false" />
+ <constant name="GMP_Ballistic.kBullet" value="弹头（来自装药，不保存到装药）" edited="false" />
+ <constant name="GMP_Ballistic.kColDrop" value="下坠 ({0})" edited="false" />
+ <constant name="GMP_Ballistic.kColElevMil" value="高低 (mil)" edited="false" />
+ <constant name="GMP_Ballistic.kColElevMoa" value="高低 (MOA)" edited="false" />
+ <constant name="GMP_Ballistic.kColEnergy" value="能量 ({0})" edited="false" />
+ <constant name="GMP_Ballistic.kColMach" value="马赫" edited="false" />
+ <constant name="GMP_Ballistic.kColRange" value="射程 ({0})" edited="false" />
+ <constant name="GMP_Ballistic.kColTime" value="时间 (s)" edited="false" />
+ <constant name="GMP_Ballistic.kColVelocity" value="速度 ({0})" edited="false" />
+ <constant name="GMP_Ballistic.kColWind" value="风偏 ({0})" edited="false" />
+ <constant name="GMP_Ballistic.kColWindMil" value="风 (mil)" edited="false" />
+ <constant name="GMP_Ballistic.kColWindMoa" value="风 (MOA)" edited="false" />
+ <constant name="GMP_Ballistic.kConditions" value="条件" edited="false" />
+ <constant name="GMP_Ballistic.kCopyTable" value="复制表格" edited="false" />
+ <constant name="GMP_Ballistic.kCoriolis" value="科里奥利力" edited="false" />
+ <constant name="GMP_Ballistic.kCorrections" value="修正" edited="false" />
+ <constant name="GMP_Ballistic.kDiameter" value="直径" edited="false" />
+ <constant name="GMP_Ballistic.kDragModel" value="阻力模型" edited="false" />
+ <constant name="GMP_Ballistic.kExportCsv" value="导出为 CSV…" edited="false" />
+ <constant name="GMP_Ballistic.kG1" value="G1 BC" edited="false" />
+ <constant name="GMP_Ballistic.kG7" value="G7 BC" edited="false" />
+ <constant name="GMP_Ballistic.kHintMax" value="请输入大于 0 且不超过 {0} 的数字。" edited="false" />
+ <constant name="GMP_Ballistic.kHintNonNegative" value="请输入大于或等于 0 的数字。" edited="false" />
+ <constant name="GMP_Ballistic.kHintOptional" value="请输入大于 0 的数字，或将此框留空。" edited="false" />
+ <constant name="GMP_Ballistic.kHintPositive" value="请输入大于 0 的数字。" edited="false" />
+ <constant name="GMP_Ballistic.kHintRange" value="请输入 {0} 到 {1} 之间的数字。" edited="false" />
+ <constant name="GMP_Ballistic.kHumidity" value="湿度" edited="false" />
+ <constant name="GMP_Ballistic.kInclination" value="射击角度" edited="false" />
+ <constant name="GMP_Ballistic.kInvalid" value="请检查红色字段。" edited="false" />
+ <constant name="GMP_Ballistic.kLatitude" value="纬度" edited="false" />
+ <constant name="GMP_Ballistic.kLength" value="长度" edited="false" />
+ <constant name="GMP_Ballistic.kMvCustom" value="自定义" edited="false" />
+ <constant name="GMP_Ballistic.kMvMeasured" value="{0} – {1}" edited="false" />
+ <constant name="GMP_Ballistic.kMvSimulated" value="模拟: {0}" edited="false" />
+ <constant name="GMP_Ballistic.kMvSource" value="初速" edited="false" />
+ <constant name="GMP_Ballistic.kMvValue" value="速度" edited="false" />
+ <constant name="GMP_Ballistic.kNeedBc" value="该装药没有适用于此阻力模型的 BC: 请输入一个，或选择另一个模型。" edited="false" />
+ <constant name="GMP_Ballistic.kNoPowderTemp" value="模拟在此火药温度下没有结果。" edited="false" />
+ <constant name="GMP_Ballistic.kNoSolution" value="这些输入没有对应的弹道（归零距离可能无法达到）。" edited="false" />
+ <constant name="GMP_Ballistic.kPowderTemp" value="火药温度" edited="false" />
+ <constant name="GMP_Ballistic.kPowderTempCorrection" value="按此火药温度修正初速（模拟）" edited="false" />
+ <constant name="GMP_Ballistic.kRangeMax" value="至" edited="false" />
+ <constant name="GMP_Ballistic.kRangeStart" value="表格起始" edited="false" />
+ <constant name="GMP_Ballistic.kRangeStep" value="步长" edited="false" />
+ <constant name="GMP_Ballistic.kRifle" value="步枪和瞄准镜" edited="false" />
+ <constant name="GMP_Ballistic.kRightHand" value="右旋缠距" edited="false" />
+ <constant name="GMP_Ballistic.kSightHeight" value="瞄准线高度" edited="false" />
+ <constant name="GMP_Ballistic.kSpinDrift" value="旋转偏移" edited="false" />
+ <constant name="GMP_Ballistic.kSubsonic" value="{0} 亚音速" edited="false" />
+ <constant name="GMP_Ballistic.kSummaryMv" value="初速 {0} {1}" edited="false" />
+ <constant name="GMP_Ballistic.kSummarySg" value="稳定性 Sg {0} (Miller)" edited="false" />
+ <constant name="GMP_Ballistic.kSummaryShort" value="弹头无法到达最后几个射程" edited="false" />
+ <constant name="GMP_Ballistic.kSummaryZero" value="归零角 {0} mil / {1} MOA" edited="false" />
+ <constant name="GMP_Ballistic.kTemperature" value="空气温度" edited="false" />
+ <constant name="GMP_Ballistic.kTitle" value="弹道计算器" edited="false" />
+ <constant name="GMP_Ballistic.kTooManyRows" value="行数过多: 请增大步长或缩短射程（最多 1000 行）。" edited="false" />
+ <constant name="GMP_Ballistic.kTwist" value="枪管缠距" edited="false" />
+ <constant name="GMP_Ballistic.kUseAltitude" value="海拔" edited="false" />
+ <constant name="GMP_Ballistic.kUsePressure" value="气象站气压" edited="false" />
+ <constant name="GMP_Ballistic.kWeight" value="弹头重量" edited="false" />
+ <constant name="GMP_Ballistic.kWindClock" value="风向按钟点表示（12 = 迎面风，3 = 来自右侧）; 取消勾选则按角度" edited="false" />
+ <constant name="GMP_Ballistic.kWindDirection" value="风向" edited="false" />
+ <constant name="GMP_Ballistic.kWindSpeed" value="风速" edited="false" />
+ <constant name="GMP_Ballistic.kZero" value="归零距离" edited="false" />
+ <constant name="GMP_BlackPowder.kBarrelLength" value="枪管长度" edited="false" />
+ <constant name="GMP_BlackPowder.kBoreDiameter" value="膛径" edited="false" />
+ <constant name="GMP_BlackPowder.kBulletType" value="弹头类型" edited="false" />
+ <constant name="GMP_BlackPowder.kBulletWeight" value="弹头重量" edited="false" />
+ <constant name="GMP_BlackPowder.kCartridge" value="黑火药枪弹" edited="false" />
+ <constant name="GMP_BlackPowder.kClose" value="关闭(_C)" edited="false" />
+ <constant name="GMP_BlackPowder.kDescr" value="估算黑火药枪（前装枪和枪弹枪均可）的弹头离开枪口时的速度。这是 Gordon 自己改进的 Don Miller 公式版本。来源: &quot;Black Powder Cartridge News&quot; 第 76 期，2011 年冬季刊，第 27–30 页。" edited="false" />
+ <constant name="GMP_BlackPowder.kFormula" value="公式" edited="false" />
+ <constant name="GMP_BlackPowder.kGrain" value="gr" edited="false" />
+ <constant name="GMP_BlackPowder.kGraphs" value="图表" edited="false" />
+ <constant name="GMP_BlackPowder.kGraphsTip" value="Kolbe 模型的压力和速度图表（需要膛径）" edited="false" />
+ <constant name="GMP_BlackPowder.kGraphsTitle" value="Kolbe 模型: 压力和速度" edited="false" />
+ <constant name="GMP_BlackPowder.kInch" value="in" edited="false" />
+ <constant name="GMP_BlackPowder.kKolbe" value="Kolbe 模型: {0} m/s ({1} ft/s)，峰值 {2} bar ({3} psi)" edited="false" />
+ <constant name="GMP_BlackPowder.kKolbeHint" value="Kolbe 模型：填写膛径即可计算" edited="false" />
+ <constant name="GMP_BlackPowder.kMinie" value="米尼弹" edited="false" />
+ <constant name="GMP_BlackPowder.kMuzzleLoader" value="前装枪" edited="false" />
+ <constant name="GMP_BlackPowder.kPowderCharge" value="火药装药量" edited="false" />
+ <constant name="GMP_BlackPowder.kPowderType" value="火药类型" edited="false" />
+ <constant name="GMP_BlackPowder.kResult" value="结果" edited="false" />
+ <constant name="GMP_BlackPowder.kRoundBall" value="圆球弹" edited="false" />
+ <constant name="GMP_BlackPowder.kRoundNose" value="圆头弹" edited="false" />
+ <constant name="GMP_BlackPowder.kTitle" value="黑火药计算器" edited="false" />
+ <constant name="GMP_BlackPowder.kVelocity" value="{0} m/s ({1} ft/s)" edited="false" />
+ <constant name="GMP_Bnp1.kAdiTip" value="{0}: 活度按 ADI Powders Handloaders' Guide 第 6 版 (2013 年)中最大装药的枪口初速拟合。输入 Ba 即可使用您自己的值。" edited="false" />
+ <constant name="GMP_Bnp1.kAlliantTip" value="{0}: 活度按 Alliant 2023 年 Reloader's Guide中最大装药的枪口初速拟合。输入 Ba 即可使用您自己的值。" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearAdiTip" value="清空此框可放弃您的 Ba，并恢复为根据 ADI 装药数据得出的值" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearAlliantTip" value="清空此框可放弃您的 Ba，并恢复为根据 Alliant 装药数据得出的值" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearBookLessTip" value="清空此框可放弃您的 Ba，并恢复为书中的值减 3%25" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearBookTip" value="清空此框可放弃您的 Ba，并恢复为书中的值" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearExplosiaTip" value="清空此框可放弃您的 Ba，并恢复为根据 Explosia 装药数据得出的值" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearHodgdonTip" value="清空此框可放弃您的 Ba，并恢复为根据 Hodgdon 装药数据得出的值" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearLymanTip" value="清空此框可放弃您的 Ba，并恢复为根据 Lyman 装药数据得出的值" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearReloadSwissTip" value="清空此框可放弃您的 Ba，并恢复为根据 Reload Swiss 装药数据得出的值" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearRwsTip" value="清空此框可放弃您的 Ba，并恢复为根据 RWS 装药数据得出的值" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearShootersWorldTip" value="清空此框可放弃您的 Ba，并恢复为根据 Shooters World 装药数据得出的值" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearSomchemTip" value="清空此框可放弃您的 Ba，并恢复为根据 Somchem 装药数据得出的值" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearTip" value="清空此框可放弃您的 Ba，并重新从 Gordon's Reloading Tool 获取" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearVectanTip" value="清空此框可放弃您的 Ba，并恢复为根据 Vectan 装药数据得出的值" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearVihtavuoriTip" value="清空此框可放弃您的 Ba，并恢复为根据 Vihtavuori 装药数据得出的值" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearWesternTip" value="清空此框可放弃您的 Ba，并恢复为根据 Western 装药数据得出的值" edited="false" />
+ <constant name="GMP_Bnp1.kBaPositive" value="Ba 必须大于 0" edited="false" />
+ <constant name="GMP_Bnp1.kBookLessTip" value="{0}: 活度取自 Geoffrey Kolbe 所著 &quot;Classical Internal Ballistics&quot; 的表 A4.1，经许可使用，减 3%25，直到按装药数据拟合为止。输入 Ba 即可使用您自己的值。" edited="false" />
+ <constant name="GMP_Bnp1.kBookTip" value="{0}: 活度取自 Geoffrey Kolbe 所著 &quot;Classical Internal Ballistics&quot; 的表 A4.1，经许可使用。输入 Ba 即可使用您自己的值。" edited="false" />
+ <constant name="GMP_Bnp1.kChooseFromList" value="从 Kolbe 火药列表中选择" edited="false" />
+ <constant name="GMP_Bnp1.kChooseLine" value="选择…" edited="false" />
+ <constant name="GMP_Bnp1.kEditedTip" value="{0}：Kolbe 默认值，在打开 附加功能 ▸ 编辑数据库… 的情况下编辑过。输入 Ba 即可使用你自己的值。" edited="false" />
+ <constant name="GMP_Bnp1.kExplosiaTip" value="{0}: 活度按 Explosia 2020 年 Lovex 火药用 Reloading guide中最大装药的枪口初速拟合。输入 Ba 即可使用您自己的值。" edited="false" />
+ <constant name="GMP_Bnp1.kForceTip" value="Kolbe 模型使用的火药力，取自 Kolbe 的书：单基药 {0} kJ/kg，双基药 {1} kJ/kg。" edited="false" />
+ <constant name="GMP_Bnp1.kGasTip" value="Kolbe 模型使用的值：按 Kolbe 书中所给、由基型决定的等熵指数 γ（单基 {0}，双基 {1}），以及压力指数 n {2}。等熵指数 (k) 和压力指数这两行属于 Gordon's Reloading Tool 的模型。" edited="false" />
+ <constant name="GMP_Bnp1.kHodgdonTip" value="{0}: 活度按 Hodgdon 装药数据中的初速拟合。输入 Ba 即可使用您自己的值。" edited="false" />
+ <constant name="GMP_Bnp1.kLineUnnamed" value="用户" edited="false" />
+ <constant name="GMP_Bnp1.kLoadBaTip" value="本装药在其文件中保存自己的 Ba，因此在另一台电脑上结果相同。" edited="false" />
+ <constant name="GMP_Bnp1.kLoadDiffers" value="本装药保存自己的 Ba {0}（你的 {1}：{2}）" edited="false" />
+ <constant name="GMP_Bnp1.kLoadUsesDefault" value="正在使用 Kolbe 默认值（你的 {0}：{1}）" edited="false" />
+ <constant name="GMP_Bnp1.kLoadUsesDefaultMany" value="正在使用 Kolbe 默认值（{0} 条用户线）" edited="false" />
+ <constant name="GMP_Bnp1.kLoadUsesSeed" value="正在使用初始值（你的 {0}：{1}）" edited="false" />
+ <constant name="GMP_Bnp1.kLoadUsesSeedMany" value="正在使用初始值（{0} 条用户线）" edited="false" />
+ <constant name="GMP_Bnp1.kLymanTip" value="{0}: 活度按 Lyman Reloading Handbook 第 44 版中最大装药的枪口初速拟合。输入 Ba 即可使用您自己的值。" edited="false" />
+ <constant name="GMP_Bnp1.kNoEntryYet" value="此火药尚无 Kolbe 值; 它们由首次 Kolbe 计算设定" edited="false" />
+ <constant name="GMP_Bnp1.kNotInBookTip" value="该火药未收录在 Kolbe 的著作中。其值仅根据装药数据拟合。" edited="false" />
+ <constant name="GMP_Bnp1.kPaneTip" value="在此火药处打开 Kolbe 火药列表：选择 Kolbe 默认值或你的某条用户线" edited="false" />
+ <constant name="GMP_Bnp1.kQexTip" value="与 Kolbe 的力和 γ 对应的爆热，力 / (γ − 1)：单基药 {0} kJ/kg，双基药 {1} kJ/kg。数据库中的 Qex 仅用于 Gordon's Reloading Tool 的模型。" edited="false" />
+ <constant name="GMP_Bnp1.kReloadSwissTip" value="{0}: 活度按 Reload Swiss 2025 年装药数据 (源自其自身靶场试验)中最大装药的枪口初速拟合。输入 Ba 即可使用您自己的值。" edited="false" />
+ <constant name="GMP_Bnp1.kRwsTip" value="{0}: 活度按 RWS 在线公布的装药数据中最大装药的枪口初速拟合。输入 Ba 即可使用您自己的值。" edited="false" />
+ <constant name="GMP_Bnp1.kSettingsCovolumeOff" value="热损失 {0}%25，余容关" edited="false" />
+ <constant name="GMP_Bnp1.kSettingsCovolumeOn" value="热损失 {0}%25，余容开" edited="false" />
+ <constant name="GMP_Bnp1.kSettingsDiffer" value="此 Ba 是用 {0} 校准的; GMP 当前设置为 {1}。" edited="false" />
+ <constant name="GMP_Bnp1.kShootersWorldTip" value="{0}: 活度按 Shooters World 在线公布的装药数据中最大装药的枪口初速拟合。输入 Ba 即可使用您自己的值。" edited="false" />
+ <constant name="GMP_Bnp1.kSomchemTip" value="{0}: 活度按 Somchem 在线公布的装药数据中最大装药的枪口初速拟合。输入 Ba 即可使用您自己的值。" edited="false" />
+ <constant name="GMP_Bnp1.kUseStoreBa" value="使用 {0}" edited="false" />
+ <constant name="GMP_Bnp1.kUsedDefault" value="Kolbe 默认值" edited="false" />
+ <constant name="GMP_Bnp1.kUsedOwn" value="你的 Ba" edited="false" />
+ <constant name="GMP_Bnp1.kUsedSeeded" value="初始值" edited="false" />
+ <constant name="GMP_Bnp1.kVectanTip" value="{0}: 活度按 Vectan 2014 年装药数据表中最大装药的枪口初速拟合。输入 Ba 即可使用您自己的值。" edited="false" />
+ <constant name="GMP_Bnp1.kVihtavuoriTip" value="{0}: 活度按 Vihtavuori 2026 年装药数据中最大装药的枪口初速拟合。输入 Ba 即可使用您自己的值。" edited="false" />
+ <constant name="GMP_Bnp1.kWesternTip" value="{0}: 活度按 Western Powders Handloading Guide 第 8 版中最大装药的枪口初速拟合。输入 Ba 即可使用您自己的值。" edited="false" />
+ <constant name="GMP_Bnp1List.kAddLine" value="添加用户线…" edited="false" />
+ <constant name="GMP_Bnp1List.kAddLineTip" value="在所选火药下添加一个你自己的、带名称的 Ba。Kolbe 默认值保持不变。" edited="false" />
+ <constant name="GMP_Bnp1List.kAddLineTitle" value="{0} 的新用户线" edited="false" />
+ <constant name="GMP_Bnp1List.kAskLineBa" value="Ba（Kolbe 书中的单位，每 bar）:" edited="false" />
+ <constant name="GMP_Bnp1List.kAskLineName" value="名称，例如步枪和装药:" edited="false" />
+ <constant name="GMP_Bnp1List.kBaTip" value="Kolbe 著作中的单位，每 bar。火药文件保存 Gordon's Reloading Tool 的单位，每工程大气压 (×0.980665)，因此这里的 0.458 在文件中是 0.44914。同一个值。" edited="false" />
+ <constant name="GMP_Bnp1List.kBase" value="基" edited="false" />
+ <constant name="GMP_Bnp1List.kBaseFrom" value="基的来源" edited="false" />
+ <constant name="GMP_Bnp1List.kBaseGuessed" value="估计 (Qex)" edited="false" />
+ <constant name="GMP_Bnp1List.kBaseParent" value="同 {0}" edited="false" />
+ <constant name="GMP_Bnp1List.kBaseUnverified" value="未核实" edited="false" />
+ <constant name="GMP_Bnp1List.kDelete" value="删除火药…" edited="false" />
+ <constant name="GMP_Bnp1List.kDeleteAsk" value="删除这 {0} 种火药？它们会连同所有用户线一起从你的火药（以及火药列表）中移除。使用它们的已打开装药保留其数值。" edited="false" />
+ <constant name="GMP_Bnp1List.kDeleteLines" value="删除用户线…" edited="false" />
+ <constant name="GMP_Bnp1List.kDeleteLinesAsk" value="删除这 {0} 条用户线？使用它们的装药保留其 Ba。" edited="false" />
+ <constant name="GMP_Bnp1List.kDeleteLinesAskOne" value="删除用户线 {0}？使用它的装药保留其 Ba。" edited="false" />
+ <constant name="GMP_Bnp1List.kDeleteLinesTip" value="删除所选用户线。Kolbe 默认值永远不会被删除，装药保留其已有的 Ba。" edited="false" />
+ <constant name="GMP_Bnp1List.kDeleteTip" value="删除所选火药中属于你自己的火药（校准或拟合的副本）及其所有用户线。数据库火药永远不会被删除。" edited="false" />
+ <constant name="GMP_Bnp1List.kEmpty" value="没有匹配的火药。" edited="false" />
+ <constant name="GMP_Bnp1List.kExport" value="导出默认值…" edited="false" />
+ <constant name="GMP_Bnp1List.kExportTip" value="将 Kolbe 默认值保存为电子表格用的 CSV 文件，例如用于核对。" edited="false" />
+ <constant name="GMP_Bnp1List.kExportUser" value="导出用户线…" edited="false" />
+ <constant name="GMP_Bnp1List.kExportUserTip" value="将你的所有用户线保存为单独的 CSV 文件，用作备份或用于另一份 GMP。从文件中删除的行不会被导入。" edited="false" />
+ <constant name="GMP_Bnp1List.kFilter" value="按厂商、火药或用户线筛选" edited="false" />
+ <constant name="GMP_Bnp1List.kImport" value="导入…" edited="false" />
+ <constant name="GMP_Bnp1List.kImportAsk" value="应用这 {0} 项更改？" edited="false" />
+ <constant name="GMP_Bnp1List.kImportBad" value="{0} 不是 Kolbe 火药文件。" edited="false" />
+ <constant name="GMP_Bnp1List.kImportNone" value="该文件没有更改任何内容。" edited="false" />
+ <constant name="GMP_Bnp1List.kImportOverwrite" value="导入会把文件更改的每种火药的 Kolbe 默认值（基型和 Ba）替换为文件中的值。你的用户线保持不变。" edited="false" />
+ <constant name="GMP_Bnp1List.kImportReplaces" value="替换 {0}" edited="false" />
+ <constant name="GMP_Bnp1List.kImportTip" value="两种文件都可以导入。用户线：由你选择导入哪些，Kolbe 默认值保持不变。Kolbe 默认值：每项更改在应用前都会列出，你的用户线保持不变。" edited="false" />
+ <constant name="GMP_Bnp1List.kImportUserDescr" value="勾选的线会加入你的用户线。火药和名称与你的某条线相同的，会替换那条线；如果你的线更新，则不会勾选。Kolbe 默认值和你的装药数据不会改变。" edited="false" />
+ <constant name="GMP_Bnp1List.kImportUserTitle" value="导入用户线" edited="false" />
+ <constant name="GMP_Bnp1List.kKolbeDefaults" value="Kolbe 默认值" edited="false" />
+ <constant name="GMP_Bnp1List.kLine" value="默认值或用户线" edited="false" />
+ <constant name="GMP_Bnp1List.kLocked" value="Kolbe 默认值：要更改，请打开“编辑数据库…”" edited="false" />
+ <constant name="GMP_Bnp1List.kMaker" value="厂商" edited="false" />
+ <constant name="GMP_Bnp1List.kNoLoad" value="请先打开一个装药，或解锁最上面的那个。" edited="false" />
+ <constant name="GMP_Bnp1List.kNoPropellant" value="{0} 不在火药数据库中，也不在你的火药中，因此无法放入装药。请先把它添加到你的火药中（装药数据 ▸ 发射药…）。" edited="false" />
+ <constant name="GMP_Bnp1List.kNote" value="备注" edited="false" />
+ <constant name="GMP_Bnp1List.kOnlyMine" value="只看我的" edited="false" />
+ <constant name="GMP_Bnp1List.kOpen" value="Kolbe 火药…" edited="false" />
+ <constant name="GMP_Bnp1List.kRemoveSeeded" value="删除旧的推导条目 ({0})" edited="false" />
+ <constant name="GMP_Bnp1List.kRemoveSeededTip" value="旧版本曾从 Gordon's Reloading Tool 为单个装药推导出这些条目。GMP 已不再使用它们。这只会从火药文件中删除这些行。" edited="false" />
+ <constant name="GMP_Bnp1List.kReset" value="恢复初始值" edited="false" />
+ <constant name="GMP_Bnp1List.kResetAsk" value="将 {0} 个 Kolbe 默认值恢复为 GMP 自带的值？" edited="false" />
+ <constant name="GMP_Bnp1List.kResetAskOne" value="将 {0} 的 Kolbe 默认值恢复为 GMP 自带的值？" edited="false" />
+ <constant name="GMP_Bnp1List.kResetTip" value="将已编辑的 Kolbe 默认值恢复为 GMP 自带的值。用户线和装药不会改变。" edited="false" />
+ <constant name="GMP_Bnp1List.kSeeded" value="按装药推导" edited="false" />
+ <constant name="GMP_Bnp1List.kSeededTip" value="无初始值：Ba 由 Gordon's Reloading Tool 中每个装药的初速求得，并保存在该装药中。" edited="false" />
+ <constant name="GMP_Bnp1List.kSource" value="来源" edited="false" />
+ <constant name="GMP_Bnp1List.kStartingBa" value="初始 Ba" edited="false" />
+ <constant name="GMP_Bnp1List.kTitle" value="Kolbe 火药" edited="false" />
+ <constant name="GMP_Bnp1List.kUseTip" value="将所选的默认值或用户线放入最上面的装药（双击同样有效）" edited="false" />
+ <constant name="GMP_Bnp1List.kYourPropellant" value="你的火药" edited="false" />
+ <constant name="GMP_Bnp1List.kYours" value="你的" edited="false" />
+ <constant name="GMP_BringBack.kAll" value="全部勾选" edited="false" />
+ <constant name="GMP_BringBack.kBnp1Powder" value="Kolbe 发射药" edited="false" />
+ <constant name="GMP_BringBack.kBring" value="带回" edited="false" />
+ <constant name="GMP_BringBack.kBullet" value="弹头" edited="false" />
+ <constant name="GMP_BringBack.kCaliber" value="口径" edited="false" />
+ <constant name="GMP_BringBack.kChange" value="更改" edited="false" />
+ <constant name="GMP_BringBack.kChanged" value="已更改（同一天）" edited="false" />
+ <constant name="GMP_BringBack.kDescr" value="另一份副本添加或更改的内容。勾选的行会进入本副本；本副本更晚更改的行不会被勾选。不会删除任何内容，被替换的文件会保留 .bak 副本，另一份副本只读取。" edited="false" />
+ <constant name="GMP_BringBack.kDone" value="已带回 {0} 个条目和 {1} 个文件。" edited="false" />
+ <constant name="GMP_BringBack.kFailed" value="无法带回：&#10;{0}" edited="false" />
+ <constant name="GMP_BringBack.kFile" value="文件" edited="false" />
+ <constant name="GMP_BringBack.kFrom" value="来源：{0}" edited="false" />
+ <constant name="GMP_BringBack.kGun" value="枪支" edited="false" />
+ <constant name="GMP_BringBack.kLoad" value="装药" edited="false" />
+ <constant name="GMP_BringBack.kName" value="名称" edited="false" />
+ <constant name="GMP_BringBack.kNew" value="新增" edited="false" />
+ <constant name="GMP_BringBack.kNewer" value="对方较晚更改" edited="false" />
+ <constant name="GMP_BringBack.kNone" value="全部取消勾选" edited="false" />
+ <constant name="GMP_BringBack.kNotFound" value="在 {0} 中未找到 GMP 数据。请选择 U 盘上的 GRTMultiPlatform 文件夹，或其中的 UserData 文件夹。" edited="false" />
+ <constant name="GMP_BringBack.kNothing" value="没有需要带回的内容：{0} 中没有本副本缺少或内容不同的项目。" edited="false" />
+ <constant name="GMP_BringBack.kOlder" value="本机较晚更改" edited="false" />
+ <constant name="GMP_BringBack.kPick" value="请选择另一份副本的 GRTMultiPlatform 文件夹（在 U 盘上）或其 UserData 文件夹" edited="false" />
+ <constant name="GMP_BringBack.kPowder" value="发射药" edited="false" />
+ <constant name="GMP_BringBack.kSame" value="这是本副本自己的文件夹。请选择另一份副本的文件夹（在 U 盘上）。" edited="false" />
+ <constant name="GMP_BringBack.kTitle" value="带回更改" edited="false" />
+ <constant name="GMP_BringBack.kUnreadable" value="无法读取另一份副本：{0}" edited="false" />
+ <constant name="GMP_BringBack.kWhat" value="类型" edited="false" />
+ <constant name="GMP_BurnRate.kAgainst" value="与 {0} 相比" edited="false" />
+ <constant name="GMP_BurnRate.kBrisance" value="按猛度排序" edited="false" />
+ <constant name="GMP_BurnRate.kByMaker" value="按厂商列表" edited="false" />
+ <constant name="GMP_BurnRate.kCombined" value="猛度 &amp; 渐增性（综合）" edited="false" />
+ <constant name="GMP_BurnRate.kFaster" value="较快" edited="false" />
+ <constant name="GMP_BurnRate.kInLoad" value="当前装药使用" edited="false" />
+ <constant name="GMP_BurnRate.kList" value="排名列表" edited="false" />
+ <constant name="GMP_BurnRate.kLot" value="批号" edited="false" />
+ <constant name="GMP_BurnRate.kNote" value="重要提示:&#10;&#10;相对燃速表仅用于大致比较不同制造商的发射药。该表并不说明某种发射药在压力曲线中的燃烧有多剧烈！表中处于同一水平的发射药，并不表示它可以 1:1 替代某种特定的发射药！&#10;&#10;燃速图表为 Gordon's Reloading Tool 专用！&#10;&#10;计算燃速表没有统一标准。因此，制造商给出的表格与 Gordon's Reloading Tool 中的表格可能不同。Gordon's Reloading Tool 中使用的公式可在文档中找到。" edited="false" />
+ <constant name="GMP_BurnRate.kNoteCheck" value="不再显示" edited="false" />
+ <constant name="GMP_BurnRate.kNoteTitle" value="重要提示" edited="false" />
+ <constant name="GMP_BurnRate.kPlaceTip" value="1 = 最快" edited="false" />
+ <constant name="GMP_BurnRate.kProgressivity" value="按渐增性排序" edited="false" />
+ <constant name="GMP_BurnRate.kSearch" value="搜索火药、厂商或批号" edited="false" />
+ <constant name="GMP_BurnRate.kSlower" value="较慢" edited="false" />
+ <constant name="GMP_BurnRate.kTitle" value="火药燃速图表 - 按 F1 获取帮助！" edited="false" />
+ <constant name="GMP_BurnRate.kYourLoad" value="当前装药：{0}" edited="false" />
+ <constant name="GMP_Cad.kBarrel" value="枪管" edited="false" />
+ <constant name="GMP_Cad.kBeginOfRifling" value="膛线起点" edited="false" />
+ <constant name="GMP_Cad.kBreech" value="枪尾（后膛）" edited="false" />
+ <constant name="GMP_Cad.kCartridgeTitle" value="枪弹（最大）" edited="false" />
+ <constant name="GMP_Cad.kCaseHead" value="弹壳底部" edited="false" />
+ <constant name="GMP_Cad.kChamberTitle" value="药室（最小）" edited="false" />
+ <constant name="GMP_Cad.kCollar" value="颈部" edited="false" />
+ <constant name="GMP_Cad.kDate" value="日期" edited="false" />
+ <constant name="GMP_Cad.kHeadspace" value="弹膛间隙" edited="false" />
+ <constant name="GMP_Cad.kJunctionCone" value="肩锥" edited="false" />
+ <constant name="GMP_Cad.kLengths" value="长度" edited="false" />
+ <constant name="GMP_Cad.kPowderChamber" value="药室" edited="false" />
+ <constant name="GMP_Cad.kPressuresEnergy" value="压力，能量" edited="false" />
+ <constant name="GMP_Cad.kProjectile" value="弹头" edited="false" />
+ <constant name="GMP_Cad.kRevDate" value="修订日期" edited="false" />
+ <constant name="GMP_Cad.kRifling" value="膛线" edited="false" />
+ <constant name="GMP_Cad.kScale" value="比例" edited="false" />
+ <constant name="GMP_Cad.kStandard" value="标准" edited="false" />
+ <constant name="GMP_Cad.kType" value="类型" edited="false" />
+ <constant name="GMP_Calibration.kAbort" value="中止" edited="false" />
+ <constant name="GMP_Calibration.kAborted" value="拟合在 {0} 次运行后中止: 显示目前最佳的模型。" edited="false" />
+ <constant name="GMP_Calibration.kAddFiles" value="添加装药文件" edited="false" />
+ <constant name="GMP_Calibration.kAddFilesButton" value="添加文件…" edited="false" />
+ <constant name="GMP_Calibration.kAddFromFiles" value="从文件(_F)…" edited="false" />
+ <constant name="GMP_Calibration.kAddOpenLoads" value="从已打开的装药(_L)" edited="false" />
+ <constant name="GMP_Calibration.kApplied" value="{0}: 已写入。" edited="false" />
+ <constant name="GMP_Calibration.kApply" value="应用" edited="false" />
+ <constant name="GMP_Calibration.kApplyConfirm" value="将校准后的火药写入这些装药文件吗？它们的装药量和阶梯保持不变。&#10;&#10;{0}" edited="false" />
+ <constant name="GMP_Calibration.kApplyFailed" value="{0}: 未写入 ({1})。" edited="false" />
+ <constant name="GMP_Calibration.kApplyFiles" value="应用到装药文件" edited="false" />
+ <constant name="GMP_Calibration.kBaOnly" value="仅 Ba" edited="false" />
+ <constant name="GMP_Calibration.kBaOnlyTip" value="勾选除 Ba 之外的所有锁定框，使拟合只移动 Ba，这是装药只有速度时的建议做法。之后仍可再更改这些框。" edited="false" />
+ <constant name="GMP_Calibration.kBnp1Chrono" value="测速仪：距枪口 {0}（在 附加功能 ▸ 最佳枪管时间 (OBT) 中设置）" edited="false" />
+ <constant name="GMP_Calibration.kBnp1ChronoNoBc" value="测速仪：距枪口 {0}，但装药没有弹头 BC，因此速度按实测值使用" edited="false" />
+ <constant name="GMP_Calibration.kBnp1ChronoNone" value="测速仪：在枪口处（在 附加功能 ▸ 最佳枪管时间 (OBT) 中设置）" edited="false" />
+ <constant name="GMP_Calibration.kBnp1CovolumeOff" value="余容：关（模型 ▸ 余容）" edited="false" />
+ <constant name="GMP_Calibration.kBnp1CovolumeOn" value="余容：开" edited="false" />
+ <constant name="GMP_Calibration.kBnp1Fit" value="Kolbe 模型：拟合只调整 Ba。保存会向 Kolbe 火药列表添加一条带名称的用户线; Kolbe 默认值和 Gordon's Reloading Tool 的数据库保持不变。" edited="false" />
+ <constant name="GMP_Calibration.kBnp1FitStart" value="拟合从火药的原始 Ba（{0}）开始，而不是保存的值。" edited="false" />
+ <constant name="GMP_Calibration.kBnp1HeatLoss" value="热损失：Kolbe 的 {0}%25（模型 ▸ 热损失）" edited="false" />
+ <constant name="GMP_Calibration.kBnp1Hint" value="Kolbe 使用固定的形状函数，只拟合 Ba: 在左侧输入 Ba，或按“拟合”。" edited="false" />
+ <constant name="GMP_Calibration.kBnp1Manual" value="根据手册装药求 Ba: 手册表格中的每种弹头各建一个装药文件（使用其 COAL，如未给出则使用 24 in. 枪管）。在其测量结果（+ 标签页）中，为手册中的每个装药量（起始和最大）各添加一个装药量，每个装药量添加一发按手册速度的射击，压力保持为 0。在此处添加这些文件，按“拟合”，然后按“保存”。然后在 Kolbe 火药列表中选择保存的用户线，即可在装药中使用。" edited="false" />
+ <constant name="GMP_Calibration.kBnp1NoBa" value="此火药没有 Kolbe Ba，也无法从 Gordon's Reloading Tool 获取; 请输入 Ba 以运行 Kolbe 模型。" edited="false" />
+ <constant name="GMP_Calibration.kBnp1Saved" value="{0}：已作为用户线保存到 Kolbe 火药列表。" edited="false" />
+ <constant name="GMP_Calibration.kBnp1Warnings" value="Kolbe 模型数据警告" edited="false" />
+ <constant name="GMP_Calibration.kClear" value="清除" edited="false" />
+ <constant name="GMP_Calibration.kClearConfirm" value="从列表中移除所有文件吗？文件本身不会被更改。" edited="false" />
+ <constant name="GMP_Calibration.kCloseAnyway" value="关闭" edited="false" />
+ <constant name="GMP_Calibration.kCloseUnsaved" value="模型尚未保存，也未应用到装药文件。关闭并丢失它吗？" edited="false" />
+ <constant name="GMP_Calibration.kCopy" value="保存副本" edited="false" />
+ <constant name="GMP_Calibration.kDuplicates" value="{0}：同一装药（相同质量和射击）出现在多个标签页中，只计一次。已略去：{1}。" edited="false" />
+ <constant name="GMP_Calibration.kEmpty" value="尚无装药文件。单击“添加文件…”或将装药文件拖放到此处: 同一种火药、带有实测速度（和压力）的装药。然后按“拟合”。" edited="false" />
+ <constant name="GMP_Calibration.kFailed" value="失败" edited="false" />
+ <constant name="GMP_Calibration.kFiles" value="装药文件" edited="false" />
+ <constant name="GMP_Calibration.kFit" value="拟合" edited="false" />
+ <constant name="GMP_Calibration.kFitDropped" value="{0} 的拟合已取消: 运行期间选择了另一种火药。" edited="false" />
+ <constant name="GMP_Calibration.kFitted" value="拟合在 {0} 次运行后完成: 得分 {1}。" edited="false" />
+ <constant name="GMP_Calibration.kFitting" value="拟合: 第 {0} 次运行，共 {1} 次，最佳得分 {2}。" edited="false" />
+ <constant name="GMP_Calibration.kHint" value="拖动 Ba、z1 和 z2 手柄，或输入数值。按住 Shift 拖动 z1 可保持 a0 不变。" edited="false" />
+ <constant name="GMP_Calibration.kLocked" value="锁定" edited="false" />
+ <constant name="GMP_Calibration.kModelLog" value="{0}: {1}" edited="false" />
+ <constant name="GMP_Calibration.kNoPressure" value="无压力" edited="false" />
+ <constant name="GMP_Calibration.kNoRange" value="无范围限制" edited="false" />
+ <constant name="GMP_Calibration.kOffsets" value="偏移量" edited="false" />
+ <constant name="GMP_Calibration.kOptions" value="选项" edited="false" />
+ <constant name="GMP_Calibration.kPressureWeight" value="压力权重（0 = 仅速度，1 = 相同）" edited="false" />
+ <constant name="GMP_Calibration.kPtTip" value="偏移量按每个文件各自的火药温度运行。应用到装药文件会将此值写入每个文件。" edited="false" />
+ <constant name="GMP_Calibration.kRange" value="范围 {0} 到 {1}" edited="false" />
+ <constant name="GMP_Calibration.kRemove" value="移除" edited="false" />
+ <constant name="GMP_Calibration.kRemoveTip" value="将所选文件或火药及其所有文件从列表中移除 (Delete)。文件不会被更改。" edited="false" />
+ <constant name="GMP_Calibration.kReset" value="重置" edited="false" />
+ <constant name="GMP_Calibration.kRowDetail" value="{0} → {1} {2}   {3} → {4} {5}   最大值的 {6}%25   已燃烧 {7}%25" edited="false" />
+ <constant name="GMP_Calibration.kSaveAsk" value="&quot;{0}&quot; 已在您的用户数据库中。用校准后的值更新它，还是保存一个带日期的副本？" edited="false" />
+ <constant name="GMP_Calibration.kSaveFirst" value="请先保存装药: 火药校准针对已保存的装药文件进行。" edited="false" />
+ <constant name="GMP_Calibration.kSaveUserDb" value="保存到用户数据库" edited="false" />
+ <constant name="GMP_Calibration.kSaved" value="{0}: 已保存到用户数据库。" edited="false" />
+ <constant name="GMP_Calibration.kSwitchAnyway" value="显示另一种火药" edited="false" />
+ <constant name="GMP_Calibration.kSwitchUnsaved" value="模型尚未保存，也未应用到装药文件。显示另一种火药并丢失它吗？" edited="false" />
+ <constant name="GMP_Calibration.kTitle" value="火药模型分析 &amp; 校准" edited="false" />
+ <constant name="GMP_Calibration.kUndo" value="撤消" edited="false" />
+ <constant name="GMP_Calibration.kUndoChanged" value="{0}: 此后已被更改，保持现状。" edited="false" />
+ <constant name="GMP_Calibration.kUndoFailed" value="{0}: 未恢复 ({1})。" edited="false" />
+ <constant name="GMP_Calibration.kUndoTip" value="撤消在此窗口中最后一次的保存或应用：装药文件、用户数据库条目或 Kolbe 值将恢复原样。屏幕上的值保持不变，因此可以再次保存或应用。" edited="false" />
+ <constant name="GMP_Calibration.kUndoneBnp1" value="{0}: Kolbe 基础值和 Ba 已恢复原样。" edited="false" />
+ <constant name="GMP_Calibration.kUndoneCopy" value="{0}: 已再次从用户数据库中移除。" edited="false" />
+ <constant name="GMP_Calibration.kUndoneEntry" value="{0}: 用户数据库条目已恢复原样。" edited="false" />
+ <constant name="GMP_Calibration.kUndoneFile" value="{0}: 已恢复原样。" edited="false" />
+ <constant name="GMP_Calibration.kUnreadable" value="{0}" edited="false" />
+ <constant name="GMP_Calibration.kUpdate" value="更新" edited="false" />
+ <constant name="GMP_Calibration.kWarnNoPressure" value="没有任何装药有实测压力。仅凭速度无法确定这些值（压力可能偏差 20–40%25）：请锁定它们，或添加实测压力。" edited="false" />
+ <constant name="GMP_Calibration.kWarnPcSmokeless" value="超出无烟火药通常的 {0}–{1} {2}" edited="false" />
+ <constant name="GMP_Calibration.kWarnings" value="装药数据警告" edited="false" />
+ <constant name="GMP_Cd.kClose" value="关闭(_C)" edited="false" />
+ <constant name="GMP_Cd.kDeviation" value="偏差似乎过大。（弹膛 / 枪弹）" edited="false" />
+ <constant name="GMP_Cd.kDrawing" value="枪弹图纸" edited="false" />
+ <constant name="GMP_Cd.kDrawingBoth" value="枪弹 + 弹膛" edited="false" />
+ <constant name="GMP_Cd.kDuplicate" value="&quot;{0}&quot; 已存在。请选择其他名称。" edited="false" />
+ <constant name="GMP_Cd.kEditText" value="在较大的窗口中编辑" edited="false" />
+ <constant name="GMP_Cd.kF_EE" value="EE" edited="false" />
+ <constant name="GMP_Cd.kF_M" value="M" edited="false" />
+ <constant name="GMP_Cd.kF_PE" value="PE" edited="false" />
+ <constant name="GMP_Cd.kF_PK" value="PK" edited="false" />
+ <constant name="GMP_Cd.kF_Pmax" value="Pmax" edited="false" />
+ <constant name="GMP_Cd.kF_altname" value="其他名称" edited="false" />
+ <constant name="GMP_Cd.kF_cby" value="创建者" edited="false" />
+ <constant name="GMP_Cd.kF_cipdate" value="日期 (yyyy-mm-dd)" edited="false" />
+ <constant name="GMP_Cd.kF_cipname" value="名称/型号" edited="false" />
+ <constant name="GMP_Cd.kF_ciporigin" value="来源" edited="false" />
+ <constant name="GMP_Cd.kF_cippdf" value="数据表 URL" edited="false" />
+ <constant name="GMP_Cd.kF_ciprevdate" value="修订日期 (yyyy-mm-dd)" edited="false" />
+ <constant name="GMP_Cd.kF_ciptype" value="类型" edited="false" />
+ <constant name="GMP_Cd.kF_descr" value="说明/备注" edited="false" />
+ <constant name="GMP_Cd.kF_mby" value="编辑器" edited="false" />
+ <constant name="GMP_Cd.kF_sebert" value="Sebert 系数" edited="false" />
+ <constant name="GMP_Cd.kF_standard" value="标准" edited="false" />
+ <constant name="GMP_Cd.kF_status" value="状态" edited="false" />
+ <constant name="GMP_Cd.kG_Barrel" value="枪管" edited="false" />
+ <constant name="GMP_Cd.kG_Breech" value="枪尾（后膛）" edited="false" />
+ <constant name="GMP_Cd.kG_Bullet" value="弹头" edited="false" />
+ <constant name="GMP_Cd.kG_CaseHead" value="弹壳底部" edited="false" />
+ <constant name="GMP_Cd.kG_CasePowderChamber" value="药室" edited="false" />
+ <constant name="GMP_Cd.kG_Coefficients" value="系数" edited="false" />
+ <constant name="GMP_Cd.kG_Collar" value="颈部" edited="false" />
+ <constant name="GMP_Cd.kG_Definition" value="定义" edited="false" />
+ <constant name="GMP_Cd.kG_Grooves" value="阴线" edited="false" />
+ <constant name="GMP_Cd.kG_Headspace" value="弹膛间隙" edited="false" />
+ <constant name="GMP_Cd.kG_Info" value="信息" edited="false" />
+ <constant name="GMP_Cd.kG_JunctionCone" value="肩锥" edited="false" />
+ <constant name="GMP_Cd.kG_Lengths" value="长度" edited="false" />
+ <constant name="GMP_Cd.kG_Neck" value="弹壳颈部" edited="false" />
+ <constant name="GMP_Cd.kG_PowderChamber" value="药室" edited="false" />
+ <constant name="GMP_Cd.kG_Pressures" value="压力，能量" edited="false" />
+ <constant name="GMP_Cd.kG_Rifling" value="膛线起点" edited="false" />
+ <constant name="GMP_Cd.kG_Shoulder" value="弹肩锥" edited="false" />
+ <constant name="GMP_Cd.kGordonsChanged" value="您在此处打开“{0}”之后，它在 Gordon 一侧已被更改（或该更改已被撤销）。要用此版本覆盖吗？" edited="false" />
+ <constant name="GMP_Cd.kImpossible" value="在物理上似乎不可能。." edited="false" />
+ <constant name="GMP_Cd.kInfoDb" value="您正在更改数据库中某个条目的口径数据。" edited="false" />
+ <constant name="GMP_Cd.kInfoFile" value="您正在编辑外部文件的口径规格。" edited="false" />
+ <constant name="GMP_Cd.kInfoGordons" value="“编辑数据库”已打开：保存会更改 Gordon 一侧的此条目。" edited="false" />
+ <constant name="GMP_Cd.kInfoTab" value="您正在更改 .grtload 文件中存储的口径数据。" edited="false" />
+ <constant name="GMP_Cd.kInvalid" value="输入值无效。." edited="false" />
+ <constant name="GMP_Cd.kMissing" value="缺少输入值。." edited="false" />
+ <constant name="GMP_Cd.kNoCaliber" value="{0} 不包含匹配的条目" edited="false" />
+ <constant name="GMP_Cd.kNotANumber" value="{0}: &quot;{1}&quot; 不是数字。请更正后再次保存。" edited="false" />
+ <constant name="GMP_Cd.kOpenTitle" value="打开口径" edited="false" />
+ <constant name="GMP_Cd.kPiezoHole" value="压电传感器安装孔" edited="false" />
+ <constant name="GMP_Cd.kSaveTitle" value="保存口径" edited="false" />
+ <constant name="GMP_Cd.kStatusDb" value="编辑口径（数据库）: {0}" edited="false" />
+ <constant name="GMP_Cd.kStatusGordons" value="编辑口径（Gordon 一侧）: {0}" edited="false" />
+ <constant name="GMP_Cd.kStatusTab" value="编辑口径 ({0})" edited="false" />
+ <constant name="GMP_Cd.kTabCartridge" value="枪弹" edited="false" />
+ <constant name="GMP_Cd.kTabChamber" value="弹膛" edited="false" />
+ <constant name="GMP_Cd.kTabClosed" value="此口径所属的装药已关闭。请使用“另存为…”将更改保存到 .caliber 文件。" edited="false" />
+ <constant name="GMP_Cd.kTabGeneral" value="常规" edited="false" />
+ <constant name="GMP_Cd.kTitle" value="枪弹设计器" edited="false" />
+ <constant name="GMP_Chart.kAxisToggle" value="弹头行程 / 时间" edited="false" />
+ <constant name="GMP_Chart.kBand15" value="Pmax −15%25" edited="false" />
+ <constant name="GMP_Chart.kBand25" value="Pmax −25%25" edited="false" />
+ <constant name="GMP_Chart.kBandPmax" value="绝对 Pmax" edited="false" />
+ <constant name="GMP_Chart.kBnp1Covolume" value="余容" edited="false" />
+ <constant name="GMP_Chart.kBnp1HeatLoss" value="HL {0}%25" edited="false" />
+ <constant name="GMP_Chart.kByTime" value="时间" edited="false" />
+ <constant name="GMP_Chart.kByTravel" value="弹头行程" edited="false" />
+ <constant name="GMP_Chart.kEnergyAxis" value="能量 ({0})" edited="false" />
+ <constant name="GMP_Chart.kLoad" value="装药" edited="false" />
+ <constant name="GMP_Chart.kMark10" value="10%25" edited="false" />
+ <constant name="GMP_Chart.kMark95" value="95%25" edited="false" />
+ <constant name="GMP_Chart.kMarkBurnout" value="燃烧终止" edited="false" />
+ <constant name="GMP_Chart.kMarkPmax" value="Pmax" edited="false" />
+ <constant name="GMP_Chart.kMarkZ1" value="z1" edited="false" />
+ <constant name="GMP_Chart.kMarkZ2" value="z2" edited="false" />
+ <constant name="GMP_Chart.kPressureAxis" value="压力 ({0})" edited="false" />
+ <constant name="GMP_Chart.kStep" value="步骤 {0}: {1}" edited="false" />
+ <constant name="GMP_Chart.kTimeAxis" value="时间 (ms)" edited="false" />
+ <constant name="GMP_Chart.kTravelAxis" value="弹头行程 ({0})" edited="false" />
+ <constant name="GMP_Chart.kVelocityAxis" value="速度 ({0})" edited="false" />
+ <constant name="GMP_Choice.kLadder_Disabled" value="1（已禁用）" edited="false" />
+ <constant name="GMP_Choice.kTailType_Boattail" value="船尾型" edited="false" />
+ <constant name="GMP_Choice.kTailType_Flatbase" value="平底" edited="false" />
+ <constant name="GMP_Choice.kTailType_Hollowbase" value="空心底" edited="false" />
+ <constant name="GMP_ChronoVsSim.kAxisCharge" value="装药量 ({0})" edited="false" />
+ <constant name="GMP_ChronoVsSim.kAxisVelocity" value="V₀ ({0})" edited="false" />
+ <constant name="GMP_ChronoVsSim.kBest" value="最低 SD: {0} ({1} {2})，SD {3} {4}" edited="false" />
+ <constant name="GMP_ChronoVsSim.kBusy" value="正在计算…" edited="false" />
+ <constant name="GMP_ChronoVsSim.kCharge" value="装药量 ({0})" edited="false" />
+ <constant name="GMP_ChronoVsSim.kClose" value="关闭(_C)" edited="false" />
+ <constant name="GMP_ChronoVsSim.kDiff" value="测速仪 − 模拟" edited="false" />
+ <constant name="GMP_ChronoVsSim.kEs" value="ES" edited="false" />
+ <constant name="GMP_ChronoVsSim.kFailed" value="计算失败: {0}" edited="false" />
+ <constant name="GMP_ChronoVsSim.kLegendMeasured" value="测速仪平均" edited="false" />
+ <constant name="GMP_ChronoVsSim.kLegendSim" value="模拟 V₀" edited="false" />
+ <constant name="GMP_ChronoVsSim.kLightPicture" value="浅色图片（省墨粉）" edited="false" />
+ <constant name="GMP_ChronoVsSim.kMeasured" value="测速仪平均 ({0})" edited="false" />
+ <constant name="GMP_ChronoVsSim.kName" value="弹着群" edited="false" />
+ <constant name="GMP_ChronoVsSim.kNotSaved" value="未保存: 装药已锁定或已关闭。" edited="false" />
+ <constant name="GMP_ChronoVsSim.kOffset" value="测速仪 − 模拟: {2} 个装药量上平均 {0} {1}" edited="false" />
+ <constant name="GMP_ChronoVsSim.kSave" value="保存到图片/文件(_S)" edited="false" />
+ <constant name="GMP_ChronoVsSim.kSaved" value="已保存到“图片/文件”标签页。" edited="false" />
+ <constant name="GMP_ChronoVsSim.kSd" value="SD" edited="false" />
+ <constant name="GMP_ChronoVsSim.kShots" value="射击" edited="false" />
+ <constant name="GMP_ChronoVsSim.kSim" value="模拟 V₀ ({0})" edited="false" />
+ <constant name="GMP_ChronoVsSim.kSubtitle" value="实线 = 测速仪平均值，虚线 = 相同装药量下的模拟 V₀" edited="false" />
+ <constant name="GMP_ChronoVsSim.kTabTitle" value="测速仪与模拟" edited="false" />
+ <constant name="GMP_ChronoVsSim.kTitle" value="测速仪与模拟 V₀" edited="false" />
+ <constant name="GMP_Cmd.kAbout" value="关于 GRTMultiPlatform(_A)…" edited="false" />
+ <constant name="GMP_Cmd.kAboutNative" value="关于 GRTMultiPlatform" edited="false" />
+ <constant name="GMP_Cmd.kAddToDb" value="添加到数据库(_A)" edited="false" />
+ <constant name="GMP_Cmd.kAeffCalculator" value="有效膛内截面积计算器（枪管）(_A)" edited="false" />
+ <constant name="GMP_Cmd.kAppearance" value="颜色，外观(_A)…" edited="false" />
+ <constant name="GMP_Cmd.kArrangementAtStartup" value="启动时选择窗口布局(_C)" edited="false" />
+ <constant name="GMP_Cmd.kBallisticCalculator" value="弹道计算器(_B)…" edited="false" />
+ <constant name="GMP_Cmd.kBlackPowder" value="黑火药计算器(_K)" edited="false" />
+ <constant name="GMP_Cmd.kBnp1Covolume" value="Kolbe 余容(_V)" edited="false" />
+ <constant name="GMP_Cmd.kBnp1HeatLoss25" value="25%25(_2)" edited="false" />
+ <constant name="GMP_Cmd.kBnp1HeatLoss50" value="50%25(_5)" edited="false" />
+ <constant name="GMP_Cmd.kBnp1HeatLoss75" value="75%25(_7)" edited="false" />
+ <constant name="GMP_Cmd.kBnp1HeatLossFull" value="100%25（Kolbe）(_1)" edited="false" />
+ <constant name="GMP_Cmd.kBnp1HeatLossNone" value="0%25（无热损失）(_0)" edited="false" />
+ <constant name="GMP_Cmd.kBnp1Model" value="Kolbe 模型(_M)" edited="false" />
+ <constant name="GMP_Cmd.kBnp1Powders" value="所有火药的 Kolbe Ba(_Y)…" edited="false" />
+ <constant name="GMP_Cmd.kBringBack" value="带回更改(_H)…" edited="false" />
+ <constant name="GMP_Cmd.kBurnRateChart" value="火药燃速图表(_R)" edited="false" />
+ <constant name="GMP_Cmd.kCaliberDb" value="口径数据库(_L)" edited="false" />
+ <constant name="GMP_Cmd.kCartridgeDesigner" value="枪弹设计器(_C)…" edited="false" />
+ <constant name="GMP_Cmd.kCartridgeDrawing" value="枪弹图纸(_D)" edited="false" />
+ <constant name="GMP_Cmd.kChangeLanguage" value="更改界面语言(_L)…" edited="false" />
+ <constant name="GMP_Cmd.kChangeWindow" value="切换窗口(_H)" edited="false" />
+ <constant name="GMP_Cmd.kCharlieTribute" value="Charlie's tribute to Gordon(_R)…" edited="false" />
+ <constant name="GMP_Cmd.kCheckUpdate" value="检查新版本/更新(_C)…" edited="false" />
+ <constant name="GMP_Cmd.kCloseProject" value="关闭项目(_J)" edited="false" />
+ <constant name="GMP_Cmd.kCloseTab" value="关闭(_C)" edited="false" />
+ <constant name="GMP_Cmd.kCloseWindow" value="关闭(_C)" edited="false" />
+ <constant name="GMP_Cmd.kCompareGrt" value="与 Gordon's Reloading Tool 比较(_W)" edited="false" />
+ <constant name="GMP_Cmd.kContinueSearch" value="继续搜索(_A)…" edited="false" />
+ <constant name="GMP_Cmd.kCopy" value="复制(_O)" edited="false" />
+ <constant name="GMP_Cmd.kCreateCopy" value="创建副本(_E)" edited="false" />
+ <constant name="GMP_Cmd.kCreateCopyWithAttachments" value="创建副本（含附件）(_A)" edited="false" />
+ <constant name="GMP_Cmd.kCut" value="剪切(_C)" edited="false" />
+ <constant name="GMP_Cmd.kDbEdit" value="编辑数据库(_E)…" edited="false" />
+ <constant name="GMP_Cmd.kDbEditKolbe" value="编辑数据库（仅 Kolbe 火药）(_E)…" edited="false" />
+ <constant name="GMP_Cmd.kDiagramTime" value="p/t(_P)" edited="false" />
+ <constant name="GMP_Cmd.kDiagramTravel" value="p/l(_L)" edited="false" />
+ <constant name="GMP_Cmd.kDimensioning" value="尺寸标注(_D)" edited="false" />
+ <constant name="GMP_Cmd.kDiscord" value="GRTMultiPlatform 在 Discord 上(_G)…" edited="false" />
+ <constant name="GMP_Cmd.kDocumentation" value="文档(_D)…" edited="false" />
+ <constant name="GMP_Cmd.kDocumentationPdf" value="文档 (PDF)(_P)…" edited="false" />
+ <constant name="GMP_Cmd.kDokuSyntax" value="帮助页面语法(_H)…" edited="false" />
+ <constant name="GMP_Cmd.kEditDelete" value="删除(_D)" edited="false" />
+ <constant name="GMP_Cmd.kEffect3D" value="3D 效果(_E)" edited="false" />
+ <constant name="GMP_Cmd.kEffectGlow" value="发光/阴影效果(_G)" edited="false" />
+ <constant name="GMP_Cmd.kExit" value="退出(_Q)" edited="false" />
+ <constant name="GMP_Cmd.kExpertMode" value="专家模式（更多 &amp; 独立的属性字段）(_F)" edited="false" />
+ <constant name="GMP_Cmd.kExportResults" value="将模拟结果另存为(_M)…" edited="false" />
+ <constant name="GMP_Cmd.kExportResultsDiagram" value="将结果图表保存为图像(_I)…" edited="false" />
+ <constant name="GMP_Cmd.kFindReplace" value="查找/替换(_F)…" edited="false" />
+ <constant name="GMP_Cmd.kGasLeakageEdit" value="漏气（压力损失）(_G)…" edited="false" />
+ <constant name="GMP_Cmd.kGordonMemorial" value="戈登纪念网站(_M)…" edited="false" />
+ <constant name="GMP_Cmd.kGunDb" value="枪支数据库(_G)" edited="false" />
+ <constant name="GMP_Cmd.kInspector" value="检查器 / 工具提示(_T)" edited="false" />
+ <constant name="GMP_Cmd.kKeyboardShortcuts" value="键盘快捷键(_K)…" edited="false" />
+ <constant name="GMP_Cmd.kLater" value="稍后" edited="false" />
+ <constant name="GMP_Cmd.kModelGordons" value="Gordon's Reloading Tool 的模型(_F)" edited="false" />
+ <constant name="GMP_Cmd.kMonoIcons" value="单色图标(_N)" edited="false" />
+ <constant name="GMP_Cmd.kNew" value="新建(_N)" edited="false" />
+ <constant name="GMP_Cmd.kNewTab" value="新建标签页(_N)" edited="false" />
+ <constant name="GMP_Cmd.kNewWindow" value="新建窗口(_W)…" edited="false" />
+ <constant name="GMP_Cmd.kObt" value="最佳枪管时间 (OBT)(_O)" edited="false" />
+ <constant name="GMP_Cmd.kOpen" value="打开(_O)…" edited="false" />
+ <constant name="GMP_Cmd.kOpenProject" value="打开项目(_P)…" edited="false" />
+ <constant name="GMP_Cmd.kOpenToNewWindow" value="在新窗口中打开(_T)…" edited="false" />
+ <constant name="GMP_Cmd.kPaste" value="粘贴(_P)" edited="false" />
+ <constant name="GMP_Cmd.kPickCaliber" value="口径(_C)…" edited="false" />
+ <constant name="GMP_Cmd.kPickProjectile" value="弹头(_P)…" edited="false" />
+ <constant name="GMP_Cmd.kPickPropellant" value="发射药(_A)…" edited="false" />
+ <constant name="GMP_Cmd.kPowderCalibration" value="火药校准(_N)…" edited="false" />
+ <constant name="GMP_Cmd.kPowderSearch" value="参数化火药搜索(_P)" edited="false" />
+ <constant name="GMP_Cmd.kProjectileDb" value="弹头数据库(_J)" edited="false" />
+ <constant name="GMP_Cmd.kPropellantDb" value="发射药数据库(_D)" edited="false" />
+ <constant name="GMP_Cmd.kPropellantGraph" value="发射药曲线(_P)" edited="false" />
+ <constant name="GMP_Cmd.kRedo" value="重做(_R)" edited="false" />
+ <constant name="GMP_Cmd.kRefresh" value="刷新（重新加载上次保存的版本）(_R)" edited="false" />
+ <constant name="GMP_Cmd.kReport" value="显示模拟报告(_S)" edited="false" />
+ <constant name="GMP_Cmd.kReportDesigner" value="报告设计器(_R)…" edited="false" />
+ <constant name="GMP_Cmd.kResetToDefault" value="重置为默认值" edited="false" />
+ <constant name="GMP_Cmd.kResetWindows" value="重置窗口位置(_W)" edited="false" />
+ <constant name="GMP_Cmd.kRestartNow" value="立即重新启动" edited="false" />
+ <constant name="GMP_Cmd.kResultValues" value="选择要显示的结果(_A)…" edited="false" />
+ <constant name="GMP_Cmd.kSave" value="保存(_S)" edited="false" />
+ <constant name="GMP_Cmd.kSaveAs" value="另存为(_A)…" edited="false" />
+ <constant name="GMP_Cmd.kSaveAsProject" value="将此窗口另存为项目(_E)…" edited="false" />
+ <constant name="GMP_Cmd.kSaveProject" value="保存项目更改(_G)" edited="false" />
+ <constant name="GMP_Cmd.kSelectAll" value="全选(_S)" edited="false" />
+ <constant name="GMP_Cmd.kShotGroups" value="计算弹着群(_S)" edited="false" />
+ <constant name="GMP_Cmd.kShowDatasheet" value="显示口径数据表(_B)" edited="false" />
+ <constant name="GMP_Cmd.kShowFileOnDisk" value="在文件夹中显示文件(_S)" edited="false" />
+ <constant name="GMP_Cmd.kShowProjectOnDisk" value="在磁盘上显示项目(_D)…" edited="false" />
+ <constant name="GMP_Cmd.kTextSize" value="文本和工具栏大小(_O)…" edited="false" />
+ <constant name="GMP_Cmd.kTranslate" value="翻译应用程序(_T)…" edited="false" />
+ <constant name="GMP_Cmd.kUndo" value="撤消(_U)" edited="false" />
+ <constant name="GMP_Cmd.kUnitConverter" value="单位换算器(_U)" edited="false" />
+ <constant name="GMP_Cmd.kValuesTable" value="数值表(_V)" edited="false" />
+ <constant name="GMP_Cmd.kVerifyNotice" value="说明“用户已核实”标记(_B)" edited="false" />
+ <constant name="GMP_Compute.kFailed" value="模拟失败: {0}" edited="false" />
+ <constant name="GMP_Datasheet.kDownloadFailed" value="无法从 {1} 下载数据表 {0}。&#10;&#10;{2}&#10;&#10;请检查网络连接后重试。" edited="false" />
+ <constant name="GMP_Datasheet.kDownloadTitle" value="下载" edited="false" />
+ <constant name="GMP_Datasheet.kDownloading" value="正在下载数据表 {0}…" edited="false" />
+ <constant name="GMP_Datasheet.kNotFound" value="未找到数据表 {0}。&#10;程序在以下位置查找:&#10;{1}&#10;请将文件放入其中一个文件夹。" edited="false" />
+ <constant name="GMP_Datasheet.kOpenFailed" value="无法打开 {0}: 未找到可显示它的程序。" edited="false" />
+ <constant name="GMP_Db.kApplyFailed" value="无法用数据库中的内容填充字段: {0}" edited="false" />
+ <constant name="GMP_Db.kAskCaseVolume" value="是否使用存储的弹壳容积？" edited="false" />
+ <constant name="GMP_Db.kAskProjectileLength" value="是否使用存储的弹头长度？" edited="false" />
+ <constant name="GMP_Db.kCol_Caliber" value="∅ 口径" edited="false" />
+ <constant name="GMP_Db.kCol_Changed" value="已更改" edited="false" />
+ <constant name="GMP_Db.kCol_Created" value="已创建" edited="false" />
+ <constant name="GMP_Db.kCol_Diameter" value="∅ mm" edited="false" />
+ <constant name="GMP_Db.kCol_G1" value="G1 BC" edited="false" />
+ <constant name="GMP_Db.kCol_G7" value="G7 BC" edited="false" />
+ <constant name="GMP_Db.kCol_Grain" value="格令" edited="false" />
+ <constant name="GMP_Db.kCol_Lot" value="批次/批号" edited="false" />
+ <constant name="GMP_Db.kCol_Maker" value="制造商" edited="false" />
+ <constant name="GMP_Db.kCol_Product" value="产品名称" edited="false" />
+ <constant name="GMP_Db.kCol_Ubcs" value="UBCS" edited="false" />
+ <constant name="GMP_Db.kConfirmDeleteGroup" value="删除组“{0}”吗？其中列出的您自己的条目 ({1}) 将被删除; Gordon's Reloading Tool 的条目会保留。" edited="false" />
+ <constant name="GMP_Db.kConfirmDeleteSelected" value="删除您自己的 {0} 个条目吗？所选的 Gordon's Reloading Tool 条目会保留。" edited="false" />
+ <constant name="GMP_Db.kConfirmDeleteSelectedGordons" value="从 Gordon 一侧删除 {0} 个条目吗？您自己的条目会保留。" edited="false" />
+ <constant name="GMP_Db.kCount_caliber" value="{0} 个口径" edited="false" />
+ <constant name="GMP_Db.kCount_projectile" value="{0} 个弹头" edited="false" />
+ <constant name="GMP_Db.kCount_propellant" value="{0} 种发射药" edited="false" />
+ <constant name="GMP_Db.kDontShowWarning" value="不再显示" edited="false" />
+ <constant name="GMP_Db.kDuplicateEntry" value="数据库中已有此制造商和批号的“{0}”。请更改名称或批号。" edited="false" />
+ <constant name="GMP_Db.kExportLive" value="那是用户数据库自己的 {0}。请选择另一个文件来导出。" edited="false" />
+ <constant name="GMP_Db.kExportNone" value="这里没有您自己的条目，因此没有可导出的内容。" edited="false" />
+ <constant name="GMP_Db.kExportNoneGordons" value="您在 Gordon 一侧所做的更改不属于您自己的条目。要将那一侧保存为文件，请选择 {0}" edited="false" />
+ <constant name="GMP_Db.kFilterAll" value="全部" edited="false" />
+ <constant name="GMP_Db.kFilterBlank" value="（空白）" edited="false" />
+ <constant name="GMP_Db.kFilterRemember" value="记住我的设置" edited="false" />
+ <constant name="GMP_Db.kFilterRememberTip" value="下次启动时也保留数据库筛选。不勾选时，每个筛选会重新从“全部”开始。" edited="false" />
+ <constant name="GMP_Db.kListed" value="列出 {0} 个" edited="false" />
+ <constant name="GMP_Db.kNo" value="否(_N)" edited="false" />
+ <constant name="GMP_Db.kNoMatch" value="未找到精确匹配。“{0}” 是否作为新条目导入数据库？" edited="false" />
+ <constant name="GMP_Db.kNoteCaseVolume" value="重要提示:&#10;数据库中存储的弹壳容积是平均值，可能与实际情况有很大偏差。弹壳容积对内弹道计算有重大影响。因此强烈建议测量并输入弹壳容积，以避免得到错误的结果。" edited="false" />
+ <constant name="GMP_Db.kNoteProjectileLength" value="重要提示:&#10;数据库中存储的弹头长度是平均值，可能与实际情况有很大偏差。弹头长度对内弹道计算有重大影响。因此强烈建议测量并输入弹头长度，以避免得到错误的结果。" edited="false" />
+ <constant name="GMP_Db.kNoteTitle" value="重要提示" edited="false" />
+ <constant name="GMP_Db.kNothingToChange" value="列出的口径都不需要此更改。" edited="false" />
+ <constant name="GMP_Db.kOnlyDiameter" value="仅限 ∅ {0} (±{1}) 的弹头" edited="false" />
+ <constant name="GMP_Db.kPressF1" value="帮助: 按 F1 或单击此处" edited="false" />
+ <constant name="GMP_Db.kRemoveSuffix" value="从列出的全部名称中去掉 (SAAMI)(_R)…" edited="false" />
+ <constant name="GMP_Db.kRemoveSuffixConfirm" value="从 {0} 个口径名称的末尾去掉 (SAAMI)？“机构”列仍会显示它们是 SAAMI。" edited="false" />
+ <constant name="GMP_Db.kRemoveSuffixTaken" value="{0} 个名称保持不变，因为另一个 SAAMI 口径已使用该名称。" edited="false" />
+ <constant name="GMP_Db.kSetLink" value="为列出的全部口径设置数据表链接(_K)…" edited="false" />
+ <constant name="GMP_Db.kSetLinkAsk" value="为列出的 {0} 个口径设置的数据表链接：" edited="false" />
+ <constant name="GMP_Db.kSetLinkBad" value="这不是数据表链接。请粘贴以 https:// 开头的完整网址，或输入数据表文件夹中某个文件的名称。" edited="false" />
+ <constant name="GMP_Db.kSetLinkConfirm" value="为 {0} 个口径设置此数据表链接？&#10;&#10;{1}" edited="false" />
+ <constant name="GMP_Db.kSetLinkReplaces" value="其中 {0} 个目前有其他链接，将被替换。" edited="false" />
+ <constant name="GMP_Db.kTabDetailPicture" value="细节图片" edited="false" />
+ <constant name="GMP_Db.kTabPicture" value="图片" edited="false" />
+ <constant name="GMP_Db.kTabVivacity" value="发射药活度" edited="false" />
+ <constant name="GMP_Db.kTitle_caliber" value="口径数据库" edited="false" />
+ <constant name="GMP_Db.kTitle_projectile" value="弹头数据库" edited="false" />
+ <constant name="GMP_Db.kTitle_propellant" value="发射药数据库" edited="false" />
+ <constant name="GMP_Db.kUnavailable" value="数据库不可用: {0}" edited="false" />
+ <constant name="GMP_Db.kYes" value="是(_Y)" edited="false" />
+ <constant name="GMP_DbEdit.kBanner" value="“编辑数据库”已打开：数据库窗口可以更改 Gordon's Reloading Tool 的条目。" edited="false" />
+ <constant name="GMP_DbEdit.kBannerKolbe" value="“编辑数据库”已打开（Kolbe 模式）：只能编辑 Kolbe 火药窗口。数据库中 Gordon 的部分保持锁定。" edited="false" />
+ <constant name="GMP_DbEdit.kCopy" value="复制到 Gordon 一侧(_T)" edited="false" />
+ <constant name="GMP_DbEdit.kDelete" value="从 Gordon 一侧删除(_G)" edited="false" />
+ <constant name="GMP_DbEdit.kEdit" value="编辑 Gordon 的条目(_S)" edited="false" />
+ <constant name="GMP_DbEdit.kEditing" value="(编辑中)" edited="false" />
+ <constant name="GMP_DbEdit.kExportAll" value="导出 Gordon 一侧的全部(_F)…" edited="false" />
+ <constant name="GMP_DbEdit.kKolbeOn" value="编辑数据库仅对 Kolbe 火药开启：只能编辑 Kolbe 火药窗口。数据库中 Gordon 的部分保持锁定。" edited="false" />
+ <constant name="GMP_DbEdit.kMakeCopy" value="编辑数据库会更改用户文件夹中它自己的数据库副本。现在从 {0} 创建该副本吗？&#10;&#10;之后 GRTMultiPlatform 将重新启动并开启编辑数据库。" edited="false" />
+ <constant name="GMP_DbEdit.kMove" value="移动到 Gordon 一侧(_M)" edited="false" />
+ <constant name="GMP_DbEdit.kMoveListed" value="将列出的全部移动到 Gordon 一侧(_V)…" edited="false" />
+ <constant name="GMP_DbEdit.kMoveListedConfirm" value="将此处列出的您自己的 {0} 个条目全部移动到 Gordon 一侧吗？如需少移动一些，请先使用筛选或搜索。&#10;&#10;“撤销 Gordon 一侧的最后一次更改”可撤销整个移动。" edited="false" />
+ <constant name="GMP_DbEdit.kMoveListedTaken" value="其中 {0} 个与 Gordon 一侧的条目同名。它们也会被移动，因此之后两者都会存在。" edited="false" />
+ <constant name="GMP_DbEdit.kNeedPlain" value="编辑数据库需要随 GMP 一起提供的数据库（位于其 Database 文件夹中）。" edited="false" />
+ <constant name="GMP_DbEdit.kOff" value="“编辑数据库”已关闭。在您用密码再次打开之前，数据库中 Gordon 一侧无法更改。" edited="false" />
+ <constant name="GMP_DbEdit.kPassword" value="编辑数据库的密码：" edited="false" />
+ <constant name="GMP_DbEdit.kStartEmpty" value="这里还没有数据库。现在在用户文件夹中新建一个空数据库吗？之后您可以向其中添加条目，或将您自己的条目移动过去。您自己的条目保持不变。&#10;&#10;之后 GRTMultiPlatform 将重新启动并开启编辑数据库。" edited="false" />
+ <constant name="GMP_DbEdit.kTitle" value="编辑数据库" edited="false" />
+ <constant name="GMP_DbEdit.kTurnOff" value="关闭" edited="false" />
+ <constant name="GMP_DbEdit.kUndo" value="撤销 Gordon 一侧的最后一次更改(_U)" edited="false" />
+ <constant name="GMP_DbEdit.kUndoAsk" value="撤销 Gordon 一侧的最后一次更改？&#10;&#10;{0}&#10;({1})&#10;&#10;其文件将恢复为更改前的状态。" edited="false" />
+ <constant name="GMP_DbEdit.kUndoChanged" value="此后已更改（手动更改，或之后对您自己条目的更改）：{0}。撤销也会恢复这些文件，因此之后的更改会丢失。" edited="false" />
+ <constant name="GMP_DbEdit.kWrong" value="密码错误。" edited="false" />
+ <constant name="GMP_Drawing.kChamberWindowTitle" value="弹膛图纸 – {0}" edited="false" />
+ <constant name="GMP_Drawing.kNoCaliber" value="尚未选择口径。" edited="false" />
+ <constant name="GMP_Drawing.kNoChamber" value="此口径尚无弹膛数值。" edited="false" />
+ <constant name="GMP_Drawing.kStandard" value="标准尺寸，所有数值单位为毫米" edited="false" />
+ <constant name="GMP_Drawing.kStandardInches" value="标准尺寸，所有数值单位为英寸" edited="false" />
+ <constant name="GMP_Drawing.kWindowTitle" value="枪弹图纸 – {0}" edited="false" />
+ <constant name="GMP_Duplicate.kAdd" value="添加" edited="false" />
+ <constant name="GMP_Duplicate.kShowAll" value="显示全部" edited="false" />
+ <constant name="GMP_Duplicate.kShowSimilar" value="显示相似项" edited="false" />
+ <constant name="GMP_Editor.kFixFields" value="请先更正红色的值" edited="false" />
+ <constant name="GMP_Editor.kNeedName" value="请先输入名称" edited="false" />
+ <constant name="GMP_Editor.kSave" value="保存(_S)" edited="false" />
+ <constant name="GMP_Err.kladdermc" value="装药阶梯步进无效: 步进必须大于零，且总和必须小于总装药量。" edited="false" />
+ <constant name="GMP_Error.kNotALoad" value="无法打开 {0}: 它不是 Gordon's Reloading Tool 装药文件。" edited="false" />
+ <constant name="GMP_Error.kOpenFailed" value="无法打开 {0}: {1}" edited="false" />
+ <constant name="GMP_Error.kSaveFailed" value="无法保存 {0}: {1}。磁盘上的文件未更改。" edited="false" />
+ <constant name="GMP_Error.kSaveOpenInTab" value="无法保存 {0}: 该文件已在另一个标签页中打开。请先关闭该标签页，或另存为其他名称。" edited="false" />
+ <constant name="GMP_Error.kShippedFile" value="{0} 是程序自带的语言文件之一: 更新时会替换它。请将您的翻译另存为其他名称或保存到其他文件夹。" edited="false" />
+ <constant name="GMP_Error.kUnexpected" value="出错了: {0}" edited="false" />
+ <constant name="GMP_ExpDia.kComplete" value="完整" edited="false" />
+ <constant name="GMP_ExpDia.kCurrent" value="当前使用的预设" edited="false" />
+ <constant name="GMP_ExpDia.kDiagramOnly" value="仅图表" edited="false" />
+ <constant name="GMP_ExpDia.kHeight" value="高度 (px)" edited="false" />
+ <constant name="GMP_ExpDia.kOutput" value="输出" edited="false" />
+ <constant name="GMP_ExpDia.kPropellantOnly" value="仅发射药曲线" edited="false" />
+ <constant name="GMP_ExpDia.kShowAfter" value="显示导出的文件" edited="false" />
+ <constant name="GMP_ExpDia.kStyle" value="颜色样式（预设）" edited="false" />
+ <constant name="GMP_ExpDia.kTitle" value="将结果图表保存为图像" edited="false" />
+ <constant name="GMP_ExpDia.kWidth" value="宽度 (px)" edited="false" />
+ <constant name="GMP_ExpDrw.kClose" value="关闭(_C)" edited="false" />
+ <constant name="GMP_ExpDrw.kColors" value="颜色" edited="false" />
+ <constant name="GMP_ExpDrw.kCustom" value="自定义" edited="false" />
+ <constant name="GMP_ExpDrw.kDimensioning" value="尺寸标注" edited="false" />
+ <constant name="GMP_ExpDrw.kDimensionsTable" value="尺寸表" edited="false" />
+ <constant name="GMP_ExpDrw.kEffect3D" value="3D 效果" edited="false" />
+ <constant name="GMP_ExpDrw.kExportAs" value="将枪弹图纸保存为图像(_D)…" edited="false" />
+ <constant name="GMP_ExpDrw.kFailed" value="创建图片失败。&#10;图片太大或尺寸无效。" edited="false" />
+ <constant name="GMP_ExpDrw.kFormat" value="格式" edited="false" />
+ <constant name="GMP_ExpDrw.kGlow" value="发光/阴影效果" edited="false" />
+ <constant name="GMP_ExpDrw.kHeight" value="高度" edited="false" />
+ <constant name="GMP_ExpDrw.kLandscape" value="横向" edited="false" />
+ <constant name="GMP_ExpDrw.kPenSize" value="线条粗细" edited="false" />
+ <constant name="GMP_ExpDrw.kPortrait" value="纵向" edited="false" />
+ <constant name="GMP_ExpDrw.kSave" value="保存图像(_S)" edited="false" />
+ <constant name="GMP_ExpDrw.kShowAfter" value="显示导出的文件" edited="false" />
+ <constant name="GMP_ExpDrw.kSize" value="大小" edited="false" />
+ <constant name="GMP_ExpDrw.kTitle" value="将枪弹图纸保存为图像" edited="false" />
+ <constant name="GMP_ExpDrw.kWidth" value="宽度" edited="false" />
+ <constant name="GMP_ExpRes.kCaliber" value="口径规格" edited="false" />
+ <constant name="GMP_ExpRes.kClose" value="关闭(_C)" edited="false" />
+ <constant name="GMP_ExpRes.kCsv" value="CSV（原始数据）" edited="false" />
+ <constant name="GMP_ExpRes.kCsvNotExport" value="“{0}”已存在，且不是之前的 CSV 导出。请选择其他名称。" edited="false" />
+ <constant name="GMP_ExpRes.kCsvReplace" value="CSV 导出会写入一个文件夹，而“{0}”已存在。要替换它吗？" edited="false" />
+ <constant name="GMP_ExpRes.kCsvReplaceYes" value="替换" edited="false" />
+ <constant name="GMP_ExpRes.kCurves" value="模拟图表（曲线）" edited="false" />
+ <constant name="GMP_ExpRes.kExport" value="导出" edited="false" />
+ <constant name="GMP_ExpRes.kFormat" value="文件格式" edited="false" />
+ <constant name="GMP_ExpRes.kGun" value="枪支规格" edited="false" />
+ <constant name="GMP_ExpRes.kJson" value="JSON（原始数据）" edited="false" />
+ <constant name="GMP_ExpRes.kLadderActive" value="仅当前显示的装药" edited="false" />
+ <constant name="GMP_ExpRes.kLadderAll" value="整个装药量阶梯（所有装药量）" edited="false" />
+ <constant name="GMP_ExpRes.kLoad" value="装药" edited="false" />
+ <constant name="GMP_ExpRes.kNoResults" value="尚无可导出的模拟结果。" edited="false" />
+ <constant name="GMP_ExpRes.kObtNode" value="{0}（节点）" edited="false" />
+ <constant name="GMP_ExpRes.kObtTime" value="{0}（时间）" edited="false" />
+ <constant name="GMP_ExpRes.kOds" value="ODS（OpenOffice 电子表格）" edited="false" />
+ <constant name="GMP_ExpRes.kProjectile" value="弹头规格" edited="false" />
+ <constant name="GMP_ExpRes.kPropellant" value="发射药规格" edited="false" />
+ <constant name="GMP_ExpRes.kResolution" value="曲线分辨率" edited="false" />
+ <constant name="GMP_ExpRes.kResults" value="结果值" edited="false" />
+ <constant name="GMP_ExpRes.kSpecs" value="枪弹规格" edited="false" />
+ <constant name="GMP_ExpRes.kTitle" value="导出模拟结果" edited="false" />
+ <constant name="GMP_ExpRes.kXml" value="XML（原始数据）" edited="false" />
+ <constant name="GMP_Field.kBnp1NotUsed" value="Kolbe 模型不使用此值；该模型有自己的弹头起动压力和枪管摩擦。" edited="false" />
+ <constant name="GMP_Field.kChangeUnit" value="更改单位" edited="false" />
+ <constant name="GMP_Field.kDefault" value="默认" edited="false" />
+ <constant name="GMP_Field.kDefaultNote" value="(默认)" edited="false" />
+ <constant name="GMP_Field.kDefault_Tip" value="重新使用标准值" edited="false" />
+ <constant name="GMP_Field.kDiameterMismatch" value="警告：枪管 ∅（阴线）与弹头 ∅ 相差超过 0.001 in (0.025 mm)。请检查这两个值。" edited="false" />
+ <constant name="GMP_Field.kEdit" value="编辑…" edited="false" />
+ <constant name="GMP_Field.kGjump_AnyCase_Ask" value="此枪弹不是直壁枪弹。底火冲量跳跃适用于直壁弹壳，但肩部平缓的枪弹（如 7.62 x 39、9.3 x 62 或 .35 Whelen）也可能出现这种情况。仍要用于此装药吗？" edited="false" />
+ <constant name="GMP_Field.kGjump_AnyCase_Tip" value="解锁后即可仍用于此枪弹。" edited="false" />
+ <constant name="GMP_Field.kGjump_AnyCase_Yes" value="仍然使用" edited="false" />
+ <constant name="GMP_Field.kGjump_StraightWallOnly" value="仅适用于直壁枪弹。" edited="false" />
+ <constant name="GMP_Field.kGordonModelOnly" value="仅由 Gordon's Reloading Tool 的模型使用。Kolbe 模型在 Kolbe 行中有自己的值。" edited="false" />
+ <constant name="GMP_Field.kMeasure_Confirm" value="标记为已核实" edited="false" />
+ <constant name="GMP_Field.kMeasure_Legend" value="红色: 未核实&#10;橙色: 用户输入&#10;绿色: 用户已核实" edited="false" />
+ <constant name="GMP_Field.kMeasure_Note" value="尚未核实: {0}" edited="false" />
+ <constant name="GMP_Field.kMeasure_Tip" value="未核实: 请用您自己的枪支和元件测量此项，以获得准确的模拟，然后单击 ✓" edited="false" />
+ <constant name="GMP_Field.kMeasure_TipEntered" value="用户输入: 用您自己的枪支和元件核实此值后，请单击 ✓" edited="false" />
+ <constant name="GMP_Field.kMeasure_TipVerified" value="用户已核实: 已用您自己的枪支和元件测量（✕ 可撤回）" edited="false" />
+ <constant name="GMP_Field.kMeasure_Unconfirm" value="撤回核实" edited="false" />
+ <constant name="GMP_Field.kNotANumber" value="不是数字" edited="false" />
+ <constant name="GMP_Field.kNotANumber_Hint" value="请使用 . 或 , 作为小数点（例如 2.8）" edited="false" />
+ <constant name="GMP_Field.kNotAWholeNumber" value="不是整数" edited="false" />
+ <constant name="GMP_Field.kOal_Mismatch" value="与由 CBTO、BBTO 和弹头长度算出的长度不同：{0}。计算使用由 CBTO 得出的弹头入座深度，而不是此值。" edited="false" />
+ <constant name="GMP_Field.kOal_WorkedOut" value="由 CBTO、BBTO 和弹头长度算出。" edited="false" />
+ <constant name="GMP_Field.kOutOfRange" value="请使用 {0} 到 {1} 之间的值" edited="false" />
+ <constant name="GMP_Field.kThousandsComma" value="请输入不带逗号的 {0}，如果是小数，请输入 {1}" edited="false" />
+ <constant name="GMP_Field.kTone_Danger" value="以红色显示: 压力值。" edited="false" />
+ <constant name="GMP_Field.kTone_Derived" value="以灰色显示: 由 GMP 计算; 无法编辑。" edited="false" />
+ <constant name="GMP_Field.kTone_Dim" value="以灰色显示: 次要的值。" edited="false" />
+ <constant name="GMP_Field.kTone_Good" value="以绿色显示: 温度或塞伯特系数。" edited="false" />
+ <constant name="GMP_Field.kTone_Muted" value="以灰色显示: 此值不适用于此装药。" edited="false" />
+ <constant name="GMP_Field.kTooLarge" value="对于 {0} 来说太大" edited="false" />
+ <constant name="GMP_Field.kUnlock_Tip" value="底火冲量跳跃已锁定: 阅读其警告后才能解锁" edited="false" />
+ <constant name="GMP_Field.kcaliber_Aeff" value="有效截面积" edited="false" />
+ <constant name="GMP_Field.kcaliber_CaliberName" value="口径名称" edited="false" />
+ <constant name="GMP_Field.kcaliber_Dz" value="枪管 ∅（阴线）" edited="false" />
+ <constant name="GMP_Field.kcaliber_caselen" value="弹壳长度" edited="false" />
+ <constant name="GMP_Field.kcaliber_casevol" value="弹壳容积" edited="false" />
+ <constant name="GMP_Field.kcaliber_oal" value="枪弹长度" edited="false" />
+ <constant name="GMP_Field.kcaliber_pMaxZul" value="最大允许压力" edited="false" />
+ <constant name="GMP_Field.kcaliber_ps" value="起始压力" edited="false" />
+ <constant name="GMP_Field.kcaliber_sebert" value="塞伯特系数" edited="false" />
+ <constant name="GMP_Field.kcaliber_shotshell" value="霰弹枪弹" edited="false" />
+ <constant name="GMP_Field.kgun_GunName" value="枪支名称" edited="false" />
+ <constant name="GMP_Field.kgun_gjump" value="底火冲量跳跃" edited="false" />
+ <constant name="GMP_Field.kgun_mgun" value="枪支重量" edited="false" />
+ <constant name="GMP_Field.kgun_roundcount" value="枪管已射击发数" edited="false" />
+ <constant name="GMP_Field.kgun_tuner" value="枪管调谐器设置" edited="false" />
+ <constant name="GMP_Field.kgun_twistlen" value="缠距" edited="false" />
+ <constant name="GMP_Field.kgun_xe" value="枪管长度" edited="false" />
+ <constant name="GMP_Field.kprojectile_Dbul" value="弹头 ∅" edited="false" />
+ <constant name="GMP_Field.kprojectile_ProjectileName" value="弹头名称" edited="false" />
+ <constant name="GMP_Field.kprojectile_bbto" value="BBTO" edited="false" />
+ <constant name="GMP_Field.kprojectile_cbto" value="CBTO" edited="false" />
+ <constant name="GMP_Field.kprojectile_g1bc" value="G1 BC" edited="false" />
+ <constant name="GMP_Field.kprojectile_g7bc" value="G7 BC" edited="false" />
+ <constant name="GMP_Field.kprojectile_gTailDiaA" value="尾部直径 A" edited="false" />
+ <constant name="GMP_Field.kprojectile_gTailDiaB" value="尾部直径 B" edited="false" />
+ <constant name="GMP_Field.kprojectile_gTailType" value="尾部类型" edited="false" />
+ <constant name="GMP_Field.kprojectile_gUBCS" value="结构/材料" edited="false" />
+ <constant name="GMP_Field.kprojectile_gdepth" value="压入深度" edited="false" />
+ <constant name="GMP_Field.kprojectile_gfriction" value="弹头阻力" edited="false" />
+ <constant name="GMP_Field.kprojectile_glen" value="弹头长度" edited="false" />
+ <constant name="GMP_Field.kprojectile_gpressure" value="起始压力" edited="false" />
+ <constant name="GMP_Field.kprojectile_gtailh" value="尾部长度/深度" edited="false" />
+ <constant name="GMP_Field.kprojectile_lotid" value="日期/批号/ID" edited="false" />
+ <constant name="GMP_Field.kprojectile_mname" value="制造商" edited="false" />
+ <constant name="GMP_Field.kprojectile_mp" value="弹头质量" edited="false" />
+ <constant name="GMP_Field.kprojectile_pname" value="产品名称" edited="false" />
+ <constant name="GMP_Field.kpropellant_Ba" value="燃烧系数 (Ba)" edited="false" />
+ <constant name="GMP_Field.kpropellant_Qex" value="单位质量爆热 (Qex)" edited="false" />
+ <constant name="GMP_Field.kpropellant_a0" value="燃烧渐增系数 (a0)" edited="false" />
+ <constant name="GMP_Field.kpropellant_a1" value="燃烧渐增系数 (a1)" edited="false" />
+ <constant name="GMP_Field.kpropellant_brass" value="弹壳 / 类型" edited="false" />
+ <constant name="GMP_Field.kpropellant_eta" value="气体余容 (eta)" edited="false" />
+ <constant name="GMP_Field.kpropellant_k" value="等熵指数 (k)" edited="false" />
+ <constant name="GMP_Field.kpropellant_laddercnt" value="装药阶梯步进" edited="false" />
+ <constant name="GMP_Field.kpropellant_laddermc" value="步长" edited="false" />
+ <constant name="GMP_Field.kpropellant_lotid" value="日期/批号/ID" edited="false" />
+ <constant name="GMP_Field.kpropellant_mc" value="火药质量 (mc)" edited="false" />
+ <constant name="GMP_Field.kpropellant_mname" value="制造商" edited="false" />
+ <constant name="GMP_Field.kpropellant_pc" value="材料密度 (Pc)" edited="false" />
+ <constant name="GMP_Field.kpropellant_pcd" value="堆积密度 (Pcd)(有效)" edited="false" />
+ <constant name="GMP_Field.kpropellant_pn" value="压力指数" edited="false" />
+ <constant name="GMP_Field.kpropellant_pname" value="产品名称" edited="false" />
+ <constant name="GMP_Field.kpropellant_primer" value="底火 / 类型" edited="false" />
+ <constant name="GMP_Field.kpropellant_pt" value="火药温度 (Pt)" edited="false" />
+ <constant name="GMP_Field.kpropellant_tcc" value="冷温度系数 (tcc)" edited="false" />
+ <constant name="GMP_Field.kpropellant_tch" value="热温度系数 (tch)" edited="false" />
+ <constant name="GMP_Field.kpropellant_z1" value="转变界限 (z1)" edited="false" />
+ <constant name="GMP_Field.kpropellant_z2" value="转变界限 (z2)" edited="false" />
+ <constant name="GMP_FileType.kAll" value="所有文件" edited="false" />
+ <constant name="GMP_FileType.kCaliber" value="GRTMultiPlatform 口径" edited="false" />
+ <constant name="GMP_FileType.kColorTheme" value="颜色主题文件" edited="false" />
+ <constant name="GMP_FileType.kCompatible" value="兼容格式" edited="false" />
+ <constant name="GMP_FileType.kCsv" value="CSV 文件" edited="false" />
+ <constant name="GMP_FileType.kCsvXlsx" value="CSV 或 Excel 文件" edited="false" />
+ <constant name="GMP_FileType.kGrtLoad" value="GRTMultiPlatform 装药" edited="false" />
+ <constant name="GMP_FileType.kGrtProject" value="GRTMultiPlatform 项目窗口文件" edited="false" />
+ <constant name="GMP_FileType.kGrtrace" value="GRTrace 文件" edited="false" />
+ <constant name="GMP_FileType.kHtml" value="HTML 页面" edited="false" />
+ <constant name="GMP_FileType.kLocale" value="GRTMultiPlatform 本地化文件" edited="false" />
+ <constant name="GMP_FileType.kPicture" value="图片" edited="false" />
+ <constant name="GMP_FileType.kPtc" value="PressureTrace II 文件" edited="false" />
+ <constant name="GMP_FileType.kSearchConfig" value="火药搜索配置" edited="false" />
+ <constant name="GMP_FileType.kShotGroup" value="GRTMultiPlatform 弹着群文件" edited="false" />
+ <constant name="GMP_FileType.kText" value="纯文本" edited="false" />
+ <constant name="GMP_FileType.kTrace" value="GRTrace/PressureTrace II 文件" edited="false" />
+ <constant name="GMP_FileType.kUserDb" value="Gordon's Reloading Tool 用户数据库" edited="false" />
+ <constant name="GMP_Find.kBadRegex" value="不是有效的正则表达式: {0}" edited="false" />
+ <constant name="GMP_Find.kDoReplace" value="替换为:" edited="false" />
+ <constant name="GMP_Find.kFind" value="查找:" edited="false" />
+ <constant name="GMP_Find.kFromCursor" value="从光标处搜索" edited="false" />
+ <constant name="GMP_Find.kInSelection" value="仅在所选内容中查找和替换" edited="false" />
+ <constant name="GMP_Find.kNext" value="查找下一个" edited="false" />
+ <constant name="GMP_Find.kNoResults" value="没有搜索结果。" edited="false" />
+ <constant name="GMP_Find.kRegEx" value="正则表达式" edited="false" />
+ <constant name="GMP_Find.kReplace" value="替换" edited="false" />
+ <constant name="GMP_Find.kReplaceAll" value="全部替换" edited="false" />
+ <constant name="GMP_Find.kReplaced" value="已替换 {0} 处" edited="false" />
+ <constant name="GMP_Find.kTimeout" value="搜索耗时过长，已停止。请尝试更简单的正则表达式。" edited="false" />
+ <constant name="GMP_Find.kTitle" value="查找/替换" edited="false" />
+ <constant name="GMP_Flag.kBnp1FastPowder" value="Kolbe 模型：此火药的活度高于 125。Kolbe 模型被认为不适用于快速的步枪或手枪火药，因此请谨慎使用这些结果。" edited="false" />
+ <constant name="GMP_Flag.kBnp1TimedOut" value="弹头未离开枪管（Kolbe 时间限制）" edited="false" />
+ <constant name="GMP_Flag.kGuidedSeatingDepthTooSmall" value="弹头在弹壳中压入过浅，无法得到导引！" edited="false" />
+ <constant name="GMP_Flag.kNoBurnoutInBarrel" value="发射药未在枪管内燃尽。" edited="false" />
+ <constant name="GMP_Flag.kPressureNearMax" value="工作压力接近允许的最大气体压力！请注意，由于公差，存在超压风险！" edited="false" />
+ <constant name="GMP_Flag.kPressureOverMax" value="注意，超压！此装药量很危险！请勿使用！" edited="false" />
+ <constant name="GMP_Flag.kPropellantChargeTooHigh" value="发射药装药量对于弹壳容积而言过高。" edited="false" />
+ <constant name="GMP_Flag.kPropellantChargeTooSmall" value="发射药装药量过小。" edited="false" />
+ <constant name="GMP_Flag.kinvalidData" value="输入数据无效; 无结果。" edited="false" />
+ <constant name="GMP_Flag.kinvalidPressure" value="压力超出范围; 无结果。" edited="false" />
+ <constant name="GMP_Flag.kinvalidPropellant" value="发射药数据无效; 无结果。" edited="false" />
+ <constant name="GMP_Gallery.kAdd" value="添加(_A)…" edited="false" />
+ <constant name="GMP_Gallery.kAddShotGroup" value="用作新弹着群（计算器）(_U)…" edited="false" />
+ <constant name="GMP_Gallery.kAddTitle" value="添加文件…" edited="false" />
+ <constant name="GMP_Gallery.kCopy" value="复制(_O)" edited="false" />
+ <constant name="GMP_Gallery.kCut" value="剪切(_C)" edited="false" />
+ <constant name="GMP_Gallery.kDelete" value="删除(_D)" edited="false" />
+ <constant name="GMP_Gallery.kEmpty" value="可通过拖 &amp; 放、从剪贴板，或右键单击 ▸ 添加，来添加文件 &amp; 图像。" edited="false" />
+ <constant name="GMP_Gallery.kNoname" value="未命名" edited="false" />
+ <constant name="GMP_Gallery.kPaste" value="粘贴(_P)" edited="false" />
+ <constant name="GMP_Gallery.kRename" value="更改名称/说明(_N)…" edited="false" />
+ <constant name="GMP_Gallery.kRotateLeft" value="向左旋转图像(_R)" edited="false" />
+ <constant name="GMP_Gallery.kRotateRight" value="向右旋转图像(_I)" edited="false" />
+ <constant name="GMP_Gallery.kSaveAs" value="另存为(_E)…" edited="false" />
+ <constant name="GMP_Gallery.kSaveTitle" value="文件另存为" edited="false" />
+ <constant name="GMP_Gallery.kSelectAll" value="全选(_S)" edited="false" />
+ <constant name="GMP_Gallery.kShow" value="显示(_H)…" edited="false" />
+ <constant name="GMP_Gallery.kShowBlocked" value="&quot;{0}&quot; 不是图片或文档，因此不会从图库中打开（它可能是程序）。请使用“另存为…”来查看它。" edited="false" />
+ <constant name="GMP_Gallery.kTooLarge" value="未添加，文件过大（超过 100 MB 或 100 百万像素）: {0}" edited="false" />
+ <constant name="GMP_GmpFields.kRestored" value="{0} 由 Gordon's Reloading Tool 保存，Gordon's Reloading Tool 会丢弃 GMP 自己的字段。GMP 已根据“GMP 字段”备注将它们恢复: {1}。请保存装药以保留它们。" edited="false" />
+ <constant name="GMP_GmpFields.kTitle" value="已恢复 GMP 字段" edited="false" />
+ <constant name="GMP_Grid.kEffCaseVolume" value="有效弹壳容积" edited="false" />
+ <constant name="GMP_Grid.kGuidedSeatingDepth" value="导向压入深度" edited="false" />
+ <constant name="GMP_Grid.kLeakage" value="漏气（压力损失）" edited="false" />
+ <constant name="GMP_Grid.kLeakageEdit" value="编辑…" edited="false" />
+ <constant name="GMP_Grid.kOptional" value="可选参数/信息" edited="false" />
+ <constant name="GMP_Grid.kProjectilePath" value="弹头行程" edited="false" />
+ <constant name="GMP_Grid.kProperty" value="属性" edited="false" />
+ <constant name="GMP_Grid.kSectionalDensity" value="断面比重 (gsd)" edited="false" />
+ <constant name="GMP_Grid.kValue" value="值" edited="false" />
+ <constant name="GMP_Group.kcaliber" value="口径" edited="false" />
+ <constant name="GMP_Group.kgun" value="枪支" edited="false" />
+ <constant name="GMP_Group.kprojectile" value="弹头" edited="false" />
+ <constant name="GMP_Group.kpropellant" value="发射药" edited="false" />
+ <constant name="GMP_GunDb.kApply" value="用于装药(_U)" edited="false" />
+ <constant name="GMP_GunDb.kClose" value="关闭(_C)" edited="false" />
+ <constant name="GMP_GunDb.kCopy" value="从副本新建(_A)…" edited="false" />
+ <constant name="GMP_GunDb.kDate" value="日期" edited="false" />
+ <constant name="GMP_GunDb.kDelete" value="删除(_D)" edited="false" />
+ <constant name="GMP_GunDb.kDescription" value="说明 / 备注" edited="false" />
+ <constant name="GMP_GunDb.kEdit" value="编辑(_E)…" edited="false" />
+ <constant name="GMP_GunDb.kEditor_Edit" value="枪支数据库 - [编辑…]" edited="false" />
+ <constant name="GMP_GunDb.kEditor_Import" value="枪支数据库 - [导入…]" edited="false" />
+ <constant name="GMP_GunDb.kEditor_New" value="枪支数据库 - [新建…]" edited="false" />
+ <constant name="GMP_GunDb.kEmpty" value="还没有枪支。请使用 文件 ▸ 新建… 添加。" edited="false" />
+ <constant name="GMP_GunDb.kExport" value="导出(_O)…" edited="false" />
+ <constant name="GMP_GunDb.kFile" value="文件(_F)" edited="false" />
+ <constant name="GMP_GunDb.kImport" value="导入(_I)…" edited="false" />
+ <constant name="GMP_GunDb.kInfo" value="Vb 是枪弹内未装发射药时的自由空间。" edited="false" />
+ <constant name="GMP_GunDb.kLocked" value="插件更改装药时，该装药被锁定。" edited="false" />
+ <constant name="GMP_GunDb.kName" value="名称" edited="false" />
+ <constant name="GMP_GunDb.kNameTaken" value="数据库中已有名为“{0}”的枪支。请选择其他名称。" edited="false" />
+ <constant name="GMP_GunDb.kNew" value="新建(_N)…" edited="false" />
+ <constant name="GMP_GunDb.kNoMatchUnnamed" value="未找到精确匹配。是否作为新条目导入数据库？" edited="false" />
+ <constant name="GMP_GunDb.kSave" value="保存更改(_S)" edited="false" />
+ <constant name="GMP_GunDb.kSelectFromDb" value="从数据库选择…" edited="false" />
+ <constant name="GMP_GunDb.kTitle" value="枪支数据库" edited="false" />
+ <constant name="GMP_GunDb.kUnreadable" value="无法读取此枪支的数据。" edited="false" />
+ <constant name="GMP_Help.kCopyPage" value="复制页面(_P)" edited="false" />
+ <constant name="GMP_Help.kCredit" value="GRTMultiPlatform © 2026 XquiziT Arms" edited="false" />
+ <constant name="GMP_Help.kOpenFailed" value="无法打开“{0}”: 此计算机上没有可打开它的应用。" edited="false" />
+ <constant name="GMP_Help.kSearch" value="搜索帮助" edited="false" />
+ <constant name="GMP_Help.kSearchNone" value="未找到任何内容。" edited="false" />
+ <constant name="GMP_Import.kAthlon" value="添加 Athlon Rangecraft 测量数据 (*.xlsx)…" edited="false" />
+ <constant name="GMP_Import.kCaldwell" value="导入 Caldwell 测量数据 (*.csv)…" edited="false" />
+ <constant name="GMP_Import.kDamaged" value="文件已损坏或无法读取" edited="false" />
+ <constant name="GMP_Import.kFailed" value="{0}: {1}" edited="false" />
+ <constant name="GMP_Import.kFromGallery" value="从图库打开文件" edited="false" />
+ <constant name="GMP_Import.kFxConnect" value="添加 FX Chronograph 测量数据 (*.csv)…" edited="false" />
+ <constant name="GMP_Import.kGRTrace" value="添加 GRTrace 测量数据" edited="false" />
+ <constant name="GMP_Import.kGarminAsFile" value="速度按文件所述 (FPS)" edited="false" />
+ <constant name="GMP_Import.kGarminMs" value="速度为 m/s（Xero 设为 m/s，而 Garmin 应用设为 FPS）" edited="false" />
+ <constant name="GMP_Import.kGarminUnitsQuestion" value="Garmin Xero 文件将速度标注为 FPS。" edited="false" />
+ <constant name="GMP_Import.kGarminXero" value="添加 Garmin Xero 测量数据 (*.csv, *.xls, *.xlsx)…" edited="false" />
+ <constant name="GMP_Import.kImperial" value="英制" edited="false" />
+ <constant name="GMP_Import.kLabradarFile" value="导入 Labradar 文件 (*.csv)…" edited="false" />
+ <constant name="GMP_Import.kLabradarFolder" value="导入 Labradar 文件夹（含雷达跟踪数据）…" edited="false" />
+ <constant name="GMP_Import.kLabradarFolderTitle" value="添加 Labradar 测量数据" edited="false" />
+ <constant name="GMP_Import.kMagnetoSpeed" value="导入 MagnetoSpeed 测量数据 (*.csv)…" edited="false" />
+ <constant name="GMP_Import.kMetric" value="公制" edited="false" />
+ <constant name="GMP_Import.kNothingFound" value="在 {0} 中未找到测量数据" edited="false" />
+ <constant name="GMP_Import.kPressureTrace" value="导入 PressureTrace II 测量数据" edited="false" />
+ <constant name="GMP_Import.kProChrono" value="导入 ProChrono 测量数据…" edited="false" />
+ <constant name="GMP_Import.kUnitsQuestion" value="数据使用哪种单位？" edited="false" />
+ <constant name="GMP_Import.kUnitsTitle" value="哪种单位？" edited="false" />
+ <constant name="GMP_Import.kUnknownUnit" value="{0}: 无法读取速度单位“{1}”; 仅支持 FPS、MPS 和 M/S" edited="false" />
+ <constant name="GMP_ImportDb.kFailed" value="未导入任何内容。&#10;&#10;{0}" edited="false" />
+ <constant name="GMP_ImportDb.kProgress" value="正在导入口径、弹头、火药、图片和数据表…" edited="false" />
+ <constant name="GMP_Info.kClose" value="关闭(_C)" edited="false" />
+ <constant name="GMP_Info.kGrid_EffCaseVolume" value="Vb 是枪弹内未装发射药时的自由空间。" edited="false" />
+ <constant name="GMP_Info.kGrid_GuidedSeatingDepth" value="导向压入深度是弹头圆柱部分的接触长度; 对于平底和空心底弹头，它就是压入深度。括号中为: 它占据弹壳口部长度的比例; 开头的“+”表示弹头底部伸入弹壳肩部。需要精确的弹头长度和尾部尺寸。" edited="false" />
+ <constant name="GMP_Info.kGrid_ProjectilePath" value="有效弹头行程 (xeEff) 是弹头离开枪口前移动的距离，从弹头底部量起。" edited="false" />
+ <constant name="GMP_Info.kTip" value="关于此值的重要信息。" edited="false" />
+ <constant name="GMP_Info.kcaliber_Aeff" value="有效截面积是气体压力实际作用的弹头面积。" edited="false" />
+ <constant name="GMP_Info.kcaliber_Dz" value="阴线直径是枪管膛内的最大直径。" edited="false" />
+ <constant name="GMP_Info.kcaliber_caselen" value="弹壳长度在外部测量，从弹壳口部到弹壳底部。" edited="false" />
+ <constant name="GMP_Info.kcaliber_caselen_Shot" value="弹壳长度在外部测量，从弹壳口部到弹壳底部（未收口的张开状态！）。" edited="false" />
+ <constant name="GMP_Info.kcaliber_casevol" value="弹壳容积是不含弹头的空的已击发 (FIRED) 弹壳内部空间，装满至口缘（齐口装满）。" edited="false" />
+ <constant name="GMP_Info.kcaliber_casevol_Shot" value="弹壳容积是不含弹头、铅砂或弹托的空弹壳内部空间，装满至口缘（齐口装满）。" edited="false" />
+ <constant name="GMP_Info.kcaliber_oal" value="枪弹长度在已装填枪弹的外部测量，从弹头尖端到弹壳底部。" edited="false" />
+ <constant name="GMP_Info.kcaliber_pMaxZul" value="为该口径规定的最大允许工作压力。接近最大压力的装药可能非常危险，该值绝不应被超过。" edited="false" />
+ <constant name="GMP_Info.kcaliber_ps" value="初始气体压力 (ps) 是使弹头开始运动所需的压力。它主要取决于底火、将弹头从弹壳中拔出的难易程度，以及弹头压入膛线的难易程度。" edited="false" />
+ <constant name="GMP_Info.kcaliber_sebert" value="塞伯特系数 (sebert) 是随高温膨胀的火药气体一起运动的装药所占的比例（0.0 至 1.0）。" edited="false" />
+ <constant name="GMP_Info.kgun_gjump" value="底火冲量跳跃，仅适用于直壁枪弹: 在火药完全点燃之前，仅靠底火将弹头推到接触膛线的距离。" edited="false" />
+ <constant name="GMP_Info.kgun_mgun" value="计算后坐力需要枪支重量。" edited="false" />
+ <constant name="GMP_Info.kgun_roundcount" value="枪管已射击发数: 射击此装药时枪管已射出的发数。仅供参考; 不会改变模拟。它随装药一起保存（不保存在枪支数据库中），并显示在模拟报告的 CBTO 下方。Gordon's Reloading Tool 不会读取它。" edited="false" />
+ <constant name="GMP_Info.kgun_tuner" value="枪管调谐器设置: 此装药所用的调谐器位置，例如 3 或 +2 格。仅供参考; 不会改变模拟。它随装药一起保存（不保存在枪支数据库中），并显示在模拟报告的 CBTO 下方。Gordon's Reloading Tool 不会读取它。" edited="false" />
+ <constant name="GMP_Info.kgun_twistlen" value="缠距是膛线旋转一整圈的距离。其他工具（例如弹头稳定性插件）也可以使用此值。" edited="false" />
+ <constant name="GMP_Info.kgun_xe" value="枪管长度 (xe) 是包括弹膛在内的枪管全长。" edited="false" />
+ <constant name="GMP_Info.kprojectile_Dbul" value="弹头直径是弹头外部的最大直径。" edited="false" />
+ <constant name="GMP_Info.kprojectile_Dbul_Shot" value="弹头直径是弹头外部的最大直径，如有包裹的弹托，则包括弹托。" edited="false" />
+ <constant name="GMP_Info.kprojectile_bbto" value="BBTO（弹头底部到弹头弧段）: 使用与 CBTO 相同的比较器插件，测量裸弹头从底部到弧段的长度。可选。同时输入 CBTO 时，它会确定压入深度（弹壳长度 − CBTO + BBTO），从而确定 OAL。将 CBTO 或 BBTO 重新设为 0 会恢复之前的压入深度和 OAL。它会填入模拟报告的 BBTO 行（报告没有该行时显示在 CBTO 下方），并传递给插件。Gordon's Reloading Tool 不会读取它。" edited="false" />
+ <constant name="GMP_Info.kprojectile_cbto" value="CBTO（枪弹底部到弹头弧段）: 使用比较器测量已装填枪弹从弹壳底部到弹头弧段的长度。可选。同时输入 BBTO 时，它会确定压入深度（弹壳长度 − CBTO + BBTO），从而确定 OAL; 此时更改 OAL 或压入深度会移动 CBTO。将 CBTO 或 BBTO 重新设为 0 会恢复之前的压入深度和 OAL。它会填入模拟报告的 CBTO 行，并传递给插件。Gordon's Reloading Tool 不会读取它。" edited="false" />
+ <constant name="GMP_Info.kprojectile_g1bc" value="&quot;G1&quot; 弹道系数保留供其他用途使用，例如 OBT 工具或插件。如有需要可更改。" edited="false" />
+ <constant name="GMP_Info.kprojectile_g7bc" value="&quot;G7&quot; 弹道系数保留供其他用途使用，例如插件。如有需要可更改。" edited="false" />
+ <constant name="GMP_Info.kprojectile_gTailDiaA" value="对于尾部经过成形（外侧或内侧）的弹头，请输入最大直径 (A) 和最小直径 (B)。如果其中任一为零，则按半圆形尾部处理。" edited="false" />
+ <constant name="GMP_Info.kprojectile_gTailDiaB" value="对于尾部经过成形（外侧或内侧）的弹头，请输入最大直径 (A) 和最小直径 (B)。如果其中任一为零，则按半圆形尾部处理。" edited="false" />
+ <constant name="GMP_Info.kprojectile_gTailType" value="弹头底部的形状。" edited="false" />
+ <constant name="GMP_Info.kprojectile_gUBCS" value="以 UBCS 代码（Universal Bullet Classification Scheme）表示的弹头设计。仅供参考; 模拟不使用此值。" edited="false" />
+ <constant name="GMP_Info.kprojectile_gdepth" value="压入深度表示弹头在弹壳内的深度: 即弹壳口部与弹头底部之间的距离。" edited="false" />
+ <constant name="GMP_Info.kprojectile_gdepth_Shot" value="压入深度是从弹壳口部到弹头底部的距离，对于霰弹枪弹，则是到铅砂装填物下沿的距离。" edited="false" />
+ <constant name="GMP_Info.kprojectile_gfriction" value="弹头在枪管内运动时该弹头特有的阻力（摩擦压力）。" edited="false" />
+ <constant name="GMP_Info.kprojectile_glen" value="弹头长度在外部测量，从弹头尖端到底部。" edited="false" />
+ <constant name="GMP_Info.kprojectile_glen_Shot" value="弹头长度为从弹头尖端到底部的长度（独头弹）; 对于铅砂，则为弹碗内装填物的高度。" edited="false" />
+ <constant name="GMP_Info.kprojectile_gpressure" value="初始气体压力 (ps) 是使弹头开始运动所需的压力。它主要取决于底火、将弹头从弹壳中拔出的难易程度，以及弹头压入膛线的难易程度。" edited="false" />
+ <constant name="GMP_Info.kprojectile_gtailh" value="对于尾部经过成形（外侧或内侧）的弹头，请输入从弹头底部到锥体起点的距离（外侧尾部），或凹腔的深度（内侧尾部）。" edited="false" />
+ <constant name="GMP_Info.kprojectile_mp" value="弹头质量是枪管需要加速的全部质量，包括弹托或卡瓣等附加件。" edited="false" />
+ <constant name="GMP_Info.kpropellant_Ba" value="燃烧系数 Ba 是在点火时（燃烧函数第 1 部分的起点）测得的火药活度。" edited="false" />
+ <constant name="GMP_Info.kpropellant_Qex" value="单位质量爆热 (Qex) 是火药所含的总能量，用量热计测定。" edited="false" />
+ <constant name="GMP_Info.kpropellant_a0" value="燃烧渐增系数 (a0/a1) 决定火药在燃烧过程中是越烧越快（渐增性）还是越烧越慢（渐减性）。该燃烧函数模拟真实火药的燃烧方式。" edited="false" />
+ <constant name="GMP_Info.kpropellant_a1" value="燃烧渐增系数 (a0/a1) 决定火药在燃烧过程中是越烧越快（渐增性）还是越烧越慢（渐减性）。该燃烧函数模拟真实火药的燃烧方式。" edited="false" />
+ <constant name="GMP_Info.kpropellant_brass" value="弹壳 / 类型: 此装药所用的弹壳，例如 Lapua，已发射 3 次。仅供参考; 不会改变模拟。它随装药一起保存，并显示在模拟报告中发射药的下方。Gordon's Reloading Tool 不会读取它。" edited="false" />
+ <constant name="GMP_Info.kpropellant_k" value="等熵指数 (κ) 是气体的定压热容 (Cp) 除以定容热容 (Cv)" edited="false" />
+ <constant name="GMP_Info.kpropellant_laddermc" value="从阶梯的一级到下一级时，装药量减少的发射药量。" edited="false" />
+ <constant name="GMP_Info.kpropellant_mc" value="发射药质量是装入弹壳的火药量。" edited="false" />
+ <constant name="GMP_Info.kpropellant_pc" value="材料密度 (Pc) 是火药物质本身的密度。" edited="false" />
+ <constant name="GMP_Info.kpropellant_pcd" value="堆积密度 (Pcd) 是火药倒入时单位体积的质量，因此颗粒之间的空气也计算在内。" edited="false" />
+ <constant name="GMP_Info.kpropellant_pn" value="燃速随压力的此次幂变化。1（或留空）即 Gordon's Reloading Tool。大于 1 时，火药在 3000 bar 以下燃烧更慢，在其以上燃烧更快。取消勾选其锁定框后，Powder Calibration 会拟合它。" edited="false" />
+ <constant name="GMP_Info.kpropellant_primer" value="底火 / 类型: 此装药所用的底火，例如 Federal 210M。仅供参考; 不会改变模拟。它随装药一起保存，并显示在模拟报告中发射药的下方。Gordon's Reloading Tool 不会读取它。" edited="false" />
+ <constant name="GMP_Info.kpropellant_pt" value="火药温度 (Pt) 是测定火药系数时的温度。它会改变火药的燃烧方式。" edited="false" />
+ <constant name="GMP_Info.kpropellant_z1" value="过渡界限 (z1) 标志着火药从递增燃烧转为第一递减阶段的位置。" edited="false" />
+ <constant name="GMP_Info.kpropellant_z2" value="过渡界限 (z2) 标志着火药从第一递减燃烧阶段转为第二递减燃烧阶段的位置。" edited="false" />
+ <constant name="GMP_InfoFriction.kDescr" value="===注意！===&#10;弹头阻力通常只由弹头制造商测量提供，或载于弹头数据库中，是针对某一特定弹头的平均值。仅当您使用结构或材料特殊的弹头且知道其数值，或已自行测量过该值时，才更改此值！&#10;&#10;**请勿对普通被甲弹头使用此功能！**&#10;&#10;数值 //“弹头阻力”// 与枪管长度__无关__; 它改变弹头沿枪管运动时抵抗气体压力的程度。将其设为零即只使用默认摩擦。默认值是模拟始终包含的能量损失的一部分，取决于弹头长度和有效横截面。&#10;&#10;由于该值是相对于内置摩擦的//相对值//，您也可以输入//负//值来降低阻力。如果低于物理极限，模拟输出会发出警告。" edited="false" />
+ <constant name="GMP_InfoFriction.kTitle" value="信息 - 弹头阻力（膛内摩擦）" edited="false" />
+ <constant name="GMP_InfoGjump.kDescr" value="===注意！===&#10;**底火冲量跳跃是针对底火造成弹头移动这一效应的特殊功能！相应地，底火冲量跳跃是指在火药能提供显著作用力之前，弹头行进到接触膛线所经过的距离**。&#10;&#10;**底火冲量跳跃仅适用于直壁枪弹。** 对于其他任何枪弹，该字段呈灰色，装药中保存的值会保留在文件中，但不用于计算。不过，由于肩部平缓的枪弹也可能出现此现象，也可以为某个装药解锁该字段并使用它。&#10;&#10;研究表明，在火药真正点燃之前，仅靠底火的能量，弹头就可能移出弹壳并被推到膛线上。这在直壁弹壳或仅有小弹肩的枪弹中尤为明显，弹头直径较大以及使用较慢的火药时也是如此。&#10;&#10;===安全警告===&#10;**此功能会降低显示的压力，仅应作为最后手段使用！**&#10;**如果您的射击试验得出的速度明显低于模拟速度**，则有可能是由于底火冲量，弹头在火药能提供显著作用力之前就被从弹壳中顶出，并被推到了膛线的阳线处。这实际上增大了有效燃烧室容积，并因实际压力较低或压力上升延迟而降低了速度。用户可通过多种方式测试这一点，其中一种是: 以正常 COAL 装填 3 - 5 发枪弹，再以相同的装药量装填 3 - 5 发弹头几乎接触或确实接触阳线的枪弹。  如果两组试射记录的速度相近，但较长 COAL 的 SD/ES 数值明显更好，则该弹药/步枪很可能发生了弹头松脱现象。" edited="false" />
+ <constant name="GMP_InfoGjump.kTitle" value="信息 - 底火冲量跳跃" edited="false" />
+ <constant name="GMP_InfoGjump.kUnderstood" value="已阅读 &amp; 已理解" edited="false" />
+ <constant name="GMP_InfoGjump.kUnlock" value="解锁" edited="false" />
+ <constant name="GMP_InfoMaterial.kDescr" value="此窗口仅帮助您区分常见的弹头设计和材料。" edited="false" />
+ <constant name="GMP_InfoMaterial.kTitle" value="信息 - 弹头结构和材料" edited="false" />
+ <constant name="GMP_InfoMaterial.kTypes" value="0:icn_bullet_type_jacketed_a:标准:壁厚正常、带铅芯的常规被甲弹头;0:icn_bullet_type_jacketed_b:标准:壁厚正常、带铅芯的常规半被甲弹头;2:icn_bullet_type_thickwall:厚被甲:带厚被甲的被甲弹头;2:icn_bullet_type_multicore:多芯:带多个铅芯和被甲隔桥的被甲弹头;1:icn_bullet_type_lead_a:实心软铅:实心**软铅**弹头;0:icn_bullet_type_lead_b:实心铅 - 电镀:带电解金属镀层的实心铅弹头;0:icn_bullet_type_lead_c:实心铅 - 涂层:带聚合物涂层的实心铅弹头;2:icn_bullet_type_solid_brass_a:实心黄铜:实心黄铜弹头;2:icn_bullet_type_solid_brass_b:实心黄铜 - 应力释放:带应力释放槽的实心黄铜弹头。;3:icn_bullet_type_solid_brass_c:实心黄铜 - 导带:带窄导带（低摩擦）的实心黄铜弹头，即弹头本体为阳线（膛径）直径，导带为阴线直径。&#10;**注意！&#10;带释放槽的弹头不是导带弹头！**;4:icn_bullet_type_solid_copper_a:实心铜:实心铜弹头;4:icn_bullet_type_solid_copper_b:实心铜 - 应力释放:带应力释放槽的实心铜弹头。;5:icn_bullet_type_solid_copper_c:实心铜 - 导带:带窄导带（低摩擦）的实心铜弹头，即弹头本体为阳线（膛径）直径，导带为阴线直径。&#10;**注意！&#10;带释放槽的弹头不是导带弹头！**;" edited="false" />
+ <constant name="GMP_Keys.kAction" value="操作" edited="false" />
+ <constant name="GMP_Keys.kCellBelow" value="下方单元格" edited="false" />
+ <constant name="GMP_Keys.kCellNext" value="下一个单元格" edited="false" />
+ <constant name="GMP_Keys.kCellPrevious" value="上一个单元格" edited="false" />
+ <constant name="GMP_Keys.kDatabases" value="口径、弹头和发射药数据库" edited="false" />
+ <constant name="GMP_Keys.kEmpty" value="没有匹配的快捷键。" edited="false" />
+ <constant name="GMP_Keys.kEnterCommits" value="确认数值（再按 Enter 回到该框）" edited="false" />
+ <constant name="GMP_Keys.kFilter" value="按操作或按键筛选" edited="false" />
+ <constant name="GMP_Keys.kFirstLast" value="第一个 / 最后一个" edited="false" />
+ <constant name="GMP_Keys.kInWindow" value="在此窗口中：{0}" edited="false" />
+ <constant name="GMP_Keys.kKeys" value="按键" edited="false" />
+ <constant name="GMP_Keys.kLists" value="列表" edited="false" />
+ <constant name="GMP_Keys.kMeasurements" value="测量表" edited="false" />
+ <constant name="GMP_Keys.kMoveSelection" value="移动选择" edited="false" />
+ <constant name="GMP_Keys.kOpenCloseMaker" value="展开或折叠制造商" edited="false" />
+ <constant name="GMP_Keys.kPage" value="向上 / 向下翻页" edited="false" />
+ <constant name="GMP_Keys.kPictures" value="图片/文件选项卡" edited="false" />
+ <constant name="GMP_Keys.kScroll" value="滚动" edited="false" />
+ <constant name="GMP_Keys.kTitle" value="键盘快捷键" edited="false" />
+ <constant name="GMP_Keys.kValueBoxes" value="数值框" edited="false" />
+ <constant name="GMP_Keys.kZoomInOut" value="放大 / 缩小" edited="false" />
+ <constant name="GMP_Keys.kZoomReset" value="整个图纸" edited="false" />
+ <constant name="GMP_Label.kBnp1Ba" value="Kolbe Ba" edited="false" />
+ <constant name="GMP_Label.kBnp1Base" value="Kolbe 基础" edited="false" />
+ <constant name="GMP_Label.kBnp1Double" value="双基" edited="false" />
+ <constant name="GMP_Label.kBnp1Force" value="力" edited="false" />
+ <constant name="GMP_Label.kBnp1Gas" value="Kolbe γ / n" edited="false" />
+ <constant name="GMP_Label.kBnp1Model" value="Kolbe 模型" edited="false" />
+ <constant name="GMP_Label.kBnp1Qex" value="匹配的 Qex" edited="false" />
+ <constant name="GMP_Label.kBnp1Seeded" value="Ba 取自 Gordon's Reloading Tool" edited="false" />
+ <constant name="GMP_Label.kBnp1SeededLoad" value="Ba 取自 Gordon's Reloading Tool（针对此装填）" edited="false" />
+ <constant name="GMP_Label.kBnp1Single" value="单基" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceAdi" value="(ADI 装药数据)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceAlliant" value="(Alliant 装药数据)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceBook" value="（Kolbe 的著作）" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceBookLess" value="（Kolbe 的著作减 3%25）" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceEdited" value="（Kolbe 默认值，已编辑）" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceExplosia" value="(Explosia 装药数据)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceFitted" value="（已拟合）" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceHodgdon" value="(Hodgdon 装药数据)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceLoad" value="（本装药自带）" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceLoadFitted" value="（本装药自带，已拟合）" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceLyman" value="(Lyman 装药数据)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceReloadSwiss" value="(Reload Swiss 装药数据)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceRws" value="(RWS 装药数据)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceSeeded" value="（取自 Gordon's Reloading Tool）" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceSeededLoad" value="（针对此装填取自 Gordon's Reloading Tool）" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceShootersWorld" value="(Shooters World 装药数据)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceSomchem" value="(Somchem 装药数据)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceVectan" value="(Vectan 装药数据)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceVihtavuori" value="(Vihtavuori 装药数据)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceWestern" value="(Western 装药数据)" edited="false" />
+ <constant name="GMP_Label.kGrtColumn" value="Gordon's" edited="false" />
+ <constant name="GMP_Ladder.kCharge" value="装药量" edited="false" />
+ <constant name="GMP_Ladder.kInvalid" value="无效" edited="false" />
+ <constant name="GMP_Ladder.kLoad" value="装药" edited="false" />
+ <constant name="GMP_Ladder.kLoadRatio" value="装填比" edited="false" />
+ <constant name="GMP_Ladder.kOrderToggle" value="先显示最低 / 最高装药量" edited="false" />
+ <constant name="GMP_Ladder.kStep" value="步进" edited="false" />
+ <constant name="GMP_Ladder.kTitle" value="装药阶梯" edited="false" />
+ <constant name="GMP_LadderSteps.kAutomatically" value="自动" edited="false" />
+ <constant name="GMP_LadderSteps.kCharge" value="装药量" edited="false" />
+ <constant name="GMP_LadderSteps.kCustom" value="自定义" edited="false" />
+ <constant name="GMP_LadderSteps.kGradation" value="梯度" edited="false" />
+ <constant name="GMP_LadderSteps.kMainCharge" value="主装药" edited="false" />
+ <constant name="GMP_LadderSteps.kTitle" value="装药阶梯步进" edited="false" />
+ <constant name="GMP_Leak.kAdd" value="添加" edited="false" />
+ <constant name="GMP_Leak.kApply" value="应用 &amp; 关闭(_A)" edited="false" />
+ <constant name="GMP_Leak.kChangeTo" value="更改为…" edited="false" />
+ <constant name="GMP_Leak.kCount" value="{0} 处漏气" edited="false" />
+ <constant name="GMP_Leak.kCountOne" value="1 处漏气" edited="false" />
+ <constant name="GMP_Leak.kDelete" value="删除条目…" edited="false" />
+ <constant name="GMP_Leak.kDeleteConfirm" value="删除 {0}？" edited="false" />
+ <constant name="GMP_Leak.kDeleteYes" value="删除" edited="false" />
+ <constant name="GMP_Leak.kErr_Dz" value="口径/枪弹没有有效的阴线直径" edited="false" />
+ <constant name="GMP_Leak.kErr_height" value="高度无效" edited="false" />
+ <constant name="GMP_Leak.kErr_position" value="位置错误: 必须位于弹头行程之内" edited="false" />
+ <constant name="GMP_Leak.kErr_width" value="宽度无效" edited="false" />
+ <constant name="GMP_Leak.kErrorsIgnored" value="带有错误（红色）的 {0} 将不参与模拟。" edited="false" />
+ <constant name="GMP_Leak.kNext" value="下一步" edited="false" />
+ <constant name="GMP_Leak.kNoCaliber" value="请先从数据库中选择口径。" edited="false" />
+ <constant name="GMP_Leak.kNotes" value="**漏气: 枪管膛线段上的一个或多个开口。**&#10;&#10;**注意:** 此功能**不**适用于安装在枪管上的枪口装置或自动装填机构的导气孔！仅将其用于膛线段（引导弹头的部分）上**向大气排气**的开口，例如左轮手枪的转轮间隙、补偿器孔或一体式消音器。&#10;&#10;漏气造成的压力损失取决于其//开口面积//以及弹头经过时的膛内压力。如果此时火药仍在燃烧，随气体吹出的火药将不再燃烧，其比例与带走的火药质量相当。**同一位置的多处漏气**视为枪管周围的多个开口: 在同一位置输入的孔被视为分布在枪管四周。**开口//不得//相互//重叠//。**&#10;&#10;**位置 (x)**: 从弹壳底部（枪机面）到开口起点。&#10;**宽度 (w)**: 开口沿弹头路径方向的尺寸。&#10;**高度 (h)**: 开口横跨弹头路径方向的尺寸。&#10;&#10;**警告！** 此功能会降低模拟压力！请仅在确有把握时使用，并务必格外小心！" edited="false" />
+ <constant name="GMP_Leak.kRow_Area" value="面积 (A)" edited="false" />
+ <constant name="GMP_Leak.kRow_Descr" value="说明" edited="false" />
+ <constant name="GMP_Leak.kRow_Height" value="高度 (h)" edited="false" />
+ <constant name="GMP_Leak.kRow_Name" value="名称" edited="false" />
+ <constant name="GMP_Leak.kRow_Position" value="位置 (x)" edited="false" />
+ <constant name="GMP_Leak.kRow_Width" value="宽度 (w)" edited="false" />
+ <constant name="GMP_Leak.kShort0" value="间隙" edited="false" />
+ <constant name="GMP_Leak.kShort1" value="◉" edited="false" />
+ <constant name="GMP_Leak.kShort2" value="▣" edited="false" />
+ <constant name="GMP_Leak.kShort3" value="狭槽" edited="false" />
+ <constant name="GMP_Leak.kShowInfo" value="显示信息" edited="false" />
+ <constant name="GMP_Leak.kType0" value="弹筒间隙" edited="false" />
+ <constant name="GMP_Leak.kType1" value="圆孔" edited="false" />
+ <constant name="GMP_Leak.kType2" value="方孔" edited="false" />
+ <constant name="GMP_Leak.kType3" value="狭槽" edited="false" />
+ <constant name="GMP_Leak.kUnderstood" value="已阅读 &amp; 已理解" edited="false" />
+ <constant name="GMP_Look.kAppearanceTitle" value="外观" edited="false" />
+ <constant name="GMP_Look.kAppendStandard" value="添加缺少的标准颜色" edited="false" />
+ <constant name="GMP_Look.kApply" value="应用(_A)" edited="false" />
+ <constant name="GMP_Look.kBadColour" value="请以 #RRGGBB 格式输入颜色。" edited="false" />
+ <constant name="GMP_Look.kBadName" value="名称不能为空或已被使用，且不能包含 : ; 或 =。" edited="false" />
+ <constant name="GMP_Look.kBadTheme" value="该文件不是颜色主题。" edited="false" />
+ <constant name="GMP_Look.kColoredScrollbars" value="彩色滚动条（扁平）" edited="false" />
+ <constant name="GMP_Look.kColoredTabs" value="彩色标签面板（扁平）" edited="false" />
+ <constant name="GMP_Look.kColoredWindowBg" value="彩色窗口背景" edited="false" />
+ <constant name="GMP_Look.kColours" value="颜色" edited="false" />
+ <constant name="GMP_Look.kDelete" value="删除" edited="false" />
+ <constant name="GMP_Look.kDeleteConfirm" value="删除颜色预设“{0}”吗？" edited="false" />
+ <constant name="GMP_Look.kDiagramText" value="图表文字大小" edited="false" />
+ <constant name="GMP_Look.kExport" value="导出…" edited="false" />
+ <constant name="GMP_Look.kExportTitle" value="导出颜色预设" edited="false" />
+ <constant name="GMP_Look.kGuiText" value="界面文字大小" edited="false" />
+ <constant name="GMP_Look.kImport" value="导入…" edited="false" />
+ <constant name="GMP_Look.kImportTitle" value="导入颜色预设" edited="false" />
+ <constant name="GMP_Look.kNameTitle" value="颜色预设名称" edited="false" />
+ <constant name="GMP_Look.kNew" value="新建…" edited="false" />
+ <constant name="GMP_Look.kNewWithCopy" value="从此预设的副本新建预设…" edited="false" />
+ <constant name="GMP_Look.kPick" value="从窗口中拾取" edited="false" />
+ <constant name="GMP_Look.kPickMissing" value="预设中没有此颜色; “添加缺少的标准颜色”会添加它。" edited="false" />
+ <constant name="GMP_Look.kPickNone" value="该位置不是用预设中的颜色绘制的。" edited="false" />
+ <constant name="GMP_Look.kPickOff" value="仅当 {0} 开启时才显示此颜色。" edited="false" />
+ <constant name="GMP_Look.kPickTip" value="单击另一个窗口中的某处，即可在此处找到它的颜色。" edited="false" />
+ <constant name="GMP_Look.kPreset" value="颜色预设" edited="false" />
+ <constant name="GMP_Look.kReadOnly" value="自带的预设无法更改; 请通过复制创建一个新预设。" edited="false" />
+ <constant name="GMP_Look.kRename" value="重命名…" edited="false" />
+ <constant name="GMP_Look.kReset" value="重置" edited="false" />
+ <constant name="GMP_Look.kResetConfirm" value="将当前预设的所有颜色重置为标准值？" edited="false" />
+ <constant name="GMP_Look.kSelectColour" value="选择颜色…" edited="false" />
+ <constant name="GMP_Look.kSelectColourTip" value="双击以选择颜色。" edited="false" />
+ <constant name="GMP_Look.kStandard" value="标准" edited="false" />
+ <constant name="GMP_Look.kTextSizeTitle" value="文本和工具栏大小" edited="false" />
+ <constant name="GMP_Look.kThemeIoError" value="无法使用颜色主题文件: {0}" edited="false" />
+ <constant name="GMP_Look.kToolbar" value="工具栏大小" edited="false" />
+ <constant name="GMP_Meas.kChartEmpty" value="没有带质量和射击数据的装药量可绘图" edited="false" />
+ <constant name="GMP_Meas.kChartShot" value="射击" edited="false" />
+ <constant name="GMP_Meas.kChronoVsSim" value="测速仪与模拟对比(_V)…" edited="false" />
+ <constant name="GMP_Meas.kCollapse" value="折叠" edited="false" />
+ <constant name="GMP_Meas.kCopy" value="复制(_O)" edited="false" />
+ <constant name="GMP_Meas.kCut" value="剪切(_C)" edited="false" />
+ <constant name="GMP_Meas.kDelete" value="删除(_D)" edited="false" />
+ <constant name="GMP_Meas.kDeleteCharge" value="删除 {0} 及其 {1} 发射击数据？" edited="false" />
+ <constant name="GMP_Meas.kDeleteCharges" value="删除 {0} 个装药及其 {1} 发射击数据？" edited="false" />
+ <constant name="GMP_Meas.kEditValue" value="编辑值: {0}" edited="false" />
+ <constant name="GMP_Meas.kExclude" value="不计入摘要(_L)" edited="false" />
+ <constant name="GMP_Meas.kExpand" value="展开" edited="false" />
+ <constant name="GMP_Meas.kExportChartData" value="导出图表数据 (JSON)(_E)…" edited="false" />
+ <constant name="GMP_Meas.kExportChartPicture" value="导出图表图片(_C)…" edited="false" />
+ <constant name="GMP_Meas.kImport" value="导入" edited="false" />
+ <constant name="GMP_Meas.kModeP" value="p" edited="false" />
+ <constant name="GMP_Meas.kModeV" value="v" edited="false" />
+ <constant name="GMP_Meas.kModeVP" value="v:p" edited="false" />
+ <constant name="GMP_Meas.kModeVSpreadP" value="v~p" edited="false" />
+ <constant name="GMP_Meas.kMoveDown" value="下移(_M)" edited="false" />
+ <constant name="GMP_Meas.kMoveUp" value="上移(_U)" edited="false" />
+ <constant name="GMP_Meas.kPaste" value="粘贴(_P)" edited="false" />
+ <constant name="GMP_Meas.kShowDiagramInReport" value="在报告中包含图表(_I)" edited="false" />
+ <constant name="GMP_Meas.kShowShots" value="&quot;{0}&quot;: 显示射击(_H)" edited="false" />
+ <constant name="GMP_Meas.kShowSummary" value="&quot;{0}&quot;: 显示摘要(_R)" edited="false" />
+ <constant name="GMP_Meas.kShowTrackingDiagram" value="&quot;{0}&quot;: 显示跟踪图(_T)" edited="false" />
+ <constant name="GMP_Meas.kSortAsc" value="升序排序(_A)" edited="false" />
+ <constant name="GMP_Meas.kSortDesc" value="降序排序(_S)" edited="false" />
+ <constant name="GMP_Menu.kBnp1HeatLoss" value="Kolbe 热损失(_T)" edited="false" />
+ <constant name="GMP_Menu.kBnp1Options" value="Kolbe 模型选项" edited="false" />
+ <constant name="GMP_Menu.kEdit" value="编辑(_E)" edited="false" />
+ <constant name="GMP_Menu.kExtras" value="附加功能(_X)" edited="false" />
+ <constant name="GMP_Menu.kFile" value="文件(_F)" edited="false" />
+ <constant name="GMP_Menu.kHelp" value="帮助(_H)" edited="false" />
+ <constant name="GMP_Menu.kLastOpened" value="最近打开(_L)…" edited="false" />
+ <constant name="GMP_Menu.kLoadData" value="装药数据(_L)" edited="false" />
+ <constant name="GMP_Menu.kPlugins" value="插件(_P)" edited="false" />
+ <constant name="GMP_Menu.kPropertyFields" value="显示属性字段(_S)" edited="false" />
+ <constant name="GMP_Menu.kRecentProjects" value="最近打开的项目(_U)…" edited="false" />
+ <constant name="GMP_Menu.kResultsDiagram" value="结果 &amp; 图表(_R)" edited="false" />
+ <constant name="GMP_Menu.kView" value="视图(_V)" edited="false" />
+ <constant name="GMP_Model.kAllTabs" value="所有装药标签页" edited="false" />
+ <constant name="GMP_Model.kAppliesTo" value="模型适用于" edited="false" />
+ <constant name="GMP_Model.kButtonGordons" value="模型: Gordon's" edited="false" />
+ <constant name="GMP_Model.kButtonKolbe" value="模型: Kolbe" edited="false" />
+ <constant name="GMP_Model.kCompareNote" value="以 Gordon's Reloading Tool 的模型将同一装药绘制为点线曲线，与 Kolbe 的曲线并列。" edited="false" />
+ <constant name="GMP_Model.kCovolumeNote" value="火药燃气本身所占的空间。开启即按原文的模型。" edited="false" />
+ <constant name="GMP_Model.kFootnote" value="无论哪种，这都是模拟，而不是装药数据。" edited="false" />
+ <constant name="GMP_Model.kGordons" value="Gordon 模型" edited="false" />
+ <constant name="GMP_Model.kHeatLoss" value="热损失" edited="false" />
+ <constant name="GMP_Model.kHeatLossNote" value="计入模型向枪管热损失的多少。" edited="false" />
+ <constant name="GMP_Model.kInterior" value="内弹道模型" edited="false" />
+ <constant name="GMP_Model.kNoteGordons" value="Gordon's Reloading Tool 使用的模型。" edited="false" />
+ <constant name="GMP_Model.kNoteKolbe" value="GMP 的另一个内弹道模型，来自 Geoffrey Kolbe。" edited="false" />
+ <constant name="GMP_Model.kOff" value="关" edited="false" />
+ <constant name="GMP_Model.kOn" value="开" edited="false" />
+ <constant name="GMP_Model.kPanel" value="模型" edited="false" />
+ <constant name="GMP_Model.kTabTag" value="Kolbe" edited="false" />
+ <constant name="GMP_Model.kThisTab" value="仅此标签页" edited="false" />
+ <constant name="GMP_Model.kTipGordons" value="装药按 Gordon's Reloading Tool 的模型计算。点击可更改。" edited="false" />
+ <constant name="GMP_Model.kTipKolbe" value="装药按 Kolbe 模型计算。点击可更改。" edited="false" />
+ <constant name="GMP_Note.kBase64Decode" value="Base64 解码" edited="false" />
+ <constant name="GMP_Note.kBase64Encode" value="Base64 编码" edited="false" />
+ <constant name="GMP_Note.kHexDecode" value="十六进制解码" edited="false" />
+ <constant name="GMP_Note.kHexEncode" value="十六进制编码" edited="false" />
+ <constant name="GMP_Note.kLowerCase" value="全部小写" edited="false" />
+ <constant name="GMP_Note.kOpenLink" value="打开链接" edited="false" />
+ <constant name="GMP_Note.kPreviewTitle" value="帮助页面" edited="false" />
+ <constant name="GMP_Note.kTitleCase" value="全部首字母大写" edited="false" />
+ <constant name="GMP_Note.kUpperCase" value="全部大写" edited="false" />
+ <constant name="GMP_Note.kUrlDecode" value="URL 解码" edited="false" />
+ <constant name="GMP_Note.kUrlEncode" value="URL 编码" edited="false" />
+ <constant name="GMP_Obt.kAdjustFailed" value="错误: 无法将装药量调整到此 OBT。" edited="false" />
+ <constant name="GMP_Obt.kAdjustOk" value="火药装药量已调整到 OBT。" edited="false" />
+ <constant name="GMP_Obt.kAutoFit" value="自动拟合…" edited="false" />
+ <constant name="GMP_Obt.kAutoFitTip" value="一次性将火药拟合到您所有的测速组。引导窗口会分三步带您完成。" edited="false" />
+ <constant name="GMP_Obt.kBa" value="燃烧系数 (Ba)" edited="false" />
+ <constant name="GMP_Obt.kBack" value="返回(_B)" edited="false" />
+ <constant name="GMP_Obt.kBarrelLength" value="枪管长度" edited="false" />
+ <constant name="GMP_Obt.kBc" value="弹头 BC (G1)" edited="false" />
+ <constant name="GMP_Obt.kBcG7" value="弹头 BC (G7)" edited="false" />
+ <constant name="GMP_Obt.kBlt" value="自 10%25 Pmax 起的弹头在膛时间 (BLT)" edited="false" />
+ <constant name="GMP_Obt.kBurnt" value="已燃发射药" edited="false" />
+ <constant name="GMP_Obt.kCalibrationBnp1" value="速度校准仅适用于 Gordon's Reloading Tool 的模型。在 Kolbe 模型中，请改在 附加功能 ▸ 火药校准… 中将 Ba 拟合到您的装药，或将模型切换为 Gordon's 后在此校准。" edited="false" />
+ <constant name="GMP_Obt.kCalibrationFailed" value="错误: 无法将模型校准到此速度。" edited="false" />
+ <constant name="GMP_Obt.kCalibrationOk" value="火药模型已按速度完成校准。" edited="false" />
+ <constant name="GMP_Obt.kCharge" value="装药量:" edited="false" />
+ <constant name="GMP_Obt.kChronoDistance" value="从枪口到测速仪传感器中心的距离。" edited="false" />
+ <constant name="GMP_Obt.kClose" value="关闭(_C)" edited="false" />
+ <constant name="GMP_Obt.kCompute" value="求 OBT &amp; 调整装药量（自动校准）" edited="false" />
+ <constant name="GMP_Obt.kComputeCharge" value="将装药量调整到节点" edited="false" />
+ <constant name="GMP_Obt.kCreateCopy" value="以校准后的值保存 .grtload 文件的副本。" edited="false" />
+ <constant name="GMP_Obt.kCurrentBlt" value="当前 BLT:" edited="false" />
+ <constant name="GMP_Obt.kDescr" value="最佳枪管时间 (OBT) 的概念很有潜力，可提供特定的枪管振动节点，用以预测在特定弹头在膛时间下可能很精确的装药。OBT 节点与 Gordon's Reloading Tool 计算出的特定弹头在膛时间 (BLT) 进行比较。最佳枪管时间 (OBT) 概念由 Christopher Long 于 2003 年提出，完整文档可在此处获取:" edited="false" />
+ <constant name="GMP_Obt.kDescrF1" value="按 F1 可在帮助中查看此工具的说明。" edited="false" />
+ <constant name="GMP_Obt.kDeviationBa" value="偏差 (Ba)" edited="false" />
+ <constant name="GMP_Obt.kDeviationError" value="错误: &quot;{0}&quot; 偏离其起始值超过 {1}。" edited="false" />
+ <constant name="GMP_Obt.kDeviationK" value="偏差 (k)" edited="false" />
+ <constant name="GMP_Obt.kDoubtfulNode" value="节点 7 之后的结果不可靠: 枪管的振动能量逐渐消失，回波相互混杂。" edited="false" />
+ <constant name="GMP_Obt.kFile" value="文件:" edited="false" />
+ <constant name="GMP_Obt.kGroup" value="求 OBT &amp; 调整装药量（自动校准）" edited="false" />
+ <constant name="GMP_Obt.kHalfNodes" value="包含半节点" edited="false" />
+ <constant name="GMP_Obt.kKappa" value="等熵指数 (κ)" edited="false" />
+ <constant name="GMP_Obt.kLessPowder" value=" - 火药更少" edited="false" />
+ <constant name="GMP_Obt.kLink" value="https://www.the-long-family.com/optimal%2520barrel%2520time.htm" edited="false" />
+ <constant name="GMP_Obt.kLoadRatio" value="装填比" edited="false" />
+ <constant name="GMP_Obt.kMaxPressure" value="最大压力" edited="false" />
+ <constant name="GMP_Obt.kMorePowder" value=" - 火药更多" edited="false" />
+ <constant name="GMP_Obt.kMuzzleVelocity" value="初速（重新计算）" edited="false" />
+ <constant name="GMP_Obt.kNodeAdjustment" value="节点装药量调整" edited="false" />
+ <constant name="GMP_Obt.kNodeItem" value="[节点 {0}]: {1} ms ({2})" edited="false" />
+ <constant name="GMP_Obt.kPowderMass" value="火药质量" edited="false" />
+ <constant name="GMP_Obt.kPressF1" value="按 F1 获取帮助！" edited="false" />
+ <constant name="GMP_Obt.kShotStartError" value="错误: 初始气体压力高于 10%25 Pmax，因此自 10%25 Pmax 起的弹头在膛时间 (BLT) 不能用于 OBT 计算。" edited="false" />
+ <constant name="GMP_Obt.kTargetObt" value="目标 OBT:" edited="false" />
+ <constant name="GMP_Obt.kTitle" value="最佳枪管时间 (OBT)" edited="false" />
+ <constant name="GMP_Obt.kVelocity" value="所选装药的实测速度 ({0})" edited="false" />
+ <constant name="GMP_PageEdit.kRestore" value="恢复原始版本" edited="false" />
+ <constant name="GMP_PageEdit.kRestoreAsk" value="放弃您的 {0} 版本并重新使用原始页面吗？" edited="false" />
+ <constant name="GMP_PageEdit.kRestoreFailed" value="无法恢复 {0}: {1}" edited="false" />
+ <constant name="GMP_PageEdit.kSaveChanges" value="保存对 {0} 的更改吗？" edited="false" />
+ <constant name="GMP_PageEdit.kSaveFailed" value="无法保存 {0}: {1}" edited="false" />
+ <constant name="GMP_PageEdit.kTitle" value="编辑: {0}" edited="false" />
+ <constant name="GMP_Panel.kCaliber" value="枪弹属性(_B)" edited="false" />
+ <constant name="GMP_Panel.kCartridgeDrawing" value="枪弹图纸(_D)" edited="false" />
+ <constant name="GMP_Panel.kCompact" value="紧凑(_C)" edited="false" />
+ <constant name="GMP_Panel.kProjectile" value="弹头属性(_P)" edited="false" />
+ <constant name="GMP_Panel.kPropellant" value="发射药属性(_A)" edited="false" />
+ <constant name="GMP_Panel.kResultsDiagram" value="结果 &amp; 图表(_R)" edited="false" />
+ <constant name="GMP_Path.kNotSaved" value="（未保存）" edited="false" />
+ <constant name="GMP_Path.kShowInFolder" value="双击可在其所在文件夹中显示" edited="false" />
+ <constant name="GMP_Photo.kDelete" value="删除图片" edited="false" />
+ <constant name="GMP_Photo.kFilter" value="筛选" edited="false" />
+ <constant name="GMP_Photo.kNoPicture" value="“{0}”不是 GRTMultiPlatform 可读取的图片。" edited="false" />
+ <constant name="GMP_Photo.kSelect" value="选择" edited="false" />
+ <constant name="GMP_Photo.kSelectButton" value="选择图片…" edited="false" />
+ <constant name="GMP_Photo.kSelectTitle" value="选择图片" edited="false" />
+ <constant name="GMP_Photo.kSet" value="设置图片…" edited="false" />
+ <constant name="GMP_Picker.kChoose" value="用于装药" edited="false" />
+ <constant name="GMP_Picker.kCol_Changed" value="已更改" edited="false" />
+ <constant name="GMP_Picker.kCol_Datasheet" value="数据表" edited="false" />
+ <constant name="GMP_Picker.kCol_Date" value="日期" edited="false" />
+ <constant name="GMP_Picker.kCol_Name" value="名称" edited="false" />
+ <constant name="GMP_Picker.kCol_Org" value="机构" edited="false" />
+ <constant name="GMP_Picker.kCol_Origin" value="来源" edited="false" />
+ <constant name="GMP_Picker.kCol_Type" value="类型" edited="false" />
+ <constant name="GMP_Picker.kCopy" value="复制(_O)" edited="false" />
+ <constant name="GMP_Picker.kDelete" value="删除(_D)" edited="false" />
+ <constant name="GMP_Picker.kEdit" value="编辑(_E)" edited="false" />
+ <constant name="GMP_Picker.kEditInDesigner" value="在枪弹设计器中更改(_H)…" edited="false" />
+ <constant name="GMP_Picker.kExportAll" value="导出您自己的全部条目(_A)…" edited="false" />
+ <constant name="GMP_Picker.kExportSelected" value="导出所选(_L)…" edited="false" />
+ <constant name="GMP_Picker.kFile" value="文件(_F)" edited="false" />
+ <constant name="GMP_Picker.kImport" value="导入(_I)…" edited="false" />
+ <constant name="GMP_Picker.kNew" value="新建(_N)" edited="false" />
+ <constant name="GMP_Picker.kSearch" value="自由文本搜索。留空则列出全部。通配符: '*' 和 '?'" edited="false" />
+ <constant name="GMP_Picker.kTab_Grt" value="GMP 数据库" edited="false" />
+ <constant name="GMP_Picker.kTab_User" value="用户数据库" edited="false" />
+ <constant name="GMP_Picker.kTitle_caliber" value="选择口径" edited="false" />
+ <constant name="GMP_Picker.kTitle_projectile" value="选择弹头" edited="false" />
+ <constant name="GMP_Picker.kTitle_propellant" value="选择发射药" edited="false" />
+ <constant name="GMP_Portable.kCarryOver" value="较早的 GRTMultiPlatform 在以下位置有便携数据:&#10;{0}&#10;&#10;要将其 UserData 文件夹和装药复制到此副本中吗？其装药会被添加; 此副本自己的文件会保留。较早的副本不会被更改。" edited="false" />
+ <constant name="GMP_Portable.kChoose" value="GRTMultiPlatform 应将您的数据（用户数据库、报告设计、设置）保存在哪里？&#10;&#10;本地: 在此计算机上，保存在您的用户配置文件中，与 Gordon's Reloading Tool 一样。&#10;便携: 保存在 GRTMultiPlatform 旁边的 UserData 文件夹中，因此它会随文件夹一起移动（例如 U 盘）。将新版本解压到此版本旁边时，会提示复制该文件夹。" edited="false" />
+ <constant name="GMP_Portable.kCopy" value="复制" edited="false" />
+ <constant name="GMP_Portable.kCopyLocal" value="此副本有一个空的 UserData 文件夹，因此所有内容都保存在该文件夹中（便携）。&#10;&#10;要将此计算机上您的 GRTMultiPlatform 数据复制到其中吗？即您的用户数据库、报告设计、设置、颜色和语言，来源:&#10;{0}" edited="false" />
+ <constant name="GMP_Portable.kDontCopy" value="不复制" edited="false" />
+ <constant name="GMP_Portable.kFailed" value="便携文件夹未设置完成:&#10;{0}&#10;&#10;请检查该文件夹; 未复制的内容可以手动复制。" edited="false" />
+ <constant name="GMP_Portable.kLocal" value="本地" edited="false" />
+ <constant name="GMP_Portable.kPortable" value="便携" edited="false" />
+ <constant name="GMP_Portable.kStartEmpty" value="从空白开始" edited="false" />
+ <constant name="GMP_Portable.kTitle" value="便携版 GRTMultiPlatform" edited="false" />
+ <constant name="GMP_Preview.kClose" value="关闭(_C)" edited="false" />
+ <constant name="GMP_Preview.kFitPage" value="适应页面" edited="false" />
+ <constant name="GMP_Preview.kFitWidth" value="适应宽度" edited="false" />
+ <constant name="GMP_Preview.kPages" value="页数: {0}" edited="false" />
+ <constant name="GMP_Preview.kPrint" value="打印" edited="false" />
+ <constant name="GMP_Preview.kPrinter" value="打印机" edited="false" />
+ <constant name="GMP_Preview.kPrinterDefault" value="{0}（默认）" edited="false" />
+ <constant name="GMP_Preview.kPrinterViewer" value="PDF 查看器（在其中选择）" edited="false" />
+ <constant name="GMP_Preview.kTextSize" value="文字大小" edited="false" />
+ <constant name="GMP_Preview.kTitle" value="打印预览" edited="false" />
+ <constant name="GMP_Preview.kZoom" value="缩放: {0}%25" edited="false" />
+ <constant name="GMP_Print.kPreviewFailed" value="无法生成打印预览: {0}" edited="false" />
+ <constant name="GMP_Prompt.kDontSave" value="不保存(_D)" edited="false" />
+ <constant name="GMP_Prompt.kSave" value="保存(_S)" edited="false" />
+ <constant name="GMP_Prompt.kSaveChanges" value="保存对“{0}”的更改吗？" edited="false" />
+ <constant name="GMP_PropChart.kAxisZ" value="已燃火药比例 (z)" edited="false" />
+ <constant name="GMP_PropChart.kBnp1Model" value="Kolbe 模型 Ba·f(z)" edited="false" />
+ <constant name="GMP_PropChart.kModel" value="拟合模型 BaΦ(z)" edited="false" />
+ <constant name="GMP_PropChart.kTempDeviation" value="温度偏差." edited="false" />
+ <constant name="GMP_Rd.kAdd" value="添加" edited="false" />
+ <constant name="GMP_Rd.kAddSection" value="添加区段" edited="false" />
+ <constant name="GMP_Rd.kAuto" value="自动" edited="false" />
+ <constant name="GMP_Rd.kBuiltIn" value="此报告是内置的，无法更改。请复制它来创建您自己的报告。" edited="false" />
+ <constant name="GMP_Rd.kChart" value="图表" edited="false" />
+ <constant name="GMP_Rd.kColumns" value="每行的对数" edited="false" />
+ <constant name="GMP_Rd.kColumnsTip" value="一行中并排放置多少对标签和值" edited="false" />
+ <constant name="GMP_Rd.kDecimals" value="小数位数" edited="false" />
+ <constant name="GMP_Rd.kDelete" value="删除" edited="false" />
+ <constant name="GMP_Rd.kDeleteAsk" value="删除报告 {0} 吗？" edited="false" />
+ <constant name="GMP_Rd.kDesign" value="报告" edited="false" />
+ <constant name="GMP_Rd.kDown" value="下移" edited="false" />
+ <constant name="GMP_Rd.kDrawing" value="枪弹图纸" edited="false" />
+ <constant name="GMP_Rd.kDuplicate" value="复制" edited="false" />
+ <constant name="GMP_Rd.kFailed" value="无法更改 {0}: {1}" edited="false" />
+ <constant name="GMP_Rd.kFileName" value="文件名" edited="false" />
+ <constant name="GMP_Rd.kFilePath" value="文件路径" edited="false" />
+ <constant name="GMP_Rd.kGroupFile" value="文件" edited="false" />
+ <constant name="GMP_Rd.kGroupImages" value="图像" edited="false" />
+ <constant name="GMP_Rd.kGroupPictures" value="图片" edited="false" />
+ <constant name="GMP_Rd.kGroupResults" value="结果" edited="false" />
+ <constant name="GMP_Rd.kGroupTabs" value="标签页" edited="false" />
+ <constant name="GMP_Rd.kHeading" value="标题" edited="false" />
+ <constant name="GMP_Rd.kLabel" value="标签" edited="false" />
+ <constant name="GMP_Rd.kLabelWidth" value="标签宽度 %25" edited="false" />
+ <constant name="GMP_Rd.kLadderList" value="装药步进" edited="false" />
+ <constant name="GMP_Rd.kMarkedPictures" value="标记为“在报告中显示”的图片" edited="false" />
+ <constant name="GMP_Rd.kMarkedTabs" value="标记为“在报告中显示”的标签页" edited="false" />
+ <constant name="GMP_Rd.kName" value="名称" edited="false" />
+ <constant name="GMP_Rd.kNeedsName" value="报告需要一个名称。" edited="false" />
+ <constant name="GMP_Rd.kNew" value="新建" edited="false" />
+ <constant name="GMP_Rd.kNewName" value="新报告" edited="false" />
+ <constant name="GMP_Rd.kNewSection" value="新区段" edited="false" />
+ <constant name="GMP_Rd.kNoLoad" value="请打开一个装药以显示报告。" edited="false" />
+ <constant name="GMP_Rd.kNotes" value="备注" edited="false" />
+ <constant name="GMP_Rd.kProjectileName" value="弹头" edited="false" />
+ <constant name="GMP_Rd.kPropellantChart" value="发射药图表" edited="false" />
+ <constant name="GMP_Rd.kPropellantName" value="发射药" edited="false" />
+ <constant name="GMP_Rd.kRemove" value="移除" edited="false" />
+ <constant name="GMP_Rd.kRemoveSection" value="移除区段" edited="false" />
+ <constant name="GMP_Rd.kRename" value="重命名" edited="false" />
+ <constant name="GMP_Rd.kReports" value="报告" edited="false" />
+ <constant name="GMP_Rd.kReserved" value="“{0}”不能在 Windows 上用作名称。请选择其他名称。" edited="false" />
+ <constant name="GMP_Rd.kSearch" value="搜索" edited="false" />
+ <constant name="GMP_Rd.kSecChart" value="图表" edited="false" />
+ <constant name="GMP_Rd.kSecDrawing" value="图纸" edited="false" />
+ <constant name="GMP_Rd.kSecFile" value="文件" edited="false" />
+ <constant name="GMP_Rd.kSecLoadData" value="装药数据" edited="false" />
+ <constant name="GMP_Rd.kSecResults" value="结果" edited="false" />
+ <constant name="GMP_Rd.kSecTabs" value="标签页" edited="false" />
+ <constant name="GMP_Rd.kShow" value="显示" edited="false" />
+ <constant name="GMP_Rd.kTitle" value="报告设计器" edited="false" />
+ <constant name="GMP_Rd.kUnknown" value="未知项目: {0}" edited="false" />
+ <constant name="GMP_Rd.kUp" value="上移" edited="false" />
+ <constant name="GMP_Rd.kValueWidth" value="值宽度 %25" edited="false" />
+ <constant name="GMP_Rd.kWidthTip" value="每个标签（值）列的宽度，占页面的百分比。留空: 自动。" edited="false" />
+ <constant name="GMP_Refresh.kConfirm" value="放弃对 {0} 的更改并重新加载上次保存的版本吗？" edited="false" />
+ <constant name="GMP_Refresh.kYes" value="重新加载" edited="false" />
+ <constant name="GMP_Report.kAvg" value="AVG（平均值）" edited="false" />
+ <constant name="GMP_Report.kBack" value="返回(_B)" edited="false" />
+ <constant name="GMP_Report.kEdit" value="编辑此页面" edited="false" />
+ <constant name="GMP_Report.kEs" value="ES（极差）" edited="false" />
+ <constant name="GMP_Report.kForward" value="向前" edited="false" />
+ <constant name="GMP_Report.kHome" value="主页" edited="false" />
+ <constant name="GMP_Report.kMax" value="最大值" edited="false" />
+ <constant name="GMP_Report.kMin" value="最小值" edited="false" />
+ <constant name="GMP_Report.kNotFound" value="未找到页面: {0}" edited="false" />
+ <constant name="GMP_Report.kOpenFailed" value="PDF 已写入 {0}，但无法打开 PDF 查看器。请从该位置打开它进行打印。" edited="false" />
+ <constant name="GMP_Report.kPageN" value="第 {0} 页" edited="false" />
+ <constant name="GMP_Report.kPdfFailed" value="无法写入 {0}: {1}" edited="false" />
+ <constant name="GMP_Report.kPrint" value="打印…" edited="false" />
+ <constant name="GMP_Report.kSavePdf" value="另存为 PDF…" edited="false" />
+ <constant name="GMP_Report.kSavePdfTitle" value="将报告另存为 PDF" edited="false" />
+ <constant name="GMP_Report.kSd" value="SD（标准差）" edited="false" />
+ <constant name="GMP_Report.kShot" value="射击" edited="false" />
+ <constant name="GMP_Report.kTemplateGone" value="该装药的报告模板备注已不存在（其标签页已被关闭或撤消）。" edited="false" />
+ <constant name="GMP_Report.kVelocity" value="速度" edited="false" />
+ <constant name="GMP_Result.kBlt" value="自 10%25 Pmax 起的弹头在膛时间 (BLT)" edited="false" />
+ <constant name="GMP_Result.kBurnt" value="已燃发射药" edited="false" />
+ <constant name="GMP_Result.kCaseLength" value="L3/CL" edited="false" />
+ <constant name="GMP_Result.kCaseVolume" value="弹壳容积" edited="false" />
+ <constant name="GMP_Result.kEfficiency" value="有效效率" edited="false" />
+ <constant name="GMP_Result.kImpulse" value="总冲量" edited="false" />
+ <constant name="GMP_Result.kImpulseProjectile" value="弹头冲量" edited="false" />
+ <constant name="GMP_Result.kImpulsePropellant" value="发射药冲量" edited="false" />
+ <constant name="GMP_Result.kIpsc" value="IPSC 系数" edited="false" />
+ <constant name="GMP_Result.kIpscMip" value="IPSC/MIP 系数" edited="false" />
+ <constant name="GMP_Result.kLadderNote" value=" (装药阶梯)" edited="false" />
+ <constant name="GMP_Result.kLoadRatio" value="装填比" edited="false" />
+ <constant name="GMP_Result.kMaxPressure" value="最大压力" edited="false" />
+ <constant name="GMP_Result.kMip" value="MIP 系数" edited="false" />
+ <constant name="GMP_Result.kMuzzleEnergy" value="弹头能量" edited="false" />
+ <constant name="GMP_Result.kMuzzlePressure" value="枪口压力" edited="false" />
+ <constant name="GMP_Result.kMuzzleTime" value="枪管时间，总计 (BT)" edited="false" />
+ <constant name="GMP_Result.kMuzzleVelocity" value="初速" edited="false" />
+ <constant name="GMP_Result.kOal" value="L6/OAL" edited="false" />
+ <constant name="GMP_Result.kObtTime" value="最佳枪管时间 (OBT{0})" edited="false" />
+ <constant name="GMP_Result.kOutflow" value="气体流出速度" edited="false" />
+ <constant name="GMP_Result.kProjectile" value="弹头" edited="false" />
+ <constant name="GMP_Result.kProjectileLength" value="弹头长度" edited="false" />
+ <constant name="GMP_Result.kPropellant" value="发射药" edited="false" />
+ <constant name="GMP_Result.kRecoilEnergy" value="后坐能量" edited="false" />
+ <constant name="GMP_Result.kRecoilForce" value="后坐力" edited="false" />
+ <constant name="GMP_Result.kRecoilVelocity" value="后坐速度" edited="false" />
+ <constant name="GMP_Result.kSeatingDepth" value="压入深度" edited="false" />
+ <constant name="GMP_Result.kSpin" value="弹头转速" edited="false" />
+ <constant name="GMP_Results.kCaution" value="请谨慎对待计算得出的装药量：查阅您的复装手册，从低 10%25 开始，小心地逐步增加。" edited="false" />
+ <constant name="GMP_Results.kChangeUnits" value="更改单位(_C)" edited="false" />
+ <constant name="GMP_Results.kEnergy" value="能量(_E)" edited="false" />
+ <constant name="GMP_Results.kExportResults" value="将结果导出为(_E)…" edited="false" />
+ <constant name="GMP_Results.kForce" value="力(_F)" edited="false" />
+ <constant name="GMP_Results.kImpulse" value="冲量(_I)" edited="false" />
+ <constant name="GMP_Results.kLength" value="长度(_L)" edited="false" />
+ <constant name="GMP_Results.kOverlayTrace" value="叠加 GRTrace/PressureTrace II 文件(_O)" edited="false" />
+ <constant name="GMP_Results.kOverlayTraceTemp" value="叠加 GRTrace/PressureTrace II 文件（临时）(_G)" edited="false" />
+ <constant name="GMP_Results.kPressure" value="压力(_P)" edited="false" />
+ <constant name="GMP_Results.kRemoveAllTraces" value="移除所有曲线文件(_F)" edited="false" />
+ <constant name="GMP_Results.kRemoveTrace" value="移除曲线文件(_R)" edited="false" />
+ <constant name="GMP_Results.kTraceAuto" value="自动" edited="false" />
+ <constant name="GMP_Results.kTraceBrowse" value="浏览…" edited="false" />
+ <constant name="GMP_Results.kTraceCalibrate" value="校准 PressureTrace 上升时间(_P)" edited="false" />
+ <constant name="GMP_Results.kTraceHermite" value="Hermite 滤波(_H)" edited="false" />
+ <constant name="GMP_Results.kVelocity" value="速度(_V)" edited="false" />
+ <constant name="GMP_Rv.kAdd" value="添加" edited="false" />
+ <constant name="GMP_Rv.kApply" value="应用(_A)" edited="false" />
+ <constant name="GMP_Rv.kClose" value="关闭(_C)" edited="false" />
+ <constant name="GMP_Rv.kDescrLists" value="每行一个结果值; 空行表示开始下一列。列表中各值的格式和说明会自动完成。" edited="false" />
+ <constant name="GMP_Rv.kDescrSummary" value="结果值上方的标题和摘要。“添加”会像报告中一样插入占位符。标题 ==小== 至 ======大======，//斜体//、__下划线__、**粗体**、!!高亮!!，分隔线 ----（细）至 ------（粗）。" edited="false" />
+ <constant name="GMP_Rv.kHelp" value="Pragma 帮助" edited="false" />
+ <constant name="GMP_Rv.kReset" value="重置" edited="false" />
+ <constant name="GMP_Rv.kTabLists" value="结果列表" edited="false" />
+ <constant name="GMP_Rv.kTabSummary" value="标题 &amp; 摘要" edited="false" />
+ <constant name="GMP_Rv.kTitle" value="选择要显示的结果" edited="false" />
+ <constant name="GMP_Session.kMissing" value="上次的这些装药未找到（已被移动或删除），因此未打开:&#10;&#10;{0}" edited="false" />
+ <constant name="GMP_Sg.kAddGroup" value="(+) 组" edited="false" />
+ <constant name="GMP_Sg.kAddNote" value="(+) 备注" edited="false" />
+ <constant name="GMP_Sg.kBack" value="返回" edited="false" />
+ <constant name="GMP_Sg.kChangedMessage" value="更改尚未保存！&#10;'{0}'&#10;&#10;现在保存吗？" edited="false" />
+ <constant name="GMP_Sg.kChangedTitle" value="内容已更改" edited="false" />
+ <constant name="GMP_Sg.kClipboard" value="剪贴板" edited="false" />
+ <constant name="GMP_Sg.kClose" value="关闭(_C)" edited="false" />
+ <constant name="GMP_Sg.kDarken" value="加深图像" edited="false" />
+ <constant name="GMP_Sg.kDelete" value="删除" edited="false" />
+ <constant name="GMP_Sg.kDeleteGroup" value="删除组" edited="false" />
+ <constant name="GMP_Sg.kDeletePoint" value="删除射击点(_D)" edited="false" />
+ <constant name="GMP_Sg.kDiscard" value="放弃" edited="false" />
+ <constant name="GMP_Sg.kDistance" value="距离" edited="false" />
+ <constant name="GMP_Sg.kEditNote" value="编辑备注" edited="false" />
+ <constant name="GMP_Sg.kEditNoteButton" value="编辑" edited="false" />
+ <constant name="GMP_Sg.kEs" value="ES（极差）" edited="false" />
+ <constant name="GMP_Sg.kFit" value="使图片适应窗口(_F)" edited="false" />
+ <constant name="GMP_Sg.kFlyer" value="飞弹（不计入弹着群）" edited="false" />
+ <constant name="GMP_Sg.kFlyerMark" value="（飞弹）" edited="false" />
+ <constant name="GMP_Sg.kGroupName" value="组 {0}" edited="false" />
+ <constant name="GMP_Sg.kGroups" value="组" edited="false" />
+ <constant name="GMP_Sg.kHeight" value="高度" edited="false" />
+ <constant name="GMP_Sg.kHintPicture" value="加载靶纸图片: 文件 ▸ 加载图片，将图片文件拖 &amp; 放到此处，或粘贴图片。" edited="false" />
+ <constant name="GMP_Sg.kHintPoa" value="单击该组的瞄准点。" edited="false" />
+ <constant name="GMP_Sg.kHintRef1" value="参考距离: 在图片上单击第一个参考点。" edited="false" />
+ <constant name="GMP_Sg.kHintRef2" value="参考距离: 单击第二个参考点，然后输入参考距离。" edited="false" />
+ <constant name="GMP_Sg.kHintShots" value="单击弹着点可将一发射击添加到该组。可拖动射击点、统计和备注; 鼠标滚轮 = 缩放，Ctrl+滚轮 = 点大小。" edited="false" />
+ <constant name="GMP_Sg.kInsertPragma" value="插入 Pragma/占位符" edited="false" />
+ <constant name="GMP_Sg.kLoadError" value="无法加载该文件。&#10;{0}&#10;{1}" edited="false" />
+ <constant name="GMP_Sg.kLoadPicture" value="加载图片(_L)" edited="false" />
+ <constant name="GMP_Sg.kMean" value="平均值" edited="false" />
+ <constant name="GMP_Sg.kMinimum" value="最小值" edited="false" />
+ <constant name="GMP_Sg.kMiss" value="0（脱靶）" edited="false" />
+ <constant name="GMP_Sg.kModePoa" value="POA" edited="false" />
+ <constant name="GMP_Sg.kModeRef" value="参考" edited="false" />
+ <constant name="GMP_Sg.kModeShots" value="射击" edited="false" />
+ <constant name="GMP_Sg.kNewSheet" value="弹着群" edited="false" />
+ <constant name="GMP_Sg.kNoReference" value="请设置 mm、MOA 和 mil 的参考距离。" edited="false" />
+ <constant name="GMP_Sg.kNoScoring" value="不评分" edited="false" />
+ <constant name="GMP_Sg.kNoteBackColour" value="背景" edited="false" />
+ <constant name="GMP_Sg.kNoteBorder" value="边框" edited="false" />
+ <constant name="GMP_Sg.kNoteBorderColour" value="边框颜色" edited="false" />
+ <constant name="GMP_Sg.kNoteFont" value="字体" edited="false" />
+ <constant name="GMP_Sg.kNoteFontSize" value="字号" edited="false" />
+ <constant name="GMP_Sg.kNoteOpacity" value="不透明度 %25" edited="false" />
+ <constant name="GMP_Sg.kNoteTextColour" value="文字颜色" edited="false" />
+ <constant name="GMP_Sg.kNotes" value="备注" edited="false" />
+ <constant name="GMP_Sg.kOpenTitle" value="打开弹着群文件…" edited="false" />
+ <constant name="GMP_Sg.kOptCaption" value="点标题" edited="false" />
+ <constant name="GMP_Sg.kOptEs" value="ES（极差）" edited="false" />
+ <constant name="GMP_Sg.kOptFlyer" value="飞弹倾向" edited="false" />
+ <constant name="GMP_Sg.kOptPoa" value="POA" edited="false" />
+ <constant name="GMP_Sg.kOptSd1" value="SD1（标准差）" edited="false" />
+ <constant name="GMP_Sg.kOptSd2" value="SD2（标准差 × 2）" edited="false" />
+ <constant name="GMP_Sg.kOptSd3" value="SD3（标准差 * 3）" edited="false" />
+ <constant name="GMP_Sg.kOptSize" value="宽度 &amp; 高度" edited="false" />
+ <constant name="GMP_Sg.kOptStats" value="显示统计文本" edited="false" />
+ <constant name="GMP_Sg.kOptions" value="选项" edited="false" />
+ <constant name="GMP_Sg.kPastePicture" value="粘贴图片(_P)" edited="false" />
+ <constant name="GMP_Sg.kPictureError" value="“{0}”不是可读取的图片。" edited="false" />
+ <constant name="GMP_Sg.kPictureSize" value="该图片将为 {0} × {1} 像素; 保存时每边可为 1 至 {2} 像素，且最多 100 百万像素。" edited="false" />
+ <constant name="GMP_Sg.kPoa" value="POA（瞄准点）" edited="false" />
+ <constant name="GMP_Sg.kPoaH" value="POA（水平）" edited="false" />
+ <constant name="GMP_Sg.kPoaV" value="POA（垂直）" edited="false" />
+ <constant name="GMP_Sg.kReferenceDistance" value="参考距离" edited="false" />
+ <constant name="GMP_Sg.kRotateLeft" value="向左旋转(_L)" edited="false" />
+ <constant name="GMP_Sg.kRotateRight" value="向右旋转(_R)" edited="false" />
+ <constant name="GMP_Sg.kSavePicture" value="保存弹着群图片(_G)…" edited="false" />
+ <constant name="GMP_Sg.kSaveTitle" value="弹着群另存为…" edited="false" />
+ <constant name="GMP_Sg.kScore" value="得分" edited="false" />
+ <constant name="GMP_Sg.kScoreText" value="{0}/{1}（含 {2} 个 '10X'）" edited="false" />
+ <constant name="GMP_Sg.kScoring" value="评分" edited="false" />
+ <constant name="GMP_Sg.kSd" value="SD（标准差）" edited="false" />
+ <constant name="GMP_Sg.kShootDistance" value="射击距离" edited="false" />
+ <constant name="GMP_Sg.kShots" value="射击" edited="false" />
+ <constant name="GMP_Sg.kStatistics" value="统计" edited="false" />
+ <constant name="GMP_Sg.kTitle" value="弹着群: 测量 &amp; 评估" edited="false" />
+ <constant name="GMP_Sg.kWidth" value="宽度" edited="false" />
+ <constant name="GMP_Sg.kWriteError" value="无法写入“{0}”: {1}" edited="false" />
+ <constant name="GMP_Sg.kYes" value="是" edited="false" />
+ <constant name="GMP_SgTab.kDeleteAsk" value="删除图像&#10;&#10;您即将删除该图像。这将重置所有相关的值和设置，例如弹着群和参考距离。&#10;&#10;确定要继续吗？" edited="false" />
+ <constant name="GMP_SgTab.kDeleteYes" value="是" edited="false" />
+ <constant name="GMP_SgTab.kOpenFromGallery" value="从图库打开图像" edited="false" />
+ <constant name="GMP_SgTab.kOpenImage" value="打开图片…" edited="false" />
+ <constant name="GMP_SgTab.kPointSizeToBullet" value="将弹着标记大小设为弹头直径" edited="false" />
+ <constant name="GMP_SgTab.kSaveOriginal" value="将原始图像另存为…" edited="false" />
+ <constant name="GMP_SgTab.kSavePicture" value="将弹着群图像另存为…" edited="false" />
+ <constant name="GMP_SgTab.kSaveView" value="当前视图 &amp; 缩放（裁剪）({0} × {1} px)" edited="false" />
+ <constant name="GMP_SgTab.kSaveZoom" value="当前缩放 ({0}%25)" edited="false" />
+ <constant name="GMP_Synth.kAdd" value="添加到射击进展" edited="false" />
+ <constant name="GMP_Synth.kBlt" value="弹头在膛时间 (BLT)" edited="false" />
+ <constant name="GMP_Synth.kBltInvalid" value="BLT 无效: 初始压力高于 10%25 Pmax" edited="false" />
+ <constant name="GMP_Synth.kBt" value="枪管时间 (BT)" edited="false" />
+ <constant name="GMP_Synth.kCancel" value="取消过程" edited="false" />
+ <constant name="GMP_Synth.kCancelled" value="已取消" edited="false" />
+ <constant name="GMP_Synth.kCellBlt" value="BLT" edited="false" />
+ <constant name="GMP_Synth.kCellBt" value="BT" edited="false" />
+ <constant name="GMP_Synth.kCellBurnt" value="已燃" edited="false" />
+ <constant name="GMP_Synth.kCellEff" value="效率" edited="false" />
+ <constant name="GMP_Synth.kCellFill" value="填充" edited="false" />
+ <constant name="GMP_Synth.kCharge" value="装药量" edited="false" />
+ <constant name="GMP_Synth.kConfigError" value="加载文件时出现 XML 错误:&#10;&quot;{0}&quot;。&#10;&#10;{1}" edited="false" />
+ <constant name="GMP_Synth.kContinue" value="继续" edited="false" />
+ <constant name="GMP_Synth.kDelete" value="删除条目(_D)" edited="false" />
+ <constant name="GMP_Synth.kDiagramName" value="结果图表" edited="false" />
+ <constant name="GMP_Synth.kExportHtml" value="将结果列表保存为 HTML(_H)…" edited="false" />
+ <constant name="GMP_Synth.kExportText" value="将结果列表保存为纯文本(_P)…" edited="false" />
+ <constant name="GMP_Synth.kFactor" value="搜索依据" edited="false" />
+ <constant name="GMP_Synth.kFactorBp" value="渐增性 Bp" edited="false" />
+ <constant name="GMP_Synth.kFactorBr" value="猛度 Br" edited="false" />
+ <constant name="GMP_Synth.kFactorBrp" value="综合系数 Brp" edited="false" />
+ <constant name="GMP_Synth.kFilterBLT" value="舍弃 BLT 为以下值的结果" edited="false" />
+ <constant name="GMP_Synth.kFilterBT" value="舍弃 BT 为以下值的结果" edited="false" />
+ <constant name="GMP_Synth.kFilterLV" value="舍弃装填比为以下值的结果" edited="false" />
+ <constant name="GMP_Synth.kFilterMax" value="&gt; 最大值" edited="false" />
+ <constant name="GMP_Synth.kFilterMin" value="&lt; 最小值" edited="false" />
+ <constant name="GMP_Synth.kFilterP" value="舍弃压力为以下值的结果" edited="false" />
+ <constant name="GMP_Synth.kFilterV" value="舍弃速度为以下值的结果" edited="false" />
+ <constant name="GMP_Synth.kFilterZ" value="舍弃已燃火药为以下值的结果" edited="false" />
+ <constant name="GMP_Synth.kFind" value="查找" edited="false" />
+ <constant name="GMP_Synth.kFindStatus" value="就绪（{0} 种火药）" edited="false" />
+ <constant name="GMP_Synth.kFinished" value="已完成: 找到 {0} 个，放弃 {1} 个" edited="false" />
+ <constant name="GMP_Synth.kInvalid" value="无效" edited="false" />
+ <constant name="GMP_Synth.kLiveDiagram" value="实时图表" edited="false" />
+ <constant name="GMP_Synth.kLoadFactor" value="装药所用火药的值" edited="false" />
+ <constant name="GMP_Synth.kLv" value="装填密度 (%25)" edited="false" />
+ <constant name="GMP_Synth.kMany" value="注意，已选择超过 {0} 个条目。处理可能需要很长时间。" edited="false" />
+ <constant name="GMP_Synth.kMax" value="最大" edited="false" />
+ <constant name="GMP_Synth.kMin" value="最小" edited="false" />
+ <constant name="GMP_Synth.kNoCaseVolume" value="药室容积无效（自动计算）; 请检查弹壳容积和长度、弹头长度和尾部、压入深度以及全长" edited="false" />
+ <constant name="GMP_Synth.kNoTarget" value="请至少设置一个目标: 压力、速度、BT 或 BLT。" edited="false" />
+ <constant name="GMP_Synth.kOpenConfig" value="打开配置(_O)…" edited="false" />
+ <constant name="GMP_Synth.kPowders" value="待开发的火药" edited="false" />
+ <constant name="GMP_Synth.kPressure" value="压力 (Pmax)" edited="false" />
+ <constant name="GMP_Synth.kProgress" value="{0} / {1}: {2}" edited="false" />
+ <constant name="GMP_Synth.kRange" value="范围" edited="false" />
+ <constant name="GMP_Synth.kRangeAbove" value="仅高于" edited="false" />
+ <constant name="GMP_Synth.kRangeBelow" value="仅低于" edited="false" />
+ <constant name="GMP_Synth.kRangeBoth" value="高于和低于" edited="false" />
+ <constant name="GMP_Synth.kResultsHtml" value="结果: HTML" edited="false" />
+ <constant name="GMP_Synth.kResultsName" value="结果" edited="false" />
+ <constant name="GMP_Synth.kResultsText" value="结果: 文本" edited="false" />
+ <constant name="GMP_Synth.kSaveConfig" value="配置另存为(_A)…" edited="false" />
+ <constant name="GMP_Synth.kShotshell" value="不支持霰弹枪弹的合成！" edited="false" />
+ <constant name="GMP_Synth.kShowDiagramAlt" value="显示结果图表" edited="false" />
+ <constant name="GMP_Synth.kShowDiagramMenu" value="显示结果图表(_D)…" edited="false" />
+ <constant name="GMP_Synth.kShowHtml" value="显示结果列表 (HTML)(_L)…" edited="false" />
+ <constant name="GMP_Synth.kShowText" value="显示结果列表（纯文本）(_S)…" edited="false" />
+ <constant name="GMP_Synth.kSortBltDown" value="BLT ▼" edited="false" />
+ <constant name="GMP_Synth.kSortBltUp" value="BLT ▲" edited="false" />
+ <constant name="GMP_Synth.kSortBtDown" value="BT ▼" edited="false" />
+ <constant name="GMP_Synth.kSortBtUp" value="BT ▲" edited="false" />
+ <constant name="GMP_Synth.kSortBy" value="排序依据" edited="false" />
+ <constant name="GMP_Synth.kSortPDown" value="压力 ▼" edited="false" />
+ <constant name="GMP_Synth.kSortPUp" value="压力 ▲" edited="false" />
+ <constant name="GMP_Synth.kSortVDown" value="速度 ▼" edited="false" />
+ <constant name="GMP_Synth.kSortVUp" value="速度 ▲" edited="false" />
+ <constant name="GMP_Synth.kSource" value="火药" edited="false" />
+ <constant name="GMP_Synth.kSourceAll" value="全部" edited="false" />
+ <constant name="GMP_Synth.kSourceDb" value="仅 Gordon's Reloading Tool 数据库" edited="false" />
+ <constant name="GMP_Synth.kSourceUser" value="仅我自己的" edited="false" />
+ <constant name="GMP_Synth.kStart" value="开始合成…" edited="false" />
+ <constant name="GMP_Synth.kTabData" value="通过火药数据" edited="false" />
+ <constant name="GMP_Synth.kTabResults" value="合成结果" edited="false" />
+ <constant name="GMP_Synth.kTabShot" value="通过射击进展" edited="false" />
+ <constant name="GMP_Synth.kTarget" value="目标" edited="false" />
+ <constant name="GMP_Synth.kTitle" value="参数化火药搜索" edited="false" />
+ <constant name="GMP_Synth.kTolerance" value="公差 (‰)" edited="false" />
+ <constant name="GMP_Synth.kVelocity" value="速度 (v0)" edited="false" />
+ <constant name="GMP_Synth.kZ" value="枪口处燃尽，最小值 (%25)" edited="false" />
+ <constant name="GMP_SynthRep.kBlt" value="自 10%25 Pmax 起的弹头在膛时间 (BLT)" edited="false" />
+ <constant name="GMP_SynthRep.kBt" value="枪管时间，总计 (BT)" edited="false" />
+ <constant name="GMP_SynthRep.kCaliber" value="口径" edited="false" />
+ <constant name="GMP_SynthRep.kCase" value="弹壳" edited="false" />
+ <constant name="GMP_SynthRep.kFile" value="文件" edited="false" />
+ <constant name="GMP_SynthRep.kHeading" value="在设定的公差窗口内搜索火药" edited="false" />
+ <constant name="GMP_SynthRep.kHtmlTitles" value="图表;发射药;质量;填充;pmax;V0;E0;已燃;效率;BT;BLT;后坐力;警告、备注" edited="false" />
+ <constant name="GMP_SynthRep.kLv" value="装填比" edited="false" />
+ <constant name="GMP_SynthRep.kMax" value="最大值." edited="false" />
+ <constant name="GMP_SynthRep.kMin" value="最小值." edited="false" />
+ <constant name="GMP_SynthRep.kNearMax" value="工作压力接近允许的最高气体压力！" edited="false" />
+ <constant name="GMP_SynthRep.kOal" value="枪弹长度" edited="false" />
+ <constant name="GMP_SynthRep.kOutOfSpec" value="超出公差" edited="false" />
+ <constant name="GMP_SynthRep.kOverMax" value="注意：超压！" edited="false" />
+ <constant name="GMP_SynthRep.kP" value="最大压力" edited="false" />
+ <constant name="GMP_SynthRep.kPress" value="警告！压实装药！可能导致意外的压力骤升！" edited="false" />
+ <constant name="GMP_SynthRep.kProjectile" value="弹头" edited="false" />
+ <constant name="GMP_SynthRep.kPs" value="起始压力" edited="false" />
+ <constant name="GMP_SynthRep.kSeating" value="压入深度" edited="false" />
+ <constant name="GMP_SynthRep.kTarget" value="目标" edited="false" />
+ <constant name="GMP_SynthRep.kTextTitles" value="发射药;质量;装填比;pmax;v0;E0;已燃;效率;BT;BLT;后坐力" edited="false" />
+ <constant name="GMP_SynthRep.kTolWindow" value="公差窗口" edited="false" />
+ <constant name="GMP_SynthRep.kUnit" value="单位" edited="false" />
+ <constant name="GMP_SynthRep.kUseless" value="错误: 不可用" edited="false" />
+ <constant name="GMP_SynthRep.kV" value="初速" edited="false" />
+ <constant name="GMP_SynthRep.kWarnText" value="根据您设置的公差窗口，装药量可能超过&#10;给定的最大压力，或者得出无意义甚至危险的结果。&#10;使用前请检查每个装药是否合理。&#10;列表顺序与火药列表的顺序相同。" edited="false" />
+ <constant name="GMP_SynthRep.kWarnTitle" value="警告" edited="false" />
+ <constant name="GMP_SynthRep.kZ" value="已燃发射药" edited="false" />
+ <constant name="GMP_Tab.kAddCaldwell" value="导入 Caldwell 测量数据 (*.csv)…" edited="false" />
+ <constant name="GMP_Tab.kAddGRTrace" value="添加 GRTrace 测量数据" edited="false" />
+ <constant name="GMP_Tab.kAddLabradarFile" value="导入 Labradar 文件 (*.csv)…" edited="false" />
+ <constant name="GMP_Tab.kAddLabradarFolder" value="导入 Labradar 文件夹（含雷达跟踪数据）…" edited="false" />
+ <constant name="GMP_Tab.kAddMagnetoSpeed" value="导入 MagnetoSpeed 测量数据 (*.csv)…" edited="false" />
+ <constant name="GMP_Tab.kAddMeasurement" value="添加测量结果（通用）" edited="false" />
+ <constant name="GMP_Tab.kAddNote" value="添加备注" edited="false" />
+ <constant name="GMP_Tab.kAddPictures" value="添加图片/文件" edited="false" />
+ <constant name="GMP_Tab.kAddPressureTrace" value="导入 PressureTrace II 测量数据" edited="false" />
+ <constant name="GMP_Tab.kAddProChrono" value="导入 ProChrono 测量数据…" edited="false" />
+ <constant name="GMP_Tab.kAddReport" value="添加报告（替代标准报告）" edited="false" />
+ <constant name="GMP_Tab.kAddShotGroup" value="新建弹着群（计算器）…" edited="false" />
+ <constant name="GMP_Tab.kCloseBack" value="返回" edited="false" />
+ <constant name="GMP_Tab.kCloseQuestion" value="确定要关闭标签页“{0}”吗？" edited="false" />
+ <constant name="GMP_Tab.kCloseTitle" value="关闭标签页？" edited="false" />
+ <constant name="GMP_Tab.kCloseYes" value="是" edited="false" />
+ <constant name="GMP_Tab.kResults" value="结果" edited="false" />
+ <constant name="GMP_Tab.kUnsaved" value="未保存的更改" edited="false" />
+ <constant name="GMP_Tip.kBnp1Chrono" value="Kolbe 拟合比较枪口处的速度。在 最佳枪管时间 (OBT) 中设置了测速仪距离时，每个实测速度会用该装药的弹头 BC（G1，否则 G7）换算回枪口，与 OBT 的做法相同。没有 BC 的装药按实测速度使用。" edited="false" />
+ <constant name="GMP_Tip.kBnp1Covolume" value="开：在 Kolbe 的模型中，通过 Noble-Abel 余容 0.92 cm³/g 来计入推进剂燃气的分子体积。关：理想气体，已燃火药保留其药粒自身的体积，与 Gordon's Reloading Tool 的气体定律相同。" edited="false" />
+ <constant name="GMP_Tip.kBnp1HeatLoss" value="模型使用的、按 Kolbe 热损失方程计算的向枪管热损失的比例：100%25 为默认值，0%25 不计热损失" edited="false" />
+ <constant name="GMP_Title.kProject" value="项目" edited="false" />
+ <constant name="GMP_Tr.kAddLanguage" value="添加新语言" edited="false" />
+ <constant name="GMP_Tr.kCaseSensitive" value="区分大小写" edited="false" />
+ <constant name="GMP_Tr.kConfirm" value="翻译正确" edited="false" />
+ <constant name="GMP_Tr.kConfirmTip" value="预填的翻译正确: 将其标记为已翻译，并转到下一个未处理项。" edited="false" />
+ <constant name="GMP_Tr.kDestination" value="目标语言" edited="false" />
+ <constant name="GMP_Tr.kEditValue" value="编辑值" edited="false" />
+ <constant name="GMP_Tr.kExport" value="将所选源语言另存为(_L)…" edited="false" />
+ <constant name="GMP_Tr.kExportTitle" value="导出本地化文件…" edited="false" />
+ <constant name="GMP_Tr.kFile" value="目标文件:" edited="false" />
+ <constant name="GMP_Tr.kFirstTranslationHint" value="初次翻译，尚未检查: 请更正它，或按“翻译正确”。" edited="false" />
+ <constant name="GMP_Tr.kNewSearch" value="新建搜索" edited="false" />
+ <constant name="GMP_Tr.kNext" value="下一步" edited="false" />
+ <constant name="GMP_Tr.kNextUnprocessed" value="下一个未处理项" edited="false" />
+ <constant name="GMP_Tr.kOpenTitle" value="加载本地化文件…" edited="false" />
+ <constant name="GMP_Tr.kPleaseSelect" value="（选择要翻译成的语言）" edited="false" />
+ <constant name="GMP_Tr.kPrevious" value="上一步" edited="false" />
+ <constant name="GMP_Tr.kRegEx" value="正则表达式" edited="false" />
+ <constant name="GMP_Tr.kRegExHelp" value="（正则表达式: $n = 子表达式编号 n）" edited="false" />
+ <constant name="GMP_Tr.kSaveTitle" value="保存本地化文件…" edited="false" />
+ <constant name="GMP_Tr.kSearchAll" value="全部搜索" edited="false" />
+ <constant name="GMP_Tr.kSearchIn" value="搜索范围" edited="false" />
+ <constant name="GMP_Tr.kSearchResults" value="搜索结果" edited="false" />
+ <constant name="GMP_Tr.kSearchTitle" value="查找和替换" edited="false" />
+ <constant name="GMP_Tr.kSource" value="源语言" edited="false" />
+ <constant name="GMP_Tr.kTest" value="测试: 警告框" edited="false" />
+ <constant name="GMP_Tr.kTitle" value="创建/编辑翻译" edited="false" />
+ <constant name="GMP_Tr.kTranslation" value="翻译" edited="false" />
+ <constant name="GMP_Trace.kAll" value="全部" edited="false" />
+ <constant name="GMP_Trace.kAvg" value="平均" edited="false" />
+ <constant name="GMP_Ubcs.kChart" value="生成 UBCS 代码" edited="false" />
+ <constant name="GMP_Ubcs.kClear" value="清除" edited="false" />
+ <constant name="GMP_Ubcs.kDbQuestion" value="数据库中没有此弹头的 UBCS 代码，或存有不同的代码。&#10;是否也将此代码保存到数据库？" edited="false" />
+ <constant name="GMP_Ubcs.kDbTitle" value="保存到数据库？" edited="false" />
+ <constant name="GMP_Ubcs.kTitle" value="弹头分类代码 (UBCS)" edited="false" />
+ <constant name="GMP_UnitConv.kClose" value="关闭(_C)" edited="false" />
+ <constant name="GMP_UnitConv.kDecimals" value="小数位数（最多）" edited="false" />
+ <constant name="GMP_UnitConv.kDescr" value="选择要转换的源单位和目标单位，然后在任一输入框中输入数值。转换后的值将显示在另一个框中。" edited="false" />
+ <constant name="GMP_UnitConv.kFrom" value="源单位" edited="false" />
+ <constant name="GMP_UnitConv.kTitle" value="单位换算" edited="false" />
+ <constant name="GMP_UnitConv.kTo" value="目标单位" edited="false" />
+ <constant name="GMP_Units.kDefault" value="默认单位(_U)" edited="false" />
+ <constant name="GMP_Units.kImperial" value="英制(_I)" edited="false" />
+ <constant name="GMP_Units.kMetric" value="公制(_M)" edited="false" />
+ <constant name="GMP_Units.kMixed" value="混合" edited="false" />
+ <constant name="GMP_Units.kTip" value="单位: {0}（单击以更改）" edited="false" />
+ <constant name="GMP_Update.kAsk" value="以后是否自动检查更新？" edited="false" />
+ <constant name="GMP_Update.kAvailable" value="新版本 {0} 已发布！" edited="false" />
+ <constant name="GMP_Update.kClose" value="关闭" edited="false" />
+ <constant name="GMP_Update.kDiscord" value="Discord" edited="false" />
+ <constant name="GMP_Update.kDontAsk" value="不再显示" edited="false" />
+ <constant name="GMP_Update.kDownload" value="下载" edited="false" />
+ <constant name="GMP_Update.kError" value="无法连接更新服务器。请检查网络连接后重试。" edited="false" />
+ <constant name="GMP_Update.kErrorServer" value="更新服务器已响应，但无法读取更新信息 ({0})。请稍后重试。" edited="false" />
+ <constant name="GMP_Update.kNewest" value="最新版本: {0}" edited="false" />
+ <constant name="GMP_Update.kShowInfo" value="显示信息" edited="false" />
+ <constant name="GMP_Update.kTitle" value="更新检查" edited="false" />
+ <constant name="GMP_Update.kUpToDate" value="您的 GRTMultiPlatform 已是最新版本。" edited="false" />
+ <constant name="GMP_UserDb.kAdded" value="“{0}”已添加到用户数据库。" edited="false" />
+ <constant name="GMP_UserDb.kConfirmDelete" value="从用户数据库中删除“{0}”吗？" edited="false" />
+ <constant name="GMP_UserDb.kDuplicate" value="“{0}”已在数据库中。" edited="false" />
+ <constant name="GMP_UserDb.kFailed" value="用户数据库: {0}" edited="false" />
+ <constant name="GMP_UserDb.kGone" value="此条目已在 GRTMultiPlatform 之外被更改或移除（可能是 Gordon's Reloading Tool 保存了用户数据库）。要将您的版本保存为新条目吗？" edited="false" />
+ <constant name="GMP_UserDb.kGordonsSideFile" value="“{0}”属于数据库中 Gordon 一侧的文件，不是用户文件，因此未导入任何内容。导入只接收您自己的口径、弹头、发射药和枪支：用户文件或导出的文件。" edited="false" />
+ <constant name="GMP_UserDb.kImported" value="已添加 {0} 个，跳过 {1} 个，重命名 {2} 个。" edited="false" />
+ <constant name="GMP_Verify.kHow" value="请用您自己的枪支和元件测量每个值，如有不同请输入，然后单击旁边的 ✓。绿色表示已核实。✕ 可撤回。" edited="false" />
+ <constant name="GMP_Verify.kNew" value="您选择的口径、弹头和发射药带有数据库中的默认值。它们是典型值，不是您自己元件的值，需要核实后才能获得准确的模拟。" edited="false" />
+ <constant name="GMP_Verify.kOpen" value="{0}: 有些值尚未经用户核实。模拟的准确程度取决于这些值。" edited="false" />
+ <constant name="GMP_Verify.kTitle" value="用户已核实的值" edited="false" />
+ <constant name="GMP_Verify.kWhy" value="为什么重要: 弹壳、弹头和枪管各不相同。弹壳容积、枪弹长度或火药质量的微小差异，都可能使计算出的压力和速度发生很大变化。" edited="false" />
+ <constant name="GMP_Warn.kCaseNotFull" value="弹壳未装满（装填密度低于 0.9）" edited="false" />
+ <constant name="GMP_Warn.kNotAllBurnt" value="枪口处火药未完全燃尽" edited="false" />
+ <constant name="GMP_Warn.kPressureFar" value="峰值压力在 40–60 kpsi (2758–4137 bar) 之外" edited="false" />
+ <constant name="GMP_Web.kAddTab" value="添加标签页" edited="false" />
+ <constant name="GMP_Web.kAllDiameters" value="所有直径" edited="false" />
+ <constant name="GMP_Web.kChooseDb" value="选择 GordonsReloadingTool.db…" edited="false" />
+ <constant name="GMP_Web.kClipboardRefused" value="浏览器不允许此页面使用剪贴板。请改为在字段中按 {0}。" edited="false" />
+ <constant name="GMP_Web.kDiameterNow" value="(当前: {0})" edited="false" />
+ <constant name="GMP_Web.kDownloadLoad" value="下载 .grtload" edited="false" />
+ <constant name="GMP_Web.kEmptyState" value="从装药文件夹打开装药、上传 .grtload 文件，或新建装药。" edited="false" />
+ <constant name="GMP_Web.kImportRestart" value="页面将重新启动以使用它们。" edited="false" />
+ <constant name="GMP_Web.kImportServer" value="请选择您的 GordonsReloadingTool.db。其中的口径、弹头、发射药和图片会以普通文件写入用户数据库文件夹，此后 GRTMultiPlatform 和此页面都从该文件夹读取（命令行上的 --db 仍然优先）。" edited="false" />
+ <constant name="GMP_Web.kLacks" value="此浏览器无法运行 GMP Web。它缺少:" edited="false" />
+ <constant name="GMP_Web.kLoadNoFile" value="此装药还没有文件。请先保存它。" edited="false" />
+ <constant name="GMP_Web.kLoadsFolderHere" value="只有在您自己计算机上的 GMP Web 中，才能选择装药文件夹。" edited="false" />
+ <constant name="GMP_Web.kLoadsFolderMenu" value="装药文件夹…" edited="false" />
+ <constant name="GMP_Web.kLoadsList" value="装药文件夹中的装药" edited="false" />
+ <constant name="GMP_Web.kMenu" value="菜单" edited="false" />
+ <constant name="GMP_Web.kMine" value="我的" edited="false" />
+ <constant name="GMP_Web.kNoDatasheets" value="在浏览器中，不会导入文件旁边的数据表文件夹。" edited="false" />
+ <constant name="GMP_Web.kNoProject" value="未打开任何项目。" edited="false" />
+ <constant name="GMP_Web.kNoProjectUse" value="未打开任何项目。请使用 {0}" edited="false" />
+ <constant name="GMP_Web.kNotOnWebYet" value="{0} – 网页上暂不可用" edited="false" />
+ <constant name="GMP_Web.kNotRunning" value="GMP Web 未在此浏览器中运行。请打开它的页面，然后重试。" edited="false" />
+ <constant name="GMP_Web.kOpen" value="打开" edited="false" />
+ <constant name="GMP_Web.kOtherTab" value="GMP Web 已在此浏览器的另一个标签页或窗口中打开。请使用那个，或将其关闭并重新加载此页面。" edited="false" />
+ <constant name="GMP_Web.kPopupBlocked" value="浏览器阻止了打开 {0}。请允许此页面的弹出窗口。" edited="false" />
+ <constant name="GMP_Web.kReportDesign" value="报告设计" edited="false" />
+ <constant name="GMP_Web.kSecCaliberGun" value="口径和枪支" edited="false" />
+ <constant name="GMP_Web.kSecCompact" value="紧凑列表" edited="false" />
+ <constant name="GMP_Web.kSecProjectilePropellant" value="弹头和发射药" edited="false" />
+ <constant name="GMP_Web.kShowOnDiskHere" value="只有在您自己计算机上的 GMP Web 中，才能在文件夹中显示文件。" edited="false" />
+ <constant name="GMP_Web.kSkipToContent" value="跳到主要内容" edited="false" />
+ <constant name="GMP_Web.kSort" value="排序" edited="false" />
+ <constant name="GMP_Web.kSplitterTip" value="拖动以调整大小; 双击以重置" edited="false" />
+ <constant name="GMP_Web.kStarting" value="正在启动 GMP Web…" edited="false" />
+ <constant name="GMP_Web.kStoredHere" value="GMP Web 将数据库和您的装药保存在此计算机上的此浏览器中。不会发送到任何地方。在浏览器中清除此网站的数据会删除它们。" edited="false" />
+ <constant name="GMP_Web.kTabItems" value="此标签页中的项目" edited="false" />
+ <constant name="GMP_Web.kTabTitle" value="标签页标题" edited="false" />
+ <constant name="GMP_Web.kToolbar" value="工具栏" edited="false" />
+ <constant name="GMP_Web.kUnits" value="单位" edited="false" />
+ <constant name="GMP_Web.kUpdating" value="正在将 GMP Web 更新到新版本…" edited="false" />
+ <constant name="GMP_Web.kUpload" value="上传" edited="false" />
+ <constant name="GMP_Web.kUploadLoad" value="上传 .grtload…" edited="false" />
+ <constant name="GMP_Web.kUseStoredCaseVolume" value="使用存储的弹壳容积" edited="false" />
+ <constant name="GMP_Web.kUseStoredProjectileLength" value="使用存储的弹头长度" edited="false" />
+ <constant name="GMP_Win.kCloseBack" value="返回" edited="false" />
+ <constant name="GMP_Win.kCloseOne" value="关闭窗口" edited="false" />
+ <constant name="GMP_Win.kCloseQuestion" value="只关闭此窗口，还是退出程序？&#10;&#10;“退出程序”会关闭所有窗口，下次启动时它们会全部重新打开。“关闭窗口”只关闭此窗口; 其他窗口保持打开。" edited="false" />
+ <constant name="GMP_Win.kCloseQuit" value="退出程序" edited="false" />
+ <constant name="GMP_Win.kCloseTitle" value="关闭窗口？" edited="false" />
+ </localization>
+</GordonsReloadingTool>

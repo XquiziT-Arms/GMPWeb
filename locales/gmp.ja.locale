@@ -1,0 +1,1994 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<GordonsReloadingTool>
+ <localization isocode="ja">
+ <config name="lastEditGroup" value="" />
+ <config name="lastEditName" value="" />
+ <constant name="GMP.kAppTitle" value="GRTMultiPlatform" edited="false" />
+ <constant name="GMP.kCancel" value="キャンセル(_C)" edited="false" />
+ <constant name="GMP.kChooseFromDb" value="データベースから選択…" edited="false" />
+ <constant name="GMP.kNo" value="いいえ" edited="false" />
+ <constant name="GMP.kOk" value="OK(_O)" edited="false" />
+ <constant name="GMP.kVersionLabel" value="バージョン {0}" edited="false" />
+ <constant name="GMP.kYes" value="はい" edited="false" />
+ <constant name="GMP_About.kBook" value="Kolbeモデルと黒色火薬モデルは、Geoffrey Kolbe氏の著書「Classical Internal Ballistics: For the Digital Age」(Pisces Press、2025年)に基づいており、同氏の許可を得て使用しています。" edited="false" />
+ <constant name="GMP_About.kLicense" value="当社のコードは GNU General Public License v3.0 でライセンスされています。" edited="false" />
+ <constant name="GMP_About.kMade" value="XquiziT Arms が Charlie とともに制作しました。" edited="false" />
+ <constant name="GMP_About.kShowLicense" value="ライセンス" edited="false" />
+ <constant name="GMP_About.kShowNotice" value="告知とクレジット" edited="false" />
+ <constant name="GMP_About.kTitle" value="GRTMultiPlatform について" edited="false" />
+ <constant name="GMP_Alert.kChangeLanguageFailed" value="[2][言語の変更に失敗しました][表示言語を変更できませんでした。][ファイルエラーです。アクセスが拒否されたか、必要な言語ファイルが存在しません。][キャンセル(&amp;C)][][]" edited="false" />
+ <constant name="GMP_Alert.kErrorRegEx" value="[2][エラー][正規表現にエラーがあります|「{expr}」][{err}][キャンセル(&amp;C)][][]" edited="false" />
+ <constant name="GMP_Alert.kLanguageChanged" value="[1][再起動が必要です][現在の言語:|{lang}][新しい言語を使用するには GRTMultiPlatform を再起動してください。][OK(&amp;O)][][]" edited="false" />
+ <constant name="GMP_Alert.kLoadXmlError" value="[2][XML エラー][ファイルの読み込み中に XML エラーが発生しました:|「{file}」][{err}][キャンセル(&amp;C)][][]" edited="false" />
+ <constant name="GMP_Alert.kNewSearchResetUndo" value="[4][内容が変更されました][変更が行われています。新しく検索すると、|「元に戻す」の履歴が消去されます。][続行しますか?][はい(&amp;Y)][戻る(&amp;B)][]" edited="false" />
+ <constant name="GMP_Alert.kNoSearchResults" value="[1][結果なし][検索結果はありませんでした。][][OK(&amp;O)][][]" edited="false" />
+ <constant name="GMP_App.kDbUnavailable" value="{0}&#10;&#10;これがないと、火薬、弾頭、口径、銃のリストを使用できません。データベースは GRTMultiPlatform に付属しており、その Database フォルダーにあります。このフォルダーをプログラムと一緒に保つか、GRTMultiPlatform をもう一度ダウンロードしてください。" edited="false" />
+ <constant name="GMP_App.kNoName" value="無名" edited="false" />
+ <constant name="GMP_App.kOldImportMoved" value="GMP は、GMP に付属する Charlie のデータベースを開くようになりました。以前にインポートした古いコピーは、ユーザーフォルダー内に「{0}」として保管されています。自分で追加したエントリーには影響ありません。" edited="false" />
+ <constant name="GMP_App.kProjectName" value="プロジェクト" edited="false" />
+ <constant name="GMP_App.kRecovered" value="GRTMultiPlatform は前回、予期せず終了しました。未保存のロードは次の名前で保存されました:&#10;&#10;{0}" edited="false" />
+ <constant name="GMP_App.kStartFailed" value="起動中に問題が発生しました: {0}" edited="false" />
+ <constant name="GMP_App.kTranslocated" value="macOS が GRTMultiPlatform を一時的なコピーから実行しているため、アプリの隣にあるデータベースとプラグインを見つけられません。終了してから、GRTMultiPlatform フォルダー内のターミナルで次のコマンドを 1 回実行してください:&#10;&#10;    {0}&#10;&#10;その後、アプリをもう一度開いてください。" edited="false" />
+ <constant name="GMP_Appendix.kAddCharge" value="装薬量" edited="false" />
+ <constant name="GMP_Appendix.kAddShot" value="発射" edited="false" />
+ <constant name="GMP_Appendix.kAvg" value="平均" edited="false" />
+ <constant name="GMP_Appendix.kCard" value="{0} ({1} × {2} px, {3} KB)" edited="false" />
+ <constant name="GMP_Appendix.kChart" value="グラフ" edited="false" />
+ <constant name="GMP_Appendix.kClose" value="閉じる" edited="false" />
+ <constant name="GMP_Appendix.kDelta" value="差" edited="false" />
+ <constant name="GMP_Appendix.kEs" value="es" edited="false" />
+ <constant name="GMP_Appendix.kMax" value="最大" edited="false" />
+ <constant name="GMP_Appendix.kMin" value="最小" edited="false" />
+ <constant name="GMP_Appendix.kNote" value="メモ" edited="false" />
+ <constant name="GMP_Appendix.kPressure" value="圧力" edited="false" />
+ <constant name="GMP_Appendix.kProperty" value="プロパティ" edited="false" />
+ <constant name="GMP_Appendix.kResults" value="測定結果" edited="false" />
+ <constant name="GMP_Appendix.kSd" value="sd" edited="false" />
+ <constant name="GMP_Appendix.kShot" value="発射 #{0}" edited="false" />
+ <constant name="GMP_Appendix.kShowAsDoku" value="ヘルプページとして開く" edited="false" />
+ <constant name="GMP_Appendix.kShowInReport" value="レポートに表示" edited="false" />
+ <constant name="GMP_Appendix.kTable" value="表" edited="false" />
+ <constant name="GMP_Appendix.kTrack" value="軌跡 #{0}" edited="false" />
+ <constant name="GMP_Appendix.kUnknown" value="このタブはまだ表示できません。保存時には保持されます。" edited="false" />
+ <constant name="GMP_Appendix.kValue" value="値" edited="false" />
+ <constant name="GMP_Arrangement.kCompact" value="コンパクト" edited="false" />
+ <constant name="GMP_Arrangement.kDontShow" value="今後このメッセージを表示しない" edited="false" />
+ <constant name="GMP_Arrangement.kDrawing" value="カートリッジ図面" edited="false" />
+ <constant name="GMP_Arrangement.kExpert" value="エキスパートモード" edited="false" />
+ <constant name="GMP_Arrangement.kInputs" value="主な値" edited="false" />
+ <constant name="GMP_Arrangement.kResults" value="結果 &amp; グラフ" edited="false" />
+ <constant name="GMP_Arrangement.kSkip" value="スキップ" edited="false" />
+ <constant name="GMP_Arrangement.kText" value="使いやすい画面レイアウトを選択してください。後からメニュー「表示」の「エキスパートモード」で切り替えられます。" edited="false" />
+ <constant name="GMP_Arrangement.kTitle" value="優先する配置" edited="false" />
+ <constant name="GMP_Assist.kAeff_Angle" value="グルーブ断面角度" edited="false" />
+ <constant name="GMP_Assist.kAeff_B" value="グルーブ幅 (b)" edited="false" />
+ <constant name="GMP_Assist.kAeff_Descr" value="このアシストは有効断面積を計算または確認します。&#10;&#10;重要: この面積は規格団体 (例: CIP) によって定められています。そのため、口径仕様の値は、仕様の寸法から計算した面積と異なることがあります。実際の寸法 (例: ポリゴナルバレル) がわかっている場合や、グルーブ数が標準と異なる場合は、値を調整すると結果が改善されることがあります。" edited="false" />
+ <constant name="GMP_Assist.kAeff_F" value="ランド径 (F)" edited="false" />
+ <constant name="GMP_Assist.kAeff_LandHeight" value="ランドの高さ" edited="false" />
+ <constant name="GMP_Assist.kAeff_LandWidth" value="ランドの幅" edited="false" />
+ <constant name="GMP_Assist.kAeff_N" value="グルーブ数 (N)" edited="false" />
+ <constant name="GMP_Assist.kAeff_Result" value="有効ボア断面積 (Aeff)" edited="false" />
+ <constant name="GMP_Assist.kAeff_Round" value="ポリゴナル (丸みのあるローブ)" edited="false" />
+ <constant name="GMP_Assist.kAeff_Shape" value="形状" edited="false" />
+ <constant name="GMP_Assist.kAeff_Sided" value="ポリゴナル (平らな面)" edited="false" />
+ <constant name="GMP_Assist.kAeff_Spec" value="(規格値: {0})" edited="false" />
+ <constant name="GMP_Assist.kAeff_Standard" value="標準 (ランドとグルーブ)" edited="false" />
+ <constant name="GMP_Assist.kAeff_Title" value="アシスト - 有効ボア断面積 (Aeff)" edited="false" />
+ <constant name="GMP_Assist.kAeff_Z" value="グルーブ径 (Z)" edited="false" />
+ <constant name="GMP_Assist.kMc_Apply" value="適用(_A)" edited="false" />
+ <constant name="GMP_Assist.kMc_BarrelTime" value="バレルタイム 全体 (BT)" edited="false" />
+ <constant name="GMP_Assist.kMc_BulletLeadTime" value="10%25 Pmax からの弾頭リードタイム (BLT)" edited="false" />
+ <constant name="GMP_Assist.kMc_Busy" value="計算中…" edited="false" />
+ <constant name="GMP_Assist.kMc_Calculate" value="計算" edited="false" />
+ <constant name="GMP_Assist.kMc_Cancelled" value="キャンセルされました。" edited="false" />
+ <constant name="GMP_Assist.kMc_Clear" value="クリア" edited="false" />
+ <constant name="GMP_Assist.kMc_Intro" value="このアシスタントでは、装填密度や最大圧力など別のパラメータに応じて、火薬の質量を計算できます。 " edited="false" />
+ <constant name="GMP_Assist.kMc_LoadRatio" value="装填率" edited="false" />
+ <constant name="GMP_Assist.kMc_MaxPressure" value="最大圧力" edited="false" />
+ <constant name="GMP_Assist.kMc_Method" value="火薬の質量は、単純でおおまかな限界値との比較で決定され、指定した最大値のいずれかに達した時点で終了します。高度で正確な計算には、パラメトリック火薬検索と汎用公差合成の機能をご利用ください。" edited="false" />
+ <constant name="GMP_Assist.kMc_MuzzleVelocity" value="初速" edited="false" />
+ <constant name="GMP_Assist.kMc_NoTarget" value="目標を少なくとも 1 つ設定してください。" edited="false" />
+ <constant name="GMP_Assist.kMc_NotReached" value="このロードではどの目標にも到達しません。" edited="false" />
+ <constant name="GMP_Assist.kMc_Pmax15" value="Pmax −15%25" edited="false" />
+ <constant name="GMP_Assist.kMc_Pmax25" value="Pmax −25%25" edited="false" />
+ <constant name="GMP_Assist.kMc_ReachedAtSmallest" value="最小の装薬量でも目標に到達します。" edited="false" />
+ <constant name="GMP_Assist.kMc_Result" value="火薬の質量の結果" edited="false" />
+ <constant name="GMP_Assist.kMc_TakeCurrent" value="ロードの現在の値を使用" edited="false" />
+ <constant name="GMP_Assist.kMc_Tip" value="アシストで入力" edited="false" />
+ <constant name="GMP_Assist.kMc_Title" value="アシスト - 火薬の質量" edited="false" />
+ <constant name="GMP_Assist.kMc_Warning" value="計算された火薬の質量が、使用できない、あるいは危険なロードになる場合があることにご注意ください。" edited="false" />
+ <constant name="GMP_Assist.kPcd_Count" value="ケース {0} 個の平均" edited="false" />
+ <constant name="GMP_Assist.kPcd_Current" value="現在のロードの Pcd: {0}" edited="false" />
+ <constant name="GMP_Assist.kPcd_CurrentCaseVolume" value="現在のロードのケース容積: {0}" edited="false" />
+ <constant name="GMP_Assist.kPcd_Descr" value="自分の銃で発射したケースを、使用済みプライマーを入れたまま使います。各ケースを次の順に 3 回計量します: 空の状態、火薬を注いでケースマウスの高さですりきった状態、火薬を出してケースマウスまで水を満たした状態です。濡れたケースに火薬が入ることはありません。ケース 1 個でも計算できます; 最大 10 個の平均を使うとより正確です。アシストは Pcd = 火薬の重量 ÷ 水の重量 × 998 kg/m³ (室温の水) を計算し、水の重量からケース容積も求めます。「適用」を押すと、チェックを入れた値がロードに書き込まれ、確認済みとしてマークされます。" edited="false" />
+ <constant name="GMP_Assist.kPcd_Empty" value="空のケース" edited="false" />
+ <constant name="GMP_Assist.kPcd_Powder" value="火薬の重量" edited="false" />
+ <constant name="GMP_Assist.kPcd_PowderFilled" value="火薬入りのケース" edited="false" />
+ <constant name="GMP_Assist.kPcd_Result" value="かさ密度 (Pcd)" edited="false" />
+ <constant name="GMP_Assist.kPcd_Title" value="アシスト - 計量したケースから求めるかさ密度 (Pcd)" edited="false" />
+ <constant name="GMP_Assist.kPcd_Units" value="重量の単位はすべて {0} です。" edited="false" />
+ <constant name="GMP_Assist.kPcd_Water" value="水の重量" edited="false" />
+ <constant name="GMP_Assist.kPcd_WaterFilled" value="水入りのケース" edited="false" />
+ <constant name="GMP_Assist.kPs_BaseValue" value="弾頭データからの基準値 (参考表示)" edited="false" />
+ <constant name="GMP_Assist.kPs_CaliberType" value="口径の種類" edited="false" />
+ <constant name="GMP_Assist.kPs_Descr" value="**初期圧力**は、内部弾道計算の開始点を決めます。主に、弾頭が動き始める圧力、弾頭をライフリングに押し込むのに必要な力、ケースネックの保持力、プライマーの種類、火薬ロットのばらつき、その他の公差を表します。&#10;&#10;**ほとんどの場合**、初期圧力は**シミュレーションを実測値に合わせる**ために使用します。**OBT ツール**で測定値に校正することもできます。ただし、このような合わせ込みは、使用した銃と現在のロードにのみ有効です。" edited="false" />
+ <constant name="GMP_Assist.kPs_Magnum" value="マグナム" edited="false" />
+ <constant name="GMP_Assist.kPs_Pistol" value="ピストル/リボルバー" edited="false" />
+ <constant name="GMP_Assist.kPs_Pistol0" value="ジャケット弾頭" edited="false" />
+ <constant name="GMP_Assist.kPs_Pistol1" value="鉛弾頭" edited="false" />
+ <constant name="GMP_Assist.kPs_Pistol2" value="鉛弾頭 (軟質)" edited="false" />
+ <constant name="GMP_Assist.kPs_PrimerType" value="プライマーの種類" edited="false" />
+ <constant name="GMP_Assist.kPs_ProjectileType" value="弾頭の種類" edited="false" />
+ <constant name="GMP_Assist.kPs_Result" value="推定初期圧力" edited="false" />
+ <constant name="GMP_Assist.kPs_Rifle" value="ライフル" edited="false" />
+ <constant name="GMP_Assist.kPs_Rifle0" value="ジャケット弾頭" edited="false" />
+ <constant name="GMP_Assist.kPs_Rifle1" value="鉛弾頭 (軟質)" edited="false" />
+ <constant name="GMP_Assist.kPs_Rifle2" value="鉛弾頭 (標準から脆いもの)" edited="false" />
+ <constant name="GMP_Assist.kPs_Rifle3" value="銅/真鍮 (ソリッド) または厚肉" edited="false" />
+ <constant name="GMP_Assist.kPs_Rifle4" value="銅/真鍮 (ソリッド) で細い駆動帯" edited="false" />
+ <constant name="GMP_Assist.kPs_Rifle5" value="銅/真鍮 (ソリッド) で幅広い駆動帯" edited="false" />
+ <constant name="GMP_Assist.kPs_Select" value="選択…" edited="false" />
+ <constant name="GMP_Assist.kPs_Shotgun" value="ショットガン" edited="false" />
+ <constant name="GMP_Assist.kPs_Shotgun0" value="散弾/スラッグ (カップ/ワッド付き)" edited="false" />
+ <constant name="GMP_Assist.kPs_Shotgun1" value="フルボアスラッグ" edited="false" />
+ <constant name="GMP_Assist.kPs_Standard" value="標準" edited="false" />
+ <constant name="GMP_Assist.kPs_Title" value="アシスト - 初期圧力" edited="false" />
+ <constant name="GMP_Assist.kPt_Calculate" value="温度係数を計算" edited="false" />
+ <constant name="GMP_Assist.kPt_Cold" value="低温" edited="false" />
+ <constant name="GMP_Assist.kPt_Descr" value="3 種類の温度で、その火薬を使って測定した初速を入力してください。アシスタントが、シミュレーションをそれらに一致させる低温と高温の温度係数を計算します。" edited="false" />
+ <constant name="GMP_Assist.kPt_Hot" value="高温" edited="false" />
+ <constant name="GMP_Assist.kPt_NeedResult" value="このロードにはまだ結果がありません。計算できるようにロードを修正してから、もう一度お試しください。" edited="false" />
+ <constant name="GMP_Assist.kPt_NeedValues" value="3 つの温度と速度を入力してください (低温は 21 未満、高温は 21 超 60 °C まで)。" edited="false" />
+ <constant name="GMP_Assist.kPt_New" value="新しく計算された係数:" edited="false" />
+ <constant name="GMP_Assist.kPt_NoCold" value="低温の速度に合う低温係数がありません。" edited="false" />
+ <constant name="GMP_Assist.kPt_NoHot" value="高温の速度に合う高温係数がありません。" edited="false" />
+ <constant name="GMP_Assist.kPt_NoValidResult" value="このロードには有効な結果がありません。" edited="false" />
+ <constant name="GMP_Assist.kPt_Normal" value="通常" edited="false" />
+ <constant name="GMP_Assist.kPt_Tcc" value="低温の温度係数 (tcc)" edited="false" />
+ <constant name="GMP_Assist.kPt_Tch" value="高温の温度係数 (tch)" edited="false" />
+ <constant name="GMP_Assist.kPt_Temperature" value="温度" edited="false" />
+ <constant name="GMP_Assist.kPt_Title" value="火薬の温度係数" edited="false" />
+ <constant name="GMP_Assist.kPt_Velocity" value="速度" edited="false" />
+ <constant name="GMP_Assist.kTail_A" value="直径 (A)" edited="false" />
+ <constant name="GMP_Assist.kTail_B" value="直径 (B)" edited="false" />
+ <constant name="GMP_Assist.kTail_Boattail" value="ボートテール" edited="false" />
+ <constant name="GMP_Assist.kTail_Descr" value="このアシストで弾頭後部のサイズを入力します。後部は主に外側または内側に成形されています。どちらの場合も、ケース内の空き容積が変わり、腔内弾道にも影響します。" edited="false" />
+ <constant name="GMP_Assist.kTail_Flatbase" value="フラットベース" edited="false" />
+ <constant name="GMP_Assist.kTail_Hollowbase" value="ホローベース" edited="false" />
+ <constant name="GMP_Assist.kTail_HollowbaseRound" value="ホローベース (半球形)" edited="false" />
+ <constant name="GMP_Assist.kTail_L" value="長さ (L)" edited="false" />
+ <constant name="GMP_Assist.kTail_Title" value="アシスト - 弾頭後部" edited="false" />
+ <constant name="GMP_AutoFit.kBack" value="戻る(_B)" edited="false" />
+ <constant name="GMP_AutoFit.kBetter" value="改善しましたが、すべてのシリーズが目標内ではありません: 最大の差は現在 {0} {1} です (フィット前: {2} {1}、目標: ±{3} {1})。このまま使うことも、戻ってチェックを変えることもできます。" edited="false" />
+ <constant name="GMP_AutoFit.kChange" value="{0}: {1} → {2} ({3})" edited="false" />
+ <constant name="GMP_AutoFit.kChanges" value="変更点:" edited="false" />
+ <constant name="GMP_AutoFit.kChargeHeader" value="装薬量 ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kChecking" value="元の火薬の予測を計算しています…" edited="false" />
+ <constant name="GMP_AutoFit.kClose" value="良いフィットです: チェックしたすべてのシリーズが ±{0} {1} 以内になりました。フィット前の最大の差は {2} {1} でした。" edited="false" />
+ <constant name="GMP_AutoFit.kDontUse" value="使わない(_D)" edited="false" />
+ <constant name="GMP_AutoFit.kFailed" value="計算を実行できませんでした: {0}" edited="false" />
+ <constant name="GMP_AutoFit.kFit" value="フィット(_F)" edited="false" />
+ <constant name="GMP_AutoFit.kFitWith" value="フィットするモデル:" edited="false" />
+ <constant name="GMP_AutoFit.kFromDb" value="データベースの元の火薬から開始します: {0}。" edited="false" />
+ <constant name="GMP_AutoFit.kFromLoad" value="{0} はデータベースにないため、このロードの火薬から開始します。" edited="false" />
+ <constant name="GMP_AutoFit.kFromUser" value="ユーザーデータベースにあるご自分の火薬から開始します: {0}。" edited="false" />
+ <constant name="GMP_AutoFit.kGap" value="差" edited="false" />
+ <constant name="GMP_AutoFit.kGapAfter" value="フィット後の差" edited="false" />
+ <constant name="GMP_AutoFit.kGapTip" value="予測初速から測定初速を引いた値です。プラス: 予測が速すぎます。マイナス: 予測が遅すぎます。" edited="false" />
+ <constant name="GMP_AutoFit.kHelp1" value="各行は、撃って測定した 1 つのシリーズです。表には元の火薬で各シリーズを予測した値が表示され、ツールがおすすめのシリーズにチェックを入れています。別の火薬ロット、別の銃身、または別の温度で撃ったシリーズはチェックを外してください。フィットするモデルにチェックを入れてから、「フィット」をクリックします。" edited="false" />
+ <constant name="GMP_AutoFit.kHelp2" value="Gordon's モデルでは、予測速度がシリーズと一致するまで、ツールが火薬の Ba、a0、k (シリーズに圧力がある場合は z1 と z2 も) を変えます。Kolbe モデルでは Ba を変えます。数分かかることがあります。まだ何も保存されていません。" edited="false" />
+ <constant name="GMP_AutoFit.kHelp3" value="フィット前とフィット後の予測を比べてください。両方のモデルをフィットした場合は、表を切り替えて見比べられます。満足なら「この火薬を使う」をクリックします。元の火薬はそのまま残ります。" edited="false" />
+ <constant name="GMP_AutoFit.kKolbeAdded" value="Kolbe のフィットした Ba が、{1} のユーザーライン「{0}」として保存されました。" edited="false" />
+ <constant name="GMP_AutoFit.kModelGordons" value="Gordon's" edited="false" />
+ <constant name="GMP_AutoFit.kModelKolbe" value="Kolbe" edited="false" />
+ <constant name="GMP_AutoFit.kMuzzleHeader" value="測定値 ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kNeedModel" value="フィットするモデルを 1 つ以上チェックしてください。" edited="false" />
+ <constant name="GMP_AutoFit.kNeedTwo" value="シリーズを 2 つ以上チェックしてください。" edited="false" />
+ <constant name="GMP_AutoFit.kNoKolbe" value="Kolbe モデルはフィットできません: この火薬には、出発点となる Kolbe の Ba がありません。" edited="false" />
+ <constant name="GMP_AutoFit.kNoStrings" value="このロードには測定したシリーズがありません。先に測定結果タブにクロノのシリーズを追加してから、もう一度お試しください。" edited="false" />
+ <constant name="GMP_AutoFit.kNotSavedGordons" value="Gordon's モデル: フィットで改善しなかったため、保存されません。" edited="false" />
+ <constant name="GMP_AutoFit.kNotSavedKolbe" value="Kolbe モデル: フィットで改善しなかったため、保存されません。" edited="false" />
+ <constant name="GMP_AutoFit.kNotStraight" value="チェックしたシリーズの差が直線上に並ばないため、1 つの火薬ですべてに合わない可能性があります。下端または上端のシリーズのチェックを外してみてください。" edited="false" />
+ <constant name="GMP_AutoFit.kProgressModel" value="{0}: {1} 回目 (最大 {2} 回)…" edited="false" />
+ <constant name="GMP_AutoFit.kRange" value="フィットした火薬は、フィットした範囲である {0}～{1} {2} の装薬量でのみ信頼してください。" edited="false" />
+ <constant name="GMP_AutoFit.kSaveAs" value="Gordon's モデル: 「この火薬を使う」を押すと、フィット結果がユーザーデータベースに「{0}」として保存され、このロードに入ります (元に戻すで取り消せます)。Gordon's のデータベースは変更されません。" edited="false" />
+ <constant name="GMP_AutoFit.kSaveAsKolbe" value="Kolbe モデル: 「この火薬を使う」を押すと、フィットした Ba が Kolbe 火薬リストの {1} のユーザーライン「{0}」として保存され、このロードに入ります。" edited="false" />
+ <constant name="GMP_AutoFit.kShow" value="表とグラフの表示:" edited="false" />
+ <constant name="GMP_AutoFit.kSimAfterHeader" value="フィット後 ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kSimHeader" value="予測 ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kStep1" value="ステップ 1/3: フィットするシリーズを選ぶ" edited="false" />
+ <constant name="GMP_AutoFit.kStep2" value="ステップ 2/3: フィット中" edited="false" />
+ <constant name="GMP_AutoFit.kStep3" value="ステップ 3/3: 結果を確認する" edited="false" />
+ <constant name="GMP_AutoFit.kStop" value="停止(_S)" edited="false" />
+ <constant name="GMP_AutoFit.kStopped" value="フィットを停止しました。何も変更されていません。" edited="false" />
+ <constant name="GMP_AutoFit.kSuggested" value="おすすめ: {1}～{2} {3} の {0} 個のシリーズ。この範囲では予測がデータの形に沿っています。チェックは変更できます。" edited="false" />
+ <constant name="GMP_AutoFit.kTicked" value="{0} 個のシリーズにチェック。平均の差 {1} {2}、最大の差 {3} {2}。目標はすべての差が ±{4} {2} 以内です。" edited="false" />
+ <constant name="GMP_AutoFit.kTitle" value="自動フィット" edited="false" />
+ <constant name="GMP_AutoFit.kUse" value="この火薬を使う(_U)" edited="false" />
+ <constant name="GMP_AutoFit.kUse_Column" value="使用" edited="false" />
+ <constant name="GMP_AutoFit.kWorse" value="フィットは効果がありませんでした: 最大の差は {0} {1} です (フィット前: {2} {1})。戻ってチェックを変えるか、元の火薬をそのまま使ってください。" edited="false" />
+ <constant name="GMP_Ballistic.kAeroJump" value="空力ジャンプ" edited="false" />
+ <constant name="GMP_Ballistic.kAzimuth" value="方位角" edited="false" />
+ <constant name="GMP_Ballistic.kBullet" value="弾頭 (ロードから取得、ロードには保存されません)" edited="false" />
+ <constant name="GMP_Ballistic.kColDrop" value="落下 ({0})" edited="false" />
+ <constant name="GMP_Ballistic.kColElevMil" value="仰角 (mil)" edited="false" />
+ <constant name="GMP_Ballistic.kColElevMoa" value="仰角 (MOA)" edited="false" />
+ <constant name="GMP_Ballistic.kColEnergy" value="エネルギー ({0})" edited="false" />
+ <constant name="GMP_Ballistic.kColMach" value="マッハ" edited="false" />
+ <constant name="GMP_Ballistic.kColRange" value="距離 ({0})" edited="false" />
+ <constant name="GMP_Ballistic.kColTime" value="時間 (s)" edited="false" />
+ <constant name="GMP_Ballistic.kColVelocity" value="速度 ({0})" edited="false" />
+ <constant name="GMP_Ballistic.kColWind" value="風による偏流 ({0})" edited="false" />
+ <constant name="GMP_Ballistic.kColWindMil" value="風 (mil)" edited="false" />
+ <constant name="GMP_Ballistic.kColWindMoa" value="風 (MOA)" edited="false" />
+ <constant name="GMP_Ballistic.kConditions" value="条件" edited="false" />
+ <constant name="GMP_Ballistic.kCopyTable" value="表をコピー" edited="false" />
+ <constant name="GMP_Ballistic.kCoriolis" value="コリオリ" edited="false" />
+ <constant name="GMP_Ballistic.kCorrections" value="補正" edited="false" />
+ <constant name="GMP_Ballistic.kDiameter" value="直径" edited="false" />
+ <constant name="GMP_Ballistic.kDragModel" value="抗力モデル" edited="false" />
+ <constant name="GMP_Ballistic.kExportCsv" value="CSV としてエクスポート…" edited="false" />
+ <constant name="GMP_Ballistic.kG1" value="G1 BC" edited="false" />
+ <constant name="GMP_Ballistic.kG7" value="G7 BC" edited="false" />
+ <constant name="GMP_Ballistic.kHintMax" value="0 より大きく {0} 以下の数値を入力してください。" edited="false" />
+ <constant name="GMP_Ballistic.kHintNonNegative" value="0 以上の数値を入力してください。" edited="false" />
+ <constant name="GMP_Ballistic.kHintOptional" value="0 より大きい数値を入力するか、空欄のままにしてください。" edited="false" />
+ <constant name="GMP_Ballistic.kHintPositive" value="0 より大きい数値を入力してください。" edited="false" />
+ <constant name="GMP_Ballistic.kHintRange" value="{0} から {1} までの数値を入力してください。" edited="false" />
+ <constant name="GMP_Ballistic.kHumidity" value="湿度" edited="false" />
+ <constant name="GMP_Ballistic.kInclination" value="射角" edited="false" />
+ <constant name="GMP_Ballistic.kInvalid" value="赤い欄を確認してください。" edited="false" />
+ <constant name="GMP_Ballistic.kLatitude" value="緯度" edited="false" />
+ <constant name="GMP_Ballistic.kLength" value="長さ" edited="false" />
+ <constant name="GMP_Ballistic.kMvCustom" value="カスタム" edited="false" />
+ <constant name="GMP_Ballistic.kMvMeasured" value="{0} – {1}" edited="false" />
+ <constant name="GMP_Ballistic.kMvSimulated" value="シミュレーション: {0}" edited="false" />
+ <constant name="GMP_Ballistic.kMvSource" value="初速" edited="false" />
+ <constant name="GMP_Ballistic.kMvValue" value="速度" edited="false" />
+ <constant name="GMP_Ballistic.kNeedBc" value="このロードには、この抗力モデル用の BC がありません。入力するか、もう一方のモデルを選択してください。" edited="false" />
+ <constant name="GMP_Ballistic.kNoPowderTemp" value="この火薬温度ではシミュレーション結果がありません。" edited="false" />
+ <constant name="GMP_Ballistic.kNoSolution" value="この入力では弾道が得られません (ゼロイン距離が届かない可能性があります)。" edited="false" />
+ <constant name="GMP_Ballistic.kPowderTemp" value="火薬温度" edited="false" />
+ <constant name="GMP_Ballistic.kPowderTempCorrection" value="この火薬温度に合わせて初速を補正 (シミュレーション)" edited="false" />
+ <constant name="GMP_Ballistic.kRangeMax" value="まで" edited="false" />
+ <constant name="GMP_Ballistic.kRangeStart" value="表の開始距離" edited="false" />
+ <constant name="GMP_Ballistic.kRangeStep" value="間隔" edited="false" />
+ <constant name="GMP_Ballistic.kRifle" value="ライフルとスコープ" edited="false" />
+ <constant name="GMP_Ballistic.kRightHand" value="右ねじれ" edited="false" />
+ <constant name="GMP_Ballistic.kSightHeight" value="照準器の高さ" edited="false" />
+ <constant name="GMP_Ballistic.kSpinDrift" value="スピンドリフト" edited="false" />
+ <constant name="GMP_Ballistic.kSubsonic" value="{0} 亜音速" edited="false" />
+ <constant name="GMP_Ballistic.kSummaryMv" value="初速 {0} {1}" edited="false" />
+ <constant name="GMP_Ballistic.kSummarySg" value="安定性 Sg {0} (Miller)" edited="false" />
+ <constant name="GMP_Ballistic.kSummaryShort" value="弾頭は最後の距離まで届きません" edited="false" />
+ <constant name="GMP_Ballistic.kSummaryZero" value="ゼロ角度 {0} mil / {1} MOA" edited="false" />
+ <constant name="GMP_Ballistic.kTemperature" value="気温" edited="false" />
+ <constant name="GMP_Ballistic.kTitle" value="弾道計算機" edited="false" />
+ <constant name="GMP_Ballistic.kTooManyRows" value="行数が多すぎます。間隔を広げるか、距離を短くしてください (最大 1000 行)。" edited="false" />
+ <constant name="GMP_Ballistic.kTwist" value="バレルのツイスト" edited="false" />
+ <constant name="GMP_Ballistic.kUseAltitude" value="標高" edited="false" />
+ <constant name="GMP_Ballistic.kUsePressure" value="現地気圧" edited="false" />
+ <constant name="GMP_Ballistic.kWeight" value="弾頭重量" edited="false" />
+ <constant name="GMP_Ballistic.kWindClock" value="風向を時計の文字盤で指定 (12 = 向かい風、3 = 右から); チェックを外すと度数で指定" edited="false" />
+ <constant name="GMP_Ballistic.kWindDirection" value="風向" edited="false" />
+ <constant name="GMP_Ballistic.kWindSpeed" value="風速" edited="false" />
+ <constant name="GMP_Ballistic.kZero" value="ゼロイン距離" edited="false" />
+ <constant name="GMP_BlackPowder.kBarrelLength" value="バレル長" edited="false" />
+ <constant name="GMP_BlackPowder.kBoreDiameter" value="ボア径" edited="false" />
+ <constant name="GMP_BlackPowder.kBulletType" value="弾頭タイプ" edited="false" />
+ <constant name="GMP_BlackPowder.kBulletWeight" value="弾頭重量" edited="false" />
+ <constant name="GMP_BlackPowder.kCartridge" value="黒色火薬カートリッジ" edited="false" />
+ <constant name="GMP_BlackPowder.kClose" value="閉じる(_C)" edited="false" />
+ <constant name="GMP_BlackPowder.kDescr" value="黒色火薬銃 (前装銃とカートリッジ銃の両方) で、弾頭が銃口を離れる速度を推定します。これは Don Miller の公式を Gordon が独自に改良したものです。出典: &quot;Black Powder Cartridge News&quot; No. 76、2011 年冬号、27–30 ページ。" edited="false" />
+ <constant name="GMP_BlackPowder.kFormula" value="式" edited="false" />
+ <constant name="GMP_BlackPowder.kGrain" value="gr" edited="false" />
+ <constant name="GMP_BlackPowder.kGraphs" value="グラフ" edited="false" />
+ <constant name="GMP_BlackPowder.kGraphsTip" value="Kolbe モデルの圧力と速度のグラフ（ボア径が必要）" edited="false" />
+ <constant name="GMP_BlackPowder.kGraphsTitle" value="Kolbe モデル: 圧力と速度" edited="false" />
+ <constant name="GMP_BlackPowder.kInch" value="in" edited="false" />
+ <constant name="GMP_BlackPowder.kKolbe" value="Kolbe モデル: {0} m/s ({1} ft/s)、ピーク {2} bar ({3} psi)" edited="false" />
+ <constant name="GMP_BlackPowder.kKolbeHint" value="Kolbe モデル: 計算するにはボア径を入力してください" edited="false" />
+ <constant name="GMP_BlackPowder.kMinie" value="ミニエー弾" edited="false" />
+ <constant name="GMP_BlackPowder.kMuzzleLoader" value="先込め銃" edited="false" />
+ <constant name="GMP_BlackPowder.kPowderCharge" value="装薬量" edited="false" />
+ <constant name="GMP_BlackPowder.kPowderType" value="火薬の種類" edited="false" />
+ <constant name="GMP_BlackPowder.kResult" value="結果" edited="false" />
+ <constant name="GMP_BlackPowder.kRoundBall" value="丸弾" edited="false" />
+ <constant name="GMP_BlackPowder.kRoundNose" value="ラウンドノーズ" edited="false" />
+ <constant name="GMP_BlackPowder.kTitle" value="黒色火薬計算" edited="false" />
+ <constant name="GMP_BlackPowder.kVelocity" value="{0} m/s ({1} ft/s)" edited="false" />
+ <constant name="GMP_Bnp1.kAdiTip" value="{0}: ADI Powders Handloaders' Guide 第 6 版 (2013 年)にある最大装薬量の銃口初速に合わせた活発さ。独自の値を使うには Ba を入力してください。" edited="false" />
+ <constant name="GMP_Bnp1.kAlliantTip" value="{0}: Alliant の 2023 年版 Reloader's Guideにある最大装薬量の銃口初速に合わせた活発さ。独自の値を使うには Ba を入力してください。" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearAdiTip" value="欄を空にすると、入力した Ba を破棄し、ADI の装弾データによる値に戻します" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearAlliantTip" value="欄を空にすると、入力した Ba を破棄し、Alliant の装弾データによる値に戻します" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearBookLessTip" value="欄を空にすると、入力した Ba を破棄し、書籍の値から 3%25 減じた値に戻します" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearBookTip" value="欄を空にすると、入力した Ba を破棄し、書籍の値に戻します" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearExplosiaTip" value="欄を空にすると、入力した Ba を破棄し、Explosia の装弾データによる値に戻します" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearHodgdonTip" value="欄を空にすると、入力した Ba を破棄し、Hodgdon のロードデータによる値に戻します" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearLymanTip" value="欄を空にすると、入力した Ba を破棄し、Lyman の装弾データによる値に戻します" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearReloadSwissTip" value="欄を空にすると、入力した Ba を破棄し、Reload Swiss の装弾データによる値に戻します" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearRwsTip" value="欄を空にすると、入力した Ba を破棄し、RWS の装弾データによる値に戻します" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearShootersWorldTip" value="欄を空にすると、入力した Ba を破棄し、Shooters World の装弾データによる値に戻します" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearSomchemTip" value="欄を空にすると、入力した Ba を破棄し、Somchem の装弾データによる値に戻します" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearTip" value="欄を空にすると、入力した Ba を破棄し、Gordon's Reloading Tool から再度取得します" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearVectanTip" value="欄を空にすると、入力した Ba を破棄し、Vectan の装弾データによる値に戻します" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearVihtavuoriTip" value="欄を空にすると、入力した Ba を破棄し、Vihtavuori の装弾データによる値に戻します" edited="false" />
+ <constant name="GMP_Bnp1.kBaClearWesternTip" value="欄を空にすると、入力した Ba を破棄し、Western の装弾データによる値に戻します" edited="false" />
+ <constant name="GMP_Bnp1.kBaPositive" value="Ba は 0 より大きくなければなりません" edited="false" />
+ <constant name="GMP_Bnp1.kBookLessTip" value="{0}: Geoffrey Kolbe 著 &quot;Classical Internal Ballistics&quot; の表 A4.1 による活発さ (許可を得て使用) から 3%25 減じた値。装弾データに合わせるまでこの値を使います。独自の値を使うには Ba を入力してください。" edited="false" />
+ <constant name="GMP_Bnp1.kBookTip" value="{0}: Geoffrey Kolbe 著 &quot;Classical Internal Ballistics&quot; の表 A4.1 による活発さ (許可を得て使用)。独自の値を使うには Ba を入力してください。" edited="false" />
+ <constant name="GMP_Bnp1.kChooseFromList" value="Kolbe 火薬リストから選択" edited="false" />
+ <constant name="GMP_Bnp1.kChooseLine" value="選択…" edited="false" />
+ <constant name="GMP_Bnp1.kEditedTip" value="{0}: Kolbe の既定値。エクストラ ▸ データベースを編集… をオンにして編集済みです。自分の Ba を使うには Ba を入力してください。" edited="false" />
+ <constant name="GMP_Bnp1.kExplosiaTip" value="{0}: Explosia の 2020 年版 Lovex 火薬用 Reloading guideにある最大装薬量の銃口初速に合わせた活発さ。独自の値を使うには Ba を入力してください。" edited="false" />
+ <constant name="GMP_Bnp1.kForceTip" value="Kolbe のモデルが使う火薬の力 (Kolbe の本による): シングルベースは {0} kJ/kg、ダブルベースは {1} kJ/kg。" edited="false" />
+ <constant name="GMP_Bnp1.kGasTip" value="Kolbeモデルが使う値: Kolbeの本にあるとおりベースから決まる等エントロピー指数γ (シングルベース {0}、ダブルベース {1}) と圧力指数n {2}。等エントロピー指数 (k) と圧力指数の行はGordon's Reloading Toolのモデルのものです。" edited="false" />
+ <constant name="GMP_Bnp1.kHodgdonTip" value="{0}: Hodgdon のロードデータの初速に合わせた活発さ。独自の値を使うには Ba を入力してください。" edited="false" />
+ <constant name="GMP_Bnp1.kLineUnnamed" value="ユーザー" edited="false" />
+ <constant name="GMP_Bnp1.kLoadBaTip" value="このロードは固有の Ba をファイルに保持するため、別のコンピューターでも同じ結果になります。" edited="false" />
+ <constant name="GMP_Bnp1.kLoadDiffers" value="このロードは固有の Ba {0} を保持しています (あなたの {1}: {2})" edited="false" />
+ <constant name="GMP_Bnp1.kLoadUsesDefault" value="Kolbe の既定値を使用中 (あなたの {0}: {1})" edited="false" />
+ <constant name="GMP_Bnp1.kLoadUsesDefaultMany" value="Kolbe の既定値を使用中 (ユーザーライン {0} 件)" edited="false" />
+ <constant name="GMP_Bnp1.kLoadUsesSeed" value="初期値を使用中 (あなたの {0}: {1})" edited="false" />
+ <constant name="GMP_Bnp1.kLoadUsesSeedMany" value="初期値を使用中 (ユーザーライン {0} 件)" edited="false" />
+ <constant name="GMP_Bnp1.kLymanTip" value="{0}: Lyman Reloading Handbook 第 44 版にある最大装薬量の銃口初速に合わせた活発さ。独自の値を使うには Ba を入力してください。" edited="false" />
+ <constant name="GMP_Bnp1.kNoEntryYet" value="この火薬にはまだ Kolbe の値がありません; 最初の Kolbe 計算で設定されます" edited="false" />
+ <constant name="GMP_Bnp1.kNotInBookTip" value="この火薬は Kolbe の書籍に載っていません。値は装弾データだけに合わせたものです。" edited="false" />
+ <constant name="GMP_Bnp1.kPaneTip" value="この火薬の位置で Kolbe 火薬リストを開きます。Kolbe の既定値か自分のユーザーラインを選んでください" edited="false" />
+ <constant name="GMP_Bnp1.kQexTip" value="Kolbe の力と γ に対応する爆発熱、力 / (γ − 1): シングルベースは {0} kJ/kg、ダブルベースは {1} kJ/kg。データベースの Qex は Gordon's Reloading Tool のモデルだけが使います。" edited="false" />
+ <constant name="GMP_Bnp1.kReloadSwissTip" value="{0}: Reload Swiss の 2025 年装弾データ (自社の射場試験による)にある最大装薬量の銃口初速に合わせた活発さ。独自の値を使うには Ba を入力してください。" edited="false" />
+ <constant name="GMP_Bnp1.kRwsTip" value="{0}: RWS がオンラインで公開している装弾データにある最大装薬量の銃口初速に合わせた活発さ。独自の値を使うには Ba を入力してください。" edited="false" />
+ <constant name="GMP_Bnp1.kSettingsCovolumeOff" value="熱損失 {0}%25、コボリューム オフ" edited="false" />
+ <constant name="GMP_Bnp1.kSettingsCovolumeOn" value="熱損失 {0}%25、コボリューム オン" edited="false" />
+ <constant name="GMP_Bnp1.kSettingsDiffer" value="この Ba は {0} でキャリブレーションされています; GMP の設定は {1} です。" edited="false" />
+ <constant name="GMP_Bnp1.kShootersWorldTip" value="{0}: Shooters World がオンラインで公開している装弾データにある最大装薬量の銃口初速に合わせた活発さ。独自の値を使うには Ba を入力してください。" edited="false" />
+ <constant name="GMP_Bnp1.kSomchemTip" value="{0}: Somchem がオンラインで公開している装弾データにある最大装薬量の銃口初速に合わせた活発さ。独自の値を使うには Ba を入力してください。" edited="false" />
+ <constant name="GMP_Bnp1.kUseStoreBa" value="{0} を使用" edited="false" />
+ <constant name="GMP_Bnp1.kUsedDefault" value="Kolbe の既定値" edited="false" />
+ <constant name="GMP_Bnp1.kUsedOwn" value="自分の Ba" edited="false" />
+ <constant name="GMP_Bnp1.kUsedSeeded" value="初期値" edited="false" />
+ <constant name="GMP_Bnp1.kVectanTip" value="{0}: Vectan の 2014 年装弾データ表にある最大装薬量の銃口初速に合わせた活発さ。独自の値を使うには Ba を入力してください。" edited="false" />
+ <constant name="GMP_Bnp1.kVihtavuoriTip" value="{0}: Vihtavuori の 2026 年装弾データにある最大装薬量の銃口初速に合わせた活発さ。独自の値を使うには Ba を入力してください。" edited="false" />
+ <constant name="GMP_Bnp1.kWesternTip" value="{0}: Western Powders Handloading Guide 第 8 版にある最大装薬量の銃口初速に合わせた活発さ。独自の値を使うには Ba を入力してください。" edited="false" />
+ <constant name="GMP_Bnp1List.kAddLine" value="ユーザーラインを追加…" edited="false" />
+ <constant name="GMP_Bnp1List.kAddLineTip" value="選択した火薬の下に、名前付きの自分の Ba を追加します。Kolbe の既定値はそのままです。" edited="false" />
+ <constant name="GMP_Bnp1List.kAddLineTitle" value="{0} の新しいユーザーライン" edited="false" />
+ <constant name="GMP_Bnp1List.kAskLineBa" value="Ba (Kolbe の本の単位、bar あたり):" edited="false" />
+ <constant name="GMP_Bnp1List.kAskLineName" value="名前 (例: ライフルとロード):" edited="false" />
+ <constant name="GMP_Bnp1List.kBaTip" value="Kolbe の書籍の単位、bar あたり。火薬ファイルは Gordon's Reloading Tool の単位、工学気圧あたり (×0.980665) で保存するので、ここでの 0.458 はファイルでは 0.44914 です。同じ値です。" edited="false" />
+ <constant name="GMP_Bnp1List.kBase" value="基剤" edited="false" />
+ <constant name="GMP_Bnp1List.kBaseFrom" value="基剤の出典" edited="false" />
+ <constant name="GMP_Bnp1List.kBaseGuessed" value="推定 (Qex)" edited="false" />
+ <constant name="GMP_Bnp1List.kBaseParent" value="{0} と同じ" edited="false" />
+ <constant name="GMP_Bnp1List.kBaseUnverified" value="未確認" edited="false" />
+ <constant name="GMP_Bnp1List.kDelete" value="火薬を削除…" edited="false" />
+ <constant name="GMP_Bnp1List.kDeleteAsk" value="これらの {0} 個の火薬を削除しますか？自分の火薬 (火薬リストも) から、すべてのユーザーラインとともに削除されます。それらを使う開いているロードは値を保持します。" edited="false" />
+ <constant name="GMP_Bnp1List.kDeleteLines" value="ユーザーラインを削除…" edited="false" />
+ <constant name="GMP_Bnp1List.kDeleteLinesAsk" value="これらの {0} 件のユーザーラインを削除しますか？それらを使うロードは Ba を保持します。" edited="false" />
+ <constant name="GMP_Bnp1List.kDeleteLinesAskOne" value="ユーザーライン {0} を削除しますか？それを使うロードは Ba を保持します。" edited="false" />
+ <constant name="GMP_Bnp1List.kDeleteLinesTip" value="選択したユーザーラインを削除します。Kolbe の既定値は削除されず、ロードは与えられた Ba を保持します。" edited="false" />
+ <constant name="GMP_Bnp1List.kDeleteTip" value="選択した火薬のうち自分の火薬 (キャリブレーションまたはフィットしたコピー) と、そのすべてのユーザーラインを削除します。データベースの火薬は削除されません。" edited="false" />
+ <constant name="GMP_Bnp1List.kEmpty" value="一致する火薬はありません。" edited="false" />
+ <constant name="GMP_Bnp1List.kExport" value="既定値を書き出す…" edited="false" />
+ <constant name="GMP_Bnp1List.kExportTip" value="Kolbe の既定値を、確認などのために表計算ソフト用の CSV ファイルとして保存します。" edited="false" />
+ <constant name="GMP_Bnp1List.kExportUser" value="ユーザーラインを書き出す…" edited="false" />
+ <constant name="GMP_Bnp1List.kExportUserTip" value="あなたのユーザーラインをすべて専用の CSV ファイルに保存します。バックアップや、別の GMP への移行に使えます。ファイルから削除した行は読み込まれません。" edited="false" />
+ <constant name="GMP_Bnp1List.kFilter" value="メーカー、火薬、ユーザーラインで絞り込み" edited="false" />
+ <constant name="GMP_Bnp1List.kImport" value="インポート…" edited="false" />
+ <constant name="GMP_Bnp1List.kImportAsk" value="これら {0} 件の変更を適用しますか?" edited="false" />
+ <constant name="GMP_Bnp1List.kImportBad" value="{0} は Kolbe 火薬のファイルではありません。" edited="false" />
+ <constant name="GMP_Bnp1List.kImportNone" value="このファイルは何も変更しません。" edited="false" />
+ <constant name="GMP_Bnp1List.kImportOverwrite" value="インポートすると、変更される各火薬について、Kolbe の既定値 (ベースと Ba) がファイルの値に置き換わります。あなたのユーザーラインはそのまま残ります。" edited="false" />
+ <constant name="GMP_Bnp1List.kImportReplaces" value="{0} を置き換え" edited="false" />
+ <constant name="GMP_Bnp1List.kImportTip" value="どちらのファイルも読み込めます。ユーザーライン: 取り込むものを選べ、Kolbe の既定値はそのまま残ります。Kolbe の既定値: 適用前にすべての変更が一覧表示され、あなたのユーザーラインはそのまま残ります。" edited="false" />
+ <constant name="GMP_Bnp1List.kImportUserDescr" value="チェックしたラインがあなたのユーザーラインに追加されます。同じ火薬と名前のラインが既にある場合は置き換えます。あなたのラインの方が新しいときはチェックされていません。Kolbe の既定値と装弾データは変わりません。" edited="false" />
+ <constant name="GMP_Bnp1List.kImportUserTitle" value="ユーザーラインのインポート" edited="false" />
+ <constant name="GMP_Bnp1List.kKolbeDefaults" value="Kolbe の既定値" edited="false" />
+ <constant name="GMP_Bnp1List.kLine" value="既定値 / ユーザーライン" edited="false" />
+ <constant name="GMP_Bnp1List.kLocked" value="Kolbe の既定値: 変更するには「データベースを編集…」をオンにしてください" edited="false" />
+ <constant name="GMP_Bnp1List.kMaker" value="メーカー" edited="false" />
+ <constant name="GMP_Bnp1List.kNoLoad" value="先にロードを開くか、一番上のロードのロックを解除してください。" edited="false" />
+ <constant name="GMP_Bnp1List.kNoPropellant" value="{0} は火薬データベースにも自分の火薬にもないため、ロードに入れられません。先に自分の火薬に追加してください (ロードデータ ▸ 火薬…)。" edited="false" />
+ <constant name="GMP_Bnp1List.kNote" value="メモ" edited="false" />
+ <constant name="GMP_Bnp1List.kOnlyMine" value="自分のものだけ" edited="false" />
+ <constant name="GMP_Bnp1List.kOpen" value="Kolbe 火薬…" edited="false" />
+ <constant name="GMP_Bnp1List.kRemoveSeeded" value="古い導出エントリを削除 ({0})" edited="false" />
+ <constant name="GMP_Bnp1List.kRemoveSeededTip" value="古いバージョンが Gordon's Reloading Tool から 1 つのロード用に導出したものです。GMP はもう使いません。火薬ファイルからその行だけを削除します。" edited="false" />
+ <constant name="GMP_Bnp1List.kReset" value="初期値に戻す" edited="false" />
+ <constant name="GMP_Bnp1List.kResetAsk" value="{0} 件の Kolbe の既定値を、GMP に付属していた値に戻しますか？" edited="false" />
+ <constant name="GMP_Bnp1List.kResetAskOne" value="{0} の Kolbe の既定値を、GMP に付属していた値に戻しますか？" edited="false" />
+ <constant name="GMP_Bnp1List.kResetTip" value="編集した Kolbe の既定値を、GMP に付属していた値に戻します。ユーザーラインとロードは変更されません。" edited="false" />
+ <constant name="GMP_Bnp1List.kSeeded" value="ロードごとに導出" edited="false" />
+ <constant name="GMP_Bnp1List.kSeededTip" value="初期値なし: Ba は Gordon's Reloading Tool での各ロードの初速から求め、そのロードに保存します。" edited="false" />
+ <constant name="GMP_Bnp1List.kSource" value="出典" edited="false" />
+ <constant name="GMP_Bnp1List.kStartingBa" value="初期 Ba" edited="false" />
+ <constant name="GMP_Bnp1List.kTitle" value="Kolbe 火薬" edited="false" />
+ <constant name="GMP_Bnp1List.kUseTip" value="選択した既定値またはユーザーラインを、一番上のロードに入れます (ダブルクリックでも同じです)" edited="false" />
+ <constant name="GMP_Bnp1List.kYourPropellant" value="自分の火薬" edited="false" />
+ <constant name="GMP_Bnp1List.kYours" value="あなたの値" edited="false" />
+ <constant name="GMP_BringBack.kAll" value="すべてチェック" edited="false" />
+ <constant name="GMP_BringBack.kBnp1Powder" value="Kolbe 火薬" edited="false" />
+ <constant name="GMP_BringBack.kBring" value="取り込む" edited="false" />
+ <constant name="GMP_BringBack.kBullet" value="弾頭" edited="false" />
+ <constant name="GMP_BringBack.kCaliber" value="口径" edited="false" />
+ <constant name="GMP_BringBack.kChange" value="変更" edited="false" />
+ <constant name="GMP_BringBack.kChanged" value="変更 (同じ日)" edited="false" />
+ <constant name="GMP_BringBack.kDescr" value="もう一方のコピーが追加または変更した内容です。チェックした行がこのコピーに取り込まれます。このコピーのほうが後で変更した行にはチェックが付きません。何も削除されず、置き換えられたファイルは .bak コピーが残り、もう一方のコピーは読み取りのみです。" edited="false" />
+ <constant name="GMP_BringBack.kDone" value="{0} 件のエントリと {1} 個のファイルを取り込みました。" edited="false" />
+ <constant name="GMP_BringBack.kFailed" value="取り込めませんでした:&#10;{0}" edited="false" />
+ <constant name="GMP_BringBack.kFile" value="ファイル" edited="false" />
+ <constant name="GMP_BringBack.kFrom" value="取り込み元: {0}" edited="false" />
+ <constant name="GMP_BringBack.kGun" value="銃" edited="false" />
+ <constant name="GMP_BringBack.kLoad" value="ロード" edited="false" />
+ <constant name="GMP_BringBack.kName" value="名前" edited="false" />
+ <constant name="GMP_BringBack.kNew" value="新規" edited="false" />
+ <constant name="GMP_BringBack.kNewer" value="向こうが後で変更" edited="false" />
+ <constant name="GMP_BringBack.kNone" value="すべて解除" edited="false" />
+ <constant name="GMP_BringBack.kNotFound" value="{0} に GMP のデータが見つかりませんでした。USB メモリの GRTMultiPlatform フォルダー、またはその中の UserData フォルダーを選択してください。" edited="false" />
+ <constant name="GMP_BringBack.kNothing" value="取り込むものはありません: {0} には、このコピーにないもの、または異なるものはありません。" edited="false" />
+ <constant name="GMP_BringBack.kOlder" value="こちらが後で変更" edited="false" />
+ <constant name="GMP_BringBack.kPick" value="もう一方のコピーの GRTMultiPlatform フォルダー (USB メモリ上) または UserData フォルダーを選択してください" edited="false" />
+ <constant name="GMP_BringBack.kPowder" value="火薬" edited="false" />
+ <constant name="GMP_BringBack.kSame" value="これはこのコピー自身のフォルダーです。もう一方のコピーのフォルダー (USB メモリ上) を選択してください。" edited="false" />
+ <constant name="GMP_BringBack.kTitle" value="変更を取り込む" edited="false" />
+ <constant name="GMP_BringBack.kUnreadable" value="もう一方のコピーを読み取れませんでした: {0}" edited="false" />
+ <constant name="GMP_BringBack.kWhat" value="種類" edited="false" />
+ <constant name="GMP_BurnRate.kAgainst" value="{0} との差" edited="false" />
+ <constant name="GMP_BurnRate.kBrisance" value="猛度順" edited="false" />
+ <constant name="GMP_BurnRate.kByMaker" value="メーカー別の表" edited="false" />
+ <constant name="GMP_BurnRate.kCombined" value="猛度 &amp; 漸進性 (複合)" edited="false" />
+ <constant name="GMP_BurnRate.kFaster" value="速い" edited="false" />
+ <constant name="GMP_BurnRate.kInLoad" value="現在のロードで使用" edited="false" />
+ <constant name="GMP_BurnRate.kList" value="順位リスト" edited="false" />
+ <constant name="GMP_BurnRate.kLot" value="ロット" edited="false" />
+ <constant name="GMP_BurnRate.kNote" value="重要なお知らせ:&#10;&#10;相対燃焼速度の表は、各メーカー間のおおまかな目安にすぎません。この表は、圧力曲線における火薬の立ち上がりの速さについては何も示していません。表の中で同じ位置にある火薬が、特定の火薬の 1:1 の代替品になるとは限りません。&#10;&#10;燃焼速度のグラフは Gordon's Reloading Tool 独自のものです。&#10;&#10;燃焼速度の表を算出するための標準はありません。そのため、メーカーが公開している表と Gordon's Reloading Tool の表は異なる場合があります。Gordon's Reloading Tool で使用している計算式はドキュメントに記載されています。" edited="false" />
+ <constant name="GMP_BurnRate.kNoteCheck" value="今後は表示しない" edited="false" />
+ <constant name="GMP_BurnRate.kNoteTitle" value="重要なお知らせ" edited="false" />
+ <constant name="GMP_BurnRate.kPlaceTip" value="1 = 最も速い" edited="false" />
+ <constant name="GMP_BurnRate.kProgressivity" value="漸進性順" edited="false" />
+ <constant name="GMP_BurnRate.kSearch" value="火薬、メーカー、ロットを検索" edited="false" />
+ <constant name="GMP_BurnRate.kSlower" value="遅い" edited="false" />
+ <constant name="GMP_BurnRate.kTitle" value="火薬の燃焼速度グラフ - F1 キーでヘルプを表示" edited="false" />
+ <constant name="GMP_BurnRate.kYourLoad" value="現在のロード: {0}" edited="false" />
+ <constant name="GMP_Cad.kBarrel" value="バレル" edited="false" />
+ <constant name="GMP_Cad.kBeginOfRifling" value="ライフリング始点" edited="false" />
+ <constant name="GMP_Cad.kBreech" value="ブリーチ" edited="false" />
+ <constant name="GMP_Cad.kCartridgeTitle" value="カートリッジ (最大)" edited="false" />
+ <constant name="GMP_Cad.kCaseHead" value="ケースヘッド" edited="false" />
+ <constant name="GMP_Cad.kChamberTitle" value="チャンバー (最小)" edited="false" />
+ <constant name="GMP_Cad.kCollar" value="ネック" edited="false" />
+ <constant name="GMP_Cad.kDate" value="日付" edited="false" />
+ <constant name="GMP_Cad.kHeadspace" value="ヘッドスペース" edited="false" />
+ <constant name="GMP_Cad.kJunctionCone" value="ショルダーコーン" edited="false" />
+ <constant name="GMP_Cad.kLengths" value="長さ" edited="false" />
+ <constant name="GMP_Cad.kPowderChamber" value="薬室(パウダーチャンバー)" edited="false" />
+ <constant name="GMP_Cad.kPressuresEnergy" value="圧力、エネルギー" edited="false" />
+ <constant name="GMP_Cad.kProjectile" value="弾頭" edited="false" />
+ <constant name="GMP_Cad.kRevDate" value="改訂日" edited="false" />
+ <constant name="GMP_Cad.kRifling" value="ライフリング" edited="false" />
+ <constant name="GMP_Cad.kScale" value="スケール" edited="false" />
+ <constant name="GMP_Cad.kStandard" value="標準" edited="false" />
+ <constant name="GMP_Cad.kType" value="種類" edited="false" />
+ <constant name="GMP_Calibration.kAbort" value="中止" edited="false" />
+ <constant name="GMP_Calibration.kAborted" value="{0} 回の実行後にフィットを中止しました。これまでの最良のモデルを表示しています。" edited="false" />
+ <constant name="GMP_Calibration.kAddFiles" value="ロードファイルを追加" edited="false" />
+ <constant name="GMP_Calibration.kAddFilesButton" value="ファイルを追加…" edited="false" />
+ <constant name="GMP_Calibration.kAddFromFiles" value="ファイルから(_F)…" edited="false" />
+ <constant name="GMP_Calibration.kAddOpenLoads" value="開いているロードから(_L)" edited="false" />
+ <constant name="GMP_Calibration.kApplied" value="{0}: 書き込みました。" edited="false" />
+ <constant name="GMP_Calibration.kApply" value="適用" edited="false" />
+ <constant name="GMP_Calibration.kApplyConfirm" value="キャリブレーションした火薬をこれらのロードファイルに反映しますか? 装薬量とラダーはそのまま残ります。&#10;&#10;{0}" edited="false" />
+ <constant name="GMP_Calibration.kApplyFailed" value="{0}: 書き込めませんでした ({1})。" edited="false" />
+ <constant name="GMP_Calibration.kApplyFiles" value="ロードファイルに適用" edited="false" />
+ <constant name="GMP_Calibration.kBaOnly" value="Ba のみ" edited="false" />
+ <constant name="GMP_Calibration.kBaOnlyTip" value="Ba 以外のすべてのロックにチェックを入れ、フィットが Ba だけを動かすようにします。装填に速度しかない場合に勧められる方法です。チェックは後で変更できます。" edited="false" />
+ <constant name="GMP_Calibration.kBnp1Chrono" value="クロノグラフ: 銃口から {0} (エクストラ ▸ 最適バレルタイム (OBT) で設定)" edited="false" />
+ <constant name="GMP_Calibration.kBnp1ChronoNoBc" value="クロノグラフ: 銃口から {0}。ただしロードに弾頭 BC がないため、速度は測定どおりです" edited="false" />
+ <constant name="GMP_Calibration.kBnp1ChronoNone" value="クロノグラフ: 銃口 (エクストラ ▸ 最適バレルタイム (OBT) で設定)" edited="false" />
+ <constant name="GMP_Calibration.kBnp1CovolumeOff" value="コボリューム: オフ (モデル ▸ コボリューム)" edited="false" />
+ <constant name="GMP_Calibration.kBnp1CovolumeOn" value="コボリューム: オン" edited="false" />
+ <constant name="GMP_Calibration.kBnp1Fit" value="Kolbe モデル: フィットは Ba だけを動かします; 保存すると名前付きのユーザーラインが Kolbe 火薬リストに追加されます。Kolbe の既定値と Gordon's Reloading Tool のデータベースはそのままです。" edited="false" />
+ <constant name="GMP_Calibration.kBnp1FitStart" value="フィットは保存値ではなく、火薬の元の Ba ({0}) から開始しました。" edited="false" />
+ <constant name="GMP_Calibration.kBnp1HeatLoss" value="熱損失: Kolbe の {0}%25 (モデル ▸ 熱損失)" edited="false" />
+ <constant name="GMP_Calibration.kBnp1Hint" value="Kolbe は固定の形状関数を使用し、Ba のみをフィットします。左側に Ba を入力するか、フィットを押してください。" edited="false" />
+ <constant name="GMP_Calibration.kBnp1Manual" value="マニュアルのロードから Ba を求める: マニュアルの表にある弾頭ごとに 1 つのロードファイルを作成します (その COAL、指定がなければ 24 in. のバレル)。その測定結果 (+ タブ) に、マニュアルの装薬量 (開始と最大) ごとに 1 つの装薬量を追加し、それぞれにマニュアルの速度で 1 発を入れ、圧力は 0 のままにします。ここにファイルを追加し、フィットを押してから保存を押します。その後、保存したユーザーラインを Kolbe 火薬リストで選ぶと、ロードで使えます。" edited="false" />
+ <constant name="GMP_Calibration.kBnp1NoBa" value="この火薬には Kolbe の Ba がなく、Gordon's Reloading Tool から取得することもできませんでした; Kolbe モデルを実行するには Ba を入力してください。" edited="false" />
+ <constant name="GMP_Calibration.kBnp1Saved" value="{0}: ユーザーラインとして Kolbe 火薬リストに保存しました。" edited="false" />
+ <constant name="GMP_Calibration.kBnp1Warnings" value="Kolbe モデルデータの警告" edited="false" />
+ <constant name="GMP_Calibration.kClear" value="クリア" edited="false" />
+ <constant name="GMP_Calibration.kClearConfirm" value="リストからすべてのファイルを削除しますか? ファイル自体は変更されません。" edited="false" />
+ <constant name="GMP_Calibration.kCloseAnyway" value="閉じる" edited="false" />
+ <constant name="GMP_Calibration.kCloseUnsaved" value="モデルはまだ保存も、ロードファイルへの適用もされていません。閉じて破棄しますか?" edited="false" />
+ <constant name="GMP_Calibration.kCopy" value="コピーを保存" edited="false" />
+ <constant name="GMP_Calibration.kDuplicates" value="{0}: 同じ装薬（同じ質量と同じショット）が複数のタブにあるため、1回だけ数えます。除外: {1}。" edited="false" />
+ <constant name="GMP_Calibration.kEmpty" value="ロードファイルがまだありません。「ファイルを追加…」をクリックするか、ここにロードファイルをドロップしてください: 速度 (と圧力) を測定した、1 種類の火薬のロードです。その後、フィットを押してください。" edited="false" />
+ <constant name="GMP_Calibration.kFailed" value="失敗" edited="false" />
+ <constant name="GMP_Calibration.kFiles" value="ロードファイル" edited="false" />
+ <constant name="GMP_Calibration.kFit" value="フィット" edited="false" />
+ <constant name="GMP_Calibration.kFitDropped" value="{0} のフィットを破棄しました。実行中に別の火薬が選択されました。" edited="false" />
+ <constant name="GMP_Calibration.kFitted" value="{0} 回の実行後にフィットが完了しました。スコア {1}。" edited="false" />
+ <constant name="GMP_Calibration.kFitting" value="フィット: {1} 回中 {0} 回目の実行、最良スコア {2}。" edited="false" />
+ <constant name="GMP_Calibration.kHint" value="Ba、z1、z2 のハンドルをドラッグするか、値を入力してください。Shift を押しながら z1 をドラッグすると a0 が保たれます。" edited="false" />
+ <constant name="GMP_Calibration.kLocked" value="ロック" edited="false" />
+ <constant name="GMP_Calibration.kModelLog" value="{0}: {1}" edited="false" />
+ <constant name="GMP_Calibration.kNoPressure" value="圧力なし" edited="false" />
+ <constant name="GMP_Calibration.kNoRange" value="範囲の制限なし" edited="false" />
+ <constant name="GMP_Calibration.kOffsets" value="オフセット" edited="false" />
+ <constant name="GMP_Calibration.kOptions" value="オプション" edited="false" />
+ <constant name="GMP_Calibration.kPressureWeight" value="圧力の重み (0 = 速度のみ、1 = 同等)" edited="false" />
+ <constant name="GMP_Calibration.kPtTip" value="オフセットは、各ファイルをそれぞれの火薬温度で実行します。ロードファイルに適用すると、この値がすべてのファイルに書き込まれます。" edited="false" />
+ <constant name="GMP_Calibration.kRange" value="範囲 {0} から {1}" edited="false" />
+ <constant name="GMP_Calibration.kRemove" value="削除" edited="false" />
+ <constant name="GMP_Calibration.kRemoveTip" value="選択したファイル、または火薬とそのすべてのファイルをリストから外します (Delete)。ファイルは変更されません。" edited="false" />
+ <constant name="GMP_Calibration.kReset" value="リセット" edited="false" />
+ <constant name="GMP_Calibration.kRowDetail" value="{0} → {1} {2}   {3} → {4} {5}   最大の {6}%25   {7}%25 燃焼" edited="false" />
+ <constant name="GMP_Calibration.kSaveAsk" value="「{0}」は既にユーザーデータベースにあります。キャリブレーションした値で更新しますか? それとも日付付きのコピーを保存しますか?" edited="false" />
+ <constant name="GMP_Calibration.kSaveFirst" value="先にロードを保存してください。火薬キャリブレーションは、保存済みのロードファイルに対して動作します。" edited="false" />
+ <constant name="GMP_Calibration.kSaveUserDb" value="ユーザーデータベースに保存" edited="false" />
+ <constant name="GMP_Calibration.kSaved" value="{0}: ユーザーデータベースに保存しました。" edited="false" />
+ <constant name="GMP_Calibration.kSwitchAnyway" value="別の火薬を表示" edited="false" />
+ <constant name="GMP_Calibration.kSwitchUnsaved" value="モデルはまだ保存も、ロードファイルへの適用もされていません。別の火薬を表示して破棄しますか?" edited="false" />
+ <constant name="GMP_Calibration.kTitle" value="火薬モデルの解析 &amp; キャリブレーション" edited="false" />
+ <constant name="GMP_Calibration.kUndo" value="元に戻す" edited="false" />
+ <constant name="GMP_Calibration.kUndoChanged" value="{0}: その後変更されているため、そのままにしました。" edited="false" />
+ <constant name="GMP_Calibration.kUndoFailed" value="{0}: 元に戻せませんでした ({1})。" edited="false" />
+ <constant name="GMP_Calibration.kUndoTip" value="このウィンドウで最後に行った保存または適用を取り消します: ロードファイル、ユーザーデータベースのエントリ、または Kolbe の値が元の状態に戻ります。画面上の値はそのまま残るので、もう一度保存または適用できます。" edited="false" />
+ <constant name="GMP_Calibration.kUndoneBnp1" value="{0}: Kolbe のベースと Ba を元の状態に戻しました。" edited="false" />
+ <constant name="GMP_Calibration.kUndoneCopy" value="{0}: ユーザーデータベースから再び削除しました。" edited="false" />
+ <constant name="GMP_Calibration.kUndoneEntry" value="{0}: ユーザーデータベースのエントリを元の状態に戻しました。" edited="false" />
+ <constant name="GMP_Calibration.kUndoneFile" value="{0}: 元の状態に戻しました。" edited="false" />
+ <constant name="GMP_Calibration.kUnreadable" value="{0}" edited="false" />
+ <constant name="GMP_Calibration.kUpdate" value="更新" edited="false" />
+ <constant name="GMP_Calibration.kWarnNoPressure" value="測定圧力のある装填がありません。速度だけではこれらの値は決まりません（圧力が 20–40%25 ずれることがあります）。ロックするか、測定圧力を追加してください。" edited="false" />
+ <constant name="GMP_Calibration.kWarnPcSmokeless" value="無煙火薬の通常の {0}–{1} {2} の範囲外" edited="false" />
+ <constant name="GMP_Calibration.kWarnings" value="装填データの警告" edited="false" />
+ <constant name="GMP_Cd.kClose" value="閉じる(_C)" edited="false" />
+ <constant name="GMP_Cd.kDeviation" value="偏差が大きすぎるようです。(チャンバー / カートリッジ)" edited="false" />
+ <constant name="GMP_Cd.kDrawing" value="カートリッジ図面" edited="false" />
+ <constant name="GMP_Cd.kDrawingBoth" value="カートリッジ + チャンバー" edited="false" />
+ <constant name="GMP_Cd.kDuplicate" value="「{0}」は既に存在します。別の名前を選択してください。" edited="false" />
+ <constant name="GMP_Cd.kEditText" value="大きなウィンドウで編集" edited="false" />
+ <constant name="GMP_Cd.kF_EE" value="EE" edited="false" />
+ <constant name="GMP_Cd.kF_M" value="M" edited="false" />
+ <constant name="GMP_Cd.kF_PE" value="PE" edited="false" />
+ <constant name="GMP_Cd.kF_PK" value="PK" edited="false" />
+ <constant name="GMP_Cd.kF_Pmax" value="Pmax" edited="false" />
+ <constant name="GMP_Cd.kF_altname" value="別名称" edited="false" />
+ <constant name="GMP_Cd.kF_cby" value="作成者" edited="false" />
+ <constant name="GMP_Cd.kF_cipdate" value="日付 (yyyy-mm-dd)" edited="false" />
+ <constant name="GMP_Cd.kF_cipname" value="名前/呼称" edited="false" />
+ <constant name="GMP_Cd.kF_ciporigin" value="原点" edited="false" />
+ <constant name="GMP_Cd.kF_cippdf" value="データシートの URL" edited="false" />
+ <constant name="GMP_Cd.kF_ciprevdate" value="改訂日 (yyyy-mm-dd)" edited="false" />
+ <constant name="GMP_Cd.kF_ciptype" value="種類" edited="false" />
+ <constant name="GMP_Cd.kF_descr" value="説明/メモ" edited="false" />
+ <constant name="GMP_Cd.kF_mby" value="エディター" edited="false" />
+ <constant name="GMP_Cd.kF_sebert" value="Sebert 係数" edited="false" />
+ <constant name="GMP_Cd.kF_standard" value="標準" edited="false" />
+ <constant name="GMP_Cd.kF_status" value="状態" edited="false" />
+ <constant name="GMP_Cd.kG_Barrel" value="バレル" edited="false" />
+ <constant name="GMP_Cd.kG_Breech" value="ブリーチ" edited="false" />
+ <constant name="GMP_Cd.kG_Bullet" value="弾頭" edited="false" />
+ <constant name="GMP_Cd.kG_CaseHead" value="ケースヘッド" edited="false" />
+ <constant name="GMP_Cd.kG_CasePowderChamber" value="薬室(パウダーチャンバー)" edited="false" />
+ <constant name="GMP_Cd.kG_Coefficients" value="係数" edited="false" />
+ <constant name="GMP_Cd.kG_Collar" value="ネック" edited="false" />
+ <constant name="GMP_Cd.kG_Definition" value="定義" edited="false" />
+ <constant name="GMP_Cd.kG_Grooves" value="グルーブ" edited="false" />
+ <constant name="GMP_Cd.kG_Headspace" value="ヘッドスペース" edited="false" />
+ <constant name="GMP_Cd.kG_Info" value="情報" edited="false" />
+ <constant name="GMP_Cd.kG_JunctionCone" value="ショルダーコーン" edited="false" />
+ <constant name="GMP_Cd.kG_Lengths" value="長さ" edited="false" />
+ <constant name="GMP_Cd.kG_Neck" value="ケースネック" edited="false" />
+ <constant name="GMP_Cd.kG_PowderChamber" value="薬室(パウダーチャンバー)" edited="false" />
+ <constant name="GMP_Cd.kG_Pressures" value="圧力、エネルギー" edited="false" />
+ <constant name="GMP_Cd.kG_Rifling" value="ライフリング始点" edited="false" />
+ <constant name="GMP_Cd.kG_Shoulder" value="ショルダーコーン" edited="false" />
+ <constant name="GMP_Cd.kGordonsChanged" value="「{0}」は、ここで開いた後に Gordon 側で変更されました (または変更が元に戻されました)。このバージョンで上書きしますか?" edited="false" />
+ <constant name="GMP_Cd.kImpossible" value="物理的にありえないようです。." edited="false" />
+ <constant name="GMP_Cd.kInfoDb" value="データベースのエントリの口径データを変更しています。" edited="false" />
+ <constant name="GMP_Cd.kInfoFile" value="外部ファイルの口径仕様を編集しています。" edited="false" />
+ <constant name="GMP_Cd.kInfoGordons" value="「データベースを編集」はオンです。保存すると Gordon 側のこのエントリが変更されます。" edited="false" />
+ <constant name="GMP_Cd.kInfoTab" value=".grtload ファイルに保存されている口径データを変更しています。" edited="false" />
+ <constant name="GMP_Cd.kInvalid" value="入力値が無効です。." edited="false" />
+ <constant name="GMP_Cd.kMissing" value="入力値がありません。." edited="false" />
+ <constant name="GMP_Cd.kNoCaliber" value="{0} に一致するエントリがありません" edited="false" />
+ <constant name="GMP_Cd.kNotANumber" value="{0}: 「{1}」は数値ではありません。修正してから、もう一度保存してください。" edited="false" />
+ <constant name="GMP_Cd.kOpenTitle" value="口径を開く" edited="false" />
+ <constant name="GMP_Cd.kPiezoHole" value="ピエゾセンサー用の穴" edited="false" />
+ <constant name="GMP_Cd.kSaveTitle" value="口径を保存" edited="false" />
+ <constant name="GMP_Cd.kStatusDb" value="口径を編集 (データベース): {0}" edited="false" />
+ <constant name="GMP_Cd.kStatusGordons" value="口径を編集 (Gordon 側): {0}" edited="false" />
+ <constant name="GMP_Cd.kStatusTab" value="口径を編集 ({0})" edited="false" />
+ <constant name="GMP_Cd.kTabCartridge" value="カートリッジ" edited="false" />
+ <constant name="GMP_Cd.kTabChamber" value="チャンバー" edited="false" />
+ <constant name="GMP_Cd.kTabClosed" value="この口径の元になったロードは閉じられています。変更を保持するには、「名前を付けて保存…」で .caliber ファイルに保存してください。" edited="false" />
+ <constant name="GMP_Cd.kTabGeneral" value="全般" edited="false" />
+ <constant name="GMP_Cd.kTitle" value="カートリッジデザイナー" edited="false" />
+ <constant name="GMP_Chart.kAxisToggle" value="弾頭の移動距離 / 時間" edited="false" />
+ <constant name="GMP_Chart.kBand15" value="Pmax −15%25" edited="false" />
+ <constant name="GMP_Chart.kBand25" value="Pmax −25%25" edited="false" />
+ <constant name="GMP_Chart.kBandPmax" value="絶対 Pmax" edited="false" />
+ <constant name="GMP_Chart.kBnp1Covolume" value="コボリューム" edited="false" />
+ <constant name="GMP_Chart.kBnp1HeatLoss" value="HL {0}%25" edited="false" />
+ <constant name="GMP_Chart.kByTime" value="時間" edited="false" />
+ <constant name="GMP_Chart.kByTravel" value="弾頭の移動距離" edited="false" />
+ <constant name="GMP_Chart.kEnergyAxis" value="エネルギー ({0})" edited="false" />
+ <constant name="GMP_Chart.kLoad" value="ロード" edited="false" />
+ <constant name="GMP_Chart.kMark10" value="10%25" edited="false" />
+ <constant name="GMP_Chart.kMark95" value="95%25" edited="false" />
+ <constant name="GMP_Chart.kMarkBurnout" value="燃焼終了" edited="false" />
+ <constant name="GMP_Chart.kMarkPmax" value="Pmax" edited="false" />
+ <constant name="GMP_Chart.kMarkZ1" value="z1" edited="false" />
+ <constant name="GMP_Chart.kMarkZ2" value="z2" edited="false" />
+ <constant name="GMP_Chart.kPressureAxis" value="圧力 ({0})" edited="false" />
+ <constant name="GMP_Chart.kStep" value="ステップ {0}: {1}" edited="false" />
+ <constant name="GMP_Chart.kTimeAxis" value="時間 (ms)" edited="false" />
+ <constant name="GMP_Chart.kTravelAxis" value="弾頭の移動距離 ({0})" edited="false" />
+ <constant name="GMP_Chart.kVelocityAxis" value="速度 ({0})" edited="false" />
+ <constant name="GMP_Choice.kLadder_Disabled" value="1 (無効)" edited="false" />
+ <constant name="GMP_Choice.kTailType_Boattail" value="ボートテール" edited="false" />
+ <constant name="GMP_Choice.kTailType_Flatbase" value="フラットベース" edited="false" />
+ <constant name="GMP_Choice.kTailType_Hollowbase" value="ホローベース" edited="false" />
+ <constant name="GMP_ChronoVsSim.kAxisCharge" value="装薬量 ({0})" edited="false" />
+ <constant name="GMP_ChronoVsSim.kAxisVelocity" value="V₀ ({0})" edited="false" />
+ <constant name="GMP_ChronoVsSim.kBest" value="最小 SD: {0} ({1} {2})、SD {3} {4}" edited="false" />
+ <constant name="GMP_ChronoVsSim.kBusy" value="計算中…" edited="false" />
+ <constant name="GMP_ChronoVsSim.kCharge" value="装薬量 ({0})" edited="false" />
+ <constant name="GMP_ChronoVsSim.kClose" value="閉じる(_C)" edited="false" />
+ <constant name="GMP_ChronoVsSim.kDiff" value="クロノ − シミュ" edited="false" />
+ <constant name="GMP_ChronoVsSim.kEs" value="ES" edited="false" />
+ <constant name="GMP_ChronoVsSim.kFailed" value="計算に失敗しました: {0}" edited="false" />
+ <constant name="GMP_ChronoVsSim.kLegendMeasured" value="クロノ平均" edited="false" />
+ <constant name="GMP_ChronoVsSim.kLegendSim" value="シミュ V₀" edited="false" />
+ <constant name="GMP_ChronoVsSim.kLightPicture" value="明るい画像（トナー節約）" edited="false" />
+ <constant name="GMP_ChronoVsSim.kMeasured" value="クロノ平均 ({0})" edited="false" />
+ <constant name="GMP_ChronoVsSim.kName" value="グループ" edited="false" />
+ <constant name="GMP_ChronoVsSim.kNotSaved" value="保存されませんでした: ロードがロックされているか、閉じられています。" edited="false" />
+ <constant name="GMP_ChronoVsSim.kOffset" value="クロノ − シミュ: {2} 種類の装薬量の平均で {0} {1}" edited="false" />
+ <constant name="GMP_ChronoVsSim.kSave" value="画像/ファイルに保存(_S)" edited="false" />
+ <constant name="GMP_ChronoVsSim.kSaved" value="画像/ファイルタブに保存しました。" edited="false" />
+ <constant name="GMP_ChronoVsSim.kSd" value="SD" edited="false" />
+ <constant name="GMP_ChronoVsSim.kShots" value="発射" edited="false" />
+ <constant name="GMP_ChronoVsSim.kSim" value="シミュ V₀ ({0})" edited="false" />
+ <constant name="GMP_ChronoVsSim.kSubtitle" value="実線 = クロノ平均、破線 = 同じ装薬量でのシミュレーション V₀" edited="false" />
+ <constant name="GMP_ChronoVsSim.kTabTitle" value="クロノ vs シミュ" edited="false" />
+ <constant name="GMP_ChronoVsSim.kTitle" value="クロノ vs シミュ V₀" edited="false" />
+ <constant name="GMP_Cmd.kAbout" value="GRTMultiPlatform について(_A)…" edited="false" />
+ <constant name="GMP_Cmd.kAboutNative" value="GRTMultiPlatform について" edited="false" />
+ <constant name="GMP_Cmd.kAddToDb" value="データベースに追加(_A)" edited="false" />
+ <constant name="GMP_Cmd.kAeffCalculator" value="有効ボア断面積の計算 (バレル)(_A)" edited="false" />
+ <constant name="GMP_Cmd.kAppearance" value="色、外観(_A)…" edited="false" />
+ <constant name="GMP_Cmd.kArrangementAtStartup" value="起動時にウィンドウ配置を選択(_C)" edited="false" />
+ <constant name="GMP_Cmd.kBallisticCalculator" value="弾道計算機(_B)…" edited="false" />
+ <constant name="GMP_Cmd.kBlackPowder" value="黒色火薬計算(_K)" edited="false" />
+ <constant name="GMP_Cmd.kBnp1Covolume" value="Kolbe コボリューム(_V)" edited="false" />
+ <constant name="GMP_Cmd.kBnp1HeatLoss25" value="25%25(_2)" edited="false" />
+ <constant name="GMP_Cmd.kBnp1HeatLoss50" value="50%25(_5)" edited="false" />
+ <constant name="GMP_Cmd.kBnp1HeatLoss75" value="75%25(_7)" edited="false" />
+ <constant name="GMP_Cmd.kBnp1HeatLossFull" value="100%25 (Kolbe)(_1)" edited="false" />
+ <constant name="GMP_Cmd.kBnp1HeatLossNone" value="0%25 (熱損失なし)(_0)" edited="false" />
+ <constant name="GMP_Cmd.kBnp1Model" value="Kolbe モデル(_M)" edited="false" />
+ <constant name="GMP_Cmd.kBnp1Powders" value="全火薬の Kolbe Ba(_Y)…" edited="false" />
+ <constant name="GMP_Cmd.kBringBack" value="変更を取り込む(_H)…" edited="false" />
+ <constant name="GMP_Cmd.kBurnRateChart" value="火薬の燃焼速度グラフ(_R)" edited="false" />
+ <constant name="GMP_Cmd.kCaliberDb" value="口径データベース(_L)" edited="false" />
+ <constant name="GMP_Cmd.kCartridgeDesigner" value="カートリッジデザイナー(_C)…" edited="false" />
+ <constant name="GMP_Cmd.kCartridgeDrawing" value="カートリッジ図面(_D)" edited="false" />
+ <constant name="GMP_Cmd.kChangeLanguage" value="UI の言語を変更(_L)…" edited="false" />
+ <constant name="GMP_Cmd.kChangeWindow" value="ウィンドウを切り替え(_H)" edited="false" />
+ <constant name="GMP_Cmd.kCharlieTribute" value="Charlie's tribute to Gordon(_R)…" edited="false" />
+ <constant name="GMP_Cmd.kCheckUpdate" value="新しいバージョン/アップデートを確認(_C)…" edited="false" />
+ <constant name="GMP_Cmd.kCloseProject" value="プロジェクトを閉じる(_J)" edited="false" />
+ <constant name="GMP_Cmd.kCloseTab" value="閉じる(_C)" edited="false" />
+ <constant name="GMP_Cmd.kCloseWindow" value="閉じる(_C)" edited="false" />
+ <constant name="GMP_Cmd.kCompareGrt" value="Gordon's Reloading Tool と比較(_W)" edited="false" />
+ <constant name="GMP_Cmd.kContinueSearch" value="検索を続行(_A)…" edited="false" />
+ <constant name="GMP_Cmd.kCopy" value="コピー(_O)" edited="false" />
+ <constant name="GMP_Cmd.kCreateCopy" value="コピーを作成(_E)" edited="false" />
+ <constant name="GMP_Cmd.kCreateCopyWithAttachments" value="コピーを作成 (添付ファイル付き)(_A)" edited="false" />
+ <constant name="GMP_Cmd.kCut" value="切り取り(_C)" edited="false" />
+ <constant name="GMP_Cmd.kDbEdit" value="データベースを編集(_E)…" edited="false" />
+ <constant name="GMP_Cmd.kDbEditKolbe" value="データベースを編集 (Kolbe 火薬のみ)(_E)…" edited="false" />
+ <constant name="GMP_Cmd.kDiagramTime" value="p/t(_P)" edited="false" />
+ <constant name="GMP_Cmd.kDiagramTravel" value="p/l(_L)" edited="false" />
+ <constant name="GMP_Cmd.kDimensioning" value="寸法記入(_D)" edited="false" />
+ <constant name="GMP_Cmd.kDiscord" value="Discord の GRTMultiPlatform(_G)…" edited="false" />
+ <constant name="GMP_Cmd.kDocumentation" value="ドキュメント(_D)…" edited="false" />
+ <constant name="GMP_Cmd.kDocumentationPdf" value="ドキュメント (PDF)(_P)…" edited="false" />
+ <constant name="GMP_Cmd.kDokuSyntax" value="ヘルプページの構文(_H)…" edited="false" />
+ <constant name="GMP_Cmd.kEditDelete" value="削除(_D)" edited="false" />
+ <constant name="GMP_Cmd.kEffect3D" value="3D 効果(_E)" edited="false" />
+ <constant name="GMP_Cmd.kEffectGlow" value="光彩/影の効果(_G)" edited="false" />
+ <constant name="GMP_Cmd.kExit" value="終了(_Q)" edited="false" />
+ <constant name="GMP_Cmd.kExpertMode" value="エキスパートモード (追加 &amp; 個別のプロパティ欄)(_F)" edited="false" />
+ <constant name="GMP_Cmd.kExportResults" value="シミュレーション結果に名前を付けて保存(_M)…" edited="false" />
+ <constant name="GMP_Cmd.kExportResultsDiagram" value="結果のグラフを画像として保存(_I)…" edited="false" />
+ <constant name="GMP_Cmd.kFindReplace" value="検索/置換(_F)…" edited="false" />
+ <constant name="GMP_Cmd.kGasLeakageEdit" value="ガス漏れ (圧力損失)(_G)…" edited="false" />
+ <constant name="GMP_Cmd.kGordonMemorial" value="ゴードン追悼サイト(_M)…" edited="false" />
+ <constant name="GMP_Cmd.kGunDb" value="銃データベース(_G)" edited="false" />
+ <constant name="GMP_Cmd.kInspector" value="インスペクター / ツールヒント(_T)" edited="false" />
+ <constant name="GMP_Cmd.kKeyboardShortcuts" value="キーボード ショートカット(_K)…" edited="false" />
+ <constant name="GMP_Cmd.kLater" value="後で" edited="false" />
+ <constant name="GMP_Cmd.kModelGordons" value="Gordon's Reloading Tool のモデル(_F)" edited="false" />
+ <constant name="GMP_Cmd.kMonoIcons" value="モノクロアイコン(_N)" edited="false" />
+ <constant name="GMP_Cmd.kNew" value="新規作成(_N)" edited="false" />
+ <constant name="GMP_Cmd.kNewTab" value="新しいタブ(_N)" edited="false" />
+ <constant name="GMP_Cmd.kNewWindow" value="新しいウィンドウ(_W)…" edited="false" />
+ <constant name="GMP_Cmd.kObt" value="最適バレルタイム (OBT)(_O)" edited="false" />
+ <constant name="GMP_Cmd.kOpen" value="開く(_O)…" edited="false" />
+ <constant name="GMP_Cmd.kOpenProject" value="プロジェクトを開く(_P)…" edited="false" />
+ <constant name="GMP_Cmd.kOpenToNewWindow" value="新しいウィンドウで開く(_T)…" edited="false" />
+ <constant name="GMP_Cmd.kPaste" value="貼り付け(_P)" edited="false" />
+ <constant name="GMP_Cmd.kPickCaliber" value="口径(_C)…" edited="false" />
+ <constant name="GMP_Cmd.kPickProjectile" value="弾頭(_P)…" edited="false" />
+ <constant name="GMP_Cmd.kPickPropellant" value="火薬(_A)…" edited="false" />
+ <constant name="GMP_Cmd.kPowderCalibration" value="火薬キャリブレーション(_N)…" edited="false" />
+ <constant name="GMP_Cmd.kPowderSearch" value="パラメトリック火薬検索(_P)" edited="false" />
+ <constant name="GMP_Cmd.kProjectileDb" value="弾頭データベース(_J)" edited="false" />
+ <constant name="GMP_Cmd.kPropellantDb" value="火薬データベース(_D)" edited="false" />
+ <constant name="GMP_Cmd.kPropellantGraph" value="火薬のグラフ(_P)" edited="false" />
+ <constant name="GMP_Cmd.kRedo" value="やり直し(_R)" edited="false" />
+ <constant name="GMP_Cmd.kRefresh" value="更新 (最後に保存したバージョンを再読み込み)(_R)" edited="false" />
+ <constant name="GMP_Cmd.kReport" value="シミュレーションレポートを表示(_S)" edited="false" />
+ <constant name="GMP_Cmd.kReportDesigner" value="レポートデザイナー(_R)…" edited="false" />
+ <constant name="GMP_Cmd.kResetToDefault" value="既定にリセット" edited="false" />
+ <constant name="GMP_Cmd.kResetWindows" value="ウィンドウ位置をリセット(_W)" edited="false" />
+ <constant name="GMP_Cmd.kRestartNow" value="今すぐ再起動" edited="false" />
+ <constant name="GMP_Cmd.kResultValues" value="表示する結果を選択(_A)…" edited="false" />
+ <constant name="GMP_Cmd.kSave" value="保存(_S)" edited="false" />
+ <constant name="GMP_Cmd.kSaveAs" value="名前を付けて保存(_A)…" edited="false" />
+ <constant name="GMP_Cmd.kSaveAsProject" value="このウィンドウをプロジェクトとして保存(_E)…" edited="false" />
+ <constant name="GMP_Cmd.kSaveProject" value="プロジェクトの変更を保存(_G)" edited="false" />
+ <constant name="GMP_Cmd.kSelectAll" value="すべて選択(_S)" edited="false" />
+ <constant name="GMP_Cmd.kShotGroups" value="着弾群の計算(_S)" edited="false" />
+ <constant name="GMP_Cmd.kShowDatasheet" value="口径データシートを表示(_B)" edited="false" />
+ <constant name="GMP_Cmd.kShowFileOnDisk" value="ファイルをフォルダーで表示(_S)" edited="false" />
+ <constant name="GMP_Cmd.kShowProjectOnDisk" value="プロジェクトをディスク上で表示(_D)…" edited="false" />
+ <constant name="GMP_Cmd.kTextSize" value="テキストとツールバーのサイズ(_O)…" edited="false" />
+ <constant name="GMP_Cmd.kTranslate" value="アプリケーションを翻訳(_T)…" edited="false" />
+ <constant name="GMP_Cmd.kUndo" value="元に戻す(_U)" edited="false" />
+ <constant name="GMP_Cmd.kUnitConverter" value="単位変換(_U)" edited="false" />
+ <constant name="GMP_Cmd.kValuesTable" value="値の表(_V)" edited="false" />
+ <constant name="GMP_Cmd.kVerifyNotice" value="「ユーザー確認済み」の枠を説明(_B)" edited="false" />
+ <constant name="GMP_Compute.kFailed" value="シミュレーションに失敗しました: {0}" edited="false" />
+ <constant name="GMP_Datasheet.kDownloadFailed" value="データシート {0} を {1} からダウンロードできませんでした。&#10;&#10;{2}&#10;&#10;インターネット接続を確認して、もう一度お試しください。" edited="false" />
+ <constant name="GMP_Datasheet.kDownloadTitle" value="ダウンロード" edited="false" />
+ <constant name="GMP_Datasheet.kDownloading" value="データシート {0} をダウンロード中…" edited="false" />
+ <constant name="GMP_Datasheet.kNotFound" value="データシート {0} が見つかりませんでした。&#10;次の場所を探しました:&#10;{1}&#10;ファイルをこれらのフォルダーのいずれかに置いてください。" edited="false" />
+ <constant name="GMP_Datasheet.kOpenFailed" value="{0} を開けませんでした。表示できるプログラムが見つかりません。" edited="false" />
+ <constant name="GMP_Db.kApplyFailed" value="データベースから欄に値を入力できませんでした: {0}" edited="false" />
+ <constant name="GMP_Db.kAskCaseVolume" value="保存されているケース容量を使用しますか?" edited="false" />
+ <constant name="GMP_Db.kAskProjectileLength" value="保存されている弾頭長を使用しますか?" edited="false" />
+ <constant name="GMP_Db.kCol_Caliber" value="∅ 口径" edited="false" />
+ <constant name="GMP_Db.kCol_Changed" value="変更日" edited="false" />
+ <constant name="GMP_Db.kCol_Created" value="作成日" edited="false" />
+ <constant name="GMP_Db.kCol_Diameter" value="∅ mm" edited="false" />
+ <constant name="GMP_Db.kCol_G1" value="G1 BC" edited="false" />
+ <constant name="GMP_Db.kCol_G7" value="G7 BC" edited="false" />
+ <constant name="GMP_Db.kCol_Grain" value="グレイン" edited="false" />
+ <constant name="GMP_Db.kCol_Lot" value="バッチ/ロット" edited="false" />
+ <constant name="GMP_Db.kCol_Maker" value="メーカー" edited="false" />
+ <constant name="GMP_Db.kCol_Product" value="製品名" edited="false" />
+ <constant name="GMP_Db.kCol_Ubcs" value="UBCS" edited="false" />
+ <constant name="GMP_Db.kConfirmDeleteGroup" value="グループ「{0}」を削除しますか? グループ内のご自身のエントリ ({1}) は削除されます; Gordon's Reloading Tool のエントリは残ります。" edited="false" />
+ <constant name="GMP_Db.kConfirmDeleteSelected" value="ご自身のエントリ {0} 件を削除しますか？選択した Gordon's Reloading Tool のエントリは残ります。" edited="false" />
+ <constant name="GMP_Db.kConfirmDeleteSelectedGordons" value="Gordon 側のエントリ {0} 件を削除しますか？ご自身のエントリは残ります。" edited="false" />
+ <constant name="GMP_Db.kCount_caliber" value="口径 {0} 件" edited="false" />
+ <constant name="GMP_Db.kCount_projectile" value="弾頭 {0} 件" edited="false" />
+ <constant name="GMP_Db.kCount_propellant" value="火薬 {0} 件" edited="false" />
+ <constant name="GMP_Db.kDontShowWarning" value="今後は表示しない" edited="false" />
+ <constant name="GMP_Db.kDuplicateEntry" value="このメーカーとロットの「{0}」は既にデータベースにあります。名前またはロットを変更してください。" edited="false" />
+ <constant name="GMP_Db.kExportLive" value="これはユーザーデータベース自身の {0} です。エクスポート先として別のファイルを選択してください。" edited="false" />
+ <constant name="GMP_Db.kExportNone" value="ここには自分のエントリがないため、エクスポートするものがありません。" edited="false" />
+ <constant name="GMP_Db.kExportNoneGordons" value="Gordon 側で行った変更は、自分のエントリには含まれません。その側をファイルに保存するには、次を選択してください: {0}" edited="false" />
+ <constant name="GMP_Db.kFilterAll" value="すべて" edited="false" />
+ <constant name="GMP_Db.kFilterBlank" value="（空白）" edited="false" />
+ <constant name="GMP_Db.kFilterRemember" value="設定を記憶する" edited="false" />
+ <constant name="GMP_Db.kFilterRememberTip" value="データベースのフィルターを次回の起動でも保持します。オフにすると、次回はすべてのフィルターが「すべて」に戻ります。" edited="false" />
+ <constant name="GMP_Db.kListed" value="{0} 件を表示" edited="false" />
+ <constant name="GMP_Db.kNo" value="いいえ(_N)" edited="false" />
+ <constant name="GMP_Db.kNoMatch" value="完全に一致するものは見つかりませんでした。「{0}」 新しいエントリとしてデータベースにインポートしますか?" edited="false" />
+ <constant name="GMP_Db.kNoteCaseVolume" value="重要なお知らせ:&#10;データベースに保存されているケース容量は平均値であり、実際の値とは大きく異なる場合があります。ケース容量は内部弾道計算に大きな影響を与えます。誤った結果を避けるため、ケース容量を実測して入力することを強くお勧めします。" edited="false" />
+ <constant name="GMP_Db.kNoteProjectileLength" value="重要なお知らせ:&#10;データベースに保存されている弾頭長は平均値であり、実際の値とは大きく異なる場合があります。弾頭長は内部弾道計算に大きな影響を与えます。誤った結果を避けるため、弾頭長を実測して入力することを強くお勧めします。" edited="false" />
+ <constant name="GMP_Db.kNoteTitle" value="重要なお知らせ" edited="false" />
+ <constant name="GMP_Db.kNothingToChange" value="表示中の口径に、この変更が必要なものはありません。" edited="false" />
+ <constant name="GMP_Db.kOnlyDiameter" value="∅ {0} (±{1}) の弾頭のみ" edited="false" />
+ <constant name="GMP_Db.kPressF1" value="ヘルプ: F1 キーを押すか、ここをクリック" edited="false" />
+ <constant name="GMP_Db.kRemoveSuffix" value="表示中のすべての名前から (SAAMI) を削除(_R)…" edited="false" />
+ <constant name="GMP_Db.kRemoveSuffixConfirm" value="口径名 {0} 件の末尾から (SAAMI) を削除しますか？ SAAMI であることは「機関」列に引き続き表示されます。" edited="false" />
+ <constant name="GMP_Db.kRemoveSuffixTaken" value="{0} 件の名前は、別の SAAMI 口径がすでに同じ名前を使っているため、そのまま残ります。" edited="false" />
+ <constant name="GMP_Db.kSetLink" value="表示中のすべてにデータシートのリンクを設定(_K)…" edited="false" />
+ <constant name="GMP_Db.kSetLinkAsk" value="表示中の口径 {0} 件に設定するデータシートのリンク:" edited="false" />
+ <constant name="GMP_Db.kSetLinkBad" value="これはデータシートのリンクではありません。https:// で始まるウェブアドレス全体を貼り付けるか、データシートフォルダーにあるファイルの名前を入力してください。" edited="false" />
+ <constant name="GMP_Db.kSetLinkConfirm" value="口径 {0} 件にこのデータシートのリンクを設定しますか？&#10;&#10;{1}" edited="false" />
+ <constant name="GMP_Db.kSetLinkReplaces" value="そのうち {0} 件には現在別のリンクがあります。置き換えられます。" edited="false" />
+ <constant name="GMP_Db.kTabDetailPicture" value="詳細画像" edited="false" />
+ <constant name="GMP_Db.kTabPicture" value="画像" edited="false" />
+ <constant name="GMP_Db.kTabVivacity" value="火薬の活発さ" edited="false" />
+ <constant name="GMP_Db.kTitle_caliber" value="口径データベース" edited="false" />
+ <constant name="GMP_Db.kTitle_projectile" value="弾頭データベース" edited="false" />
+ <constant name="GMP_Db.kTitle_propellant" value="火薬データベース" edited="false" />
+ <constant name="GMP_Db.kUnavailable" value="データベースを利用できません: {0}" edited="false" />
+ <constant name="GMP_Db.kYes" value="はい(_Y)" edited="false" />
+ <constant name="GMP_DbEdit.kBanner" value="「データベースを編集」がオンです：データベースウィンドウで Gordon's Reloading Tool の項目を変更できます。" edited="false" />
+ <constant name="GMP_DbEdit.kBannerKolbe" value="「データベースを編集」がオンです（Kolbe モード）：編集できるのは Kolbe 火薬ウィンドウだけです。データベースの Gordon 側はロックされたままです。" edited="false" />
+ <constant name="GMP_DbEdit.kCopy" value="Gordon 側へコピー(_T)" edited="false" />
+ <constant name="GMP_DbEdit.kDelete" value="Gordon 側から削除(_G)" edited="false" />
+ <constant name="GMP_DbEdit.kEdit" value="Gordon のエントリを編集(_S)" edited="false" />
+ <constant name="GMP_DbEdit.kEditing" value="(編集中)" edited="false" />
+ <constant name="GMP_DbEdit.kExportAll" value="Gordon 側をすべてエクスポート(_F)…" edited="false" />
+ <constant name="GMP_DbEdit.kKolbeOn" value="データベースの編集は Kolbe 火薬のみオンです。編集できるのは Kolbe 火薬ウィンドウだけです。データベースの Gordon 側はロックされたままです。" edited="false" />
+ <constant name="GMP_DbEdit.kMakeCopy" value="データベースの編集は、ユーザーフォルダー内にあるデータベースの専用コピーを変更します。今すぐ {0} からそのコピーを作成しますか？&#10;&#10;その後、データベースの編集をオンにして GRTMultiPlatform を再起動します。" edited="false" />
+ <constant name="GMP_DbEdit.kMove" value="Gordon 側へ移動(_M)" edited="false" />
+ <constant name="GMP_DbEdit.kMoveListed" value="一覧のすべてを Gordon 側へ移動(_V)…" edited="false" />
+ <constant name="GMP_DbEdit.kMoveListedConfirm" value="ここに表示されている自分のエントリ {0} 件をすべて Gordon 側へ移動しますか？件数を減らすには、先にフィルターか検索を使ってください。&#10;&#10;「Gordon 側の最後の変更を元に戻す」で、この移動全体を元に戻せます。" edited="false" />
+ <constant name="GMP_DbEdit.kMoveListedTaken" value="そのうち {0} 件は、Gordon 側のエントリと同じ名前です。これらも移動されるため、移動後は両方が存在します。" edited="false" />
+ <constant name="GMP_DbEdit.kNeedPlain" value="データベースの編集には、GMP に付属するデータベース (Database フォルダー) が必要です。" edited="false" />
+ <constant name="GMP_DbEdit.kOff" value="「データベースを編集」はオフです。パスワードで再びオンにするまで、データベースの Gordon 側は変更できません。" edited="false" />
+ <constant name="GMP_DbEdit.kPassword" value="データベース編集のパスワード:" edited="false" />
+ <constant name="GMP_DbEdit.kStartEmpty" value="ここにはまだデータベースがありません。今すぐユーザーフォルダーに空のデータベースを作成しますか？その後、エントリを追加したり、自分のエントリを移動したりできます。自分のエントリはそのまま残ります。&#10;&#10;その後、データベースの編集をオンにして GRTMultiPlatform を再起動します。" edited="false" />
+ <constant name="GMP_DbEdit.kTitle" value="データベースを編集" edited="false" />
+ <constant name="GMP_DbEdit.kTurnOff" value="オフにする" edited="false" />
+ <constant name="GMP_DbEdit.kUndo" value="Gordon 側の最後の変更を元に戻す(_U)" edited="false" />
+ <constant name="GMP_DbEdit.kUndoAsk" value="Gordon 側の最後の変更を元に戻しますか？&#10;&#10;{0}&#10;({1})&#10;&#10;そのファイルは変更前の状態に戻ります。" edited="false" />
+ <constant name="GMP_DbEdit.kUndoChanged" value="その後に変更されています（手作業、またはご自分の項目の後の変更による）：{0}。元に戻すとこれらも戻るため、その後の変更は失われます。" edited="false" />
+ <constant name="GMP_DbEdit.kWrong" value="パスワードが違います。" edited="false" />
+ <constant name="GMP_Drawing.kChamberWindowTitle" value="チャンバー図面 – {0}" edited="false" />
+ <constant name="GMP_Drawing.kNoCaliber" value="口径がまだ選択されていません。" edited="false" />
+ <constant name="GMP_Drawing.kNoChamber" value="この口径にはまだチャンバーの値がありません。" edited="false" />
+ <constant name="GMP_Drawing.kStandard" value="標準寸法、すべての値はミリメートル" edited="false" />
+ <constant name="GMP_Drawing.kStandardInches" value="標準寸法、すべての値はインチ" edited="false" />
+ <constant name="GMP_Drawing.kWindowTitle" value="カートリッジ図面 – {0}" edited="false" />
+ <constant name="GMP_Duplicate.kAdd" value="追加" edited="false" />
+ <constant name="GMP_Duplicate.kShowAll" value="すべて表示" edited="false" />
+ <constant name="GMP_Duplicate.kShowSimilar" value="類似を表示" edited="false" />
+ <constant name="GMP_Editor.kFixFields" value="先に赤い値を修正してください" edited="false" />
+ <constant name="GMP_Editor.kNeedName" value="先に名前を入力してください" edited="false" />
+ <constant name="GMP_Editor.kSave" value="保存(_S)" edited="false" />
+ <constant name="GMP_Err.kladdermc" value="ラダーステップが無効です: ステップは 0 より大きく、合計は総装薬量未満でなければなりません。" edited="false" />
+ <constant name="GMP_Error.kNotALoad" value="{0} を開けませんでした。Gordon's Reloading Tool のロードファイルではありません。" edited="false" />
+ <constant name="GMP_Error.kOpenFailed" value="{0} を開けませんでした: {1}" edited="false" />
+ <constant name="GMP_Error.kSaveFailed" value="{0} を保存できませんでした: {1}。ディスク上のファイルは変更されていません。" edited="false" />
+ <constant name="GMP_Error.kSaveOpenInTab" value="{0} を保存できませんでした。そのファイルは別のタブで開かれています。先にそのタブを閉じるか、別の名前で保存してください。" edited="false" />
+ <constant name="GMP_Error.kShippedFile" value="{0} はプログラム自身の言語ファイルです。アップデートで置き換えられます。翻訳は別の名前または別のフォルダーに保存してください。" edited="false" />
+ <constant name="GMP_Error.kUnexpected" value="問題が発生しました: {0}" edited="false" />
+ <constant name="GMP_ExpDia.kComplete" value="全体" edited="false" />
+ <constant name="GMP_ExpDia.kCurrent" value="現在使用中のプリセット" edited="false" />
+ <constant name="GMP_ExpDia.kDiagramOnly" value="グラフのみ" edited="false" />
+ <constant name="GMP_ExpDia.kHeight" value="高さ (px)" edited="false" />
+ <constant name="GMP_ExpDia.kOutput" value="出力" edited="false" />
+ <constant name="GMP_ExpDia.kPropellantOnly" value="火薬のグラフのみ" edited="false" />
+ <constant name="GMP_ExpDia.kShowAfter" value="エクスポートしたファイルを表示" edited="false" />
+ <constant name="GMP_ExpDia.kStyle" value="配色 (プリセット)" edited="false" />
+ <constant name="GMP_ExpDia.kTitle" value="結果のグラフを画像として保存" edited="false" />
+ <constant name="GMP_ExpDia.kWidth" value="幅 (px)" edited="false" />
+ <constant name="GMP_ExpDrw.kClose" value="閉じる(_C)" edited="false" />
+ <constant name="GMP_ExpDrw.kColors" value="色" edited="false" />
+ <constant name="GMP_ExpDrw.kCustom" value="カスタム" edited="false" />
+ <constant name="GMP_ExpDrw.kDimensioning" value="寸法記入" edited="false" />
+ <constant name="GMP_ExpDrw.kDimensionsTable" value="寸法表" edited="false" />
+ <constant name="GMP_ExpDrw.kEffect3D" value="3D 効果" edited="false" />
+ <constant name="GMP_ExpDrw.kExportAs" value="カートリッジ図面を画像として保存(_D)…" edited="false" />
+ <constant name="GMP_ExpDrw.kFailed" value="画像を作成できませんでした。&#10;画像が大きすぎるか、サイズが無効です。" edited="false" />
+ <constant name="GMP_ExpDrw.kFormat" value="形式" edited="false" />
+ <constant name="GMP_ExpDrw.kGlow" value="光彩/影の効果" edited="false" />
+ <constant name="GMP_ExpDrw.kHeight" value="高さ" edited="false" />
+ <constant name="GMP_ExpDrw.kLandscape" value="横向き" edited="false" />
+ <constant name="GMP_ExpDrw.kPenSize" value="線の太さ" edited="false" />
+ <constant name="GMP_ExpDrw.kPortrait" value="縦向き" edited="false" />
+ <constant name="GMP_ExpDrw.kSave" value="画像を保存(_S)" edited="false" />
+ <constant name="GMP_ExpDrw.kShowAfter" value="エクスポートしたファイルを表示" edited="false" />
+ <constant name="GMP_ExpDrw.kSize" value="サイズ" edited="false" />
+ <constant name="GMP_ExpDrw.kTitle" value="カートリッジ図面を画像として保存" edited="false" />
+ <constant name="GMP_ExpDrw.kWidth" value="幅" edited="false" />
+ <constant name="GMP_ExpRes.kCaliber" value="口径の仕様" edited="false" />
+ <constant name="GMP_ExpRes.kClose" value="閉じる(_C)" edited="false" />
+ <constant name="GMP_ExpRes.kCsv" value="CSV (生データ)" edited="false" />
+ <constant name="GMP_ExpRes.kCsvNotExport" value="「{0}」は既に存在し、以前の CSV エクスポートではありません。別の名前を選択してください。" edited="false" />
+ <constant name="GMP_ExpRes.kCsvReplace" value="CSV エクスポートはフォルダーを書き出しますが、「{0}」は既に存在します。置き換えますか?" edited="false" />
+ <constant name="GMP_ExpRes.kCsvReplaceYes" value="置換" edited="false" />
+ <constant name="GMP_ExpRes.kCurves" value="シミュレーションのグラフ (曲線)" edited="false" />
+ <constant name="GMP_ExpRes.kExport" value="エクスポート" edited="false" />
+ <constant name="GMP_ExpRes.kFormat" value="ファイル形式" edited="false" />
+ <constant name="GMP_ExpRes.kGun" value="銃の仕様" edited="false" />
+ <constant name="GMP_ExpRes.kJson" value="JSON (生データ)" edited="false" />
+ <constant name="GMP_ExpRes.kLadderActive" value="現在表示中のロードのみ" edited="false" />
+ <constant name="GMP_ExpRes.kLadderAll" value="装薬量ラダー全体 (すべての装薬量)" edited="false" />
+ <constant name="GMP_ExpRes.kLoad" value="ロード" edited="false" />
+ <constant name="GMP_ExpRes.kNoResults" value="エクスポートできるシミュレーション結果がまだありません。" edited="false" />
+ <constant name="GMP_ExpRes.kObtNode" value="{0} (ノード)" edited="false" />
+ <constant name="GMP_ExpRes.kObtTime" value="{0} (時間)" edited="false" />
+ <constant name="GMP_ExpRes.kOds" value="ODS (OpenOffice スプレッドシート)" edited="false" />
+ <constant name="GMP_ExpRes.kProjectile" value="弾頭の仕様" edited="false" />
+ <constant name="GMP_ExpRes.kPropellant" value="火薬の仕様" edited="false" />
+ <constant name="GMP_ExpRes.kResolution" value="曲線の解像度" edited="false" />
+ <constant name="GMP_ExpRes.kResults" value="結果値" edited="false" />
+ <constant name="GMP_ExpRes.kSpecs" value="カートリッジの仕様" edited="false" />
+ <constant name="GMP_ExpRes.kTitle" value="シミュレーション結果をエクスポート" edited="false" />
+ <constant name="GMP_ExpRes.kXml" value="XML (生データ)" edited="false" />
+ <constant name="GMP_Field.kBnp1NotUsed" value="Kolbeモデルでは使用しません。このモデルは独自の弾丸始動圧と銃身内摩擦を使います。" edited="false" />
+ <constant name="GMP_Field.kChangeUnit" value="単位を変更" edited="false" />
+ <constant name="GMP_Field.kDefault" value="既定" edited="false" />
+ <constant name="GMP_Field.kDefaultNote" value="(既定)" edited="false" />
+ <constant name="GMP_Field.kDefault_Tip" value="標準値に戻す" edited="false" />
+ <constant name="GMP_Field.kDiameterMismatch" value="警告: バレル ∅ (グルーブ) と弾頭 ∅ の差が 0.001 in (0.025 mm) を超えています。両方の値を確認してください。" edited="false" />
+ <constant name="GMP_Field.kEdit" value="編集…" edited="false" />
+ <constant name="GMP_Field.kGjump_AnyCase_Ask" value="このカートリッジはストレートウォールではありません。プライマーインパルスジャンプはストレートウォールのケース向けですが、7.62 x 39、9.3 x 62、.35 Whelen のようにショルダーの浅いカートリッジでも起こることがあります。それでもこのロードで使用しますか？" edited="false" />
+ <constant name="GMP_Field.kGjump_AnyCase_Tip" value="ロックを解除すると、このカートリッジでも使用できます。" edited="false" />
+ <constant name="GMP_Field.kGjump_AnyCase_Yes" value="それでも使用" edited="false" />
+ <constant name="GMP_Field.kGjump_StraightWallOnly" value="ストレートウォールのカートリッジでのみ利用できます。" edited="false" />
+ <constant name="GMP_Field.kGordonModelOnly" value="Gordon's Reloading Toolのモデルだけが使います。KolbeモデルはKolbeの行に独自の値を持っています。" edited="false" />
+ <constant name="GMP_Field.kMeasure_Confirm" value="確認済みにする" edited="false" />
+ <constant name="GMP_Field.kMeasure_Legend" value="赤: 未確認&#10;オレンジ: ユーザー入力&#10;緑: ユーザー確認済み" edited="false" />
+ <constant name="GMP_Field.kMeasure_Note" value="未確認: {0}" edited="false" />
+ <constant name="GMP_Field.kMeasure_Tip" value="未確認: 正確なシミュレーションのため、ご自身の銃とコンポーネントで測定し、✓ をクリックしてください" edited="false" />
+ <constant name="GMP_Field.kMeasure_TipEntered" value="ユーザー入力: ご自身の銃とコンポーネントでこの値を確認したら ✓ をクリックしてください" edited="false" />
+ <constant name="GMP_Field.kMeasure_TipVerified" value="ユーザー確認済み: ご自身の銃とコンポーネントで測定しました (✕ で取り消せます)" edited="false" />
+ <constant name="GMP_Field.kMeasure_Unconfirm" value="確認を取り消す" edited="false" />
+ <constant name="GMP_Field.kNotANumber" value="数値ではありません" edited="false" />
+ <constant name="GMP_Field.kNotANumber_Hint" value="小数点には . または , を使用してください (例: 2.8)" edited="false" />
+ <constant name="GMP_Field.kNotAWholeNumber" value="整数ではありません" edited="false" />
+ <constant name="GMP_Field.kOal_Mismatch" value="CBTO、BBTO、弾頭長から算出した長さと異なります: {0}。計算にはこの値ではなく、CBTO から求めたシーティング深さが使われます。" edited="false" />
+ <constant name="GMP_Field.kOal_WorkedOut" value="CBTO、BBTO、弾頭長から算出。" edited="false" />
+ <constant name="GMP_Field.kOutOfRange" value="{0}～{1} の値を入力してください" edited="false" />
+ <constant name="GMP_Field.kThousandsComma" value="カンマを付けずに {0} と入力してください。小数の場合は {1} と入力してください" edited="false" />
+ <constant name="GMP_Field.kTone_Danger" value="赤で表示: 圧力値。" edited="false" />
+ <constant name="GMP_Field.kTone_Derived" value="グレーで表示: GMP が計算した値; 編集できません。" edited="false" />
+ <constant name="GMP_Field.kTone_Dim" value="グレーで表示: 重要度の低い値。" edited="false" />
+ <constant name="GMP_Field.kTone_Good" value="緑で表示: 温度またはゼーベルト係数。" edited="false" />
+ <constant name="GMP_Field.kTone_Muted" value="グレーで表示: この値はこのロードには該当しません。" edited="false" />
+ <constant name="GMP_Field.kTooLarge" value="{0} には大きすぎます" edited="false" />
+ <constant name="GMP_Field.kUnlock_Tip" value="プライマーインパルスジャンプはロックされています。警告を読むとロックを解除できます" edited="false" />
+ <constant name="GMP_Field.kcaliber_Aeff" value="有効断面積" edited="false" />
+ <constant name="GMP_Field.kcaliber_CaliberName" value="口径名" edited="false" />
+ <constant name="GMP_Field.kcaliber_Dz" value="バレル ∅ (グルーブ)" edited="false" />
+ <constant name="GMP_Field.kcaliber_caselen" value="ケース長" edited="false" />
+ <constant name="GMP_Field.kcaliber_casevol" value="ケース容積" edited="false" />
+ <constant name="GMP_Field.kcaliber_oal" value="カートリッジ長" edited="false" />
+ <constant name="GMP_Field.kcaliber_pMaxZul" value="最大許容圧力" edited="false" />
+ <constant name="GMP_Field.kcaliber_ps" value="初期圧力" edited="false" />
+ <constant name="GMP_Field.kcaliber_sebert" value="ゼーベルト係数" edited="false" />
+ <constant name="GMP_Field.kcaliber_shotshell" value="散弾実包" edited="false" />
+ <constant name="GMP_Field.kgun_GunName" value="銃の名前" edited="false" />
+ <constant name="GMP_Field.kgun_gjump" value="プライマーインパルスジャンプ" edited="false" />
+ <constant name="GMP_Field.kgun_mgun" value="銃の重量" edited="false" />
+ <constant name="GMP_Field.kgun_roundcount" value="バレルの発射数" edited="false" />
+ <constant name="GMP_Field.kgun_tuner" value="バレルチューナーの設定" edited="false" />
+ <constant name="GMP_Field.kgun_twistlen" value="ツイスト長" edited="false" />
+ <constant name="GMP_Field.kgun_xe" value="バレル長" edited="false" />
+ <constant name="GMP_Field.kprojectile_Dbul" value="弾頭 ∅" edited="false" />
+ <constant name="GMP_Field.kprojectile_ProjectileName" value="弾頭名" edited="false" />
+ <constant name="GMP_Field.kprojectile_bbto" value="BBTO" edited="false" />
+ <constant name="GMP_Field.kprojectile_cbto" value="CBTO" edited="false" />
+ <constant name="GMP_Field.kprojectile_g1bc" value="G1 BC" edited="false" />
+ <constant name="GMP_Field.kprojectile_g7bc" value="G7 BC" edited="false" />
+ <constant name="GMP_Field.kprojectile_gTailDiaA" value="後部の直径 A" edited="false" />
+ <constant name="GMP_Field.kprojectile_gTailDiaB" value="後部の直径 B" edited="false" />
+ <constant name="GMP_Field.kprojectile_gTailType" value="テールタイプ" edited="false" />
+ <constant name="GMP_Field.kprojectile_gUBCS" value="構造 / 材質" edited="false" />
+ <constant name="GMP_Field.kprojectile_gdepth" value="シーティング深さ" edited="false" />
+ <constant name="GMP_Field.kprojectile_gfriction" value="弾頭抵抗" edited="false" />
+ <constant name="GMP_Field.kprojectile_glen" value="弾頭長" edited="false" />
+ <constant name="GMP_Field.kprojectile_gpressure" value="初期圧力" edited="false" />
+ <constant name="GMP_Field.kprojectile_gtailh" value="後部の長さ/深さ" edited="false" />
+ <constant name="GMP_Field.kprojectile_lotid" value="日付/ロット/ID" edited="false" />
+ <constant name="GMP_Field.kprojectile_mname" value="メーカー" edited="false" />
+ <constant name="GMP_Field.kprojectile_mp" value="弾頭質量" edited="false" />
+ <constant name="GMP_Field.kprojectile_pname" value="製品名" edited="false" />
+ <constant name="GMP_Field.kpropellant_Ba" value="燃焼係数 (Ba)" edited="false" />
+ <constant name="GMP_Field.kpropellant_Qex" value="単位質量あたりの爆発熱 (Qex)" edited="false" />
+ <constant name="GMP_Field.kpropellant_a0" value="燃焼漸進係数 (a0)" edited="false" />
+ <constant name="GMP_Field.kpropellant_a1" value="燃焼漸進係数 (a1)" edited="false" />
+ <constant name="GMP_Field.kpropellant_brass" value="ケース / 種類" edited="false" />
+ <constant name="GMP_Field.kpropellant_eta" value="ガスのコボリューム (eta)" edited="false" />
+ <constant name="GMP_Field.kpropellant_k" value="等エントロピー指数 (k)" edited="false" />
+ <constant name="GMP_Field.kpropellant_laddercnt" value="装薬量ラダーのステップ" edited="false" />
+ <constant name="GMP_Field.kpropellant_laddermc" value="ステップ幅" edited="false" />
+ <constant name="GMP_Field.kpropellant_lotid" value="日付/ロット/ID" edited="false" />
+ <constant name="GMP_Field.kpropellant_mc" value="火薬質量 (mc)" edited="false" />
+ <constant name="GMP_Field.kpropellant_mname" value="メーカー" edited="false" />
+ <constant name="GMP_Field.kpropellant_pc" value="物質密度 (Pc)" edited="false" />
+ <constant name="GMP_Field.kpropellant_pcd" value="かさ密度 (Pcd)(実効)" edited="false" />
+ <constant name="GMP_Field.kpropellant_pn" value="圧力指数" edited="false" />
+ <constant name="GMP_Field.kpropellant_pname" value="製品名" edited="false" />
+ <constant name="GMP_Field.kpropellant_primer" value="プライマー / 種類" edited="false" />
+ <constant name="GMP_Field.kpropellant_pt" value="火薬温度 (Pt)" edited="false" />
+ <constant name="GMP_Field.kpropellant_tcc" value="低温の温度係数 (tcc)" edited="false" />
+ <constant name="GMP_Field.kpropellant_tch" value="高温の温度係数 (tch)" edited="false" />
+ <constant name="GMP_Field.kpropellant_z1" value="移行限界 (z1)" edited="false" />
+ <constant name="GMP_Field.kpropellant_z2" value="移行限界 (z2)" edited="false" />
+ <constant name="GMP_FileType.kAll" value="すべてのファイル" edited="false" />
+ <constant name="GMP_FileType.kCaliber" value="GRTMultiPlatform 口径" edited="false" />
+ <constant name="GMP_FileType.kColorTheme" value="カラーテーマファイル" edited="false" />
+ <constant name="GMP_FileType.kCompatible" value="互換性のある形式" edited="false" />
+ <constant name="GMP_FileType.kCsv" value="CSV ファイル" edited="false" />
+ <constant name="GMP_FileType.kCsvXlsx" value="CSV または Excel ファイル" edited="false" />
+ <constant name="GMP_FileType.kGrtLoad" value="GRTMultiPlatform ロード" edited="false" />
+ <constant name="GMP_FileType.kGrtProject" value="GRTMultiPlatform プロジェクトウィンドウファイル" edited="false" />
+ <constant name="GMP_FileType.kGrtrace" value="GRTrace ファイル" edited="false" />
+ <constant name="GMP_FileType.kHtml" value="HTML ページ" edited="false" />
+ <constant name="GMP_FileType.kLocale" value="GRTMultiPlatform ローカライズファイル" edited="false" />
+ <constant name="GMP_FileType.kPicture" value="画像" edited="false" />
+ <constant name="GMP_FileType.kPtc" value="PressureTrace II ファイル" edited="false" />
+ <constant name="GMP_FileType.kSearchConfig" value="火薬検索の設定" edited="false" />
+ <constant name="GMP_FileType.kShotGroup" value="GRTMultiPlatform 着弾群ファイル" edited="false" />
+ <constant name="GMP_FileType.kText" value="テキスト" edited="false" />
+ <constant name="GMP_FileType.kTrace" value="GRTrace/PressureTrace II ファイル" edited="false" />
+ <constant name="GMP_FileType.kUserDb" value="Gordon's Reloading Tool ユーザーデータベース" edited="false" />
+ <constant name="GMP_Find.kBadRegex" value="有効な正規表現ではありません: {0}" edited="false" />
+ <constant name="GMP_Find.kDoReplace" value="置換後の文字列:" edited="false" />
+ <constant name="GMP_Find.kFind" value="検索:" edited="false" />
+ <constant name="GMP_Find.kFromCursor" value="カーソル位置から検索" edited="false" />
+ <constant name="GMP_Find.kInSelection" value="選択範囲内のみ検索と置換" edited="false" />
+ <constant name="GMP_Find.kNext" value="次を検索" edited="false" />
+ <constant name="GMP_Find.kNoResults" value="検索結果はありません。" edited="false" />
+ <constant name="GMP_Find.kRegEx" value="正規表現" edited="false" />
+ <constant name="GMP_Find.kReplace" value="置換" edited="false" />
+ <constant name="GMP_Find.kReplaceAll" value="すべて置換" edited="false" />
+ <constant name="GMP_Find.kReplaced" value="{0} 件を置換しました" edited="false" />
+ <constant name="GMP_Find.kTimeout" value="検索に時間がかかりすぎたため停止しました。より単純な正規表現をお試しください。" edited="false" />
+ <constant name="GMP_Find.kTitle" value="検索/置換" edited="false" />
+ <constant name="GMP_Flag.kBnp1FastPowder" value="Kolbe モデル: この火薬は活発さ 125 より速いです。Kolbe モデルは速燃性のライフル用・ピストル用火薬には適さないとされているため、この結果は慎重に扱ってください。" edited="false" />
+ <constant name="GMP_Flag.kBnp1TimedOut" value="弾頭がバレルから出ませんでした (Kolbe の時間制限)" edited="false" />
+ <constant name="GMP_Flag.kGuidedSeatingDepthTooSmall" value="弾頭がケースに浅く入りすぎていて、ガイドされません!" edited="false" />
+ <constant name="GMP_Flag.kNoBurnoutInBarrel" value="火薬がバレル内で燃え尽きません。" edited="false" />
+ <constant name="GMP_Flag.kPressureNearMax" value="使用圧力が許容最大ガス圧に近づいています。注意: 公差により過圧になる危険があります。" edited="false" />
+ <constant name="GMP_Flag.kPressureOverMax" value="過圧に注意! この装薬量は危険です。使用しないでください!" edited="false" />
+ <constant name="GMP_Flag.kPropellantChargeTooHigh" value="ケース容量に対して装薬量が多すぎます。" edited="false" />
+ <constant name="GMP_Flag.kPropellantChargeTooSmall" value="装薬量が少なすぎます。" edited="false" />
+ <constant name="GMP_Flag.kinvalidData" value="入力データが無効です; 結果がありません。" edited="false" />
+ <constant name="GMP_Flag.kinvalidPressure" value="圧力が範囲外です; 結果がありません。" edited="false" />
+ <constant name="GMP_Flag.kinvalidPropellant" value="火薬データが無効です; 結果がありません。" edited="false" />
+ <constant name="GMP_Gallery.kAdd" value="追加(_A)…" edited="false" />
+ <constant name="GMP_Gallery.kAddShotGroup" value="新しい着弾群として使用 (計算機)(_U)…" edited="false" />
+ <constant name="GMP_Gallery.kAddTitle" value="ファイルを追加…" edited="false" />
+ <constant name="GMP_Gallery.kCopy" value="コピー(_O)" edited="false" />
+ <constant name="GMP_Gallery.kCut" value="切り取り(_C)" edited="false" />
+ <constant name="GMP_Gallery.kDelete" value="削除(_D)" edited="false" />
+ <constant name="GMP_Gallery.kEmpty" value="ファイル &amp; 画像は、ドラッグ &amp; ドロップ、クリップボードから、または右クリック ▸ 追加で追加できます。" edited="false" />
+ <constant name="GMP_Gallery.kNoname" value="無名" edited="false" />
+ <constant name="GMP_Gallery.kPaste" value="貼り付け(_P)" edited="false" />
+ <constant name="GMP_Gallery.kRename" value="名前/説明を変更(_N)…" edited="false" />
+ <constant name="GMP_Gallery.kRotateLeft" value="画像を左に回転(_R)" edited="false" />
+ <constant name="GMP_Gallery.kRotateRight" value="画像を右に回転(_I)" edited="false" />
+ <constant name="GMP_Gallery.kSaveAs" value="名前を付けて保存(_E)…" edited="false" />
+ <constant name="GMP_Gallery.kSaveTitle" value="名前を付けてファイルを保存" edited="false" />
+ <constant name="GMP_Gallery.kSelectAll" value="すべて選択(_S)" edited="false" />
+ <constant name="GMP_Gallery.kShow" value="表示(_H)…" edited="false" />
+ <constant name="GMP_Gallery.kShowBlocked" value="「{0}」は画像でもドキュメントでもないため、ギャラリーからは開きません (プログラムの可能性があります)。確認するには「名前を付けて保存…」を使用してください。" edited="false" />
+ <constant name="GMP_Gallery.kTooLarge" value="大きすぎるため追加されませんでした (100 MB または 100 メガピクセルを超えています): {0}" edited="false" />
+ <constant name="GMP_GmpFields.kRestored" value="{0} は Gordon's Reloading Tool で保存されたため、GMP 独自の欄が含まれていませんでした。GMP は「GMP fields」メモからこれらを元に戻しました: {1}。保持するにはロードを保存してください。" edited="false" />
+ <constant name="GMP_GmpFields.kTitle" value="GMP の欄を元に戻しました" edited="false" />
+ <constant name="GMP_Grid.kEffCaseVolume" value="有効ケース容積" edited="false" />
+ <constant name="GMP_Grid.kGuidedSeatingDepth" value="ガイド付きシーティング深さ" edited="false" />
+ <constant name="GMP_Grid.kLeakage" value="ガス漏れ (圧力損失)" edited="false" />
+ <constant name="GMP_Grid.kLeakageEdit" value="編集…" edited="false" />
+ <constant name="GMP_Grid.kOptional" value="オプションのパラメーター / 情報" edited="false" />
+ <constant name="GMP_Grid.kProjectilePath" value="弾頭経路" edited="false" />
+ <constant name="GMP_Grid.kProperty" value="プロパティ" edited="false" />
+ <constant name="GMP_Grid.kSectionalDensity" value="断面荷重 (gsd)" edited="false" />
+ <constant name="GMP_Grid.kValue" value="値" edited="false" />
+ <constant name="GMP_Group.kcaliber" value="口径" edited="false" />
+ <constant name="GMP_Group.kgun" value="銃" edited="false" />
+ <constant name="GMP_Group.kprojectile" value="弾頭" edited="false" />
+ <constant name="GMP_Group.kpropellant" value="火薬" edited="false" />
+ <constant name="GMP_GunDb.kApply" value="ロードで使用(_U)" edited="false" />
+ <constant name="GMP_GunDb.kClose" value="閉じる(_C)" edited="false" />
+ <constant name="GMP_GunDb.kCopy" value="コピーから新規作成(_A)…" edited="false" />
+ <constant name="GMP_GunDb.kDate" value="日付" edited="false" />
+ <constant name="GMP_GunDb.kDelete" value="削除(_D)" edited="false" />
+ <constant name="GMP_GunDb.kDescription" value="説明 / メモ" edited="false" />
+ <constant name="GMP_GunDb.kEdit" value="編集(_E)…" edited="false" />
+ <constant name="GMP_GunDb.kEditor_Edit" value="銃データベース - [編集…]" edited="false" />
+ <constant name="GMP_GunDb.kEditor_Import" value="銃データベース - [インポート…]" edited="false" />
+ <constant name="GMP_GunDb.kEditor_New" value="銃データベース - [新規…]" edited="false" />
+ <constant name="GMP_GunDb.kEmpty" value="銃がまだありません。ファイル ▸ 新規… で追加してください。" edited="false" />
+ <constant name="GMP_GunDb.kExport" value="エクスポート(_O)…" edited="false" />
+ <constant name="GMP_GunDb.kFile" value="ファイル(_F)" edited="false" />
+ <constant name="GMP_GunDb.kImport" value="インポート(_I)…" edited="false" />
+ <constant name="GMP_GunDb.kInfo" value="Vb は、火薬が入っていないときのカートリッジ内部の空き容積です。" edited="false" />
+ <constant name="GMP_GunDb.kLocked" value="プラグインが変更している間、ロードはロックされます。" edited="false" />
+ <constant name="GMP_GunDb.kName" value="名前" edited="false" />
+ <constant name="GMP_GunDb.kNameTaken" value="「{0}」という名前の銃は既にデータベースにあります。別の名前を選択してください。" edited="false" />
+ <constant name="GMP_GunDb.kNew" value="新規作成(_N)…" edited="false" />
+ <constant name="GMP_GunDb.kNoMatchUnnamed" value="完全に一致するものは見つかりませんでした。新しいエントリとしてデータベースにインポートしますか?" edited="false" />
+ <constant name="GMP_GunDb.kSave" value="変更を保存(_S)" edited="false" />
+ <constant name="GMP_GunDb.kSelectFromDb" value="データベースから選択…" edited="false" />
+ <constant name="GMP_GunDb.kTitle" value="銃データベース" edited="false" />
+ <constant name="GMP_GunDb.kUnreadable" value="この銃のデータを読み取れません。" edited="false" />
+ <constant name="GMP_Help.kCopyPage" value="ページをコピー(_P)" edited="false" />
+ <constant name="GMP_Help.kCredit" value="GRTMultiPlatform © 2026 XquiziT Arms" edited="false" />
+ <constant name="GMP_Help.kOpenFailed" value="「{0}」を開けませんでした。このコンピューターには、それを開くアプリがありません。" edited="false" />
+ <constant name="GMP_Help.kSearch" value="ヘルプを検索" edited="false" />
+ <constant name="GMP_Help.kSearchNone" value="見つかりませんでした。" edited="false" />
+ <constant name="GMP_Import.kAthlon" value="Athlon Rangecraft の測定値を追加 (*.xlsx)…" edited="false" />
+ <constant name="GMP_Import.kCaldwell" value="Caldwell の測定値をインポート (*.csv)…" edited="false" />
+ <constant name="GMP_Import.kDamaged" value="ファイルが破損しているか、読み取れません" edited="false" />
+ <constant name="GMP_Import.kFailed" value="{0}: {1}" edited="false" />
+ <constant name="GMP_Import.kFromGallery" value="ギャラリーからファイルを開く" edited="false" />
+ <constant name="GMP_Import.kFxConnect" value="FX Chronograph の測定値を追加 (*.csv)…" edited="false" />
+ <constant name="GMP_Import.kGRTrace" value="GRTrace の測定値を追加" edited="false" />
+ <constant name="GMP_Import.kGarminAsFile" value="ファイルの記載どおりの速度 (FPS)" edited="false" />
+ <constant name="GMP_Import.kGarminMs" value="速度は m/s です (Garmin のアプリが FPS のとき、Xero は m/s に設定されていました)" edited="false" />
+ <constant name="GMP_Import.kGarminUnitsQuestion" value="Garmin Xero のファイルでは、速度が FPS と表示されています。" edited="false" />
+ <constant name="GMP_Import.kGarminXero" value="Garmin Xero の測定値を追加 (*.csv, *.xls, *.xlsx)…" edited="false" />
+ <constant name="GMP_Import.kImperial" value="ヤード・ポンド法" edited="false" />
+ <constant name="GMP_Import.kLabradarFile" value="Labradar ファイルをインポート (*.csv)…" edited="false" />
+ <constant name="GMP_Import.kLabradarFolder" value="Labradar フォルダーをインポート (レーダートラッキングデータ付き)…" edited="false" />
+ <constant name="GMP_Import.kLabradarFolderTitle" value="Labradar の測定値を追加" edited="false" />
+ <constant name="GMP_Import.kMagnetoSpeed" value="MagnetoSpeed の測定値をインポート (*.csv)…" edited="false" />
+ <constant name="GMP_Import.kMetric" value="メートル法" edited="false" />
+ <constant name="GMP_Import.kNothingFound" value="{0} に測定値が見つかりません" edited="false" />
+ <constant name="GMP_Import.kPressureTrace" value="PressureTrace II の測定値をインポート" edited="false" />
+ <constant name="GMP_Import.kProChrono" value="ProChrono の測定値をインポート…" edited="false" />
+ <constant name="GMP_Import.kUnitsQuestion" value="データはどの単位系を使用していますか?" edited="false" />
+ <constant name="GMP_Import.kUnitsTitle" value="どの単位ですか?" edited="false" />
+ <constant name="GMP_Import.kUnknownUnit" value="{0}: 速度の単位「{1}」を読み取れません; 読み取れるのは FPS、MPS、M/S のみです" edited="false" />
+ <constant name="GMP_ImportDb.kFailed" value="何もインポートされませんでした。&#10;&#10;{0}" edited="false" />
+ <constant name="GMP_ImportDb.kProgress" value="口径、弾頭、火薬、画像、データシートをインポートしています…" edited="false" />
+ <constant name="GMP_Info.kClose" value="閉じる(_C)" edited="false" />
+ <constant name="GMP_Info.kGrid_EffCaseVolume" value="Vb は、火薬が入っていないときのカートリッジ内部の空き容積です。" edited="false" />
+ <constant name="GMP_Info.kGrid_GuidedSeatingDepth" value="ガイドされたシーティング深さは、弾頭の円筒部分の接触長さです; フラットベースとホローベースの弾頭では、シーティング深さそのものです。括弧内: それがケースマウス長に占める割合; 先頭の「+」は、弾頭の底がケースのショルダーに達していることを示します。正確な弾頭長と後部寸法が必要です。" edited="false" />
+ <constant name="GMP_Info.kGrid_ProjectilePath" value="有効弾頭経路 (xeEff) は、弾頭が銃口を離れるまでに移動する距離で、弾頭底部から測ります。" edited="false" />
+ <constant name="GMP_Info.kTip" value="この値に関する重要な情報です。" edited="false" />
+ <constant name="GMP_Info.kcaliber_Aeff" value="有効断面積とは、ガス圧が実際に押す弾頭の面積です。" edited="false" />
+ <constant name="GMP_Info.kcaliber_Dz" value="グルーブ径は、バレルのボアの最も広い直径です。" edited="false" />
+ <constant name="GMP_Info.kcaliber_caselen" value="ケース長は、外側でケースマウスからケースベースまでを測ります。" edited="false" />
+ <constant name="GMP_Info.kcaliber_caselen_Shot" value="ケース長は、外側でケースマウスからケース底部までを測ります (クリンプしていない開いた状態で!)。" edited="false" />
+ <constant name="GMP_Info.kcaliber_casevol" value="ケース容積は、弾頭のない空の発射済み (FIRED) ケースの内部空間で、縁まで満たした状態 (ブリムフル) です。" edited="false" />
+ <constant name="GMP_Info.kcaliber_casevol_Shot" value="ケース容積は、弾頭、散弾、ワッドのない空のケースの内部空間で、縁まで満たした状態 (ブリムフル) です。" edited="false" />
+ <constant name="GMP_Info.kcaliber_oal" value="カートリッジ長は、装填済みカートリッジの外側で、弾頭先端からケースベースまでを測ります。" edited="false" />
+ <constant name="GMP_Info.kcaliber_pMaxZul" value="口径に対して規定されている最大許容使用圧力です。最大圧力に近いロードは非常に危険な場合があり、この値を超えてはいけません。" edited="false" />
+ <constant name="GMP_Info.kcaliber_ps" value="初期ガス圧 (ps) は、弾頭を動かし始めるのに必要な圧力です。主にプライマー、弾頭をケースから引き抜く力、弾頭をライフリングに押し込む力によって決まります。" edited="false" />
+ <constant name="GMP_Info.kcaliber_sebert" value="ゼーベルト係数 (sebert) は、膨張する高温の火薬ガスとともに動く装薬の割合です (0.0 ～ 1.0)。" edited="false" />
+ <constant name="GMP_Info.kgun_gjump" value="プライマーインパルスジャンプ (ストレートウォールのカートリッジ専用): 火薬が完全に着火する前に、プライマーだけで弾頭がライフリングに接するまで押し出される距離です。" edited="false" />
+ <constant name="GMP_Info.kgun_mgun" value="反動を計算するには銃の重量が必要です。" edited="false" />
+ <constant name="GMP_Info.kgun_roundcount" value="バレルの発射数: このロードを撃った時点で、バレルが何発発射していたか。情報のみ; シミュレーションは変わりません。ロードに保存され (銃データベースには保存されません)、シミュレーションレポートの CBTO の下に表示されます。Gordon's Reloading Tool は読み取りません。" edited="false" />
+ <constant name="GMP_Info.kgun_tuner" value="バレルチューナーの設定: このロードに使用したチューナーの位置 (例: 3 または +2 クリック)。情報のみ; シミュレーションは変わりません。ロードに保存され (銃データベースには保存されません)、シミュレーションレポートの CBTO の下に表示されます。Gordon's Reloading Tool は読み取りません。" edited="false" />
+ <constant name="GMP_Info.kgun_twistlen" value="ツイスト長は、ライフリングが 1 回転する距離です。弾頭安定性プラグインなどの他のツールもこの値を使用できます。" edited="false" />
+ <constant name="GMP_Info.kgun_xe" value="バレル長 (xe) は、薬室を含むバレル全体の長さです。" edited="false" />
+ <constant name="GMP_Info.kprojectile_Dbul" value="弾頭径は、弾頭の外側の最も広い直径です。" edited="false" />
+ <constant name="GMP_Info.kprojectile_Dbul_Shot" value="弾頭径は、弾頭の外側の最も広い直径で、周囲にワッドがある場合はそれも含みます。" edited="false" />
+ <constant name="GMP_Info.kprojectile_bbto" value="BBTO (弾頭底からオジャイブまで): 弾頭単体を、底からオジャイブまで、CBTO と同じコンパレーターのインサートで測定した値。任意です。CBTO も入力すると、シーティング深さ (ケース長 − CBTO + BBTO) が決まり、OAL も決まります。CBTO または BBTO を 0 に戻すと、以前のシーティング深さと OAL に戻ります。シミュレーションレポートの BBTO 行に入力されます (レポートにない場合は CBTO の下に表示されます)。また、プラグインに渡されます。Gordon's Reloading Tool は読み取りません。" edited="false" />
+ <constant name="GMP_Info.kprojectile_cbto" value="CBTO (カートリッジ底からオジャイブまで): 装填済みのカートリッジを、コンパレーターでケースヘッドから弾頭のオジャイブまで測定した値。任意です。BBTO も入力すると、シーティング深さ (ケース長 − CBTO + BBTO) が決まり、OAL も決まります; その場合、OAL またはシーティング深さを変更すると CBTO が動きます。CBTO または BBTO を 0 に戻すと、以前のシーティング深さと OAL に戻ります。シミュレーションレポートの CBTO 行に入力されます。また、プラグインに渡されます。Gordon's Reloading Tool は読み取りません。" edited="false" />
+ <constant name="GMP_Info.kprojectile_g1bc" value="&quot;G1&quot; 弾道係数は、他の用途 (例: OBT ツールやプラグイン) のために保持されます。必要に応じて変更してください。" edited="false" />
+ <constant name="GMP_Info.kprojectile_g7bc" value="&quot;G7&quot; 弾道係数は、他の用途 (例: プラグイン) のために保持されます。必要に応じて変更してください。" edited="false" />
+ <constant name="GMP_Info.kprojectile_gTailDiaA" value="後部が成形された弾頭 (外側または内側) の場合は、最大直径 (A) と最小直径 (B) を入力してください。どちらかがゼロの場合は、半円形の後部とみなされます。" edited="false" />
+ <constant name="GMP_Info.kprojectile_gTailDiaB" value="後部が成形された弾頭 (外側または内側) の場合は、最大直径 (A) と最小直径 (B) を入力してください。どちらかがゼロの場合は、半円形の後部とみなされます。" edited="false" />
+ <constant name="GMP_Info.kprojectile_gTailType" value="弾頭底部の形状です。" edited="false" />
+ <constant name="GMP_Info.kprojectile_gUBCS" value="UBCS コード (Universal Bullet Classification Scheme) で表した弾頭の設計です。情報表示のみ; シミュレーションでは使用されません。" edited="false" />
+ <constant name="GMP_Info.kprojectile_gdepth" value="シーティング深さは、弾頭がケース内にどれだけ入っているかを示します: ケースマウスと弾頭底部の間の距離です。" edited="false" />
+ <constant name="GMP_Info.kprojectile_gdepth_Shot" value="シーティング深さは、ケースマウスから弾頭底部まで、または散弾実包の場合は散弾の下端までの距離です。" edited="false" />
+ <constant name="GMP_Info.kprojectile_gfriction" value="弾頭がバレル内を移動する間の、この弾頭固有の抵抗 (摩擦圧力) です。" edited="false" />
+ <constant name="GMP_Info.kprojectile_glen" value="弾頭長は、外側で弾頭の先端から底部までを測ります。" edited="false" />
+ <constant name="GMP_Info.kprojectile_glen_Shot" value="弾頭長は、弾頭の先端から底部までです (スラッグ); 散弾の場合は、カップ内の散弾の高さです。" edited="false" />
+ <constant name="GMP_Info.kprojectile_gpressure" value="初期ガス圧 (ps) は、弾頭を動かし始めるのに必要な圧力です。主にプライマー、弾頭をケースから引き抜く力、弾頭をライフリングに押し込む力によって決まります。" edited="false" />
+ <constant name="GMP_Info.kprojectile_gtailh" value="後部が成形された弾頭 (外側または内側) の場合は、弾頭底部からコーンが始まる位置までの距離 (外側の後部)、またはくぼみの深さ (内側の後部) を入力してください。" edited="false" />
+ <constant name="GMP_Info.kprojectile_mp" value="弾頭質量は、バレルが加速しなければならないすべての質量で、サボやワッドなどの付属物も含みます。" edited="false" />
+ <constant name="GMP_Info.kpropellant_Ba" value="燃焼係数 Ba は、着火時 (燃焼関数の第 1 部の開始) に測定された火薬の活発さです。" edited="false" />
+ <constant name="GMP_Info.kpropellant_Qex" value="単位質量あたりの爆発熱 (Qex) は、火薬が持つ総エネルギーで、熱量計で測定します。" edited="false" />
+ <constant name="GMP_Info.kpropellant_a0" value="燃焼漸進係数 (a0/a1) は、火薬が燃え進むにつれて燃焼が速くなる (漸進性) か遅くなる (減進性) かを決めます。この燃焼関数は、実際の火薬の燃え方をモデル化したものです。" edited="false" />
+ <constant name="GMP_Info.kpropellant_a1" value="燃焼漸進係数 (a0/a1) は、火薬が燃え進むにつれて燃焼が速くなる (漸進性) か遅くなる (減進性) かを決めます。この燃焼関数は、実際の火薬の燃え方をモデル化したものです。" edited="false" />
+ <constant name="GMP_Info.kpropellant_brass" value="ケース / 種類: このロードに使用したケース (例: Lapua、3 回発射)。情報のみ; シミュレーションは変わりません。ロードに保存され、シミュレーションレポートの火薬の下に表示されます。Gordon's Reloading Tool は読み取りません。" edited="false" />
+ <constant name="GMP_Info.kpropellant_k" value="等エントロピー指数 (κ) は、ガスの定圧熱容量 (Cp) を定積熱容量 (Cv) で割った値です" edited="false" />
+ <constant name="GMP_Info.kpropellant_laddermc" value="ラダーの 1 ステップから次のステップまでに、装薬量から減らす火薬の量です。" edited="false" />
+ <constant name="GMP_Info.kpropellant_mc" value="火薬質量は、ケースに入れる火薬の量です。" edited="false" />
+ <constant name="GMP_Info.kpropellant_pc" value="物質密度 (Pc) は、火薬物質そのものの密度です。" edited="false" />
+ <constant name="GMP_Info.kpropellant_pcd" value="かさ密度 (Pcd) は、注いだ状態での火薬の体積あたりの質量で、粒の間の空気も含まれます。" edited="false" />
+ <constant name="GMP_Info.kpropellant_pn" value="燃焼速度は圧力のこの乗数に従います。1（または空欄）は Gordon's Reloading Tool と同じです。1 を超えると、3000 bar 未満では火薬の燃焼が遅く、それを超えると速くなります。ロックのチェックを外すと Powder Calibration がフィットします。" edited="false" />
+ <constant name="GMP_Info.kpropellant_primer" value="プライマー / 種類: このロードに使用したプライマー (例: Federal 210M)。情報のみ; シミュレーションは変わりません。ロードに保存され、シミュレーションレポートの火薬の下に表示されます。Gordon's Reloading Tool は読み取りません。" edited="false" />
+ <constant name="GMP_Info.kpropellant_pt" value="火薬温度 (Pt) は、火薬の係数が測定されたときの温度です。火薬の燃え方に影響します。" edited="false" />
+ <constant name="GMP_Info.kpropellant_z1" value="遷移限界 (z1) は、火薬が漸進燃焼から第 1 の減進段階に移る点を示します。" edited="false" />
+ <constant name="GMP_Info.kpropellant_z2" value="遷移限界 (z2) は、火薬が第 1 の減進燃焼段階から第 2 の段階に移る点を示します。" edited="false" />
+ <constant name="GMP_InfoFriction.kDescr" value="===注意!===&#10;弾頭の抵抗は通常、弾頭メーカーまたは弾頭データベースによってのみ、特定の弾頭 1 種類の平均値として測定・提供されます。特殊な構造や材質の弾頭を使用していてその値がわかっている場合、または自分で測定した場合にのみ変更してください!&#10;&#10;**通常のジャケット弾頭には使用しないでください!**&#10;&#10;値 //「弾頭の抵抗」// はバレル長とは__無関係__です; 弾頭がバレルを進む間にガス圧にどれだけ強く抵抗するかを変えます。ゼロに設定すると、既定の摩擦だけが使われます。既定値はシミュレーションが常に含むエネルギー損失の一部で、弾頭の長さと有効断面積によって決まります。&#10;&#10;この値は組み込みの摩擦に対する//相対値//なので、//負の//値を入力して抵抗を下げることもできます。物理的な限界を下回ると、シミュレーション出力に警告が表示されます。" edited="false" />
+ <constant name="GMP_InfoFriction.kTitle" value="情報 - 弾頭の抵抗 (ボア摩擦)" edited="false" />
+ <constant name="GMP_InfoGjump.kDescr" value="===ご注意!===&#10;**プライマーインパルスジャンプは、プライマーによる弾頭の移動の影響を扱う特別な機能です。つまり、プライマーインパルスジャンプとは、火薬が十分な力を発揮する前に、弾頭がライフリングに接するまで進む距離のことです**。&#10;&#10;**プライマーインパルスジャンプは、ストレートウォールのカートリッジ専用です。** それ以外のカートリッジでは欄がグレーアウトされ、ロードに保存された値はファイルに残りますが、計算には使用されません。ただし、肩の浅いカートリッジでも起こり得るため、欄のロックを解除してそのロードで使用することもできます。&#10;&#10;研究によると、火薬が実際に着火する前に、プライマーのエネルギーだけで、弾頭がケースから動き出してライフリングに乗ることがあります。特にストレートウォールのケースやショルダーが小さいケース、弾頭径が大きい場合、また燃焼の遅い火薬で起こりやすくなります。&#10;&#10;===安全上の警告===&#10;**この機能は表示される圧力を下げるため、最後の手段としてのみ使用してください。**&#10;**実射試験でシミュレーションよりも初速が大幅に低い場合**、火薬が十分な力を発揮する前に、プライマーのインパルスで弾頭がケースから抜け、ライフリングのランドまで押し出されている可能性があります。これは実質的に燃焼室の容積を増やし、実際の圧力が低くなる、あるいは圧力の立ち上がりが遅れることで初速が下がります。確認する方法はいくつかあります。その一つは、通常の COAL で 3 - 5 発を装填し、同じ装薬量で、弾頭がランドにほぼ接する、または接する状態でもう 3 - 5 発を装填する方法です。  2 回の実射で記録した初速が近く、COAL が長いほうの SD/ES の値が大幅に良好であれば、その弾薬/ライフルでは弾頭の抜け出し(アンシート)が起きている可能性が非常に高いです。" edited="false" />
+ <constant name="GMP_InfoGjump.kTitle" value="情報 - プライマーインパルスジャンプ" edited="false" />
+ <constant name="GMP_InfoGjump.kUnderstood" value="読んで &amp; 理解しました" edited="false" />
+ <constant name="GMP_InfoGjump.kUnlock" value="ロック解除" edited="false" />
+ <constant name="GMP_InfoMaterial.kDescr" value="このウィンドウは、一般的な弾頭の設計と材質を見分けるためのものです。" edited="false" />
+ <constant name="GMP_InfoMaterial.kTitle" value="情報 - 弾頭の構造と材質" edited="false" />
+ <constant name="GMP_InfoMaterial.kTypes" value="0:icn_bullet_type_jacketed_a:標準:通常の肉厚のジャケットに鉛コアを入れた一般的なジャケット弾頭;0:icn_bullet_type_jacketed_b:標準:通常の肉厚のジャケットに鉛コアを入れた一般的なセミジャケット弾頭;2:icn_bullet_type_thickwall:厚肉ジャケット:厚いジャケットのジャケット弾頭;2:icn_bullet_type_multicore:マルチコア:複数の鉛コアとジャケット製の隔壁を持つジャケット弾頭;1:icn_bullet_type_lead_a:ソリッド軟鉛:ソリッドの**軟鉛**弾頭;0:icn_bullet_type_lead_b:ソリッド鉛 - メッキ:電解金属被膜を施したソリッド鉛弾頭;0:icn_bullet_type_lead_c:ソリッド鉛 - コーティング:ポリマーコーティングを施したソリッド鉛弾頭;2:icn_bullet_type_solid_brass_a:ソリッド真鍮:ソリッド真鍮弾頭;2:icn_bullet_type_solid_brass_b:ソリッド真鍮 - 応力緩和:応力緩和溝のあるソリッド真鍮弾頭。;3:icn_bullet_type_solid_brass_c:ソリッド真鍮 - 駆動帯:細い駆動帯 (低摩擦) を持つソリッド真鍮弾頭。つまり、弾頭本体の径がランド (ボア) 径で、駆動帯の径がグルーブ径です。&#10;**注意!&#10;応力緩和溝のある弾頭は駆動帯弾頭ではありません!**;4:icn_bullet_type_solid_copper_a:ソリッド銅:ソリッド銅弾頭;4:icn_bullet_type_solid_copper_b:ソリッド銅 - 応力緩和:応力緩和溝のあるソリッド銅弾頭。;5:icn_bullet_type_solid_copper_c:ソリッド銅 - 駆動帯:細い駆動帯 (低摩擦) を持つソリッド銅弾頭。つまり、弾頭本体の径がランド (ボア) 径で、駆動帯の径がグルーブ径です。&#10;**注意!&#10;応力緩和溝のある弾頭は駆動帯弾頭ではありません!**;" edited="false" />
+ <constant name="GMP_Keys.kAction" value="操作" edited="false" />
+ <constant name="GMP_Keys.kCellBelow" value="下のセル" edited="false" />
+ <constant name="GMP_Keys.kCellNext" value="次のセル" edited="false" />
+ <constant name="GMP_Keys.kCellPrevious" value="前のセル" edited="false" />
+ <constant name="GMP_Keys.kDatabases" value="口径・弾頭・火薬データベース" edited="false" />
+ <constant name="GMP_Keys.kEmpty" value="一致するショートカットはありません。" edited="false" />
+ <constant name="GMP_Keys.kEnterCommits" value="値を確定 (もう一度 Enter でボックスに戻る)" edited="false" />
+ <constant name="GMP_Keys.kFilter" value="操作またはキーで絞り込む" edited="false" />
+ <constant name="GMP_Keys.kFirstLast" value="先頭 / 末尾" edited="false" />
+ <constant name="GMP_Keys.kInWindow" value="このウィンドウ: {0}" edited="false" />
+ <constant name="GMP_Keys.kKeys" value="キー" edited="false" />
+ <constant name="GMP_Keys.kLists" value="リスト" edited="false" />
+ <constant name="GMP_Keys.kMeasurements" value="測定表" edited="false" />
+ <constant name="GMP_Keys.kMoveSelection" value="選択を移動" edited="false" />
+ <constant name="GMP_Keys.kOpenCloseMaker" value="メーカーを開く / 閉じる" edited="false" />
+ <constant name="GMP_Keys.kPage" value="1 ページ上 / 下" edited="false" />
+ <constant name="GMP_Keys.kPictures" value="画像/ファイル タブ" edited="false" />
+ <constant name="GMP_Keys.kScroll" value="スクロール" edited="false" />
+ <constant name="GMP_Keys.kTitle" value="キーボード ショートカット" edited="false" />
+ <constant name="GMP_Keys.kValueBoxes" value="値ボックス" edited="false" />
+ <constant name="GMP_Keys.kZoomInOut" value="拡大 / 縮小" edited="false" />
+ <constant name="GMP_Keys.kZoomReset" value="図面全体" edited="false" />
+ <constant name="GMP_Label.kBnp1Ba" value="Kolbe Ba" edited="false" />
+ <constant name="GMP_Label.kBnp1Base" value="Kolbe ベース" edited="false" />
+ <constant name="GMP_Label.kBnp1Double" value="ダブルベース" edited="false" />
+ <constant name="GMP_Label.kBnp1Force" value="力" edited="false" />
+ <constant name="GMP_Label.kBnp1Gas" value="Kolbe γ / n" edited="false" />
+ <constant name="GMP_Label.kBnp1Model" value="Kolbe モデル" edited="false" />
+ <constant name="GMP_Label.kBnp1Qex" value="対応する Qex" edited="false" />
+ <constant name="GMP_Label.kBnp1Seeded" value="Gordon's Reloading Tool から取得した Ba" edited="false" />
+ <constant name="GMP_Label.kBnp1SeededLoad" value="このロード用に Gordon's Reloading Tool から取得した Ba" edited="false" />
+ <constant name="GMP_Label.kBnp1Single" value="シングルベース" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceAdi" value="(ADI の装弾データ)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceAlliant" value="(Alliant の装弾データ)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceBook" value="(Kolbe の書籍)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceBookLess" value="(Kolbe の書籍から 3%25 減)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceEdited" value="(Kolbe の既定値、編集済み)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceExplosia" value="(Explosia の装弾データ)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceFitted" value="(フィット済み)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceHodgdon" value="(Hodgdon のロードデータ)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceLoad" value="(このロード固有)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceLoadFitted" value="(このロード固有、フィット済み)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceLyman" value="(Lyman の装弾データ)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceReloadSwiss" value="(Reload Swiss の装弾データ)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceRws" value="(RWS の装弾データ)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceSeeded" value="(Gordon's Reloading Tool から取得)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceSeededLoad" value="(このロード用に Gordon's Reloading Tool から取得)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceShootersWorld" value="(Shooters World の装弾データ)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceSomchem" value="(Somchem の装弾データ)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceVectan" value="(Vectan の装弾データ)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceVihtavuori" value="(Vihtavuori の装弾データ)" edited="false" />
+ <constant name="GMP_Label.kBnp1SourceWestern" value="(Western の装弾データ)" edited="false" />
+ <constant name="GMP_Label.kGrtColumn" value="Gordon's" edited="false" />
+ <constant name="GMP_Ladder.kCharge" value="装薬量" edited="false" />
+ <constant name="GMP_Ladder.kInvalid" value="無効" edited="false" />
+ <constant name="GMP_Ladder.kLoad" value="ロード" edited="false" />
+ <constant name="GMP_Ladder.kLoadRatio" value="装填率" edited="false" />
+ <constant name="GMP_Ladder.kOrderToggle" value="装薬量の少ない順 / 多い順" edited="false" />
+ <constant name="GMP_Ladder.kStep" value="ステップ" edited="false" />
+ <constant name="GMP_Ladder.kTitle" value="装薬量ラダー" edited="false" />
+ <constant name="GMP_LadderSteps.kAutomatically" value="自動" edited="false" />
+ <constant name="GMP_LadderSteps.kCharge" value="装薬量" edited="false" />
+ <constant name="GMP_LadderSteps.kCustom" value="カスタム" edited="false" />
+ <constant name="GMP_LadderSteps.kGradation" value="段階" edited="false" />
+ <constant name="GMP_LadderSteps.kMainCharge" value="主装薬" edited="false" />
+ <constant name="GMP_LadderSteps.kTitle" value="装薬量ラダーのステップ" edited="false" />
+ <constant name="GMP_Leak.kAdd" value="追加" edited="false" />
+ <constant name="GMP_Leak.kApply" value="適用 &amp; 閉じる(_A)" edited="false" />
+ <constant name="GMP_Leak.kChangeTo" value="変更先…" edited="false" />
+ <constant name="GMP_Leak.kCount" value="ガス漏れ {0} 件" edited="false" />
+ <constant name="GMP_Leak.kCountOne" value="ガス漏れ 1 件" edited="false" />
+ <constant name="GMP_Leak.kDelete" value="エントリを削除…" edited="false" />
+ <constant name="GMP_Leak.kDeleteConfirm" value="{0} を削除しますか?" edited="false" />
+ <constant name="GMP_Leak.kDeleteYes" value="削除" edited="false" />
+ <constant name="GMP_Leak.kErr_Dz" value="口径/カートリッジに有効なグルーブ径がありません" edited="false" />
+ <constant name="GMP_Leak.kErr_height" value="高さが無効です" edited="false" />
+ <constant name="GMP_Leak.kErr_position" value="位置が正しくありません: 弾頭経路の内側にある必要があります" edited="false" />
+ <constant name="GMP_Leak.kErr_width" value="幅が無効です" edited="false" />
+ <constant name="GMP_Leak.kErrorsIgnored" value="エラー (赤) のある {0} は、シミュレーションから除外されます。" edited="false" />
+ <constant name="GMP_Leak.kNext" value="次へ" edited="false" />
+ <constant name="GMP_Leak.kNoCaliber" value="まずデータベースから口径を選択してください。" edited="false" />
+ <constant name="GMP_Leak.kNotes" value="**ガス漏れ: バレルのライフリング部分にある 1 つ以上の開口。**&#10;&#10;**注意:** これはバレルに取り付けたマズルデバイスや、自動装填式機構のガスポート用では**ありません**! ライフリングがあり弾頭を導くバレル部分にある、**大気へ排気する**開口、たとえばリボルバーのシリンダーギャップ、コンペンセイターのポート、一体型サプレッサーなどにのみ使用してください。&#10;&#10;漏れによる圧力損失は、//開口面積//と、弾頭が通過する間の内部圧力によって決まります。そのとき火薬がまだ燃焼中であれば、ガスとともに吹き出された火薬は、持ち去られた火薬質量に比例して燃焼しなくなります。**同じ位置にある複数の漏れ**は、バレル周囲の複数の開口として扱われます: 同じ位置に入力した穴は、その周囲に分散しているものと見なされます。**開口どうしを//重ねる//ことは//できません//。**&#10;&#10;**位置 (x)**: ケースヘッド (ボルトフェース) から開口の始まりまで。&#10;**幅 (w)**: 弾頭の進路方向の開口の大きさ。&#10;**高さ (h)**: 弾頭の進路を横切る方向の開口の大きさ。&#10;&#10;**警告!** シミュレーションの圧力が下がります! 確信がある場合にのみ、細心の注意を払って使用してください!" edited="false" />
+ <constant name="GMP_Leak.kRow_Area" value="面積 (A)" edited="false" />
+ <constant name="GMP_Leak.kRow_Descr" value="説明" edited="false" />
+ <constant name="GMP_Leak.kRow_Height" value="高さ (h)" edited="false" />
+ <constant name="GMP_Leak.kRow_Name" value="名前" edited="false" />
+ <constant name="GMP_Leak.kRow_Position" value="位置 (x)" edited="false" />
+ <constant name="GMP_Leak.kRow_Width" value="幅 (w)" edited="false" />
+ <constant name="GMP_Leak.kShort0" value="ギャップ" edited="false" />
+ <constant name="GMP_Leak.kShort1" value="◉" edited="false" />
+ <constant name="GMP_Leak.kShort2" value="▣" edited="false" />
+ <constant name="GMP_Leak.kShort3" value="スロット" edited="false" />
+ <constant name="GMP_Leak.kShowInfo" value="情報を表示" edited="false" />
+ <constant name="GMP_Leak.kType0" value="シリンダーギャップ" edited="false" />
+ <constant name="GMP_Leak.kType1" value="丸穴" edited="false" />
+ <constant name="GMP_Leak.kType2" value="角穴" edited="false" />
+ <constant name="GMP_Leak.kType3" value="スロット" edited="false" />
+ <constant name="GMP_Leak.kUnderstood" value="読んで &amp; 理解しました" edited="false" />
+ <constant name="GMP_Look.kAppearanceTitle" value="外観" edited="false" />
+ <constant name="GMP_Look.kAppendStandard" value="不足している標準色を追加" edited="false" />
+ <constant name="GMP_Look.kApply" value="適用(_A)" edited="false" />
+ <constant name="GMP_Look.kBadColour" value="色を #RRGGBB の形式で入力してください。" edited="false" />
+ <constant name="GMP_Look.kBadName" value="名前は空にできず、既に使用されている名前も使えません。また、: ; = を含めることもできません。" edited="false" />
+ <constant name="GMP_Look.kBadTheme" value="そのファイルはカラーテーマではありません。" edited="false" />
+ <constant name="GMP_Look.kColoredScrollbars" value="色付きスクロールバー (フラット)" edited="false" />
+ <constant name="GMP_Look.kColoredTabs" value="色付きタブパネル (フラット)" edited="false" />
+ <constant name="GMP_Look.kColoredWindowBg" value="色付きウィンドウ背景" edited="false" />
+ <constant name="GMP_Look.kColours" value="色" edited="false" />
+ <constant name="GMP_Look.kDelete" value="削除" edited="false" />
+ <constant name="GMP_Look.kDeleteConfirm" value="カラープリセット '{0}' を削除しますか?" edited="false" />
+ <constant name="GMP_Look.kDiagramText" value="グラフの文字サイズ" edited="false" />
+ <constant name="GMP_Look.kExport" value="エクスポート…" edited="false" />
+ <constant name="GMP_Look.kExportTitle" value="カラープリセットをエクスポート" edited="false" />
+ <constant name="GMP_Look.kGuiText" value="UI の文字サイズ" edited="false" />
+ <constant name="GMP_Look.kImport" value="インポート…" edited="false" />
+ <constant name="GMP_Look.kImportTitle" value="カラープリセットをインポート" edited="false" />
+ <constant name="GMP_Look.kNameTitle" value="カラープリセットの名前" edited="false" />
+ <constant name="GMP_Look.kNew" value="新規作成…" edited="false" />
+ <constant name="GMP_Look.kNewWithCopy" value="このプリセットのコピーから新規プリセットを作成…" edited="false" />
+ <constant name="GMP_Look.kPick" value="ウィンドウから選択" edited="false" />
+ <constant name="GMP_Look.kPickMissing" value="プリセットにはこの色がありません; 「不足している標準色を追加」で追加されます。" edited="false" />
+ <constant name="GMP_Look.kPickNone" value="その場所は、プリセットの色で描画されていません。" edited="false" />
+ <constant name="GMP_Look.kPickOff" value="この色は {0} がオンのときだけ表示されます。" edited="false" />
+ <constant name="GMP_Look.kPickTip" value="別のウィンドウの場所をクリックすると、ここでその色を探せます。" edited="false" />
+ <constant name="GMP_Look.kPreset" value="カラープリセット" edited="false" />
+ <constant name="GMP_Look.kReadOnly" value="付属のプリセットは変更できません; コピーを作成して新しいプリセットを作ってください。" edited="false" />
+ <constant name="GMP_Look.kRename" value="名前の変更…" edited="false" />
+ <constant name="GMP_Look.kReset" value="リセット" edited="false" />
+ <constant name="GMP_Look.kResetConfirm" value="現在のプリセットのすべての色を標準値にリセットしますか?" edited="false" />
+ <constant name="GMP_Look.kSelectColour" value="色を選択…" edited="false" />
+ <constant name="GMP_Look.kSelectColourTip" value="ダブルクリックして色を選択します。" edited="false" />
+ <constant name="GMP_Look.kStandard" value="標準" edited="false" />
+ <constant name="GMP_Look.kTextSizeTitle" value="テキストとツールバーのサイズ" edited="false" />
+ <constant name="GMP_Look.kThemeIoError" value="カラーテーマファイルを使用できませんでした: {0}" edited="false" />
+ <constant name="GMP_Look.kToolbar" value="ツールバーのサイズ" edited="false" />
+ <constant name="GMP_Meas.kChartEmpty" value="質量と発射数のある装薬量がなく、プロットできません" edited="false" />
+ <constant name="GMP_Meas.kChartShot" value="発射" edited="false" />
+ <constant name="GMP_Meas.kChronoVsSim" value="クロノ vs. シミュレーション(_V)…" edited="false" />
+ <constant name="GMP_Meas.kCollapse" value="折りたたむ" edited="false" />
+ <constant name="GMP_Meas.kCopy" value="コピー(_O)" edited="false" />
+ <constant name="GMP_Meas.kCut" value="切り取り(_C)" edited="false" />
+ <constant name="GMP_Meas.kDelete" value="削除(_D)" edited="false" />
+ <constant name="GMP_Meas.kDeleteCharge" value="{0} と、その {1} 発を削除しますか?" edited="false" />
+ <constant name="GMP_Meas.kDeleteCharges" value="{0} 件の装薬と、その {1} 発を削除しますか?" edited="false" />
+ <constant name="GMP_Meas.kEditValue" value="値を編集: {0}" edited="false" />
+ <constant name="GMP_Meas.kExclude" value="サマリーから除外(_L)" edited="false" />
+ <constant name="GMP_Meas.kExpand" value="展開" edited="false" />
+ <constant name="GMP_Meas.kExportChartData" value="グラフデータをエクスポート (JSON)(_E)…" edited="false" />
+ <constant name="GMP_Meas.kExportChartPicture" value="グラフ画像をエクスポート(_C)…" edited="false" />
+ <constant name="GMP_Meas.kImport" value="インポート" edited="false" />
+ <constant name="GMP_Meas.kModeP" value="p" edited="false" />
+ <constant name="GMP_Meas.kModeV" value="v" edited="false" />
+ <constant name="GMP_Meas.kModeVP" value="v:p" edited="false" />
+ <constant name="GMP_Meas.kModeVSpreadP" value="v~p" edited="false" />
+ <constant name="GMP_Meas.kMoveDown" value="下へ移動(_M)" edited="false" />
+ <constant name="GMP_Meas.kMoveUp" value="上へ移動(_U)" edited="false" />
+ <constant name="GMP_Meas.kPaste" value="貼り付け(_P)" edited="false" />
+ <constant name="GMP_Meas.kShowDiagramInReport" value="レポートにグラフを含める(_I)" edited="false" />
+ <constant name="GMP_Meas.kShowShots" value="「{0}」: 発射を表示(_H)" edited="false" />
+ <constant name="GMP_Meas.kShowSummary" value="「{0}」: サマリーを表示(_R)" edited="false" />
+ <constant name="GMP_Meas.kShowTrackingDiagram" value="「{0}」: トラッキングのグラフを表示(_T)" edited="false" />
+ <constant name="GMP_Meas.kSortAsc" value="昇順で並べ替え(_A)" edited="false" />
+ <constant name="GMP_Meas.kSortDesc" value="降順で並べ替え(_S)" edited="false" />
+ <constant name="GMP_Menu.kBnp1HeatLoss" value="Kolbe 熱損失(_T)" edited="false" />
+ <constant name="GMP_Menu.kBnp1Options" value="Kolbe モデルのオプション" edited="false" />
+ <constant name="GMP_Menu.kEdit" value="編集(_E)" edited="false" />
+ <constant name="GMP_Menu.kExtras" value="エクストラ(_X)" edited="false" />
+ <constant name="GMP_Menu.kFile" value="ファイル(_F)" edited="false" />
+ <constant name="GMP_Menu.kHelp" value="ヘルプ(_H)" edited="false" />
+ <constant name="GMP_Menu.kLastOpened" value="最近使ったファイル(_L)…" edited="false" />
+ <constant name="GMP_Menu.kLoadData" value="ロードデータ(_L)" edited="false" />
+ <constant name="GMP_Menu.kPlugins" value="プラグイン(_P)" edited="false" />
+ <constant name="GMP_Menu.kPropertyFields" value="プロパティ欄を表示(_S)" edited="false" />
+ <constant name="GMP_Menu.kRecentProjects" value="最近使ったプロジェクト(_U)…" edited="false" />
+ <constant name="GMP_Menu.kResultsDiagram" value="結果 &amp; グラフ(_R)" edited="false" />
+ <constant name="GMP_Menu.kView" value="表示(_V)" edited="false" />
+ <constant name="GMP_Model.kAllTabs" value="すべての装填タブ" edited="false" />
+ <constant name="GMP_Model.kAppliesTo" value="モデルの適用先" edited="false" />
+ <constant name="GMP_Model.kButtonGordons" value="モデル: Gordon's" edited="false" />
+ <constant name="GMP_Model.kButtonKolbe" value="モデル: Kolbe" edited="false" />
+ <constant name="GMP_Model.kCompareNote" value="同じロードを Gordon's Reloading Tool のモデルで点線の曲線として Kolbe の曲線の横に描きます。" edited="false" />
+ <constant name="GMP_Model.kCovolumeNote" value="火薬ガス自体が占める空間です。オンは記述どおりのモデルです。" edited="false" />
+ <constant name="GMP_Model.kFootnote" value="いずれにしても、これはシミュレーションであり、ロードデータではありません。" edited="false" />
+ <constant name="GMP_Model.kGordons" value="Gordon モデル" edited="false" />
+ <constant name="GMP_Model.kHeatLoss" value="熱損失" edited="false" />
+ <constant name="GMP_Model.kHeatLossNote" value="モデルの銃身への熱損失をどれだけ計算に入れるか。" edited="false" />
+ <constant name="GMP_Model.kInterior" value="腔内弾道モデル" edited="false" />
+ <constant name="GMP_Model.kNoteGordons" value="Gordon's Reloading Tool が使うモデルです。" edited="false" />
+ <constant name="GMP_Model.kNoteKolbe" value="GMP のもう一つの腔内弾道モデル、Geoffrey Kolbe によるもの。" edited="false" />
+ <constant name="GMP_Model.kOff" value="オフ" edited="false" />
+ <constant name="GMP_Model.kOn" value="オン" edited="false" />
+ <constant name="GMP_Model.kPanel" value="モデル" edited="false" />
+ <constant name="GMP_Model.kTabTag" value="Kolbe" edited="false" />
+ <constant name="GMP_Model.kThisTab" value="このタブのみ" edited="false" />
+ <constant name="GMP_Model.kTipGordons" value="ロードは Gordon's Reloading Tool のモデルで計算されます。クリックで変更します。" edited="false" />
+ <constant name="GMP_Model.kTipKolbe" value="ロードは Kolbe モデルで計算されます。クリックで変更します。" edited="false" />
+ <constant name="GMP_Note.kBase64Decode" value="Base64 デコード" edited="false" />
+ <constant name="GMP_Note.kBase64Encode" value="Base64 エンコード" edited="false" />
+ <constant name="GMP_Note.kHexDecode" value="16 進デコード" edited="false" />
+ <constant name="GMP_Note.kHexEncode" value="16 進エンコード" edited="false" />
+ <constant name="GMP_Note.kLowerCase" value="すべて小文字" edited="false" />
+ <constant name="GMP_Note.kOpenLink" value="リンクを開く" edited="false" />
+ <constant name="GMP_Note.kPreviewTitle" value="ヘルプページ" edited="false" />
+ <constant name="GMP_Note.kTitleCase" value="すべて先頭大文字" edited="false" />
+ <constant name="GMP_Note.kUpperCase" value="すべて大文字" edited="false" />
+ <constant name="GMP_Note.kUrlDecode" value="URL デコード" edited="false" />
+ <constant name="GMP_Note.kUrlEncode" value="URL エンコード" edited="false" />
+ <constant name="GMP_Obt.kAdjustFailed" value="エラー: 装薬量をこの OBT に調整できません。" edited="false" />
+ <constant name="GMP_Obt.kAdjustOk" value="装薬量を OBT に合わせて調整しました。" edited="false" />
+ <constant name="GMP_Obt.kAutoFit" value="自動フィット…" edited="false" />
+ <constant name="GMP_Obt.kAutoFitTip" value="すべてのクロノのシリーズに火薬を一度にフィットさせます。ガイド付きのウィンドウで 3 つのステップに沿って進めます。" edited="false" />
+ <constant name="GMP_Obt.kBa" value="燃焼係数 (Ba)" edited="false" />
+ <constant name="GMP_Obt.kBack" value="戻る(_B)" edited="false" />
+ <constant name="GMP_Obt.kBarrelLength" value="バレル長" edited="false" />
+ <constant name="GMP_Obt.kBc" value="弾頭 BC (G1)" edited="false" />
+ <constant name="GMP_Obt.kBcG7" value="弾頭 BC (G7)" edited="false" />
+ <constant name="GMP_Obt.kBlt" value="10%25 Pmax からの弾頭リードタイム (BLT)" edited="false" />
+ <constant name="GMP_Obt.kBurnt" value="燃焼した火薬" edited="false" />
+ <constant name="GMP_Obt.kCalibrationBnp1" value="初速へのキャリブレーションは、Gordon's Reloading Tool のモデルでのみ動作します。Kolbe モデルでは、代わりに エクストラ ▸ 火薬キャリブレーション… で Ba をロードにフィットさせるか、ここでキャリブレーションするにはモデルを Gordon's に切り替えてください。" edited="false" />
+ <constant name="GMP_Obt.kCalibrationFailed" value="エラー: モデルをこの速度に校正できません。" edited="false" />
+ <constant name="GMP_Obt.kCalibrationOk" value="火薬モデルを速度に合わせて校正しました。" edited="false" />
+ <constant name="GMP_Obt.kCharge" value="装薬量:" edited="false" />
+ <constant name="GMP_Obt.kChronoDistance" value="銃口からクロノグラフのセンサー中央までの距離です。" edited="false" />
+ <constant name="GMP_Obt.kClose" value="閉じる(_C)" edited="false" />
+ <constant name="GMP_Obt.kCompute" value="OBT の算出 &amp; 装薬量の調整 (自動校正)" edited="false" />
+ <constant name="GMP_Obt.kComputeCharge" value="装薬量をノードに合わせて調整" edited="false" />
+ <constant name="GMP_Obt.kCreateCopy" value="校正した値で .grtload ファイルのコピーを保存します。" edited="false" />
+ <constant name="GMP_Obt.kCurrentBlt" value="現在の BLT:" edited="false" />
+ <constant name="GMP_Obt.kDescr" value="最適バレルタイム (OBT) の概念は、バレルの特定の振動ノードを示すことで、ある弾頭リードタイムにおける高精度なロードを予測できる大きな可能性を持っています。OBT ノードは、Gordon's Reloading Tool が計算した特定の弾頭リードタイム (BLT) と比較されます。最適バレルタイム (OBT) の概念は 2003 年に Christopher Long によって開発され、全文はこちらで入手できます:" edited="false" />
+ <constant name="GMP_Obt.kDescrF1" value="このツールの説明は、F1 キーを押してヘルプをご覧ください。" edited="false" />
+ <constant name="GMP_Obt.kDeviationBa" value="偏差 (Ba)" edited="false" />
+ <constant name="GMP_Obt.kDeviationError" value="エラー: 「{0}」が開始値から {1} を超えて変化しました。" edited="false" />
+ <constant name="GMP_Obt.kDeviationK" value="偏差 (k)" edited="false" />
+ <constant name="GMP_Obt.kDoubtfulNode" value="ノード 7 以降の結果は疑わしいものです: バレルの振動エネルギーが減衰し、反響が混ざり合います。" edited="false" />
+ <constant name="GMP_Obt.kFile" value="ファイル:" edited="false" />
+ <constant name="GMP_Obt.kGroup" value="OBT の算出 &amp; 装薬量の調整 (自動校正)" edited="false" />
+ <constant name="GMP_Obt.kHalfNodes" value="半ノードを含める" edited="false" />
+ <constant name="GMP_Obt.kKappa" value="等エントロピー指数 (κ)" edited="false" />
+ <constant name="GMP_Obt.kLessPowder" value=" - 火薬を減らす" edited="false" />
+ <constant name="GMP_Obt.kLink" value="https://www.the-long-family.com/optimal%2520barrel%2520time.htm" edited="false" />
+ <constant name="GMP_Obt.kLoadRatio" value="装填率" edited="false" />
+ <constant name="GMP_Obt.kMaxPressure" value="最大圧力" edited="false" />
+ <constant name="GMP_Obt.kMorePowder" value=" - 火薬を増やす" edited="false" />
+ <constant name="GMP_Obt.kMuzzleVelocity" value="初速 (再計算)" edited="false" />
+ <constant name="GMP_Obt.kNodeAdjustment" value="ノード装薬量調整" edited="false" />
+ <constant name="GMP_Obt.kNodeItem" value="[ノード {0}]: {1} ms ({2})" edited="false" />
+ <constant name="GMP_Obt.kPowderMass" value="火薬質量" edited="false" />
+ <constant name="GMP_Obt.kPressF1" value="F1 キーでヘルプを表示" edited="false" />
+ <constant name="GMP_Obt.kShotStartError" value="エラー: 初期ガス圧が 10%25 Pmax を超えているため、10%25 Pmax からの弾頭リードタイム (BLT) を OBT の計算に使用できません。" edited="false" />
+ <constant name="GMP_Obt.kTargetObt" value="目標 OBT:" edited="false" />
+ <constant name="GMP_Obt.kTitle" value="最適バレルタイム (OBT)" edited="false" />
+ <constant name="GMP_Obt.kVelocity" value="選択したロードの測定速度 ({0})" edited="false" />
+ <constant name="GMP_PageEdit.kRestore" value="元に戻す" edited="false" />
+ <constant name="GMP_PageEdit.kRestoreAsk" value="{0} のご自身のバージョンを破棄して、元のページをもう一度使用しますか?" edited="false" />
+ <constant name="GMP_PageEdit.kRestoreFailed" value="{0} を復元できませんでした: {1}" edited="false" />
+ <constant name="GMP_PageEdit.kSaveChanges" value="{0} への変更を保存しますか?" edited="false" />
+ <constant name="GMP_PageEdit.kSaveFailed" value="{0} を保存できませんでした: {1}" edited="false" />
+ <constant name="GMP_PageEdit.kTitle" value="編集: {0}" edited="false" />
+ <constant name="GMP_Panel.kCaliber" value="カートリッジのプロパティ(_B)" edited="false" />
+ <constant name="GMP_Panel.kCartridgeDrawing" value="カートリッジ図面(_D)" edited="false" />
+ <constant name="GMP_Panel.kCompact" value="コンパクト(_C)" edited="false" />
+ <constant name="GMP_Panel.kProjectile" value="弾頭のプロパティ(_P)" edited="false" />
+ <constant name="GMP_Panel.kPropellant" value="火薬のプロパティ(_A)" edited="false" />
+ <constant name="GMP_Panel.kResultsDiagram" value="結果 &amp; グラフ(_R)" edited="false" />
+ <constant name="GMP_Path.kNotSaved" value="(未保存)" edited="false" />
+ <constant name="GMP_Path.kShowInFolder" value="ダブルクリックでフォルダー内に表示します" edited="false" />
+ <constant name="GMP_Photo.kDelete" value="画像を削除" edited="false" />
+ <constant name="GMP_Photo.kFilter" value="フィルター" edited="false" />
+ <constant name="GMP_Photo.kNoPicture" value="「{0}」は GRTMultiPlatform で読み取れる画像ではありません。" edited="false" />
+ <constant name="GMP_Photo.kSelect" value="選択" edited="false" />
+ <constant name="GMP_Photo.kSelectButton" value="画像を選択…" edited="false" />
+ <constant name="GMP_Photo.kSelectTitle" value="画像を選択" edited="false" />
+ <constant name="GMP_Photo.kSet" value="画像を設定…" edited="false" />
+ <constant name="GMP_Picker.kChoose" value="ロードで使用" edited="false" />
+ <constant name="GMP_Picker.kCol_Changed" value="変更日" edited="false" />
+ <constant name="GMP_Picker.kCol_Datasheet" value="データシート" edited="false" />
+ <constant name="GMP_Picker.kCol_Date" value="日付" edited="false" />
+ <constant name="GMP_Picker.kCol_Name" value="名前" edited="false" />
+ <constant name="GMP_Picker.kCol_Org" value="機関" edited="false" />
+ <constant name="GMP_Picker.kCol_Origin" value="原産国" edited="false" />
+ <constant name="GMP_Picker.kCol_Type" value="種類" edited="false" />
+ <constant name="GMP_Picker.kCopy" value="コピー(_O)" edited="false" />
+ <constant name="GMP_Picker.kDelete" value="削除(_D)" edited="false" />
+ <constant name="GMP_Picker.kEdit" value="編集(_E)" edited="false" />
+ <constant name="GMP_Picker.kEditInDesigner" value="カートリッジデザイナーで変更(_H)…" edited="false" />
+ <constant name="GMP_Picker.kExportAll" value="自分のエントリをすべてエクスポート(_A)…" edited="false" />
+ <constant name="GMP_Picker.kExportSelected" value="選択したものをエクスポート(_L)…" edited="false" />
+ <constant name="GMP_Picker.kFile" value="ファイル(_F)" edited="false" />
+ <constant name="GMP_Picker.kImport" value="インポート(_I)…" edited="false" />
+ <constant name="GMP_Picker.kNew" value="新規作成(_N)" edited="false" />
+ <constant name="GMP_Picker.kSearch" value="フリーテキスト検索。空欄にするとすべて表示します。ワイルドカード: '*' と '?'" edited="false" />
+ <constant name="GMP_Picker.kTab_Grt" value="GMP データベース" edited="false" />
+ <constant name="GMP_Picker.kTab_User" value="ユーザーデータベース" edited="false" />
+ <constant name="GMP_Picker.kTitle_caliber" value="口径を選択" edited="false" />
+ <constant name="GMP_Picker.kTitle_projectile" value="弾頭を選択" edited="false" />
+ <constant name="GMP_Picker.kTitle_propellant" value="火薬を選択" edited="false" />
+ <constant name="GMP_Portable.kCarryOver" value="以前の GRTMultiPlatform のポータブルデータが次の場所にあります:&#10;{0}&#10;&#10;その UserData フォルダーとロードを、このコピーにコピーしますか? 以前のロードは追加され; このコピー自身のファイルはそのまま残ります。以前のコピーは変更されません。" edited="false" />
+ <constant name="GMP_Portable.kChoose" value="GRTMultiPlatform はデータ (ユーザーデータベース、レポートデザイン、設定) をどこに保存しますか?&#10;&#10;ローカル: このコンピューター上の、Gordon's Reloading Tool と同様にユーザープロファイル内。&#10;ポータブル: GRTMultiPlatform の隣にある UserData フォルダー内。フォルダーと一緒に持ち運べます (USB メモリなど)。新しいバージョンをこのバージョンの隣に展開すると、フォルダーのコピーを提案します。" edited="false" />
+ <constant name="GMP_Portable.kCopy" value="コピー" edited="false" />
+ <constant name="GMP_Portable.kCopyLocal" value="このコピーの UserData フォルダーは空なので、すべてをそのフォルダー内に保存します (ポータブル)。&#10;&#10;このコンピューターにある GRTMultiPlatform のデータをそこにコピーしますか? 対象は、次の場所にあるユーザーデータベース、レポートデザイン、設定、色、言語です:&#10;{0}" edited="false" />
+ <constant name="GMP_Portable.kDontCopy" value="コピーしない" edited="false" />
+ <constant name="GMP_Portable.kFailed" value="ポータブルフォルダーの設定が完了しませんでした:&#10;{0}&#10;&#10;フォルダーを確認してください; コピーされなかったものは手動でコピーできます。" edited="false" />
+ <constant name="GMP_Portable.kLocal" value="ローカル" edited="false" />
+ <constant name="GMP_Portable.kPortable" value="ポータブル" edited="false" />
+ <constant name="GMP_Portable.kStartEmpty" value="空で開始" edited="false" />
+ <constant name="GMP_Portable.kTitle" value="ポータブル版 GRTMultiPlatform" edited="false" />
+ <constant name="GMP_Preview.kClose" value="閉じる(_C)" edited="false" />
+ <constant name="GMP_Preview.kFitPage" value="ページに合わせる" edited="false" />
+ <constant name="GMP_Preview.kFitWidth" value="幅に合わせる" edited="false" />
+ <constant name="GMP_Preview.kPages" value="ページ: {0}" edited="false" />
+ <constant name="GMP_Preview.kPrint" value="印刷" edited="false" />
+ <constant name="GMP_Preview.kPrinter" value="プリンター" edited="false" />
+ <constant name="GMP_Preview.kPrinterDefault" value="{0}（既定）" edited="false" />
+ <constant name="GMP_Preview.kPrinterViewer" value="PDFビューアー（そこで選択）" edited="false" />
+ <constant name="GMP_Preview.kTextSize" value="文字サイズ" edited="false" />
+ <constant name="GMP_Preview.kTitle" value="印刷プレビュー" edited="false" />
+ <constant name="GMP_Preview.kZoom" value="ズーム: {0}%25" edited="false" />
+ <constant name="GMP_Print.kPreviewFailed" value="印刷プレビューを作成できませんでした: {0}" edited="false" />
+ <constant name="GMP_Prompt.kDontSave" value="保存しない(_D)" edited="false" />
+ <constant name="GMP_Prompt.kSave" value="保存(_S)" edited="false" />
+ <constant name="GMP_Prompt.kSaveChanges" value="「{0}」への変更を保存しますか?" edited="false" />
+ <constant name="GMP_PropChart.kAxisZ" value="燃焼した火薬の割合 (z)" edited="false" />
+ <constant name="GMP_PropChart.kBnp1Model" value="Kolbe モデル Ba·f(z)" edited="false" />
+ <constant name="GMP_PropChart.kModel" value="近似モデル BaΦ(z)" edited="false" />
+ <constant name="GMP_PropChart.kTempDeviation" value="温度によるずれ." edited="false" />
+ <constant name="GMP_Rd.kAdd" value="追加" edited="false" />
+ <constant name="GMP_Rd.kAddSection" value="セクションを追加" edited="false" />
+ <constant name="GMP_Rd.kAuto" value="自動" edited="false" />
+ <constant name="GMP_Rd.kBuiltIn" value="このレポートは組み込みのため、変更できません。複製して、ご自身のレポートを作成してください。" edited="false" />
+ <constant name="GMP_Rd.kChart" value="グラフ" edited="false" />
+ <constant name="GMP_Rd.kColumns" value="1 行あたりの組数" edited="false" />
+ <constant name="GMP_Rd.kColumnsTip" value="1 行に並べて表示するラベルと値の組の数" edited="false" />
+ <constant name="GMP_Rd.kDecimals" value="小数点以下の桁数" edited="false" />
+ <constant name="GMP_Rd.kDelete" value="削除" edited="false" />
+ <constant name="GMP_Rd.kDeleteAsk" value="レポート {0} を削除しますか?" edited="false" />
+ <constant name="GMP_Rd.kDesign" value="レポート" edited="false" />
+ <constant name="GMP_Rd.kDown" value="下へ" edited="false" />
+ <constant name="GMP_Rd.kDrawing" value="カートリッジ図面" edited="false" />
+ <constant name="GMP_Rd.kDuplicate" value="複製" edited="false" />
+ <constant name="GMP_Rd.kFailed" value="{0} を変更できませんでした: {1}" edited="false" />
+ <constant name="GMP_Rd.kFileName" value="ファイル名" edited="false" />
+ <constant name="GMP_Rd.kFilePath" value="ファイルパス" edited="false" />
+ <constant name="GMP_Rd.kGroupFile" value="ファイル" edited="false" />
+ <constant name="GMP_Rd.kGroupImages" value="画像" edited="false" />
+ <constant name="GMP_Rd.kGroupPictures" value="画像" edited="false" />
+ <constant name="GMP_Rd.kGroupResults" value="結果" edited="false" />
+ <constant name="GMP_Rd.kGroupTabs" value="タブ" edited="false" />
+ <constant name="GMP_Rd.kHeading" value="見出し" edited="false" />
+ <constant name="GMP_Rd.kLabel" value="ラベル" edited="false" />
+ <constant name="GMP_Rd.kLabelWidth" value="ラベルの幅 %25" edited="false" />
+ <constant name="GMP_Rd.kLadderList" value="ロードのステップ" edited="false" />
+ <constant name="GMP_Rd.kMarkedPictures" value="「レポートに表示」にした画像" edited="false" />
+ <constant name="GMP_Rd.kMarkedTabs" value="「レポートに表示」にしたタブ" edited="false" />
+ <constant name="GMP_Rd.kName" value="名前" edited="false" />
+ <constant name="GMP_Rd.kNeedsName" value="レポートには名前が必要です。" edited="false" />
+ <constant name="GMP_Rd.kNew" value="新規作成" edited="false" />
+ <constant name="GMP_Rd.kNewName" value="新しいレポート" edited="false" />
+ <constant name="GMP_Rd.kNewSection" value="新しいセクション" edited="false" />
+ <constant name="GMP_Rd.kNoLoad" value="レポートを表示するには、ロードを開いてください。" edited="false" />
+ <constant name="GMP_Rd.kNotes" value="メモ" edited="false" />
+ <constant name="GMP_Rd.kProjectileName" value="弾頭" edited="false" />
+ <constant name="GMP_Rd.kPropellantChart" value="火薬のグラフ" edited="false" />
+ <constant name="GMP_Rd.kPropellantName" value="火薬" edited="false" />
+ <constant name="GMP_Rd.kRemove" value="削除" edited="false" />
+ <constant name="GMP_Rd.kRemoveSection" value="セクションを削除" edited="false" />
+ <constant name="GMP_Rd.kRename" value="名前の変更" edited="false" />
+ <constant name="GMP_Rd.kReports" value="レポート" edited="false" />
+ <constant name="GMP_Rd.kReserved" value="「{0}」は Windows では名前として使用できません。別の名前を選択してください。" edited="false" />
+ <constant name="GMP_Rd.kSearch" value="検索" edited="false" />
+ <constant name="GMP_Rd.kSecChart" value="グラフ" edited="false" />
+ <constant name="GMP_Rd.kSecDrawing" value="図面" edited="false" />
+ <constant name="GMP_Rd.kSecFile" value="ファイル" edited="false" />
+ <constant name="GMP_Rd.kSecLoadData" value="ロードデータ" edited="false" />
+ <constant name="GMP_Rd.kSecResults" value="結果" edited="false" />
+ <constant name="GMP_Rd.kSecTabs" value="タブ" edited="false" />
+ <constant name="GMP_Rd.kShow" value="表示" edited="false" />
+ <constant name="GMP_Rd.kTitle" value="レポートデザイナー" edited="false" />
+ <constant name="GMP_Rd.kUnknown" value="不明な項目: {0}" edited="false" />
+ <constant name="GMP_Rd.kUp" value="上へ" edited="false" />
+ <constant name="GMP_Rd.kValueWidth" value="値の幅 %25" edited="false" />
+ <constant name="GMP_Rd.kWidthTip" value="各ラベル (値) 列の幅を、ページに対するパーセントで指定します。空欄: 自動。" edited="false" />
+ <constant name="GMP_Refresh.kConfirm" value="{0} への変更を破棄して、最後に保存したバージョンを再読み込みしますか?" edited="false" />
+ <constant name="GMP_Refresh.kYes" value="再読み込み" edited="false" />
+ <constant name="GMP_Report.kAvg" value="AVG (平均)" edited="false" />
+ <constant name="GMP_Report.kBack" value="戻る(_B)" edited="false" />
+ <constant name="GMP_Report.kEdit" value="このページを編集" edited="false" />
+ <constant name="GMP_Report.kEs" value="ES (最大散布幅)" edited="false" />
+ <constant name="GMP_Report.kForward" value="前方" edited="false" />
+ <constant name="GMP_Report.kHome" value="ホーム" edited="false" />
+ <constant name="GMP_Report.kMax" value="最大" edited="false" />
+ <constant name="GMP_Report.kMin" value="最小" edited="false" />
+ <constant name="GMP_Report.kNotFound" value="ページが見つかりません: {0}" edited="false" />
+ <constant name="GMP_Report.kOpenFailed" value="PDF を {0} に書き込みましたが、PDF ビューアーを開けませんでした。印刷するには、そこから開いてください。" edited="false" />
+ <constant name="GMP_Report.kPageN" value="ページ {0}" edited="false" />
+ <constant name="GMP_Report.kPdfFailed" value="{0} を書き込めませんでした: {1}" edited="false" />
+ <constant name="GMP_Report.kPrint" value="印刷…" edited="false" />
+ <constant name="GMP_Report.kSavePdf" value="PDF として保存…" edited="false" />
+ <constant name="GMP_Report.kSavePdfTitle" value="レポートを PDF として保存" edited="false" />
+ <constant name="GMP_Report.kSd" value="SD (標準偏差)" edited="false" />
+ <constant name="GMP_Report.kShot" value="発射" edited="false" />
+ <constant name="GMP_Report.kTemplateGone" value="ロードのレポートテンプレートのメモがなくなりました (そのタブが閉じられたか、元に戻されました)。" edited="false" />
+ <constant name="GMP_Report.kVelocity" value="速度" edited="false" />
+ <constant name="GMP_Result.kBlt" value="10%25 Pmax からの弾頭リードタイム (BLT)" edited="false" />
+ <constant name="GMP_Result.kBurnt" value="燃焼した火薬" edited="false" />
+ <constant name="GMP_Result.kCaseLength" value="L3/CL" edited="false" />
+ <constant name="GMP_Result.kCaseVolume" value="ケース容積" edited="false" />
+ <constant name="GMP_Result.kEfficiency" value="有効効率" edited="false" />
+ <constant name="GMP_Result.kImpulse" value="全体のインパルス" edited="false" />
+ <constant name="GMP_Result.kImpulseProjectile" value="弾頭インパルス" edited="false" />
+ <constant name="GMP_Result.kImpulsePropellant" value="火薬インパルス" edited="false" />
+ <constant name="GMP_Result.kIpsc" value="IPSC ファクター" edited="false" />
+ <constant name="GMP_Result.kIpscMip" value="IPSC/MIP ファクター" edited="false" />
+ <constant name="GMP_Result.kLadderNote" value=" (装薬量ラダー)" edited="false" />
+ <constant name="GMP_Result.kLoadRatio" value="装填率" edited="false" />
+ <constant name="GMP_Result.kMaxPressure" value="最大圧力" edited="false" />
+ <constant name="GMP_Result.kMip" value="MIP ファクター" edited="false" />
+ <constant name="GMP_Result.kMuzzleEnergy" value="弾頭エネルギー" edited="false" />
+ <constant name="GMP_Result.kMuzzlePressure" value="銃口圧力" edited="false" />
+ <constant name="GMP_Result.kMuzzleTime" value="バレルタイム 全体 (BT)" edited="false" />
+ <constant name="GMP_Result.kMuzzleVelocity" value="初速" edited="false" />
+ <constant name="GMP_Result.kOal" value="L6/OAL" edited="false" />
+ <constant name="GMP_Result.kObtTime" value="最適バレルタイム (OBT{0})" edited="false" />
+ <constant name="GMP_Result.kOutflow" value="ガス流出速度" edited="false" />
+ <constant name="GMP_Result.kProjectile" value="弾頭" edited="false" />
+ <constant name="GMP_Result.kProjectileLength" value="弾頭長" edited="false" />
+ <constant name="GMP_Result.kPropellant" value="火薬" edited="false" />
+ <constant name="GMP_Result.kRecoilEnergy" value="反動エネルギー" edited="false" />
+ <constant name="GMP_Result.kRecoilForce" value="反動の力" edited="false" />
+ <constant name="GMP_Result.kRecoilVelocity" value="反動速度" edited="false" />
+ <constant name="GMP_Result.kSeatingDepth" value="シーティング深さ" edited="false" />
+ <constant name="GMP_Result.kSpin" value="弾頭の回転速度" edited="false" />
+ <constant name="GMP_Results.kCaution" value="計算で得た装薬量は慎重に扱ってください。リローディングマニュアルを確認し、10%25 少ない量から始めて、注意しながら増やしてください。" edited="false" />
+ <constant name="GMP_Results.kChangeUnits" value="単位を変更(_C)" edited="false" />
+ <constant name="GMP_Results.kEnergy" value="エネルギー(_E)" edited="false" />
+ <constant name="GMP_Results.kExportResults" value="結果をエクスポート(_E)…" edited="false" />
+ <constant name="GMP_Results.kForce" value="力(_F)" edited="false" />
+ <constant name="GMP_Results.kImpulse" value="インパルス(_I)" edited="false" />
+ <constant name="GMP_Results.kLength" value="長さ(_L)" edited="false" />
+ <constant name="GMP_Results.kOverlayTrace" value="GRTrace/PressureTrace II ファイルを重ねる(_O)" edited="false" />
+ <constant name="GMP_Results.kOverlayTraceTemp" value="GRTrace/PressureTrace II ファイルを重ねる (一時的)(_G)" edited="false" />
+ <constant name="GMP_Results.kPressure" value="圧力(_P)" edited="false" />
+ <constant name="GMP_Results.kRemoveAllTraces" value="すべての Trace ファイルを削除(_F)" edited="false" />
+ <constant name="GMP_Results.kRemoveTrace" value="Trace ファイルを削除(_R)" edited="false" />
+ <constant name="GMP_Results.kTraceAuto" value="自動" edited="false" />
+ <constant name="GMP_Results.kTraceBrowse" value="参照…" edited="false" />
+ <constant name="GMP_Results.kTraceCalibrate" value="PressureTrace の立ち上がり時間を補正(_P)" edited="false" />
+ <constant name="GMP_Results.kTraceHermite" value="エルミートフィルター(_H)" edited="false" />
+ <constant name="GMP_Results.kVelocity" value="速度(_V)" edited="false" />
+ <constant name="GMP_Rv.kAdd" value="追加" edited="false" />
+ <constant name="GMP_Rv.kApply" value="適用(_A)" edited="false" />
+ <constant name="GMP_Rv.kClose" value="閉じる(_C)" edited="false" />
+ <constant name="GMP_Rv.kDescrLists" value="1 行に 1 つの結果値を入力します; 空行で次の列が始まります。リスト内の値の書式と説明は自動的に付けられます。" edited="false" />
+ <constant name="GMP_Rv.kDescrSummary" value="結果値の上に表示されるタイトルとサマリーです。「追加」でプレースホルダーを挿入できます (レポートと同様)。見出し ==小== から ======大======、//斜体//、__下線__、**太字**、!!強調!!、区切り線 ---- (細) から ------ (太)。" edited="false" />
+ <constant name="GMP_Rv.kHelp" value="プラグマのヘルプ" edited="false" />
+ <constant name="GMP_Rv.kReset" value="リセット" edited="false" />
+ <constant name="GMP_Rv.kTabLists" value="結果リスト" edited="false" />
+ <constant name="GMP_Rv.kTabSummary" value="タイトル &amp; サマリー" edited="false" />
+ <constant name="GMP_Rv.kTitle" value="表示する結果を選択" edited="false" />
+ <constant name="GMP_Session.kMissing" value="前回のこれらのロードは見つからなかった (移動または削除された) ため、開かれませんでした:&#10;&#10;{0}" edited="false" />
+ <constant name="GMP_Sg.kAddGroup" value="(+) グループ" edited="false" />
+ <constant name="GMP_Sg.kAddNote" value="(+) メモ" edited="false" />
+ <constant name="GMP_Sg.kBack" value="戻る" edited="false" />
+ <constant name="GMP_Sg.kChangedMessage" value="変更が保存されていません。&#10;'{0}'&#10;&#10;今すぐ保存しますか?" edited="false" />
+ <constant name="GMP_Sg.kChangedTitle" value="内容が変更されました" edited="false" />
+ <constant name="GMP_Sg.kClipboard" value="クリップボード" edited="false" />
+ <constant name="GMP_Sg.kClose" value="閉じる(_C)" edited="false" />
+ <constant name="GMP_Sg.kDarken" value="画像を暗くする" edited="false" />
+ <constant name="GMP_Sg.kDelete" value="削除" edited="false" />
+ <constant name="GMP_Sg.kDeleteGroup" value="グループを削除" edited="false" />
+ <constant name="GMP_Sg.kDeletePoint" value="着弾を削除(_D)" edited="false" />
+ <constant name="GMP_Sg.kDiscard" value="破棄" edited="false" />
+ <constant name="GMP_Sg.kDistance" value="距離" edited="false" />
+ <constant name="GMP_Sg.kEditNote" value="メモを編集" edited="false" />
+ <constant name="GMP_Sg.kEditNoteButton" value="編集" edited="false" />
+ <constant name="GMP_Sg.kEs" value="ES (最大散布幅)" edited="false" />
+ <constant name="GMP_Sg.kFit" value="画像をウィンドウに合わせる(_F)" edited="false" />
+ <constant name="GMP_Sg.kFlyer" value="フライヤー (着弾群から除外)" edited="false" />
+ <constant name="GMP_Sg.kFlyerMark" value="(フライヤー)" edited="false" />
+ <constant name="GMP_Sg.kGroupName" value="グループ {0}" edited="false" />
+ <constant name="GMP_Sg.kGroups" value="グループ" edited="false" />
+ <constant name="GMP_Sg.kHeight" value="高さ" edited="false" />
+ <constant name="GMP_Sg.kHintPicture" value="ターゲットの画像を読み込みます: ファイル ▸ 画像を読み込む、画像ファイルをここにドラッグ &amp; ドロップ、または貼り付け。" edited="false" />
+ <constant name="GMP_Sg.kHintPoa" value="グループの照準点をクリックしてください。" edited="false" />
+ <constant name="GMP_Sg.kHintRef1" value="基準距離: 画像上の最初の基準点をクリックしてください。" edited="false" />
+ <constant name="GMP_Sg.kHintRef2" value="基準距離: 2 番目の基準点をクリックしてから、基準距離を入力してください。" edited="false" />
+ <constant name="GMP_Sg.kHintShots" value="着弾をクリックすると、グループに発射を追加します。発射、統計、メモはドラッグできます; マウスホイール = ズーム、Ctrl+ホイール = 点のサイズ。" edited="false" />
+ <constant name="GMP_Sg.kInsertPragma" value="プラグマ/プレースホルダーを挿入" edited="false" />
+ <constant name="GMP_Sg.kLoadError" value="ファイルを読み込めませんでした。&#10;{0}&#10;{1}" edited="false" />
+ <constant name="GMP_Sg.kLoadPicture" value="画像を読み込む(_L)" edited="false" />
+ <constant name="GMP_Sg.kMean" value="平均" edited="false" />
+ <constant name="GMP_Sg.kMinimum" value="最小" edited="false" />
+ <constant name="GMP_Sg.kMiss" value="0 (外れ)" edited="false" />
+ <constant name="GMP_Sg.kModePoa" value="POA" edited="false" />
+ <constant name="GMP_Sg.kModeRef" value="基準" edited="false" />
+ <constant name="GMP_Sg.kModeShots" value="発射" edited="false" />
+ <constant name="GMP_Sg.kNewSheet" value="着弾群" edited="false" />
+ <constant name="GMP_Sg.kNoReference" value="mm、MOA、mil の基準距離を設定してください。" edited="false" />
+ <constant name="GMP_Sg.kNoScoring" value="採点なし" edited="false" />
+ <constant name="GMP_Sg.kNoteBackColour" value="背景" edited="false" />
+ <constant name="GMP_Sg.kNoteBorder" value="枠線" edited="false" />
+ <constant name="GMP_Sg.kNoteBorderColour" value="枠線の色" edited="false" />
+ <constant name="GMP_Sg.kNoteFont" value="フォント" edited="false" />
+ <constant name="GMP_Sg.kNoteFontSize" value="フォントサイズ" edited="false" />
+ <constant name="GMP_Sg.kNoteOpacity" value="不透明度 %25" edited="false" />
+ <constant name="GMP_Sg.kNoteTextColour" value="文字色" edited="false" />
+ <constant name="GMP_Sg.kNotes" value="メモ" edited="false" />
+ <constant name="GMP_Sg.kOpenTitle" value="着弾群ファイルを開く…" edited="false" />
+ <constant name="GMP_Sg.kOptCaption" value="点のキャプション" edited="false" />
+ <constant name="GMP_Sg.kOptEs" value="ES (最大散布幅)" edited="false" />
+ <constant name="GMP_Sg.kOptFlyer" value="フライヤー傾向" edited="false" />
+ <constant name="GMP_Sg.kOptPoa" value="POA" edited="false" />
+ <constant name="GMP_Sg.kOptSd1" value="SD1 (標準偏差)" edited="false" />
+ <constant name="GMP_Sg.kOptSd2" value="SD2 (標準偏差 × 2)" edited="false" />
+ <constant name="GMP_Sg.kOptSd3" value="SD3 (標準偏差 * 3)" edited="false" />
+ <constant name="GMP_Sg.kOptSize" value="幅 &amp; 高さ" edited="false" />
+ <constant name="GMP_Sg.kOptStats" value="統計テキストを表示" edited="false" />
+ <constant name="GMP_Sg.kOptions" value="オプション" edited="false" />
+ <constant name="GMP_Sg.kPastePicture" value="画像を貼り付け(_P)" edited="false" />
+ <constant name="GMP_Sg.kPictureError" value="「{0}」は読み取れる画像ではありません。" edited="false" />
+ <constant name="GMP_Sg.kPictureSize" value="画像は {0} × {1} ピクセルになります; 保存できるのは 1 辺 1～{2} ピクセル、最大 100 メガピクセルです。" edited="false" />
+ <constant name="GMP_Sg.kPoa" value="POA (照準点)" edited="false" />
+ <constant name="GMP_Sg.kPoaH" value="POA (水平)" edited="false" />
+ <constant name="GMP_Sg.kPoaV" value="POA (垂直)" edited="false" />
+ <constant name="GMP_Sg.kReferenceDistance" value="基準距離" edited="false" />
+ <constant name="GMP_Sg.kRotateLeft" value="左に回転(_L)" edited="false" />
+ <constant name="GMP_Sg.kRotateRight" value="右に回転(_R)" edited="false" />
+ <constant name="GMP_Sg.kSavePicture" value="着弾群の画像を保存(_G)…" edited="false" />
+ <constant name="GMP_Sg.kSaveTitle" value="着弾群に名前を付けて保存…" edited="false" />
+ <constant name="GMP_Sg.kScore" value="スコア" edited="false" />
+ <constant name="GMP_Sg.kScoreText" value="{0}/{1} ('10X' × {2})" edited="false" />
+ <constant name="GMP_Sg.kScoring" value="採点" edited="false" />
+ <constant name="GMP_Sg.kSd" value="SD (標準偏差)" edited="false" />
+ <constant name="GMP_Sg.kShootDistance" value="射距離" edited="false" />
+ <constant name="GMP_Sg.kShots" value="発射" edited="false" />
+ <constant name="GMP_Sg.kStatistics" value="統計" edited="false" />
+ <constant name="GMP_Sg.kTitle" value="着弾群: 測定 &amp; 評価" edited="false" />
+ <constant name="GMP_Sg.kWidth" value="幅" edited="false" />
+ <constant name="GMP_Sg.kWriteError" value="「{0}」を書き込めませんでした: {1}" edited="false" />
+ <constant name="GMP_Sg.kYes" value="はい" edited="false" />
+ <constant name="GMP_SgTab.kDeleteAsk" value="画像を削除&#10;&#10;画像を削除しようとしています。着弾群や基準距離など、関連するすべての値と設定がリセットされます。&#10;&#10;本当に続行しますか?" edited="false" />
+ <constant name="GMP_SgTab.kDeleteYes" value="はい" edited="false" />
+ <constant name="GMP_SgTab.kOpenFromGallery" value="ギャラリーから画像を開く" edited="false" />
+ <constant name="GMP_SgTab.kOpenImage" value="画像を開く…" edited="false" />
+ <constant name="GMP_SgTab.kPointSizeToBullet" value="ショットマーカーの大きさを弾頭径に合わせる" edited="false" />
+ <constant name="GMP_SgTab.kSaveOriginal" value="元の画像に名前を付けて保存…" edited="false" />
+ <constant name="GMP_SgTab.kSavePicture" value="着弾群の画像に名前を付けて保存…" edited="false" />
+ <constant name="GMP_SgTab.kSaveView" value="現在の表示 &amp; ズーム (切り抜き) ({0} × {1} px)" edited="false" />
+ <constant name="GMP_SgTab.kSaveZoom" value="現在のズーム ({0}%25)" edited="false" />
+ <constant name="GMP_Synth.kAdd" value="発射の開発に追加" edited="false" />
+ <constant name="GMP_Synth.kBlt" value="弾頭リードタイム (BLT)" edited="false" />
+ <constant name="GMP_Synth.kBltInvalid" value="BLT が無効です: 初期圧力が 10%25 Pmax を超えています" edited="false" />
+ <constant name="GMP_Synth.kBt" value="バレルタイム (BT)" edited="false" />
+ <constant name="GMP_Synth.kCancel" value="処理をキャンセル" edited="false" />
+ <constant name="GMP_Synth.kCancelled" value="キャンセルされました" edited="false" />
+ <constant name="GMP_Synth.kCellBlt" value="BLT" edited="false" />
+ <constant name="GMP_Synth.kCellBt" value="BT" edited="false" />
+ <constant name="GMP_Synth.kCellBurnt" value="燃焼" edited="false" />
+ <constant name="GMP_Synth.kCellEff" value="効率" edited="false" />
+ <constant name="GMP_Synth.kCellFill" value="充填" edited="false" />
+ <constant name="GMP_Synth.kCharge" value="装薬量" edited="false" />
+ <constant name="GMP_Synth.kConfigError" value="ファイルの読み込み中に XML エラーが発生しました:&#10;「{0}」。&#10;&#10;{1}" edited="false" />
+ <constant name="GMP_Synth.kContinue" value="続行" edited="false" />
+ <constant name="GMP_Synth.kDelete" value="エントリを削除(_D)" edited="false" />
+ <constant name="GMP_Synth.kDiagramName" value="結果の図" edited="false" />
+ <constant name="GMP_Synth.kExportHtml" value="結果リストを HTML として保存(_H)…" edited="false" />
+ <constant name="GMP_Synth.kExportText" value="結果リストをプレーンテキストとして保存(_P)…" edited="false" />
+ <constant name="GMP_Synth.kFactor" value="検索条件" edited="false" />
+ <constant name="GMP_Synth.kFactorBp" value="漸進性 Bp" edited="false" />
+ <constant name="GMP_Synth.kFactorBr" value="猛度 Br" edited="false" />
+ <constant name="GMP_Synth.kFactorBrp" value="複合係数 Brp" edited="false" />
+ <constant name="GMP_Synth.kFilterBLT" value="BLT が次の値の結果を除外" edited="false" />
+ <constant name="GMP_Synth.kFilterBT" value="BT が次の値の結果を除外" edited="false" />
+ <constant name="GMP_Synth.kFilterLV" value="装填率が次の値の結果を除外" edited="false" />
+ <constant name="GMP_Synth.kFilterMax" value="&gt; Max" edited="false" />
+ <constant name="GMP_Synth.kFilterMin" value="&lt; Min" edited="false" />
+ <constant name="GMP_Synth.kFilterP" value="圧力が次の値の結果を除外" edited="false" />
+ <constant name="GMP_Synth.kFilterV" value="速度が次の値の結果を除外" edited="false" />
+ <constant name="GMP_Synth.kFilterZ" value="燃焼した火薬が次の値の結果を除外" edited="false" />
+ <constant name="GMP_Synth.kFind" value="検索" edited="false" />
+ <constant name="GMP_Synth.kFindStatus" value="準備完了 (火薬 {0} 種)" edited="false" />
+ <constant name="GMP_Synth.kFinished" value="完了: {0} 件見つかり、{1} 件破棄されました" edited="false" />
+ <constant name="GMP_Synth.kInvalid" value="無効" edited="false" />
+ <constant name="GMP_Synth.kLiveDiagram" value="ライブダイアグラム" edited="false" />
+ <constant name="GMP_Synth.kLoadFactor" value="ロードの火薬の値" edited="false" />
+ <constant name="GMP_Synth.kLv" value="装填率 (%25)" edited="false" />
+ <constant name="GMP_Synth.kMany" value="注意: {0} 件を超える項目が選択されています。処理に非常に時間がかかる場合があります。" edited="false" />
+ <constant name="GMP_Synth.kMax" value="最大" edited="false" />
+ <constant name="GMP_Synth.kMin" value="最小" edited="false" />
+ <constant name="GMP_Synth.kNoCaseVolume" value="薬室容積が無効です (自動計算); ケース容積と長さ、弾頭長と後部、シーティング深さ、全長を確認してください" edited="false" />
+ <constant name="GMP_Synth.kNoTarget" value="目標を少なくとも 1 つ設定してください: 圧力、速度、BT、または BLT。" edited="false" />
+ <constant name="GMP_Synth.kOpenConfig" value="構成を開く(_O)…" edited="false" />
+ <constant name="GMP_Synth.kPowders" value="開発する火薬" edited="false" />
+ <constant name="GMP_Synth.kPressure" value="圧力 (Pmax)" edited="false" />
+ <constant name="GMP_Synth.kProgress" value="{0} / {1}: {2}" edited="false" />
+ <constant name="GMP_Synth.kRange" value="範囲" edited="false" />
+ <constant name="GMP_Synth.kRangeAbove" value="上側のみ" edited="false" />
+ <constant name="GMP_Synth.kRangeBelow" value="下側のみ" edited="false" />
+ <constant name="GMP_Synth.kRangeBoth" value="上側と下側" edited="false" />
+ <constant name="GMP_Synth.kResultsHtml" value="結果: HTML" edited="false" />
+ <constant name="GMP_Synth.kResultsName" value="結果" edited="false" />
+ <constant name="GMP_Synth.kResultsText" value="結果: テキスト" edited="false" />
+ <constant name="GMP_Synth.kSaveConfig" value="構成に名前を付けて保存(_A)…" edited="false" />
+ <constant name="GMP_Synth.kShotshell" value="散弾実包の合成には対応していません!" edited="false" />
+ <constant name="GMP_Synth.kShowDiagramAlt" value="結果ダイアグラムを表示" edited="false" />
+ <constant name="GMP_Synth.kShowDiagramMenu" value="結果ダイアグラムを表示(_D)…" edited="false" />
+ <constant name="GMP_Synth.kShowHtml" value="結果リストを表示 (HTML)(_L)…" edited="false" />
+ <constant name="GMP_Synth.kShowText" value="結果リストを表示 (プレーンテキスト)(_S)…" edited="false" />
+ <constant name="GMP_Synth.kSortBltDown" value="BLT ▼" edited="false" />
+ <constant name="GMP_Synth.kSortBltUp" value="BLT ▲" edited="false" />
+ <constant name="GMP_Synth.kSortBtDown" value="BT ▼" edited="false" />
+ <constant name="GMP_Synth.kSortBtUp" value="BT ▲" edited="false" />
+ <constant name="GMP_Synth.kSortBy" value="並べ替え" edited="false" />
+ <constant name="GMP_Synth.kSortPDown" value="圧力 ▼" edited="false" />
+ <constant name="GMP_Synth.kSortPUp" value="圧力 ▲" edited="false" />
+ <constant name="GMP_Synth.kSortVDown" value="速度 ▼" edited="false" />
+ <constant name="GMP_Synth.kSortVUp" value="速度 ▲" edited="false" />
+ <constant name="GMP_Synth.kSource" value="火薬" edited="false" />
+ <constant name="GMP_Synth.kSourceAll" value="すべて" edited="false" />
+ <constant name="GMP_Synth.kSourceDb" value="Gordon's Reloading Tool データベースのみ" edited="false" />
+ <constant name="GMP_Synth.kSourceUser" value="自分のもののみ" edited="false" />
+ <constant name="GMP_Synth.kStart" value="合成を開始…" edited="false" />
+ <constant name="GMP_Synth.kTabData" value="火薬データから" edited="false" />
+ <constant name="GMP_Synth.kTabResults" value="合成結果" edited="false" />
+ <constant name="GMP_Synth.kTabShot" value="発射の開発から" edited="false" />
+ <constant name="GMP_Synth.kTarget" value="目標" edited="false" />
+ <constant name="GMP_Synth.kTitle" value="パラメトリック火薬検索" edited="false" />
+ <constant name="GMP_Synth.kTolerance" value="許容差 (‰)" edited="false" />
+ <constant name="GMP_Synth.kVelocity" value="速度 (v0)" edited="false" />
+ <constant name="GMP_Synth.kZ" value="銃口での燃焼率、最小 (%25)" edited="false" />
+ <constant name="GMP_SynthRep.kBlt" value="10%25 Pmax からの弾頭リードタイム (BLT)" edited="false" />
+ <constant name="GMP_SynthRep.kBt" value="バレルタイム 全体 (BT)" edited="false" />
+ <constant name="GMP_SynthRep.kCaliber" value="口径" edited="false" />
+ <constant name="GMP_SynthRep.kCase" value="ケース" edited="false" />
+ <constant name="GMP_SynthRep.kFile" value="ファイル" edited="false" />
+ <constant name="GMP_SynthRep.kHeading" value="設定した許容差ウィンドウ内での火薬検索" edited="false" />
+ <constant name="GMP_SynthRep.kHtmlTitles" value="ダイアグラム;火薬;質量;充填;pmax;V0;E0;燃焼;効率;BT;BLT;反動;警告、注記" edited="false" />
+ <constant name="GMP_SynthRep.kLv" value="装填率" edited="false" />
+ <constant name="GMP_SynthRep.kMax" value="最大." edited="false" />
+ <constant name="GMP_SynthRep.kMin" value="最小." edited="false" />
+ <constant name="GMP_SynthRep.kNearMax" value="使用圧力が許容最大ガス圧に近づいています!" edited="false" />
+ <constant name="GMP_SynthRep.kOal" value="カートリッジ長" edited="false" />
+ <constant name="GMP_SynthRep.kOutOfSpec" value="許容差外" edited="false" />
+ <constant name="GMP_SynthRep.kOverMax" value="過圧に注意!" edited="false" />
+ <constant name="GMP_SynthRep.kP" value="最大圧力" edited="false" />
+ <constant name="GMP_SynthRep.kPress" value="警告! 圧縮装薬です! 予期しない圧力上昇を引き起こすおそれがあります!" edited="false" />
+ <constant name="GMP_SynthRep.kProjectile" value="弾頭" edited="false" />
+ <constant name="GMP_SynthRep.kPs" value="初期圧力" edited="false" />
+ <constant name="GMP_SynthRep.kSeating" value="シーティング深さ" edited="false" />
+ <constant name="GMP_SynthRep.kTarget" value="目標" edited="false" />
+ <constant name="GMP_SynthRep.kTextTitles" value="火薬;質量;装填率;pmax;v0;E0;燃焼;効率;BT;BLT;反動" edited="false" />
+ <constant name="GMP_SynthRep.kTolWindow" value="許容差ウィンドウ" edited="false" />
+ <constant name="GMP_SynthRep.kUnit" value="単位" edited="false" />
+ <constant name="GMP_SynthRep.kUseless" value="エラー: 使用不可" edited="false" />
+ <constant name="GMP_SynthRep.kV" value="初速" edited="false" />
+ <constant name="GMP_SynthRep.kWarnText" value="設定した許容差ウィンドウによっては、装薬量が&#10;指定した最大圧力を超えたり、無意味な値や危険な値になったりすることがあります。&#10;使用する前に、すべてのロードが妥当かどうかを確認してください。&#10;リストは火薬リストの順序に従います。" edited="false" />
+ <constant name="GMP_SynthRep.kWarnTitle" value="警告" edited="false" />
+ <constant name="GMP_SynthRep.kZ" value="燃焼した火薬" edited="false" />
+ <constant name="GMP_Tab.kAddCaldwell" value="Caldwell の測定値をインポート (*.csv)…" edited="false" />
+ <constant name="GMP_Tab.kAddGRTrace" value="GRTrace の測定値を追加" edited="false" />
+ <constant name="GMP_Tab.kAddLabradarFile" value="Labradar ファイルをインポート (*.csv)…" edited="false" />
+ <constant name="GMP_Tab.kAddLabradarFolder" value="Labradar フォルダーをインポート (レーダー追跡データ付き)…" edited="false" />
+ <constant name="GMP_Tab.kAddMagnetoSpeed" value="MagnetoSpeed の測定値をインポート (*.csv)…" edited="false" />
+ <constant name="GMP_Tab.kAddMeasurement" value="測定結果を追加 (汎用)" edited="false" />
+ <constant name="GMP_Tab.kAddNote" value="メモを追加" edited="false" />
+ <constant name="GMP_Tab.kAddPictures" value="画像/ファイルを追加" edited="false" />
+ <constant name="GMP_Tab.kAddPressureTrace" value="PressureTrace II の測定値をインポート" edited="false" />
+ <constant name="GMP_Tab.kAddProChrono" value="ProChrono の測定値をインポート…" edited="false" />
+ <constant name="GMP_Tab.kAddReport" value="レポートを追加 (標準のレポートの代わりに)" edited="false" />
+ <constant name="GMP_Tab.kAddShotGroup" value="新しい着弾群 (計算機)…" edited="false" />
+ <constant name="GMP_Tab.kCloseBack" value="戻る" edited="false" />
+ <constant name="GMP_Tab.kCloseQuestion" value="タブ「{0}」を本当に閉じますか?" edited="false" />
+ <constant name="GMP_Tab.kCloseTitle" value="タブを閉じますか?" edited="false" />
+ <constant name="GMP_Tab.kCloseYes" value="はい" edited="false" />
+ <constant name="GMP_Tab.kResults" value="結果" edited="false" />
+ <constant name="GMP_Tab.kUnsaved" value="未保存の変更" edited="false" />
+ <constant name="GMP_Tip.kBnp1Chrono" value="Kolbe のフィットは銃口での速度を比較します。最適バレルタイム (OBT) でクロノグラフ距離が設定されている場合、測定した各速度はロードの弾頭 BC (G1、なければ G7) で銃口まで換算されます (OBT と同じ方法)。BC のないロードは測定どおりの速度を使います。" edited="false" />
+ <constant name="GMP_Tip.kBnp1Covolume" value="オン: Kolbe のモデルでは、発射薬ガスの分子体積を Noble-Abel のコボリューム 0.92 cm³/g で考慮します。オフ: 理想気体で、燃えた火薬は粒そのものの体積を保ちます。Gordon's Reloading Tool と同じ気体の法則です。" edited="false" />
+ <constant name="GMP_Tip.kBnp1HeatLoss" value="モデルが使う、Kolbe の熱損失式による銃身への熱損失の割合: 100%25 が既定値、0%25 は熱損失なし" edited="false" />
+ <constant name="GMP_Title.kProject" value="プロジェクト" edited="false" />
+ <constant name="GMP_Tr.kAddLanguage" value="新しい言語を追加" edited="false" />
+ <constant name="GMP_Tr.kCaseSensitive" value="大文字と小文字を区別する" edited="false" />
+ <constant name="GMP_Tr.kConfirm" value="翻訳は正しい" edited="false" />
+ <constant name="GMP_Tr.kConfirmTip" value="あらかじめ入力された翻訳は正しいので、翻訳済みとしてマークし、次の未処理の項目に進みます。" edited="false" />
+ <constant name="GMP_Tr.kDestination" value="翻訳先の言語" edited="false" />
+ <constant name="GMP_Tr.kEditValue" value="値を編集" edited="false" />
+ <constant name="GMP_Tr.kExport" value="選択した翻訳元の言語に名前を付けて保存(_L)…" edited="false" />
+ <constant name="GMP_Tr.kExportTitle" value="ローカライズファイルをエクスポート…" edited="false" />
+ <constant name="GMP_Tr.kFile" value="対象ファイル:" edited="false" />
+ <constant name="GMP_Tr.kFirstTranslationHint" value="最初の翻訳で、まだ確認されていません: 修正するか、「翻訳は正しい」を押してください。" edited="false" />
+ <constant name="GMP_Tr.kNewSearch" value="新規検索" edited="false" />
+ <constant name="GMP_Tr.kNext" value="次へ" edited="false" />
+ <constant name="GMP_Tr.kNextUnprocessed" value="次の未処理項目" edited="false" />
+ <constant name="GMP_Tr.kOpenTitle" value="ローカライズファイルを読み込む…" edited="false" />
+ <constant name="GMP_Tr.kPleaseSelect" value="(翻訳先の言語を選択)" edited="false" />
+ <constant name="GMP_Tr.kPrevious" value="前へ" edited="false" />
+ <constant name="GMP_Tr.kRegEx" value="正規表現" edited="false" />
+ <constant name="GMP_Tr.kRegExHelp" value="(RegEx: $n = n 番目の部分式)" edited="false" />
+ <constant name="GMP_Tr.kSaveTitle" value="ローカライズファイルを保存…" edited="false" />
+ <constant name="GMP_Tr.kSearchAll" value="すべて検索" edited="false" />
+ <constant name="GMP_Tr.kSearchIn" value="検索対象" edited="false" />
+ <constant name="GMP_Tr.kSearchResults" value="検索結果" edited="false" />
+ <constant name="GMP_Tr.kSearchTitle" value="検索と置換" edited="false" />
+ <constant name="GMP_Tr.kSource" value="翻訳元の言語" edited="false" />
+ <constant name="GMP_Tr.kTest" value="テスト: アラートボックス" edited="false" />
+ <constant name="GMP_Tr.kTitle" value="翻訳の作成/編集" edited="false" />
+ <constant name="GMP_Tr.kTranslation" value="翻訳" edited="false" />
+ <constant name="GMP_Trace.kAll" value="すべて" edited="false" />
+ <constant name="GMP_Trace.kAvg" value="平均" edited="false" />
+ <constant name="GMP_Ubcs.kChart" value="UBCS コードを作成" edited="false" />
+ <constant name="GMP_Ubcs.kClear" value="クリア" edited="false" />
+ <constant name="GMP_Ubcs.kDbQuestion" value="データベースにはこの弾頭の UBCS コードがないか、別のコードが入っています。&#10;このコードもデータベースに保存しますか?" edited="false" />
+ <constant name="GMP_Ubcs.kDbTitle" value="データベースに保存しますか?" edited="false" />
+ <constant name="GMP_Ubcs.kTitle" value="弾頭分類コード (UBCS)" edited="false" />
+ <constant name="GMP_UnitConv.kClose" value="閉じる(_C)" edited="false" />
+ <constant name="GMP_UnitConv.kDecimals" value="小数点以下の桁数 (最大)" edited="false" />
+ <constant name="GMP_UnitConv.kDescr" value="変換元の単位と変換先の単位を選び、どちらかの入力欄に数値を入力してください。変換された値がもう一方の欄に表示されます。" edited="false" />
+ <constant name="GMP_UnitConv.kFrom" value="変換元" edited="false" />
+ <constant name="GMP_UnitConv.kTitle" value="単位換算" edited="false" />
+ <constant name="GMP_UnitConv.kTo" value="変換先" edited="false" />
+ <constant name="GMP_Units.kDefault" value="既定の単位(_U)" edited="false" />
+ <constant name="GMP_Units.kImperial" value="ヤード・ポンド法(_I)" edited="false" />
+ <constant name="GMP_Units.kMetric" value="メートル法(_M)" edited="false" />
+ <constant name="GMP_Units.kMixed" value="混在" edited="false" />
+ <constant name="GMP_Units.kTip" value="単位: {0} (クリックして変更)" edited="false" />
+ <constant name="GMP_Update.kAsk" value="今後、更新を自動的に確認しますか?" edited="false" />
+ <constant name="GMP_Update.kAvailable" value="新しいバージョン {0} が利用可能です!" edited="false" />
+ <constant name="GMP_Update.kClose" value="閉じる" edited="false" />
+ <constant name="GMP_Update.kDiscord" value="Discord" edited="false" />
+ <constant name="GMP_Update.kDontAsk" value="今後は表示しない" edited="false" />
+ <constant name="GMP_Update.kDownload" value="ダウンロード" edited="false" />
+ <constant name="GMP_Update.kError" value="更新サーバーに接続できません。インターネット接続を確認して、もう一度お試しください。" edited="false" />
+ <constant name="GMP_Update.kErrorServer" value="更新サーバーから応答がありましたが、更新情報を読み取れませんでした ({0})。後でもう一度お試しください。" edited="false" />
+ <constant name="GMP_Update.kNewest" value="最新バージョン: {0}" edited="false" />
+ <constant name="GMP_Update.kShowInfo" value="情報を表示" edited="false" />
+ <constant name="GMP_Update.kTitle" value="アップデートの確認" edited="false" />
+ <constant name="GMP_Update.kUpToDate" value="お使いの GRTMultiPlatform は最新です。" edited="false" />
+ <constant name="GMP_UserDb.kAdded" value="「{0}」をユーザーデータベースに追加しました。" edited="false" />
+ <constant name="GMP_UserDb.kConfirmDelete" value="「{0}」をユーザーデータベースから削除しますか?" edited="false" />
+ <constant name="GMP_UserDb.kDuplicate" value="「{0}」はすでにデータベースにあります。" edited="false" />
+ <constant name="GMP_UserDb.kFailed" value="ユーザーデータベース: {0}" edited="false" />
+ <constant name="GMP_UserDb.kGone" value="この項目は GRTMultiPlatform の外部で変更または削除されました (Gordon's Reloading Tool がユーザーデータベースを保存した可能性があります)。お使いのバージョンを新しい項目として保存しますか?" edited="false" />
+ <constant name="GMP_UserDb.kGordonsSideFile" value="「{0}」はデータベースの Gordon 側のファイルで、ユーザーファイルではないため、何もインポートされませんでした。インポートで取り込めるのは自分の口径、弾頭、発射薬、銃（ユーザーファイルまたはエクスポートしたファイル）です。" edited="false" />
+ <constant name="GMP_UserDb.kImported" value="{0} 件追加、{1} 件スキップ、{2} 件名前変更。" edited="false" />
+ <constant name="GMP_Verify.kHow" value="ご自身の銃とコンポーネントで各値を測定し、違う場合は入力して、横の ✓ をクリックしてください。緑は確認済みです。✕ で取り消せます。" edited="false" />
+ <constant name="GMP_Verify.kNew" value="選択した口径、弾頭、火薬には、データベースの既定値が入っています。これらは一般的な値で、ご自身のコンポーネントの値ではありません。正確なシミュレーションのためには確認が必要です。" edited="false" />
+ <constant name="GMP_Verify.kOpen" value="{0}: まだユーザーが確認していない値があります。シミュレーションの正確さは、これらの値の正確さで決まります。" edited="false" />
+ <constant name="GMP_Verify.kTitle" value="ユーザー確認済みの値" edited="false" />
+ <constant name="GMP_Verify.kWhy" value="重要な理由: ケース、弾頭、銃身には個体差があります。ケース容積、カートリッジ長、火薬質量のわずかな違いで、計算される圧力と速度が大きく変わることがあります。" edited="false" />
+ <constant name="GMP_Warn.kCaseNotFull" value="ケースが満たされていません (装填率 0.9 未満)" edited="false" />
+ <constant name="GMP_Warn.kNotAllBurnt" value="銃口で火薬が燃え尽きていません" edited="false" />
+ <constant name="GMP_Warn.kPressureFar" value="ピーク圧力が 40–60 kpsi (2758–4137 bar) の範囲外です" edited="false" />
+ <constant name="GMP_Web.kAddTab" value="タブを追加" edited="false" />
+ <constant name="GMP_Web.kAllDiameters" value="すべての直径" edited="false" />
+ <constant name="GMP_Web.kChooseDb" value="GordonsReloadingTool.db を選択…" edited="false" />
+ <constant name="GMP_Web.kClipboardRefused" value="ブラウザーがこのページによるクリップボードの使用を許可しませんでした。代わりにフィールド内で {0} を押してください。" edited="false" />
+ <constant name="GMP_Web.kDiameterNow" value="(現在: {0})" edited="false" />
+ <constant name="GMP_Web.kDownloadLoad" value=".grtload をダウンロード" edited="false" />
+ <constant name="GMP_Web.kEmptyState" value="ロードフォルダーからロードを開くか、.grtload ファイルをアップロードするか、新しいロードを開始してください。" edited="false" />
+ <constant name="GMP_Web.kImportRestart" value="それらを使うため、ページが再起動します。" edited="false" />
+ <constant name="GMP_Web.kImportServer" value="お使いの GordonsReloadingTool.db を選択してください。その口径、弾頭、火薬、画像は通常のファイルとしてユーザーデータベースフォルダーに書き込まれ、以後 GRTMultiPlatform とこのページはそこから読み込みます (コマンドラインの --db が引き続き優先されます)。" edited="false" />
+ <constant name="GMP_Web.kLacks" value="このブラウザーでは GMP Web を実行できません。不足しているもの:" edited="false" />
+ <constant name="GMP_Web.kLoadNoFile" value="このロードにはまだファイルがありません。先に保存してください。" edited="false" />
+ <constant name="GMP_Web.kLoadsFolderHere" value="ロードフォルダーを選択できるのは、ご自身のコンピューター上の GMP Web だけです。" edited="false" />
+ <constant name="GMP_Web.kLoadsFolderMenu" value="ロードフォルダー…" edited="false" />
+ <constant name="GMP_Web.kLoadsList" value="ロードフォルダー内のロード" edited="false" />
+ <constant name="GMP_Web.kMenu" value="メニュー" edited="false" />
+ <constant name="GMP_Web.kMine" value="自分" edited="false" />
+ <constant name="GMP_Web.kNoDatasheets" value="ブラウザーでは、ファイルの横にあるデータシートフォルダーはインポートされません。" edited="false" />
+ <constant name="GMP_Web.kNoProject" value="プロジェクトが開かれていません。" edited="false" />
+ <constant name="GMP_Web.kNoProjectUse" value="プロジェクトが開かれていません。{0} を使用してください" edited="false" />
+ <constant name="GMP_Web.kNotOnWebYet" value="{0} – Web ページにはまだありません" edited="false" />
+ <constant name="GMP_Web.kNotRunning" value="GMP Web はこのブラウザーで実行されていません。そのページを開いてから、もう一度お試しください。" edited="false" />
+ <constant name="GMP_Web.kOpen" value="開く" edited="false" />
+ <constant name="GMP_Web.kOtherTab" value="GMP Web はこのブラウザーの別のタブまたはウィンドウですでに開いています。そちらを使うか、それを閉じてこのページを再読み込みしてください。" edited="false" />
+ <constant name="GMP_Web.kPopupBlocked" value="ブラウザーが {0} を開くのをブロックしました。このページのポップアップを許可してください。" edited="false" />
+ <constant name="GMP_Web.kReportDesign" value="レポートのデザイン" edited="false" />
+ <constant name="GMP_Web.kSecCaliberGun" value="口径と銃" edited="false" />
+ <constant name="GMP_Web.kSecCompact" value="コンパクトリスト" edited="false" />
+ <constant name="GMP_Web.kSecProjectilePropellant" value="弾頭と火薬" edited="false" />
+ <constant name="GMP_Web.kShowOnDiskHere" value="ファイルをフォルダーで表示できるのは、ご自身のコンピューター上の GMP Web だけです。" edited="false" />
+ <constant name="GMP_Web.kSkipToContent" value="メインコンテンツへ移動" edited="false" />
+ <constant name="GMP_Web.kSort" value="並べ替え" edited="false" />
+ <constant name="GMP_Web.kSplitterTip" value="ドラッグしてサイズを変更; ダブルクリックで元に戻す" edited="false" />
+ <constant name="GMP_Web.kStarting" value="GMP Web を起動しています…" edited="false" />
+ <constant name="GMP_Web.kStoredHere" value="GMP Web はデータベースとロードをこのコンピューターのこのブラウザー内に保存します。どこにも送信されません。ブラウザーでこのサイトのデータを消去すると、それらも削除されます。" edited="false" />
+ <constant name="GMP_Web.kTabItems" value="このタブの項目" edited="false" />
+ <constant name="GMP_Web.kTabTitle" value="タブのタイトル" edited="false" />
+ <constant name="GMP_Web.kToolbar" value="ツールバー" edited="false" />
+ <constant name="GMP_Web.kUnits" value="単位" edited="false" />
+ <constant name="GMP_Web.kUpdating" value="GMP Web を新しいバージョンに更新しています…" edited="false" />
+ <constant name="GMP_Web.kUpload" value="アップロード" edited="false" />
+ <constant name="GMP_Web.kUploadLoad" value=".grtload をアップロード…" edited="false" />
+ <constant name="GMP_Web.kUseStoredCaseVolume" value="保存されているケース容量を使用" edited="false" />
+ <constant name="GMP_Web.kUseStoredProjectileLength" value="保存されている弾頭長を使用" edited="false" />
+ <constant name="GMP_Win.kCloseBack" value="戻る" edited="false" />
+ <constant name="GMP_Win.kCloseOne" value="ウィンドウを閉じる" edited="false" />
+ <constant name="GMP_Win.kCloseQuestion" value="このウィンドウだけを閉じますか、それともプログラムを終了しますか?&#10;&#10;「プログラムを終了」はすべてのウィンドウを閉じ、次回の起動時にすべて再び開きます。「ウィンドウを閉じる」はこのウィンドウだけを閉じます; 他のウィンドウは開いたままです。" edited="false" />
+ <constant name="GMP_Win.kCloseQuit" value="プログラムを終了" edited="false" />
+ <constant name="GMP_Win.kCloseTitle" value="ウィンドウを閉じますか?" edited="false" />
+ </localization>
+</GordonsReloadingTool>

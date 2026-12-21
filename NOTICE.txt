@@ -1,0 +1,196 @@
+GMP Web — Copyright © 2026 XquiziT Arms
+
+The code written for GMP Web is free software: you can redistribute it and/or
+modify it under the terms of the GNU General Public License, version 3, as
+published by the Free Software Foundation (see LICENSE). It comes with no
+warranty. That licence covers our code only; see "Not covered" below.
+
+GMP Web is GRTMultiPlatform (GMP) in a web browser. It runs GMP's own code,
+which is under the same licence, and GMP's NOTICE applies to all of GMP Web as
+well: its credits, what the GPL does not cover (the material of Gordon's
+Reloading Tool and the book data) and its third-party components. GMP's NOTICE
+follows this one wherever GMP Web is shipped (NOTICE.txt, Help ▸ About ▸
+Notice).
+
+The powder pictures are John Perry's: he made them for Gordon's Reloading Tool
+and gave them to the public domain. Never use the pictures to identify an
+unknown powder.
+
+
+Not covered by the GPL
+----------------------
+Everything GMP's NOTICE lists. In GMP Web that also means:
+  - the database of Gordon's Reloading Tool and the data in it (shipped as the
+    Database folder, in the package and in the site, kept up to date by
+    Charlie; GordonsReloadingTool.db itself is not shipped). The powder
+    pictures in it are John Perry's, in the public domain;
+  - the short UI labels and messages in GMP Web's pages (src/GmpWeb/wwwroot)
+    that come from Gordon's Reloading Tool through GMP;
+  - text, pictures and data from Gordon's Reloading Tool quoted in our notes
+    (docs/).
+
+
+Third-party components
+----------------------
+Besides GMP's components, GMP Web ships with these, each under its own
+licence (as stated by its NuGet package or its source):
+  ASP.NET Core runtime (server build) - MIT, .NET Foundation and Contributors
+  .NET WebAssembly runtime (static build) - MIT, .NET Foundation and
+    Contributors; with Emscripten's system libraries - MIT and University of
+    Illinois/NCSA Open Source License, Emscripten authors
+  SkiaSharp.NativeAssets.WebAssembly 3.119.4 - MIT, Microsoft
+  HarfBuzzSharp.NativeAssets.WebAssembly 8.3.1.3 - MIT, Microsoft
+  SQLite 3.54.1 (compiled into the static build from its amalgamation) -
+    public domain
+
+GMP Web's tests (not shipped) also use:
+  xunit 2.9.2, xunit.runner.visualstudio 2.8.2 - Apache-2.0, .NET Foundation
+    and Contributors
+  Microsoft.NET.Test.Sdk 17.14.1 - MIT, Microsoft
+
+
+GRTMultiPlatform — Copyright © 2026 XquiziT Arms
+
+The code written for GRTMultiPlatform is free software: you can redistribute
+it and/or modify it under the terms of the GNU General Public License,
+version 3, as published by the Free Software Foundation (see LICENSE). It
+comes with no warranty. That licence covers our code only; see "Not covered"
+below.
+
+
+Credits
+-------
+  - Gordon, who wrote Gordon's Reloading Tool. GRTMultiPlatform follows his
+    program, its calculations and its help pages.
+  - Charlie, who keeps the database up to date, tests every build and
+    reports what doesn't match Gordon's Reloading Tool.
+  - John Perry, who made the powder pictures for Gordon's Reloading Tool
+    and gave them to the public domain. Never use the pictures to identify
+    an unknown powder.
+  - Geoffrey Kolbe (BNP1), author of "Classical Internal Ballistics: For the
+    Digital Age" (Pisces Press, 2025). GRTMultiPlatform's BNP1 model and its
+    Black Powder Calculator are built on his book, used with his permission.
+  - XquiziT Arms, who wrote GRTMultiPlatform.
+
+
+Not covered by the GPL: material of Gordon's Reloading Tool
+-----------------------------------------------------------
+The following are material of Gordon's Reloading Tool. They belong to its
+rights holders, all rights reserved. The GPL does not apply to them, and it gives no rights to
+them:
+  - its help pages and report pages (not shipped; GRTMultiPlatform has its
+    own in help/ and reports/);
+  - its database and the data in it (shipped as the Database folder, kept up
+    to date by Charlie; GordonsReloadingTool.db itself is not shipped). The
+    powder pictures in it are John Perry's, in the public domain;
+  - its translations (not shipped; GRTMultiPlatform has its own in
+    locales/gmp.<code>.locale);
+  - its wording: short UI labels and messages taken from it (some of the
+    strings in src/Grt.App/Strings.resx);
+  - text, pictures and data from it quoted in our notes (docs/).
+The sample loads and measurement files under validation/ belong to the people
+who made them and are kept for testing only.
+
+
+Not covered by the GPL: book data
+---------------------------------
+The BNP1 model's starting powder values (src/Grt.Core/Data/bnp1-book-powders.csv)
+are the powder vivacities of Table A4.1 of Geoffrey Kolbe, "Classical Internal
+Ballistics: For the Digital Age" (Pisces Press, 2025), used with the author's
+permission. All rights stay with the author.
+The Black Powder Calculator's powder factors (src/Grt.Core/BlackPowderCalculator.cs)
+are fitted to Don Miller's formula with the K values of eq. 9.71 of the same book;
+its kernel diameters are from Table 10.5.
+
+The help page "Internal ballistics models" (help/en/doku/modellimits.txt) is an
+article by Geoffrey Kolbe, written for GRTMultiPlatform and used with the
+author's permission; its last section, "GMP's own check", is ours.
+
+
+Third-party components
+----------------------
+GRTMultiPlatform ships with these components, each under its own licence
+(as stated by its NuGet package):
+  .NET runtime (self-contained builds) - MIT, .NET Foundation and Contributors
+  Avalonia 12.1.4 (Avalonia, .Desktop, .Themes.Fluent, .Fonts.Inter,
+    .Controls.ColorPicker, .Headless, .Skia, .HarfBuzz, .Native, .Win32,
+    .X11, .FreeDesktop, .FreeDesktop.AtSpi, .Remote.Protocol) - MIT,
+    The AvaloniaUI Project
+  Inter typeface (inside Avalonia.Fonts.Inter) - SIL Open Font License 1.1,
+    Rasmus Andersson
+  Avalonia.Angle.Windows.Natives 2.1.27548.20260419 - ANGLE licence
+    (BSD-style), The ANGLE Project Authors; see package
+  Avalonia.AvaloniaEdit 12.0.0 - MIT, AvaloniaUI / AvaloniaEdit contributors
+  CommunityToolkit.Mvvm 8.3.2 - MIT, .NET Foundation and Contributors
+  ScottPlot 5.1.59, ScottPlot.Avalonia 5.1.59 - MIT, Scott Harden
+  SkiaSharp 3.119.4 (+ SkiaSharp.HarfBuzz 3.119.0, native assets) - MIT, Microsoft;
+    bundles Skia and other libraries, see the package's
+    THIRD-PARTY-NOTICES.txt
+  HarfBuzzSharp 8.3.1.3 (+ native assets) - MIT, Microsoft
+  Microsoft.Data.Sqlite 10.0.9 - MIT, Microsoft
+  SQLitePCLRaw 2.1.11 (bundle_e_sqlite3, core, lib.e_sqlite3,
+    provider.e_sqlite3) - Apache-2.0, SourceGear, LLC; SQLite itself is in
+    the public domain
+  MicroCom.Runtime 0.11.6 - MIT, Nikita Tsukanov
+  Tmds.DBus.Protocol 0.94.1 - MIT, Tom Deseyn
+  System.IO.Pipelines 8.0.0, System.Memory 4.5.3 - MIT, Microsoft
+
+  Lucide 1.70.0 (lucide-static) - ISC, Lucide Icons and Contributors; arrow-up and
+    arrow-down derive from Feather - MIT, Cole Bemis. The toolbar pictures drawn
+    from them are in src/Grt.App/Assets/Icons; the sources and the full licence
+    text are in tools/icon-src/lucide. The licences read:
+
+    ISC License
+
+    Copyright (c) 2026 Lucide Icons and Contributors
+
+    Permission to use, copy, modify, and/or distribute this software for any
+    purpose with or without fee is hereby granted, provided that the above
+    copyright notice and this permission notice appear in all copies.
+
+    THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+    WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+    MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+    ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+    WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+    ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+    OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+    ---
+
+    The following Lucide icons are derived from the Feather project:
+
+    airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+    The MIT License (MIT) (for the icons listed above)
+
+    Copyright (c) 2013-present Cole Bemis
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE.
+
+Other programs in this repository (not shipped with GRTMultiPlatform) also use:
+  Avalonia.Controls.DataGrid 12.1.2 - MIT, The AvaloniaUI Project
+  Microsoft.Extensions.DependencyInjection 8.0.1 - MIT, Microsoft
+  NSec.Cryptography 25.4.0 - MIT, Klaus Hartke
+  libsodium 1.0.20.1 - ISC, Frank Denis
+  Discord.Net 3.20.2 - MIT, Discord.Net Contributors
+  Anthropic 13.3.0 - Apache-2.0, Anthropic
+  Octokit 14.0.0 - MIT, GitHub
+  Newtonsoft.Json 13.0.4 - MIT, James Newton-King
+  System.Linq.AsyncEnumerable 10.0.0 - MIT, Microsoft

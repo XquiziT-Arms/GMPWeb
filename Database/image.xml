@@ -1,0 +1,3253 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<GordonsReloadingTool>
+  <imagefile>
+    <var name="id" value="1" />
+    <var name="uuid" value="adc5749dbb5cfbf056d914ef38faade5" />
+    <var name="name" value="Accurate%201680%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="2" />
+    <var name="uuid" value="0fa3696d232c925b78c81188ea2004c7" />
+    <var name="name" value="Accurate%201680%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-04-11%2016%3A03%3A49" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="3" />
+    <var name="uuid" value="7695443c9b42c9345e3517e405f1a6bd" />
+    <var name="name" value="Accurate%202015%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="4" />
+    <var name="uuid" value="32347fd601db578e216070bb41a2d039" />
+    <var name="name" value="Accurate%202015%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="5" />
+    <var name="uuid" value="7b2f820637d2c3c7fea4def4a1bcab7b" />
+    <var name="name" value="Accurate%202230%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="6" />
+    <var name="uuid" value="a3323ed7a4af3b313d137d956e7a261c" />
+    <var name="name" value="Accurate%202230%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-01-22%2016%3A24%3A23" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="7" />
+    <var name="uuid" value="9518b730d576836020ff8922012a772a" />
+    <var name="name" value="Accurate%202460%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="8" />
+    <var name="uuid" value="496ca6591fc9ea2dcc48fea46e4eaed3" />
+    <var name="name" value="Accurate%202460%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-08-19%2022%3A22%3A20" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="9" />
+    <var name="uuid" value="63fe4440130e5e0f682176b5b07118d8" />
+    <var name="name" value="Accurate%202495%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="10" />
+    <var name="uuid" value="9a5e31c1327fd12295729725befb1483" />
+    <var name="name" value="Accurate%202495%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="11" />
+    <var name="uuid" value="c31db5f1d8789c0d44b13ae056774b5f" />
+    <var name="name" value="Accurate%202520%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="12" />
+    <var name="uuid" value="d4cad714bd6661af288f2a432c34bda5" />
+    <var name="name" value="Accurate%202520%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-04-07%2007%3A31%3A10" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="13" />
+    <var name="uuid" value="0b4481c712918adc8d7b14673b1e0a0c" />
+    <var name="name" value="Accurate%204064%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="14" />
+    <var name="uuid" value="882a56b3cbe920c941c8acfb37cf8987" />
+    <var name="name" value="Accurate%204064%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="15" />
+    <var name="uuid" value="0905db79a6182bbdf7525a8a41ce7567" />
+    <var name="name" value="Accurate%204350%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="16" />
+    <var name="uuid" value="2263c0bd643df62389b340f284676c5a" />
+    <var name="name" value="Accurate%204350%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="17" />
+    <var name="uuid" value="9a179b4607b9ac3bf0f82ab18a4b828b" />
+    <var name="name" value="Accurate%205744%20d.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="18" />
+    <var name="uuid" value="7984b74f966f4699f311ad6b4cdd887f" />
+    <var name="name" value="Accurate%205744%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-04-06%2008%3A25%3A02" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="19" />
+    <var name="uuid" value="87f649edb74f744a55e0d2393fbae888" />
+    <var name="name" value="Accurate%20No%202%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="20" />
+    <var name="uuid" value="ada026145a8977183d5e2a9bc8aaf7ae" />
+    <var name="name" value="Accurate%20No%202%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="21" />
+    <var name="uuid" value="b2da84129cf3fdf1ae3a9eba3443f65b" />
+    <var name="name" value="Accurate%20No%205%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="22" />
+    <var name="uuid" value="ddff7143934a682ca415c9e8c071feb1" />
+    <var name="name" value="Accurate%20No%205%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-01-25%2018%3A08%3A40" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="23" />
+    <var name="uuid" value="afa2e8191b348d427408c3cefe6770c8" />
+    <var name="name" value="Accurate%20No%207%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="24" />
+    <var name="uuid" value="6180b9b281936f3e22ba048307c60205" />
+    <var name="name" value="Accurate%20No%207%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-01-25%2020%3A55%3A42" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="25" />
+    <var name="uuid" value="5a45f9ee63921e5ce5086a63fded0c79" />
+    <var name="name" value="Accurate%20No%209%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="26" />
+    <var name="uuid" value="9d44b6cfe687ce8da5fdf47207806ac6" />
+    <var name="name" value="Accurate%20No%209%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-01-25%2017%3A53%3A36" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="27" />
+    <var name="uuid" value="e35ccd5c1314b780e9a619315db1ab28" />
+    <var name="name" value="ADI%20AR%202206H.JPG" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="28" />
+    <var name="uuid" value="b09af809fd1e0cb68eddc9244957446b" />
+    <var name="name" value="ADI%20AR%202208.JPG" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2021-10-09%2010%3A33%3A47" />
+    <var name="cby" value="GRT" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="29" />
+    <var name="uuid" value="03ee4c0f0fe784e19e74ca2427461c72" />
+    <var name="name" value="ADI%20BM%202.JPG" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="GRT" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="30" />
+    <var name="uuid" value="63f226701cc540b12ab23ed2076a7981" />
+    <var name="name" value="Alliant%202000-MR%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="31" />
+    <var name="uuid" value="56f5f691bc6819c1e999b267d7188bf1" />
+    <var name="name" value="Alliant%202000-MR%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-02-06%2022%3A09%3A47" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="32" />
+    <var name="uuid" value="57c1b883bad8c63bb4360d32c192d718" />
+    <var name="name" value="Alliant%202400%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="33" />
+    <var name="uuid" value="358f0609a8c61b112c3c2eee1d3e33f7" />
+    <var name="name" value="Alliant%202400%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="34" />
+    <var name="uuid" value="78e6217b1302708ab727a1840518d27c" />
+    <var name="name" value="Alliant%20Blue%20Dot%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="35" />
+    <var name="uuid" value="9fc016987797ce5902c273e8784b705f" />
+    <var name="name" value="Alliant%20Blue%20Dot%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="36" />
+    <var name="uuid" value="e6820b3cad6d9b3d4786ed65f3f3396d" />
+    <var name="name" value="Alliant%20Bullseye%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="37" />
+    <var name="uuid" value="39bb5ee037d47c1f8c3d785030795057" />
+    <var name="name" value="Alliant%20Bullseye%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="38" />
+    <var name="uuid" value="5cb99612e9e996fdb51dafa659f08a3c" />
+    <var name="name" value="Alliant%20Green%20Dot%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="39" />
+    <var name="uuid" value="b70fecd9752fb4161782832788395a5e" />
+    <var name="name" value="Alliant%20Green%20Dot%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="40" />
+    <var name="uuid" value="140b62b937762db7023df1c0a12a5bb3" />
+    <var name="name" value="Alliant%20Power%20Pistol%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="41" />
+    <var name="uuid" value="fa48b6ea0305c19f614bfeb8c1bf6e89" />
+    <var name="name" value="Alliant%20Power%20Pistol%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-01-28%2007%3A06%3A52" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="42" />
+    <var name="uuid" value="f022dba5182d34f4b9eee4bec8e1909d" />
+    <var name="name" value="Alliant%20Unique%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="43" />
+    <var name="uuid" value="44f459482be3b2612a85a38c8ab427b0" />
+    <var name="name" value="Alliant%20Unique%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="44" />
+    <var name="uuid" value="5a387f332eaa06497d0f506e778908bd" />
+    <var name="name" value="Baschieri%20%26%20Pellagri%20BP%20100%20Light%20Pistol.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="Wodan" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="45" />
+    <var name="uuid" value="17d8fbe84d046109c39754854ea93853" />
+    <var name="name" value="Baschieri%20%26%20Pellagri%20BP%20106%20Light%20Rifle.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2021-11-15%2011%3A16%3A19" />
+    <var name="cby" value="Wodan" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="46" />
+    <var name="uuid" value="4c84cd40c42deefbd66d4bd2d56c8f26" />
+    <var name="name" value="Baschieri%20%26%20Pellagri%20BP%20107%20Medium%20Rifle.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="Wodan" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="47" />
+    <var name="uuid" value="ac8df6c065745c69c1e5c597ff191254" />
+    <var name="name" value="Hodgdon%20Benchmark%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="48" />
+    <var name="uuid" value="d0e2dc05c1ec5a882e59e3d2207d13ed" />
+    <var name="name" value="Hodgdon%20Benchmark%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-09-01%2021%3A23%3A02" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="49" />
+    <var name="uuid" value="ce9e96f7fcb57a20c828d72a7e70575a" />
+    <var name="name" value="Hodgdon%20BL-C2%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="50" />
+    <var name="uuid" value="c21a5044d846a56c32a55560b447ff6a" />
+    <var name="name" value="Hodgdon%20BL-C2%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-02-06%2022%3A09%3A23" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="51" />
+    <var name="uuid" value="c00a36a5becfb75927c3ac412ae5efcf" />
+    <var name="name" value="Hodgdon%20CFE-BLK%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="52" />
+    <var name="uuid" value="c79314a12dc823ab8ff07dc3ef1646b4" />
+    <var name="name" value="Hodgdon%20CFE-BLK%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-04-13%2010%3A15%3A19" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="53" />
+    <var name="uuid" value="e6a32d2097e6c33d73bc6c1b41593b00" />
+    <var name="name" value="Hodgdon%20CFE-223%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="54" />
+    <var name="uuid" value="05d7f0d9e3345293cdd55c52adefd2b0" />
+    <var name="name" value="Hodgdon%20CFE-223%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-02-06%2022%3A18%3A37" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="55" />
+    <var name="uuid" value="7a0e3532ab092b2924814313b0a582de" />
+    <var name="name" value="Hodgdon%20H110%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="56" />
+    <var name="uuid" value="49306136abf4c2cb4a7c7b09283fa8c5" />
+    <var name="name" value="Hodgdon%20H110%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="57" />
+    <var name="uuid" value="afe932f9cadbfe79807fe282ee422a4d" />
+    <var name="name" value="Hodgdon%20H322%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="58" />
+    <var name="uuid" value="ac714bf76ac10c8110763dce8afce789" />
+    <var name="name" value="Hodgdon%20H322%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="59" />
+    <var name="uuid" value="1a617b963aecc91c16d6dccfc93da3f7" />
+    <var name="name" value="Hodgdon%20H335%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="60" />
+    <var name="uuid" value="8b2effa71033aab86b103f632deb74d6" />
+    <var name="name" value="Hodgdon%20H335%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="61" />
+    <var name="uuid" value="275e09223e5d4bcfaf020e1bc7deb691" />
+    <var name="name" value="Hodgdon%20H1000%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="62" />
+    <var name="uuid" value="cac4f2cebc54afb7d790263b05cd3c8d" />
+    <var name="name" value="Hodgdon%20H1000%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-06-02%2009%3A33%3A05" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="63" />
+    <var name="uuid" value="514cafc1ebdd77e4db576494f819921d" />
+    <var name="name" value="Hodgdon%20H4227%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="64" />
+    <var name="uuid" value="2a4ca4df3ed9707b958942e9f6e50e37" />
+    <var name="name" value="Hodgdon%20H4227%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="65" />
+    <var name="uuid" value="9948427aadb1cc1bddeb62914151e7ca" />
+    <var name="name" value="Hodgdon%20H4350%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="66" />
+    <var name="uuid" value="caa878984a36c6a73b2079dd81ad8384" />
+    <var name="name" value="Hodgdon%20H4350%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-11-08%2009%3A49%3A27" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="67" />
+    <var name="uuid" value="8cdf7b5428af3af81ff49ebfb3f25c5d" />
+    <var name="name" value="Hodgdon%20H4831%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="68" />
+    <var name="uuid" value="97357a89f141ff32b44fb6ec73a0f89c" />
+    <var name="name" value="Hodgdon%20H4831%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-07-20%2009%3A35%3A31" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="69" />
+    <var name="uuid" value="2536e90cee5f4612d511fd9855e15cd3" />
+    <var name="name" value="Hodgdon%20H4895%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="70" />
+    <var name="uuid" value="e188829d0b325db9b7d521a2c265ec25" />
+    <var name="name" value="Hodgdon%20H4895%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-08-14%2019%3A45%3A37" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="71" />
+    <var name="uuid" value="9164cb9de7d0400b533b47320241cbc8" />
+    <var name="name" value="Hodgdon%20HP-38%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="72" />
+    <var name="uuid" value="0254570fb3d579e2a5a021fe8d9d67e2" />
+    <var name="name" value="Hodgdon%20HP-38%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="73" />
+    <var name="uuid" value="66faa5cff5ae43b73580a7dd7f7924ea" />
+    <var name="name" value="Hodgdon%20HS-6%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="74" />
+    <var name="uuid" value="be8a9cda2f515992d97e6af3418d9999" />
+    <var name="name" value="Hodgdon%20HS-6%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="75" />
+    <var name="uuid" value="62a6a446870e1823f3d44182c77b67cd" />
+    <var name="name" value="Hodgdon%20Hybrid%20100V%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="76" />
+    <var name="uuid" value="776a85fb357bad3962258bbfa0535bbf" />
+    <var name="name" value="Hodgdon%20Hybrid%20100V%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="77" />
+    <var name="uuid" value="e9a8c96d7d4cf685e43da4282c7367c8" />
+    <var name="name" value="Hodgdon%20LeveRevolution%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="78" />
+    <var name="uuid" value="bcc1a1f503fcf944a604dd6f11cf6cac" />
+    <var name="name" value="Hodgdon%20LeveRevolution%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-06-08%2010%3A01%3A23" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="79" />
+    <var name="uuid" value="cf982966814ffd8acb40a33795bfefcb" />
+    <var name="name" value="Hodgdon%20Lil%20Gun%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="80" />
+    <var name="uuid" value="a64d2752833f8d7317006c181d8c12dc" />
+    <var name="name" value="Hodgdon%20Lil%20Gun%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-02-17%2022%3A55%3A16" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="81" />
+    <var name="uuid" value="5238370c76c8fa685c0f562db3cab22e" />
+    <var name="name" value="Hodgdon%20Longshot%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="82" />
+    <var name="uuid" value="d0ce5c23a0755ab753d203d9b8e77c1d" />
+    <var name="name" value="Hodgdon%20Longshot%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-01-25%2020%3A59%3A56" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="83" />
+    <var name="uuid" value="9123f0ff8e6199fa632ff971081fa47f" />
+    <var name="name" value="Hodgdon%20Retumbo%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="84" />
+    <var name="uuid" value="4f1a360bfcce0ed51141c41a2fdb2f50" />
+    <var name="name" value="Hodgdon%20Retumbo%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-06-20%2007%3A48%3A01" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="85" />
+    <var name="uuid" value="3f056445e8862008b493de6880a2eb47" />
+    <var name="name" value="Hodgdon%20Titegroup%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="86" />
+    <var name="uuid" value="9c8d3ce566c4b7ec7e932e4302dd0372" />
+    <var name="name" value="Hodgdon%20Titegroup%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-06-10%2010%3A39%3A03" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="87" />
+    <var name="uuid" value="dabf39b5830ec8489b54c24804433b04" />
+    <var name="name" value="Hodgdon%20Universal%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="88" />
+    <var name="uuid" value="ca54ee94a89601dacb135325185c34e6" />
+    <var name="name" value="Hodgdon%20Universal%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-01-26%2007%3A03%3A52" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="89" />
+    <var name="uuid" value="0e694897fec85360d3dd46ca73caffc9" />
+    <var name="name" value="Hodgdon%20Varget%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="90" />
+    <var name="uuid" value="536b35180e70a3b68e398b5c4b1fa1b6" />
+    <var name="name" value="Hodgdon%20Varget%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-09-03%2018%3A50%3A29" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="91" />
+    <var name="uuid" value="fd9eee9fd7339b666f40cdb406611e31" />
+    <var name="name" value="IMR%203031%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="92" />
+    <var name="uuid" value="4cb6b8a0fce20518fecf082bb524bd3a" />
+    <var name="name" value="IMR%203031%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-11-20%2016%3A00%3A32" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="93" />
+    <var name="uuid" value="9826476b2955d3e3ce82dc8364b79260" />
+    <var name="name" value="IMR%204064%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="94" />
+    <var name="uuid" value="f72707bf2bbc0f684c4bf721cd7753d4" />
+    <var name="name" value="IMR%204064%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-08-14%2020%3A06%3A44" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="95" />
+    <var name="uuid" value="d83d0b74a64a34522a4728955f64943c" />
+    <var name="name" value="IMR%204166%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="96" />
+    <var name="uuid" value="7cc35c65237e456eec078e7e06794c16" />
+    <var name="name" value="IMR%204166%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-08-14%2020%3A29%3A21" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="97" />
+    <var name="uuid" value="b953939a8b8a44b70389b1de13896878" />
+    <var name="name" value="IMR%204227%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="98" />
+    <var name="uuid" value="45e78c4af8a167d398a08a61c7563d97" />
+    <var name="name" value="IMR%204227%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="99" />
+    <var name="uuid" value="d0ae036a3ef749a1c8d629147e880291" />
+    <var name="name" value="IMR%204350%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="100" />
+    <var name="uuid" value="33d8d81baf063ff20f6a8052fa421440" />
+    <var name="name" value="IMR%204350%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="101" />
+    <var name="uuid" value="27f0d1585d8aaab39cf67189cdc1c994" />
+    <var name="name" value="IMR%204451%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="102" />
+    <var name="uuid" value="459b0ca938a883dc6dc16c4f0a091335" />
+    <var name="name" value="IMR%204451%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="103" />
+    <var name="uuid" value="3e9729f9eede419d9e5bdbc0f8b773fa" />
+    <var name="name" value="IMR%204831%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="104" />
+    <var name="uuid" value="6ae2fbdd0f624cb3b4f4b30f903a385c" />
+    <var name="name" value="IMR%204831%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="105" />
+    <var name="uuid" value="7d4160d19e7cf86808b8857e424e4d09" />
+    <var name="name" value="IMR%204895%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="106" />
+    <var name="uuid" value="62bde1f76abe0b01fd5612f9b7a7fe27" />
+    <var name="name" value="IMR%204895%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-08-14%2020%3A39%3A44" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="107" />
+    <var name="uuid" value="fa83afbf09bfa0f350df573655374141" />
+    <var name="name" value="IMR%208208%20XBR%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="108" />
+    <var name="uuid" value="472322cae42b7e4d4ccc5581185814a0" />
+    <var name="name" value="IMR%208208%20XBR%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-09-01%2021%3A39%3A31" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="109" />
+    <var name="uuid" value="cc6df26653a4c2ffd98ea3f0b3b6a9f1" />
+    <var name="name" value="Lovex%20S011.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2021-11-09%2017%3A06%3A34" />
+    <var name="cby" value="GRT" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="110" />
+    <var name="uuid" value="a5d77a39c9b48ee09495afcc01cb229b" />
+    <var name="name" value="Lovex%20S060.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2021-10-25%2016%3A05%3A42" />
+    <var name="cby" value="GRT" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="111" />
+    <var name="uuid" value="d9881b1d0d4cf5694d2839c0eacc37a5" />
+    <var name="name" value="Norma%20URP.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="112" />
+    <var name="uuid" value="a5f6b2d901918263bc64f26bdf59eb6f" />
+    <var name="name" value="Ramshot%20TAC%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="113" />
+    <var name="uuid" value="82569b74f3c3ad26f3ff896c00767266" />
+    <var name="name" value="Ramshot%20TAC%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-09-04%2020%3A06%3A28" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="114" />
+    <var name="uuid" value="2a6e7768bd8bc8e2556a82a1940362b7" />
+    <var name="name" value="Ramshot%20X-Terminator%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="115" />
+    <var name="uuid" value="4e37d30928525830956287c6a0f26aa4" />
+    <var name="name" value="Ramshot%20X-Terminator%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="116" />
+    <var name="uuid" value="6494f77f6f10f4c9bdfd2c843aaf9f2c" />
+    <var name="name" value="ReloadSwiss%20RS12.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="117" />
+    <var name="uuid" value="914ef49713da190d77ba48c623084bac" />
+    <var name="name" value="ReloadSwiss%20RS36.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="118" />
+    <var name="uuid" value="2cc8a692994f018233e161ac3e935827" />
+    <var name="name" value="ReloadSwiss%20RS62.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="GRT" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="119" />
+    <var name="uuid" value="99ef508187a4e76bc3d52f8d748aee76" />
+    <var name="name" value="ReloadSwiss%20RS70.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="120" />
+    <var name="uuid" value="a6ae12130f2a5f60c5845e435bc9561c" />
+    <var name="name" value="Somchem%20S321.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="Cassie" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="121" />
+    <var name="uuid" value="81984eed05749a626b273f80918eea04" />
+    <var name="name" value="Somchem%20S335.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="Cassie" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="122" />
+    <var name="uuid" value="3d31c2e534bd99515d80fccfc94342e3" />
+    <var name="name" value="Somchem%20S341.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2023-07-01%2018%3A33%3A29" />
+    <var name="cby" value="Cassie" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="123" />
+    <var name="uuid" value="f94102f0e7e3369b85615c1ee58a2cdd" />
+    <var name="name" value="Somchem%20S355.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="Cassie" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="124" />
+    <var name="uuid" value="bf12e96726fea2243145202606d11897" />
+    <var name="name" value="Somchem%20S361.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="Cassie" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="125" />
+    <var name="uuid" value="f6814d1000193de7ee0cd6556eae39cb" />
+    <var name="name" value="Somchem%20S365.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="Cassie" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="126" />
+    <var name="uuid" value="98e922a2f8c790be7564a12c8d053e3d" />
+    <var name="name" value="Somchem%20S385.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="Cassie" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="127" />
+    <var name="uuid" value="b4b2598a9c1673283ccf6000251da3a4" />
+    <var name="name" value="Vihtavuori%203N38%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="128" />
+    <var name="uuid" value="b6e3887450bd313ecc5a19ed27da3373" />
+    <var name="name" value="Vihtavuori%203N38%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="129" />
+    <var name="uuid" value="352e986315239d2dba2724cfe308da66" />
+    <var name="name" value="Vihtavuori%20N32C.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2023-02-17%2017%3A53%3A50" />
+    <var name="cby" value="GRT" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="130" />
+    <var name="uuid" value="3815948e6d7e603acd494aa36563e484" />
+    <var name="name" value="Vihtavuori%20N120%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-02-10%2022%3A47%3A06" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="131" />
+    <var name="uuid" value="47eddc8afc7507028b4070b562da80d2" />
+    <var name="name" value="Vihtavuori%20N120%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-08-10%2009%3A37%3A35" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="132" />
+    <var name="uuid" value="0b62da4155bb15edb82a0679152d3bee" />
+    <var name="name" value="Vihtavuori%20N130%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="133" />
+    <var name="uuid" value="97a04b7e2574de5ab169e1080d5248cc" />
+    <var name="name" value="Vihtavuori%20N130%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="134" />
+    <var name="uuid" value="56e028f8119b1b55de01f8e274c7205a" />
+    <var name="name" value="Vihtavuori%20N133%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="135" />
+    <var name="uuid" value="985058058e1d1bebeec19de53785cdc4" />
+    <var name="name" value="Vihtavuori%20N133%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-10-31%2015%3A58%3A32" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="136" />
+    <var name="uuid" value="4719f05c773cc23b1bc2b2d562d76f67" />
+    <var name="name" value="Vihtavuori%20N135%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="137" />
+    <var name="uuid" value="a105cd602e74acfe4b7d9c4d4d02ce67" />
+    <var name="name" value="Vihtavuori%20N135%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-07-21%2010%3A13%3A34" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="138" />
+    <var name="uuid" value="248b9573122c5e96074415e83abe9963" />
+    <var name="name" value="Vihtavuori%20N140%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="139" />
+    <var name="uuid" value="d43d911f785c0cd6696b8f9ca245843b" />
+    <var name="name" value="Vihtavuori%20N140%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-11-01%2014%3A05%3A10" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="140" />
+    <var name="uuid" value="44f45be4e866fdbdfdafe462b37aee9b" />
+    <var name="name" value="Vihtavuori%20N150%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="141" />
+    <var name="uuid" value="15532220b22859495281db5b12036173" />
+    <var name="name" value="Vihtavuori%20N150%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-08-13%2022%3A35%3A02" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="142" />
+    <var name="uuid" value="55c879e1e1aa7932b8aee1c24df88c55" />
+    <var name="name" value="Vihtavuori%20N160.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2023-03-29%2022%3A37%3A34" />
+    <var name="cby" value="GRT" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="143" />
+    <var name="uuid" value="dd5ba59f4c6d8adcb5aadc5fdc7a0e59" />
+    <var name="name" value="Vihtavuori%20N310%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="144" />
+    <var name="uuid" value="3d9963678f2f834662cc3a9154b6223d" />
+    <var name="name" value="Vihtavuori%20N310%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="145" />
+    <var name="uuid" value="5ddd70b6f5a6913b08ce290a613d2993" />
+    <var name="name" value="Vihtavuori%20N320%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="146" />
+    <var name="uuid" value="1e19a226597bf8023ca3bd56fd32aef9" />
+    <var name="name" value="Vihtavuori%20N320%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-11-09%2015%3A58%3A38" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="147" />
+    <var name="uuid" value="8404375d64a3387800a4ab5844b4cac0" />
+    <var name="name" value="Vihtavuori%20N340.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2023-01-25%2012%3A24%3A41" />
+    <var name="cby" value="GRT" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="148" />
+    <var name="uuid" value="9fea9a267af2337819265fe8faa97772" />
+    <var name="name" value="Vihtavuori%20N540%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="149" />
+    <var name="uuid" value="9e405114b763f9ab1f9716e6cf96d9a4" />
+    <var name="name" value="Vihtavuori%20N540%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-05-22%2018%3A58%3A52" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="150" />
+    <var name="uuid" value="1438be8f7800aba5acd6173b9dd745f1" />
+    <var name="name" value="Vihtavuori%20N550.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2026-07-05%2016%3A47%3A08" />
+    <var name="cby" value="GRT" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="151" />
+    <var name="uuid" value="7b8789cc8c213e7a3752a8e82b23e682" />
+    <var name="name" value="Vihtavuori%20N560.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="GRT" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="152" />
+    <var name="uuid" value="cf2196f4170c2b82001241102905b28b" />
+    <var name="name" value="Winchester%20231%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="153" />
+    <var name="uuid" value="4763840bcae4bec3a1bb82c3ef66607b" />
+    <var name="name" value="Winchester%20231%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="154" />
+    <var name="uuid" value="af318890e12a96cc4d4c36484d57cf80" />
+    <var name="name" value="Winchester%20296%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="155" />
+    <var name="uuid" value="ee27c530e73e4f4f396c6df483103f43" />
+    <var name="name" value="Winchester%20296%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="156" />
+    <var name="uuid" value="8943c1394ff7dce94b403f91131f5b93" />
+    <var name="name" value="Winchester%20748%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="157" />
+    <var name="uuid" value="996a03cc84dd840ee1eae69ee7754403" />
+    <var name="name" value="Winchester%20748%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="158" />
+    <var name="uuid" value="8796cd0abd425b1f825496f2b85ab8ca" />
+    <var name="name" value="Winchester%20760%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="159" />
+    <var name="uuid" value="0c28f94f7bf9ece99d5adde7565d6826" />
+    <var name="name" value="Winchester%20760%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-06-11%2020%3A56%3A42" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="160" />
+    <var name="uuid" value="f2f2fd70ba28904df49faac2a8e92dfa" />
+    <var name="name" value="Winchester%20AutoComp%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="161" />
+    <var name="uuid" value="db7f716de69a784978ecfae37e4758f7" />
+    <var name="name" value="Winchester%20AutoComp%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-01-25%2021%3A03%3A53" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="162" />
+    <var name="uuid" value="58a17dc20375348690820a4c925aa3dd" />
+    <var name="name" value="Alliant%20AR-Comp%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="163" />
+    <var name="uuid" value="dff5249d24f24bae0110950257873d93" />
+    <var name="name" value="Alliant%20AR-Comp%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-04-12%2019%3A19%3A25" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="164" />
+    <var name="uuid" value="53a74eb47026b522ff3259040773451a" />
+    <var name="name" value="Vihtavuori%20N555%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-04-09%2011%3A38%3A53" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="165" />
+    <var name="uuid" value="7dada61663e4d60cfd64c74c875b6451" />
+    <var name="name" value="Vihtavuori%20N555%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-12-05%2019%3A35%3A09" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="166" />
+    <var name="uuid" value="d26de2bc6a73c731122bccebdc451087" />
+    <var name="name" value="Winchester%20StaBALL%206.5%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="167" />
+    <var name="uuid" value="d48225349c13658d80324eadeef8b705" />
+    <var name="name" value="Winchester%20StaBALL%206.5%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-08-10%2015%3A03%3A48" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="168" />
+    <var name="uuid" value="797e6c7ccbb050fc6091a712e5cf312b" />
+    <var name="name" value="Alliant%20Varmint%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="169" />
+    <var name="uuid" value="e70c5b01fd0c1cac4c9a63431da0795d" />
+    <var name="name" value="Alliant%20Varmint%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-03-28%2019%3A36%3A00" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="170" />
+    <var name="uuid" value="d82615f7c08e8a1f8ac64c0de79e6ebc" />
+    <var name="name" value="Hodgdon%20CFE-Pistol%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="171" />
+    <var name="uuid" value="15087d063e0277ad8b77fc7535b29c63" />
+    <var name="name" value="Hodgdon%20CFE-Pistol%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-08-28%2013%3A22%3A49" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="172" />
+    <var name="uuid" value="0789617ac049ddab0ba5feef9e35d161" />
+    <var name="name" value="RamShot%20Big%20Game%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="173" />
+    <var name="uuid" value="32344c24d38dfb585c36a253f348f160" />
+    <var name="name" value="RamShot%20Big%20Game%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-02-06%2022%3A09%3A33" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="174" />
+    <var name="uuid" value="8fb3431e78f2d4ab4c48a0a250a1734f" />
+    <var name="name" value="Vectan%20Tubal%203000%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="175" />
+    <var name="uuid" value="579352ef4064eba607faed338c4e11bf" />
+    <var name="name" value="Vectan%20Tubal%203000%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="176" />
+    <var name="uuid" value="497b1cd64c7dee45014c22abe14bb90a" />
+    <var name="name" value="Vectan%20Tubal%205000%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="177" />
+    <var name="uuid" value="99a56422c15e114665ca5f28d6de7061" />
+    <var name="name" value="Vectan%20Tubal%205000%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="178" />
+    <var name="uuid" value="7eca285875e4011b5a218c5d1bcb2656" />
+    <var name="name" value="Vectan%20Tubal%207000%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="179" />
+    <var name="uuid" value="33013521d8844a0ec752eed47b683e70" />
+    <var name="name" value="Vectan%20Tubal%207000%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="180" />
+    <var name="uuid" value="5c0a4d161b1e621807931ff08459b83c" />
+    <var name="name" value="Vectan%20Tubal%208000%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="181" />
+    <var name="uuid" value="2cc4ff54f031ec4f23a22c168a6b0e29" />
+    <var name="name" value="Vectan%20Tubal%208000%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="182" />
+    <var name="uuid" value="d58be38c0b09129734b5a197be8fa7b1" />
+    <var name="name" value="Vihtavuori%20N105%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="183" />
+    <var name="uuid" value="86e307262a813080adc4214e3019c42b" />
+    <var name="name" value="Vihtavuori%20N105%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-02-11%2015%3A03%3A04" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="184" />
+    <var name="uuid" value="acca6925c902ccba48231fe57c04009f" />
+    <var name="name" value="Vihtavuori%20N110%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="185" />
+    <var name="uuid" value="2c64b961817e145272fdba762f7e05c7" />
+    <var name="name" value="Vihtavuori%20N110%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-02-20%2011%3A44%3A10" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="186" />
+    <var name="uuid" value="5020c4e3cd6b5b155f2e4ace2005b7c2" />
+    <var name="name" value="Sunar%20308%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="187" />
+    <var name="uuid" value="ef3b0bffb54fe736be6678c76365055b" />
+    <var name="name" value="Hodgdon%20H4198%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="188" />
+    <var name="uuid" value="a7869d3f6bf6b349c00e8ee88f9528ca" />
+    <var name="name" value="IMR%204198%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="189" />
+    <var name="uuid" value="4f9b9c71347aba32441399cfa6bffb27" />
+    <var name="name" value="IMR%204198%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="190" />
+    <var name="uuid" value="0f248abd3383be0004e9d4865854123a" />
+    <var name="name" value="Hodgdon%20H4198%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="191" />
+    <var name="uuid" value="ced2d636770627c949ecb61836820aa0" />
+    <var name="name" value="Alliant%20Reloader%2033.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="phlegethon" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="192" />
+    <var name="uuid" value="6857f8725fb59a5abcff310ad8b05408" />
+    <var name="name" value="Vihtavuori%20N570.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="phlegethon" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="193" />
+    <var name="uuid" value="8f0c3cdc05c76a64717bbe10451cae3c" />
+    <var name="name" value="IMR%208133%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="194" />
+    <var name="uuid" value="6a2e6fae7970c22db219bf5fc67db639" />
+    <var name="name" value="IMR%208133%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="195" />
+    <var name="uuid" value="7864beb21748f6a61032b8b21eec29f0" />
+    <var name="name" value="Vihtavuori%20N560%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="196" />
+    <var name="uuid" value="e586bb0e12103d072e5e59b3a668b205" />
+    <var name="name" value="Vihtavuori%20N560%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="197" />
+    <var name="uuid" value="ab052ce0190315db44558227b0f135eb" />
+    <var name="name" value="Alliant%20Reloder%20TS%2015.5.png" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2026-04-19%2013%3A01%3A12" />
+    <var name="cby" value="Spacegunr" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="198" />
+    <var name="uuid" value="99d8ed5710304fea5b0c4fc39e2b976b" />
+    <var name="name" value="Hodgdon%20Superformance%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-11-20%2018%3A17%3A04" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="199" />
+    <var name="uuid" value="00253ff30eb473f2ee35d4d1a63e38d5" />
+    <var name="name" value="Hodgdon%20Superformance%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="200" />
+    <var name="uuid" value="77983493ff10ef957522a1e1d86c5aad" />
+    <var name="name" value="Lovex%20S020.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2021-10-25%2016%3A04%3A30" />
+    <var name="cby" value="Hackstock" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="201" />
+    <var name="uuid" value="81ae64efd514668628708d1125f8a817" />
+    <var name="name" value="Alliant%20Reloder%207%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="202" />
+    <var name="uuid" value="c1ce5994ac7bf0a6d5368691f31d51c2" />
+    <var name="name" value="Alliant%20Reloder%207%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="203" />
+    <var name="uuid" value="181c6cbe30494923c2a873f442521441" />
+    <var name="name" value="Alliant%20Reloder%2010x%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="204" />
+    <var name="uuid" value="c87e6b8bc589407564d9f2cbf43f04df" />
+    <var name="name" value="Alliant%20Reloder%2010x%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="205" />
+    <var name="uuid" value="56bc90654a44ba4f1a213d2b52d85dec" />
+    <var name="name" value="Alliant%20Reloder%2015%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="206" />
+    <var name="uuid" value="ef4d51d190d0f5f0f29739932dcd2e3a" />
+    <var name="name" value="Alliant%20Reloder%2015%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-04-23%2015%3A25%3A57" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="207" />
+    <var name="uuid" value="cff1f3ad6a68e0b993e3115cec7d9de5" />
+    <var name="name" value="Alliant%20Reloder%2016%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="208" />
+    <var name="uuid" value="f9bb0b05269d4a2fe00c2cb9d59de683" />
+    <var name="name" value="Alliant%20Reloder%2016%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-06-11%2016%3A39%3A14" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="209" />
+    <var name="uuid" value="4dbe9689524f62d2fa8a4418879a3870" />
+    <var name="name" value="Alliant%20Reloder%2017%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="210" />
+    <var name="uuid" value="a9243e3edeb0295774631be188ee2fb1" />
+    <var name="name" value="Alliant%20Reloder%2017%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="211" />
+    <var name="uuid" value="9d3acd7a7fce9a64c7d2321490ff5d7a" />
+    <var name="name" value="Alliant%20Reloder%2019%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="212" />
+    <var name="uuid" value="30878d3ff49483fa421fef8ba8d4a068" />
+    <var name="name" value="Alliant%20Reloder%2019%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="213" />
+    <var name="uuid" value="d44bde0144bed4b62b10cfb3d8cdef0b" />
+    <var name="name" value="Alliant%20Reloder%2022%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="214" />
+    <var name="uuid" value="f94a239a598c1164b4c542d771696b7d" />
+    <var name="name" value="Alliant%20Reloder%2022%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="215" />
+    <var name="uuid" value="1534f56e0f468bfef8514ad28cb40c06" />
+    <var name="name" value="Alliant%20Reloder%2026%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="216" />
+    <var name="uuid" value="47eb747a3cb018bc8f6e8f18fb526728" />
+    <var name="name" value="Alliant%20Reloder%2026%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-04-18%2013%3A33%3A28" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="217" />
+    <var name="uuid" value="69905eeb88e7a615a18d2f88c3d7da4c" />
+    <var name="name" value="Lovex%20D032%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="218" />
+    <var name="uuid" value="1defa381fb4f141b27e9e75d0726f5b9" />
+    <var name="name" value="Lovex%20D032%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-11-09%2017%3A30%3A13" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="219" />
+    <var name="uuid" value="e66dc24c50b170561ea491fae0db218c" />
+    <var name="name" value="Lovex%20D036%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="220" />
+    <var name="uuid" value="8567eb791ad08769137fc6383e6b965e" />
+    <var name="name" value="Lovex%20D036%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-25%2016%3A02%3A55" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="221" />
+    <var name="uuid" value="8f9b0d4380b150be7ebdc67a8d669ebc" />
+    <var name="name" value="Lovex%20D037.1%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="222" />
+    <var name="uuid" value="4fde4896e0907491117d000bfb01e4c6" />
+    <var name="name" value="Lovex%20D037.1%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-25%2016%3A09%3A37" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="223" />
+    <var name="uuid" value="7e9f2627bd10e95b958bda76f0fc70ba" />
+    <var name="name" value="Lovex%20D037.2%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="224" />
+    <var name="uuid" value="06405bf9542a4188fffcf1b0a463d26f" />
+    <var name="name" value="Lovex%20D037.2%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-25%2016%3A09%3A23" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="225" />
+    <var name="uuid" value="71c08daa2fc23f8fb8b6c46e13784be8" />
+    <var name="name" value="Lovex%20D060%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="226" />
+    <var name="uuid" value="dd21b6c5c1dd6c3d0d64b637dd211734" />
+    <var name="name" value="Lovex%20D060%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-25%2016%3A09%3A09" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="227" />
+    <var name="uuid" value="6772138f4bc03ac41d3e01db61a01a12" />
+    <var name="name" value="Lovex%20D063%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A15" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="228" />
+    <var name="uuid" value="7d258e1f057df17477c5858f8b5c1c53" />
+    <var name="name" value="Lovex%20D063%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-25%2016%3A09%3A00" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="229" />
+    <var name="uuid" value="44c7efd79ead0160c6ca9185279193cb" />
+    <var name="name" value="Lovex%20D073.4%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A16" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="230" />
+    <var name="uuid" value="b240acbd5def1f38c3e68f081957e71c" />
+    <var name="name" value="Lovex%20D073.4%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-25%2016%3A08%3A53" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="231" />
+    <var name="uuid" value="34a8cb36c035affba7e934950f7843b2" />
+    <var name="name" value="Lovex%20D073.6%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A16" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="232" />
+    <var name="uuid" value="fdbb904c323013ef46c2eb358fb8c200" />
+    <var name="name" value="Lovex%20D073.6%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-05-29%2008%3A51%3A42" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="233" />
+    <var name="uuid" value="cacdfdf2a3476896741a55fec9e1757c" />
+    <var name="name" value="Lovex%20D100%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A16" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="234" />
+    <var name="uuid" value="ba2b7c99edc7af1ceb331a8dbab96291" />
+    <var name="name" value="Lovex%20D100%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A16" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="235" />
+    <var name="uuid" value="e1551e2e59a9108306cd422d66c40081" />
+    <var name="name" value="Lovex%20S062%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A16" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="236" />
+    <var name="uuid" value="cf94e16b6701a8d74bf328f94d181b2d" />
+    <var name="name" value="Lovex%20S062%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-25%2016%3A09%3A51" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="237" />
+    <var name="uuid" value="2e572a97433701a223759606e56f1493" />
+    <var name="name" value="Lovex%20S065%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A16" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="238" />
+    <var name="uuid" value="055c138067efbca6fecf8746ac0eb3bb" />
+    <var name="name" value="Lovex%20S065%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-02-06%2022%3A09%3A01" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="239" />
+    <var name="uuid" value="ec73c380c4d36ca23c2586a3cc78e6fb" />
+    <var name="name" value="Lovex%20S070%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A16" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="240" />
+    <var name="uuid" value="2dc6e92c88cbfb9307a29d6ee3a1ca39" />
+    <var name="name" value="Lovex%20S070%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-25%2016%3A10%3A04" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="241" />
+    <var name="uuid" value="b15fa07910cfc5c6bb3c332d751bf378" />
+    <var name="name" value="Shooters%20World%20SBR%20Socom%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A16" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="242" />
+    <var name="uuid" value="5e3c722c9dedc32bb8dbd9ad8ee352db" />
+    <var name="name" value="Shooters%20World%20SBR%20Socom%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2023-06-29%2018%3A59%3A17" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="243" />
+    <var name="uuid" value="e59fd1f5e9da9498bc98fada5fa3f76f" />
+    <var name="name" value="Shooters%20World%20Tactical%20Rifle%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A16" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="244" />
+    <var name="uuid" value="76d3a1f0f7242c7f0397fd328f1286f0" />
+    <var name="name" value="Shooters%20World%20Tactical%20Rifle%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-25%2016%3A10%3A12" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="245" />
+    <var name="uuid" value="c912d0d1208190bb5adf05e3332a8366" />
+    <var name="name" value="Shooters%20World%20Ultimate%20Pistol%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A16" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="246" />
+    <var name="uuid" value="d264a42175ed9cf1b24a3de549507085" />
+    <var name="name" value="Shooters%20World%20Ultimate%20Pistol%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2021-10-08%2022%3A56%3A16" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="247" />
+    <var name="uuid" value="70d2878b9531fbc4f9c3e1151b87b88f" />
+    <var name="name" value="Lil_Gun.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2026-12-15%2008%3A45%3A53" />
+    <var name="cby" value="GRT" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="userfile" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="248" />
+    <var name="uuid" value="59c94813b5237a5a7d1511b3bc5080e6" />
+    <var name="name" value="StaBall%20Match.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="0.0e%2B" />
+    <var name="scaleunit" value="" />
+    <var name="cdate" value="2026-06-08%2010%3A09%3A29" />
+    <var name="cby" value="GRT" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="249" />
+    <var name="uuid" value="75395180fcae46e8b0b27f09de4c890d" />
+    <var name="name" value="Hodgdon%20H4831%20SC%20S.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="29.5275590551181" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-12-15%2017%3A03%3A50" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+  <imagefile>
+    <var name="id" value="250" />
+    <var name="uuid" value="b9cea691d30f4143a257e5b6c8ce2412" />
+    <var name="name" value="Hodgdon%20H4831%20SC%20D.jpg" />
+    <var name="descr" value="" />
+    <var name="scale" value="144.330227560659" />
+    <var name="scaleunit" value="px%2Fmm" />
+    <var name="cdate" value="2026-12-15%2017%3A03%3A50" />
+    <var name="cby" value="John%20Perry" />
+    <var name="type" value="jpg" />
+    <var name="mode" value="" />
+    <var name="status" value="" />
+  </imagefile>
+</GordonsReloadingTool>

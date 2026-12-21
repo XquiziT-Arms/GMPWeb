@@ -1,0 +1,131 @@
+<!doctype html>
+<!-- Copyright © 2026 XquiziT Arms. Licensed under the GNU General Public License v3.0; see LICENSE and NOTICE. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GMP</title>
+<link rel="icon" href="favicon.ico?v=1.0.0-w878" sizes="any">
+<link rel="apple-touch-icon" href="logo.png?v=1.0.0-w878">
+<link rel="stylesheet" href="app.css?v=1.0.0-w878">
+</head>
+<body>
+<a id="skip" class="skip" href="#main">Skip to main content</a>
+<header class="bar">
+  <span class="brand"><img src="logo.png?v=1.0.0-w878" alt="" width="26" height="26"> GMP <small class="dim">by XquiziT Arms</small></span>
+  <nav id="menus" class="menus" aria-label="Menu" data-t-label="Web_Menu"></nav>
+  <span class="tools">
+    <button id="undo" title="Undo (Ctrl+Z)" aria-label="Undo">↶</button>
+    <button id="redo" title="Redo (Ctrl+Shift+Z)" aria-label="Redo">↷</button>
+  </span>
+  <div id="toolbar" class="toolbar" role="toolbar" aria-label="Toolbar" data-t-label="Web_Toolbar"></div>
+</header>
+<!-- GMP 0.1.292's red bar under the toolbar while Extras ▸ Edit database… is on (#193), with its Turn off button -->
+<div id="dbedit" role="status" hidden><span id="dbedittext"></span><button id="dbeditoff" type="button"></button></div>
+
+<!-- 01 W-3: the page's main landmark: the load's name as the (visually hidden) heading, the tabs, the bars under them, the
+     load's panels (#main, the tab panel the skip link goes to) and the empty state -->
+<main id="page">
+<h1 id="loadtitle" class="vh">GMP</h1>
+<!-- 01 W-2: the tab list holds tabs only; the project's name and the "+" (New load) are its neighbours in the row -->
+<div id="tabrow" class="tabrow" hidden><span id="projtab" class="tab proj" hidden></span><div id="tabs" class="tabs" role="tablist"></div><button id="addtab" class="tab add" type="button" title="New load" aria-label="New load">+</button></div>
+<div id="dbwarn" class="warn" hidden></div>
+<!-- GMP's info line (View ▸ Inspector / Tool Tips): the help of the property row the mouse rests on, two lines tall so the
+     panels never move; with no help the inputs still to measure (MeasureNote). -->
+<div id="infobar" class="infobar" hidden>
+  <svg class="expert-mark" viewBox="0 0 24 20" width="16" height="14" aria-hidden="true"><path d="M7,1 L17,1 L18,7 L23,8 L23,10 L1,10 L1,8 L6,7 Z M5,11 L19,11 L19,13 A7,8 0 0 1 5,13 Z M8,17 L16,17 A5,3 0 0 1 8,17 Z"/></svg>
+  <span class="iicon" aria-hidden="true"><span>i</span></span>
+  <span id="infotext" class="itext"></span>
+  <span id="measurenote" class="itext mnote"></span>
+</div>
+
+<div id="main" tabindex="-1" hidden>
+  <section class="col" aria-label="Compact list" data-t-label="Web_SecCompact">
+    <div id="grid-compact" class="grid panel-compact"></div>
+  </section>
+  <div class="split" data-split="0" title="Drag to resize; double-click to reset" data-t-title="Web_SplitterTip" data-t-label="Web_SplitterTip"></div>
+  <section class="col stack" aria-label="Caliber and gun" data-t-label="Web_SecCaliberGun">
+    <div id="grid-left" class="grid panel-caliber"></div>
+    <div class="vsplit" data-vsplit="0" title="Drag to resize; double-click to reset" data-t-title="Web_SplitterTip" data-t-label="Web_SplitterTip"></div>
+    <div id="drawing" class="grid panel-drawing" hidden></div>
+  </section>
+  <div class="split" data-split="1" title="Drag to resize; double-click to reset" data-t-title="Web_SplitterTip" data-t-label="Web_SplitterTip"></div>
+  <section class="col stack" aria-label="Projectile and propellant" data-t-label="Web_SecProjectilePropellant">
+    <div id="grid-projectile" class="grid panel-projectile"></div>
+    <div class="vsplit" data-vsplit="1" title="Drag to resize; double-click to reset" data-t-title="Web_SplitterTip" data-t-label="Web_SplitterTip"></div>
+    <div id="grid-propellant" class="grid panel-propellant"></div>
+  </section>
+  <div class="split" data-split="2" title="Drag to resize; double-click to reset" data-t-title="Web_SplitterTip" data-t-label="Web_SplitterTip"></div>
+  <section class="col results panel-results" aria-label="Results" data-t-label="Tab_Results">
+    <div id="appendix" class="appendix"></div>
+    <div id="status" class="status" role="status"></div>
+    <div id="rhead" class="rhead">
+      <div class="rtext">
+        <div id="headline" class="headline"></div>
+        <div id="summary" class="summary"></div>
+      </div>
+      <img id="pchart" class="pchart" alt="Propellant chart: the fitted model BaΦ(z) and its temperature deviation" hidden>
+    </div>
+    <!-- GMP 0.1.428's CautionLine: for every model, over the load's own warnings; its ✕ (GMP 0.1.432) hides it until the next start (app.js hideCaution) -->
+    <div id="caution" class="banner caution"><span class="texts" data-t-text="Results_Caution">Treat predicted loads with caution: check your reloading manual, start 10% low and work up with care.</span><button id="caution-close" class="flat" type="button" title="Close" aria-label="Close" data-t-title="Appendix_Close" data-t-label="Appendix_Close">✕</button></div>
+    <div id="messages" class="messages banner danger" role="alert" hidden></div>
+    <div id="ladder" class="ladder"></div>
+    <div id="trace" class="trace"></div>
+    <div class="chart-head">
+      <span class="segs"><button id="axis-travel" class="seg" title="Pressure over travel">p/x</button><button id="axis-time" class="seg" title="Pressure over time">p/t</button></span>
+      <span id="chart-readout" class="readout"></span>
+    </div>
+    <div id="chart" class="chart"></div>
+  </section>
+</div>
+
+<div id="empty" class="empty">
+  <p data-t-text="Web_EmptyState">Open a load from the loads folder, upload a .grtload file, or start a new load.</p>
+  <p><select id="loads" aria-label="Load from the loads folder" data-t-label="Web_LoadsList"></select> <button id="open" data-t-text="Web_Open">Open</button> <button id="new" data-t-text="Cmd_New">New</button>
+    <label class="button"><span data-t-text="Web_Upload">Upload</span><input id="upload" type="file" accept=".grtload,.gmpload" hidden></label></p>
+</div>
+</main>
+
+<div id="notices" class="notices" aria-live="polite"></div>
+
+<dialog id="db">
+  <form method="dialog" class="db">
+    <header><strong id="db-title"></strong><button value="cancel" aria-label="Close">✕</button></header>
+    <input id="db-q" type="search" placeholder="Search" autocomplete="off">
+    <div class="db-opts">
+      <label id="db-all-l"><input id="db-all" type="checkbox"> <span data-t-text="Web_AllDiameters">All diameters</span> <span id="db-dia" class="dim"></span></label>
+      <label id="db-stored-l"><input id="db-stored" type="checkbox"> <span id="db-stored-what"></span></label>
+    </div>
+    <div id="db-filters" class="tbuttons filters" hidden></div>
+    <div class="db-list"><table><tbody id="db-rows"></tbody></table></div>
+    <footer id="db-count" class="dim"></footer>
+  </form>
+</dialog>
+
+<dialog id="tool" class="tool"></dialog>
+<dialog id="tool2" class="tool"></dialog>
+<dialog id="tool3" class="tool"></dialog>
+
+<script src="gmp-store.js?v=1.0.0-w878"></script>
+<script src="boot.js?v=1.0.0-w878"></script>
+<script type="text/plain" data-gmp-src="app.js?v=1.0.0-w878"></script>
+<script type="text/plain" data-gmp-src="js/tabdrag.js?v=1.0.0-w878"></script>
+<script type="text/plain" data-gmp-src="js/assistants.js?v=1.0.0-w878"></script>
+<script type="text/plain" data-gmp-src="js/drawing.js?v=1.0.0-w878"></script>
+<script type="text/plain" data-gmp-src="js/measurement-chart.js?v=1.0.0-w878"></script>
+<script type="text/plain" data-gmp-src="js/track-diagram.js?v=1.0.0-w878"></script>
+<script type="text/plain" data-gmp-src="js/extras.js?v=1.0.0-w878"></script>
+<script type="text/plain" data-gmp-src="js/shotgroups.js?v=1.0.0-w878"></script>
+<script type="text/plain" data-gmp-src="js/find.js?v=1.0.0-w878"></script>
+<script type="text/plain" data-gmp-src="js/translate.js?v=1.0.0-w878"></script>
+<script type="text/plain" data-gmp-src="js/appearance.js?v=1.0.0-w878"></script>
+<script type="text/plain" data-gmp-src="js/textsize.js?v=1.0.0-w878"></script>
+<script type="text/plain" data-gmp-src="js/arrangement.js?v=1.0.0-w878"></script>
+<script type="text/plain" data-gmp-src="js/reports.js?v=1.0.0-w878"></script>
+<script type="text/plain" data-gmp-src="js/printpreview.js?v=1.0.0-w878"></script>
+<script type="text/plain" data-gmp-src="js/update.js?v=1.0.0-w878"></script>
+<script type="text/plain" data-gmp-src="js/dokuwin.js?v=1.0.0-w878"></script>
+<script type="text/plain" data-gmp-src="js/results.js?v=1.0.0-w878"></script>
+<script type="text/plain" data-gmp-src="js/bpgraphs.js?v=1.0.0-w878"></script>
+</body>
+</html>

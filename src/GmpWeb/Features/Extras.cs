@@ -674,7 +674,8 @@ sealed class BallisticTool : ITool
     {
         var (label, input) = _inputs[key];
         return ToolRow.Input(key, Extras.Trim(Extras.S(label)), input.Text, input.Unit, input.Valid ? null : input.Hint ?? "Check this value.",
-            tip: input.Hint, group: group);   // The box's Hint ("Type a number from -60 to 80.") is its tip and its red reason
+            tip: input.Hint, group: group,   // The box's Hint ("Type a number from -60 to 80.") is its tip and its red reason
+            ruler: input.HasUnitSwitch ? ("unit:" + key, Extras.S("Field_ChangeUnit")) : null);   // GMP 1.1.0: the unit button with the ruler, this box only
     }
 
     public IReadOnlyList<ToolRow> Rows()
@@ -710,14 +711,22 @@ sealed class BallisticTool : ITool
         if (_vm.Message.Length > 0) rows.Add(ToolRow.Note(_vm.Message, "warn"));
         if (_vm.Summary.Length > 0) rows.Add(ToolRow.Note(_vm.Summary));
         if (_vm.Rows.Count > 0)
-            rows.Add(ToolRow.Table("table", _vm.Headers, _vm.Rows.Select(r => (IReadOnlyList<string>)
-                [r.Range, r.Drop, r.ElevationMil, r.ElevationMoa, r.Wind, r.WindageMil, r.WindageMoa, r.Velocity + (r.Subsonic ? " ▽" : ""), r.Energy, r.Time, r.Mach]).ToList()));
+        {
+            // GMP 1.1.0's Columns…: an unticked column is left out of the table (GMP's 0-wide grid column)
+            var shown = Enumerable.Range(0, _vm.Columns.Count).Where(i => _vm.Columns[i].IsShown).ToArray();
+            IReadOnlyList<string> Pick(IReadOnlyList<string> cells) => shown.Select(i => cells[i]).ToList();
+            rows.Add(ToolRow.Table("table", Pick(_vm.Headers), _vm.Rows.Select(r => Pick(
+                [r.Range, r.Drop, r.ElevationMil, r.ElevationMoa, r.Wind, r.WindageMil, r.WindageMoa, r.Velocity + (r.Subsonic ? " ▽" : ""), r.Energy, r.Time, r.Mach])).ToList()));
+        }
         return rows;
     }
 
-    /// <summary>GMP's footer: Copy table, Export as CSV…, Close; the first two only while there is a table (their CanExecute).</summary>
+    /// <summary>GMP's footer: Columns… (GMP 1.1.0: its flyout of ticks, every column but Range), Copy table, Export as CSV…,
+    /// Close; Copy and Export only while there is a table (their CanExecute).</summary>
     public IReadOnlyList<ToolAction> Actions() =>
     [
+        new("columns", Extras.S("Ballistic_Columns"), Tip: Extras.S("Ballistic_ColumnsTip"),
+            Menu: _vm.ColumnChoices.Select(c => new ToolAction("col:" + c.Key, c.Name, Check: c.IsShown)).ToList()),
         new("copy-table", Extras.S("Ballistic_CopyTable"), Enabled: _vm.CopyTableCommand.CanExecute(null), Copy: true),
         new("export-csv", Extras.S("Ballistic_ExportCsv"), Enabled: _vm.ExportCsvCommand.CanExecute(null)),
         Extras.Close("Obt_Close"),
@@ -743,6 +752,18 @@ sealed class BallisticTool : ITool
     public async Task<ToolResult> DoAsync(string action)
     {
         _s.Dialogs.Notices.Clear();
+        // GMP 1.1.0: a click on a box's unit (BallisticInput.ChangeUnit, that box only) and a tick under Columns… (BallisticColumn.IsShown);
+        // both are kept in BallisticPrefs (Units / HiddenColumns), written when the window closes like its State
+        if (action.StartsWith("unit:", StringComparison.Ordinal))
+        {
+            if (_inputs.TryGetValue(action[5..], out var box)) box.Input.ChangeUnit?.Execute(null);
+            return ToolResult.Stay;
+        }
+        if (action.StartsWith("col:", StringComparison.Ordinal))
+        {
+            if (_vm.ColumnChoices.FirstOrDefault(c => c.Key == action[4..]) is { } col) col.IsShown = !col.IsShown;
+            return ToolResult.Stay;
+        }
         switch (action)
         {
             case "copy-table":   // GMP's CopyTableAsync: TableText('\t') through CopyText

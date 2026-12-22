@@ -1092,6 +1092,21 @@ public sealed class WebPrefs
     public BlackPowderState? BlackPowder { get; set; }
     public ObtPrefs Obt { get; set; } = new();
     public BallisticPrefs Ballistic { get; set; } = new();
+    /// <summary>GMP 1.1.0's session BallisticUnits / BallisticHiddenColumns: the ballistic boxes clicked to another unit and the
+    /// columns unticked under Columns…. BallisticPrefs.Units / HiddenColumns have no setter (the file would write them and never
+    /// read them back), so they are written here and put back into <see cref="Ballistic"/> by <see cref="Load"/>.</summary>
+    public Dictionary<string, string>? BallisticUnits
+    {
+        get => _ballisticUnits ?? (Ballistic.Units.Count > 0 ? new Dictionary<string, string>(Ballistic.Units) : null);
+        set => _ballisticUnits = value;
+    }
+    public List<string>? BallisticHiddenColumns
+    {
+        get => _ballisticHidden ?? (Ballistic.HiddenColumns.Count > 0 ? [.. Ballistic.HiddenColumns.Order(StringComparer.Ordinal)] : null);
+        set => _ballisticHidden = value;
+    }
+    Dictionary<string, string>? _ballisticUnits;   // read from the file, until Load hands them to Ballistic
+    List<string>? _ballisticHidden;
     public PowderSynthesisPrefs Synth { get; set; } = new();
     /// <summary>Powder Calibration's load files, as GMP remembers its list between sessions.</summary>
     public List<string> CalibrationFiles { get; set; } = [];
@@ -1119,6 +1134,14 @@ public sealed class WebPrefs
             try { File.Copy(file, file + ".bak", overwrite: true); } catch (Exception) { }   // best effort: the prefs start over either way
         }
         p ??= new WebPrefs();
+        // GMP 1.1.0's session load of BallisticUnits / BallisticHiddenColumns (MainWindowViewModel): blank entries and unknown
+        // columns (Range always shows) are dropped
+        p.Ballistic ??= new();
+        foreach (var (key, symbol) in p._ballisticUnits ?? new Dictionary<string, string>())
+            if (!string.IsNullOrWhiteSpace(key) && !string.IsNullOrWhiteSpace(symbol)) p.Ballistic.Units[key] = symbol;
+        foreach (var key in p._ballisticHidden ?? [])
+            if (BallisticViewModel.ColumnKeys.Skip(1).Contains(key)) p.Ballistic.HiddenColumns.Add(key);
+        (p._ballisticUnits, p._ballisticHidden) = (null, null);
         p.Recent ??= [];
         p.RecentProjects ??= [];
         // GMP's LoadRecent: projects still in the files list (older prefs) move to the projects list,

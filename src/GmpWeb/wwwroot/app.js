@@ -1508,6 +1508,11 @@ function reopenFilter(root) {
   if (key) visibleKey(p, key)?.focus({ preventScroll: true });
 }
 
+// a tool button's flyout (ToolAction.Menu) as popup items: each runs like a footer button; one with a check (ToolAction.Check)
+// is a menu checkbox showing its tick (the Ballistic calculator's Columns…)
+const toolMenuItems = (menu, onDo, dlg) => menu.map(m => m.name === "-" ? "-" : { label: m.label, key: m.key, enabled: () => m.enabled,
+  check: m.check != null ? () => m.check : null, run: () => tool.run(m, onDo, dlg) });
+
 // byKey: opened from the keyboard, so the focus goes to the first item
 function openMenu(button, name, items, byKey) {
   const same = openPopup?.dataset.menu === name;
@@ -2637,6 +2642,10 @@ const tool = {
       // a check action is GMP's CheckBox on the window's button row (the powder search's Live diagram beside Start): its change is a Set of its name
       t.actions.length > 0 && el("footer", {}, t.actions.map(a => a.check != null
         ? el("label", { class: "tcheck", title: shownKey(a.key) }, el("input", { type: "checkbox", checked: a.check, disabled: !a.enabled, "data-key": dlg.id + ":act:" + a.name, onchange: e => onSet(a.name, { checked: e.target.checked }) }), a.label)
+        // a footer button with a menu is GMP's Button.Flyout there (the Ballistic calculator's Columns…, GMP 1.1.0): its items open
+        // as a popup, a ticked one (check) as a menu checkbox
+        : a.menu ? el("button", { disabled: !a.enabled, title: actionTip(a), "data-key": dlg.id + ":act:" + a.name, "aria-haspopup": "menu", "aria-expanded": "false",
+            onclick: e => { e.stopPropagation(); openMenu(e.currentTarget, "tool:" + a.name, toolMenuItems(a.menu, onDo, dlg), !e.detail); } }, a.label, el("span", { class: "caret" }, " ▾"))
         : el("button", { class: a.primary ? "primary" : null, disabled: !a.enabled, title: actionTip(a), "data-key": dlg.id + ":act:" + a.name, onclick: () => tool.run(a, onDo, dlg) }, a.label)))));
     // GMP's window keys (DbWindow / GunDbWindow's KeyBindings: Ctrl+N New, Ctrl+Shift+N Copy, Ctrl+Shift+E Edit, Ctrl+I Import,
     // Ctrl+E Export): an action with a key runs on it, Ctrl or Cmd; Escape closes an open context menu before the dialog
@@ -3042,7 +3051,7 @@ const tool = {
       // its items as a popup like GMP's Button.Flyout, the others run like the footer's
       case "buttons": return el("div", { class: "tbuttons" }, r.buttons.map(a => {
         const b = el("button", { disabled: !a.enabled, title: shownKey(a.key), "data-key": pre + ":btn:" + a.label, "aria-haspopup": a.menu ? "menu" : null, onclick: e => { e.stopPropagation();
-          if (a.menu) openMenu(b, "tool:" + a.label, a.menu.map(m => m.name === "-" ? "-" : { label: m.label, key: m.key, enabled: () => m.enabled, run: () => tool.run(m, onDo, null) }));
+          if (a.menu) openMenu(b, "tool:" + a.label, toolMenuItems(a.menu, onDo, null));
           else tool.run(a, onDo, null); } }, a.label, a.menu ? el("span", { class: "caret" }, " ▾") : null);
         return b; }));
       // GMP's column filters over the caliber list, and how many calibers are listed

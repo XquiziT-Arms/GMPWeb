@@ -221,6 +221,8 @@
  <constant name="GMP_Ballistic.kColWind" value="Tuulen sivusiirtymä ({0})" edited="false" />
  <constant name="GMP_Ballistic.kColWindMil" value="Tuuli (mil)" edited="false" />
  <constant name="GMP_Ballistic.kColWindMoa" value="Tuuli (MOA)" edited="false" />
+ <constant name="GMP_Ballistic.kColumns" value="Sarakkeet…" edited="false" />
+ <constant name="GMP_Ballistic.kColumnsTip" value="Valitse taulukon sarakkeet; valitsematon sarake jätetään pois myös toiminnoista Kopioi taulukko ja Vie CSV-tiedostona" edited="false" />
  <constant name="GMP_Ballistic.kConditions" value="Ehdot" edited="false" />
  <constant name="GMP_Ballistic.kCopyTable" value="Kopioi taulukko" edited="false" />
  <constant name="GMP_Ballistic.kCoriolis" value="Coriolis" edited="false" />

@@ -221,6 +221,8 @@
  <constant name="GMP_Ballistic.kColWind" value="Windverskuiwing ({0})" edited="false" />
  <constant name="GMP_Ballistic.kColWindMil" value="Wind (mil)" edited="false" />
  <constant name="GMP_Ballistic.kColWindMoa" value="Wind (MOA)" edited="false" />
+ <constant name="GMP_Ballistic.kColumns" value="Kolomme…" edited="false" />
+ <constant name="GMP_Ballistic.kColumnsTip" value="Kies die tabel se kolomme; 'n kolom sonder 'n regmerk word ook uitgelaat by Kopieer tabel en Voer uit as CSV" edited="false" />
  <constant name="GMP_Ballistic.kConditions" value="Toestande" edited="false" />
  <constant name="GMP_Ballistic.kCopyTable" value="Kopieer tabel" edited="false" />
  <constant name="GMP_Ballistic.kCoriolis" value="Coriolis" edited="false" />

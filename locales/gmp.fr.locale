@@ -221,6 +221,8 @@
  <constant name="GMP_Ballistic.kColWind" value="Dérive due au vent ({0})" edited="false" />
  <constant name="GMP_Ballistic.kColWindMil" value="Vent (mil)" edited="false" />
  <constant name="GMP_Ballistic.kColWindMoa" value="Vent (MOA)" edited="false" />
+ <constant name="GMP_Ballistic.kColumns" value="Colonnes…" edited="false" />
+ <constant name="GMP_Ballistic.kColumnsTip" value="Choisir les colonnes du tableau ; une colonne non cochée est aussi omise par Copier le tableau et Exporter en CSV" edited="false" />
  <constant name="GMP_Ballistic.kConditions" value="Conditions" edited="false" />
  <constant name="GMP_Ballistic.kCopyTable" value="Copier le tableau" edited="false" />
  <constant name="GMP_Ballistic.kCoriolis" value="Coriolis" edited="false" />

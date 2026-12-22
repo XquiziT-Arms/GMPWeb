@@ -221,6 +221,8 @@
  <constant name="GMP_Ballistic.kColWind" value="Εκτροπή από άνεμο ({0})" edited="false" />
  <constant name="GMP_Ballistic.kColWindMil" value="Άνεμος (mil)" edited="false" />
  <constant name="GMP_Ballistic.kColWindMoa" value="Άνεμος (MOA)" edited="false" />
+ <constant name="GMP_Ballistic.kColumns" value="Στήλες…" edited="false" />
+ <constant name="GMP_Ballistic.kColumnsTip" value="Επιλέξτε τις στήλες του πίνακα; μια στήλη χωρίς σημάδι παραλείπεται και από την Αντιγραφή πίνακα και την Εξαγωγή ως CSV" edited="false" />
  <constant name="GMP_Ballistic.kConditions" value="Συνθήκες" edited="false" />
  <constant name="GMP_Ballistic.kCopyTable" value="Αντιγραφή πίνακα" edited="false" />
  <constant name="GMP_Ballistic.kCoriolis" value="Coriolis" edited="false" />

@@ -221,6 +221,8 @@
  <constant name="GMP_Ballistic.kColWind" value="Szélsodrás ({0})" edited="false" />
  <constant name="GMP_Ballistic.kColWindMil" value="Szél (mil)" edited="false" />
  <constant name="GMP_Ballistic.kColWindMoa" value="Szél (MOA)" edited="false" />
+ <constant name="GMP_Ballistic.kColumns" value="Oszlopok…" edited="false" />
+ <constant name="GMP_Ballistic.kColumnsTip" value="A táblázat oszlopainak kiválasztása; a be nem jelölt oszlop a Táblázat másolása és az Exportálás CSV-ként műveletből is kimarad" edited="false" />
  <constant name="GMP_Ballistic.kConditions" value="Feltételek" edited="false" />
  <constant name="GMP_Ballistic.kCopyTable" value="Táblázat másolása" edited="false" />
  <constant name="GMP_Ballistic.kCoriolis" value="Coriolis" edited="false" />

@@ -221,6 +221,8 @@
  <constant name="GMP_Ballistic.kColWind" value="풍편 ({0})" edited="false" />
  <constant name="GMP_Ballistic.kColWindMil" value="바람 (mil)" edited="false" />
  <constant name="GMP_Ballistic.kColWindMoa" value="바람 (MOA)" edited="false" />
+ <constant name="GMP_Ballistic.kColumns" value="열…" edited="false" />
+ <constant name="GMP_Ballistic.kColumnsTip" value="표에 표시할 열을 고릅니다; 선택하지 않은 열은 표 복사와 CSV로 내보내기에서도 빠집니다" edited="false" />
  <constant name="GMP_Ballistic.kConditions" value="조건" edited="false" />
  <constant name="GMP_Ballistic.kCopyTable" value="표 복사" edited="false" />
  <constant name="GMP_Ballistic.kCoriolis" value="코리올리" edited="false" />

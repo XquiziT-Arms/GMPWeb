@@ -221,6 +221,8 @@
  <constant name="GMP_Ballistic.kColWind" value="Знесення вітром ({0})" edited="false" />
  <constant name="GMP_Ballistic.kColWindMil" value="Вітер (mil)" edited="false" />
  <constant name="GMP_Ballistic.kColWindMoa" value="Вітер (MOA)" edited="false" />
+ <constant name="GMP_Ballistic.kColumns" value="Стовпці…" edited="false" />
+ <constant name="GMP_Ballistic.kColumnsTip" value="Виберіть стовпці таблиці; стовпець без позначки не потрапляє й до «Копіювати таблицю» та «Експортувати як CSV»" edited="false" />
  <constant name="GMP_Ballistic.kConditions" value="Умови" edited="false" />
  <constant name="GMP_Ballistic.kCopyTable" value="Копіювати таблицю" edited="false" />
  <constant name="GMP_Ballistic.kCoriolis" value="Коріоліс" edited="false" />

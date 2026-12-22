@@ -221,6 +221,8 @@
  <constant name="GMP_Ballistic.kColWind" value="Deviere la vânt ({0})" edited="false" />
  <constant name="GMP_Ballistic.kColWindMil" value="Vânt (mil)" edited="false" />
  <constant name="GMP_Ballistic.kColWindMoa" value="Vânt (MOA)" edited="false" />
+ <constant name="GMP_Ballistic.kColumns" value="Coloane…" edited="false" />
+ <constant name="GMP_Ballistic.kColumnsTip" value="Alegeți coloanele tabelului; o coloană nebifată este omisă și la Copiere tabel și Export ca CSV" edited="false" />
  <constant name="GMP_Ballistic.kConditions" value="Condiții" edited="false" />
  <constant name="GMP_Ballistic.kCopyTable" value="Copiere tabel" edited="false" />
  <constant name="GMP_Ballistic.kCoriolis" value="Coriolis" edited="false" />

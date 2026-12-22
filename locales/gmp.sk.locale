@@ -221,6 +221,8 @@
  <constant name="GMP_Ballistic.kColWind" value="Vychýlenie vetrom ({0})" edited="false" />
  <constant name="GMP_Ballistic.kColWindMil" value="Vietor (mil)" edited="false" />
  <constant name="GMP_Ballistic.kColWindMoa" value="Vietor (MOA)" edited="false" />
+ <constant name="GMP_Ballistic.kColumns" value="Stĺpce…" edited="false" />
+ <constant name="GMP_Ballistic.kColumnsTip" value="Vyberte stĺpce tabuľky; nezaškrtnutý stĺpec sa vynechá aj v Kopírovať tabuľku a Exportovať ako CSV" edited="false" />
  <constant name="GMP_Ballistic.kConditions" value="Podmienky" edited="false" />
  <constant name="GMP_Ballistic.kCopyTable" value="Kopírovať tabuľku" edited="false" />
  <constant name="GMP_Ballistic.kCoriolis" value="Coriolisova sila" edited="false" />

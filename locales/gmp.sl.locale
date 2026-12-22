@@ -221,6 +221,8 @@
  <constant name="GMP_Ballistic.kColWind" value="Zanos vetra ({0})" edited="false" />
  <constant name="GMP_Ballistic.kColWindMil" value="Veter (mil)" edited="false" />
  <constant name="GMP_Ballistic.kColWindMoa" value="Veter (MOA)" edited="false" />
+ <constant name="GMP_Ballistic.kColumns" value="Stolpci…" edited="false" />
+ <constant name="GMP_Ballistic.kColumnsTip" value="Izberite stolpce tabele; neoznačen stolpec je izpuščen tudi pri Kopiraj tabelo in Izvozi kot CSV" edited="false" />
  <constant name="GMP_Ballistic.kConditions" value="Pogoji" edited="false" />
  <constant name="GMP_Ballistic.kCopyTable" value="Kopiraj tabelo" edited="false" />
  <constant name="GMP_Ballistic.kCoriolis" value="Coriolis" edited="false" />

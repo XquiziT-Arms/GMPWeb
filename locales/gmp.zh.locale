@@ -221,6 +221,8 @@
  <constant name="GMP_Ballistic.kColWind" value="风偏 ({0})" edited="false" />
  <constant name="GMP_Ballistic.kColWindMil" value="风 (mil)" edited="false" />
  <constant name="GMP_Ballistic.kColWindMoa" value="风 (MOA)" edited="false" />
+ <constant name="GMP_Ballistic.kColumns" value="列…" edited="false" />
+ <constant name="GMP_Ballistic.kColumnsTip" value="选择表格显示的列; 未勾选的列也不会出现在“复制表格”和“导出为 CSV”中" edited="false" />
  <constant name="GMP_Ballistic.kConditions" value="条件" edited="false" />
  <constant name="GMP_Ballistic.kCopyTable" value="复制表格" edited="false" />
  <constant name="GMP_Ballistic.kCoriolis" value="科里奥利力" edited="false" />

@@ -221,6 +221,8 @@
  <constant name="GMP_Ballistic.kColWind" value="Снос ветром ({0})" edited="false" />
  <constant name="GMP_Ballistic.kColWindMil" value="Ветер (mil)" edited="false" />
  <constant name="GMP_Ballistic.kColWindMoa" value="Ветер (MOA)" edited="false" />
+ <constant name="GMP_Ballistic.kColumns" value="Столбцы…" edited="false" />
+ <constant name="GMP_Ballistic.kColumnsTip" value="Выберите столбцы таблицы; столбец без отметки не попадает и в «Копировать таблицу» и «Экспортировать как CSV»" edited="false" />
  <constant name="GMP_Ballistic.kConditions" value="Условия" edited="false" />
  <constant name="GMP_Ballistic.kCopyTable" value="Копировать таблицу" edited="false" />
  <constant name="GMP_Ballistic.kCoriolis" value="Кориолис" edited="false" />

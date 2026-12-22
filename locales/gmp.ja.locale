@@ -221,6 +221,8 @@
  <constant name="GMP_Ballistic.kColWind" value="風による偏流 ({0})" edited="false" />
  <constant name="GMP_Ballistic.kColWindMil" value="風 (mil)" edited="false" />
  <constant name="GMP_Ballistic.kColWindMoa" value="風 (MOA)" edited="false" />
+ <constant name="GMP_Ballistic.kColumns" value="列…" edited="false" />
+ <constant name="GMP_Ballistic.kColumnsTip" value="表に表示する列を選びます; チェックを外した列は「表をコピー」と「CSV としてエクスポート」にも含まれません" edited="false" />
  <constant name="GMP_Ballistic.kConditions" value="条件" edited="false" />
  <constant name="GMP_Ballistic.kCopyTable" value="表をコピー" edited="false" />
  <constant name="GMP_Ballistic.kCoriolis" value="コリオリ" edited="false" />

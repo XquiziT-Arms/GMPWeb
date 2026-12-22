@@ -221,6 +221,8 @@
  <constant name="GMP_Ballistic.kColWind" value="Vindavdrift ({0})" edited="false" />
  <constant name="GMP_Ballistic.kColWindMil" value="Vind (mil)" edited="false" />
  <constant name="GMP_Ballistic.kColWindMoa" value="Vind (MOA)" edited="false" />
+ <constant name="GMP_Ballistic.kColumns" value="Kolonner…" edited="false" />
+ <constant name="GMP_Ballistic.kColumnsTip" value="Velg tabellens kolonner; en kolonne uten hake utelates også fra Kopier tabell og Eksporter som CSV" edited="false" />
  <constant name="GMP_Ballistic.kConditions" value="Betingelser" edited="false" />
  <constant name="GMP_Ballistic.kCopyTable" value="Kopier tabell" edited="false" />
  <constant name="GMP_Ballistic.kCoriolis" value="Coriolis" edited="false" />

@@ -221,6 +221,8 @@
  <constant name="GMP_Ballistic.kColWind" value="Windabdrift ({0})" edited="false" />
  <constant name="GMP_Ballistic.kColWindMil" value="Wind (mil)" edited="false" />
  <constant name="GMP_Ballistic.kColWindMoa" value="Wind (MOA)" edited="false" />
+ <constant name="GMP_Ballistic.kColumns" value="Spalten…" edited="false" />
+ <constant name="GMP_Ballistic.kColumnsTip" value="Spalten der Tabelle wählen; eine nicht angehakte Spalte fehlt auch bei Tabelle kopieren und Als CSV exportieren" edited="false" />
  <constant name="GMP_Ballistic.kConditions" value="Bedingungen" edited="false" />
  <constant name="GMP_Ballistic.kCopyTable" value="Tabelle kopieren" edited="false" />
  <constant name="GMP_Ballistic.kCoriolis" value="Coriolis" edited="false" />

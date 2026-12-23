@@ -1089,7 +1089,16 @@ function openDb(r, onPick, q = "") {
   searchDb();
 }
 
+// one search at a time: a slow computer would otherwise work through every pause in the typing in turn, so the list came
+// seconds behind; while one runs, only the latest text is searched after it
+let dbBusy = false, dbAgain = false;
 async function searchDb() {
+  if (dbBusy) { dbAgain = true; return; }
+  dbBusy = true;
+  try { await searchDbNow(); }
+  finally { dbBusy = false; if (dbAgain) { dbAgain = false; searchDb(); } }
+}
+async function searchDbNow() {
   if (!state || !dbFor) return;
   const q = $("db-q").value, all = $("db-all").checked, my = ++dbSeq;
   try {
@@ -1117,7 +1126,9 @@ async function searchDb() {
       el("td", { class: "maker" }, i.maker),
       el("td", {}, i.name, i.user && el("span", { class: "badge" }, T("Web_Mine", "mine"))),
       el("td", { class: "dim doc", title: i.lot || null }, el("span", {}, i.lot)),   // 01 W-6: cut short on a phone, whole in the tip
-      el("td", { class: "dim" }, i.caliber))));
+      el("td", { class: "dim" }, i.caliber),
+      // GMP's projectile rows: ∅ (mm) and weight (gr)
+      ...(i.grain == null ? [] : [el("td", { class: "dim num" }, i.dia ? "∅ " + i.dia : ""), el("td", { class: "num" }, i.grain + " gr")]))));
     $("db-count").textContent = d.count > d.items.length ? `${d.items.length} of ${d.count} shown; search to narrow` : `${d.count} found`;
     dbActive(d.current ?? -1);   // GMP opens the picker at the load's current entry
   } catch (e) { if (my === dbSeq) failed(e); }

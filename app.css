@@ -408,6 +408,7 @@ dialog.dbwin { height: 80vh; }
 @container page (width <= 53.8462em) { .db-list td.doc > span { display: block; max-width: 30cqi; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } }
 .db-list tr:hover td { background: color-mix(in srgb, var(--accent) 12%, transparent); }
 .db-list .maker { color: var(--ink2); white-space: nowrap; }
+.db-list td.num { white-space: nowrap; text-align: right; }
 .badge { font-size: calc(11px * var(--gui)); color: var(--orange-text); border: 1px solid var(--orange-text); border-radius: 3px; padding: 0 3px; margin-left: 4px; }
 .dim { color: var(--muted); }
 

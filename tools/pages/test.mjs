@@ -22,6 +22,7 @@
 //     open page on its own version until then, and Restart now starts the page again on the new one, the load still open;
 //     with a file of the version before still coming (a slow connection), Restart now starts the page on its own version
 //     (not GMP's start failure "updating"), and the next start, once the file has come, is on the newer one;
+//   - the database picker: Enter in its search with no row active keeps it open (with rows, and with none);
 //   - the caliber list's Org. / Type / Origin filters (the Caliber database, the load's picker) leave the window and the open
 //     panel in place when the list gets short, and the database's search works as it is typed;
 //   - a restart while the browser can't store what changed (gmp-worker.js's writes made to fail) leaves the page as it
@@ -634,6 +635,27 @@ async function chrome() {
       const sheet = labels.filter(l => l.startsWith("Show caliber datasheet"));
       check(sheet.length === 0, "chrome: no Show caliber datasheet item or toolbar button", JSON.stringify(sheet));
     } catch (e) { bad(`chrome: the menus: ${e.message}`); }
+
+    // the database picker's search box: Enter with no active row (GMP's Choose is off then) keeps the picker open, with rows
+    // and with none; the picker's form has ✕ as its first button, and the browser's implicit submission closed it
+    try {
+      const enter = async () => {
+        await tab.send("Input.dispatchKeyEvent", { type: "keyDown", key: "Enter", code: "Enter", windowsVirtualKeyCode: 13, text: "\r" });
+        await tab.send("Input.dispatchKeyEvent", { type: "keyUp", key: "Enter", code: "Enter", windowsVirtualKeyCode: 13 });
+        await new Promise(ok => setTimeout(ok, 1000));
+      };
+      const seen = {};
+      await tab.eval(`openDbFor("projectile", ""); return true;`);
+      seen.rows = await tab.until(`const n = document.querySelectorAll("#db-rows tr").length; return document.getElementById("db").open && n ? n : null;`, 60, "the picker's list");
+      await tab.eval(`dbActive(-1); document.getElementById("db-q").focus(); return true;`);
+      await enter();
+      seen.withRows = await tab.eval(`return document.getElementById("db").open;`);
+      await tab.eval(`const q = document.getElementById("db-q"); q.value = "zzqx no such entry"; q.dispatchEvent(new Event("input")); q.focus(); return true;`);
+      await enter();
+      seen.none = await tab.until(`return document.querySelectorAll("#db-rows tr").length === 0 ? document.getElementById("db").open : null;`, 60, "the empty list");
+      check(seen.withRows === true && seen.none === true, `chrome: Enter in the picker's search with no row active keeps the picker open (${seen.rows} rows, and none)`, JSON.stringify(seen));
+    } catch (e) { bad(`chrome: Enter in the picker's search: ${e.message}`); }
+    await tab.eval(`const d = document.getElementById("db"); if (d.open) d.close(); return true;`).catch(() => { });
 
     // the menus are GMP's (MainWindow.axaml): its texts and order; the BNP1 items are at the end of Extras, not View;
     // View's lines fall where GMP's do

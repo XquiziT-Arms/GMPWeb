@@ -1132,11 +1132,19 @@ function dbActive(k) {
 }
 function dbKeys(e) {
   const rows = [...$("db-rows").children], k = rows.findIndex(r => r.classList.contains("active"));
+  // Enter never reaches the picker's form: its first button is ✕, so the browser's implicit submission closed the picker with
+  // nothing picked. With no active row (GMP's Choose is off without a selection) it sends a search the typing still holds back
+  if (e.key === "Enter") {
+    e.preventDefault(); e.stopPropagation();
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if (k >= 0) pick(+rows[k].dataset.n);
+    else if (dbTimer) { clearTimeout(dbTimer); dbTimer = 0; searchDb(); }
+    return;
+  }
   if (e.ctrlKey || e.metaKey || e.altKey || !rows.length) return;
   if (e.key === "ArrowDown") dbActive(Math.min(rows.length - 1, k + 1));
   else if (e.key === "ArrowUp") dbActive(Math.max(0, k - 1));
   else if (e.key === "PageDown" || e.key === "PageUp") dbActive(Math.max(0, Math.min(rows.length - 1, k + (e.key === "PageDown" ? 10 : -10))));
-  else if (e.key === "Enter" && k >= 0) pick(+rows[k].dataset.n);
   else return;
   e.preventDefault(); e.stopPropagation();
 }
@@ -1170,7 +1178,7 @@ async function pick(n) {
   change("pick", { index: n, useStored: stored, ...(token != null ? { token } : {}) });
 }
 
-$("db-q").addEventListener("input", () => { clearTimeout(dbTimer); dbTimer = setTimeout(searchDb, 200); });
+$("db-q").addEventListener("input", () => { clearTimeout(dbTimer); dbTimer = setTimeout(() => { dbTimer = 0; searchDb(); }, 200); });
 $("db-q").addEventListener("keydown", dbKeys);
 for (const [n, a] of [["db", { "aria-labelledby": "db-title" }], ["db-q", { role: "combobox", "aria-autocomplete": "list", "aria-expanded": "true", "aria-controls": "db-rows" }],
   ["db-rows", { role: "listbox", "aria-labelledby": "db-title" }]]) for (const [k, v] of Object.entries(a)) $(n).setAttribute(k, v);

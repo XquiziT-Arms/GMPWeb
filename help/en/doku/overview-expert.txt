@@ -1,0 +1,46 @@
+====== Expert mode ======
+
+In Expert mode, every input value gets its own panel, so you can see and change **all** the fields. Switch it on with **View ▸ Expert mode**.
+
+===== The panels =====
+
+You decide which panels are visible with **View ▸ Show property fields**. Each entry is a check box:
+
+^ Panel ^ Shows ^
+| Cartridge Properties | All values of the cartridge, including the dimensions from the specification. |
+| Projectile Properties | All values of the bullet, including tail shape and friction. |
+| Propellant Properties | All powder values: the burn coefficients, heat, density, temperature coefficients and the loading ladder settings. |
+| Cartridge Drawing | The drawing of the cartridge with its dimensions. |
+| Results & diagram | The result values and the pressure diagram. |
+| Compact | The single combined input panel of [[en:doku:overview-compact|Compact mode]]. |
+
+GMP remembers the panels you picked separately for each mode. Drag the bars between the panels to make them wider or narrower; GMP keeps those sizes too.
+
+To have the results and diagram somewhere else than on the right, use **View ▸ Results & diagram ▸ Column on the left**, **Column in the middle** or **Column on the right**. In the middle, the results sit between the cartridge column and the projectile and powder column. Each column keeps its width when it moves, and you can still drag the bars to resize them.
+
+**View ▸ Reset Window Positions** puts the windows back to the size and place they had when first opened, the panel sizes back to their defaults and the results column back on the right.
+
+===== Working in the input panels =====
+
+  * **Search buttons:** pick a caliber, bullet or powder from the databases, with **Load Data ▸ Caliber…**, **Projectile…** or **Propellant…**.
+  * **Editing:** click a field, type, and confirm with **Enter** or by clicking away. **Edit ▸ Undo** goes back step by step.
+  * **Units:** each field has a unit button at its edge. Click it to change the unit. GMP keeps your choice.
+  * **Verification marks:** some fields carry a small mark that tells you whether the value is unverified (red), entered by you (orange) or verified by you on your own gun (green). Click the mark once you have measured the value yourself.
+  * **Assistants:** fields marked with a star have an input assistant. See the list on the [[en:doku:start|start page]].
+  * **Automatic calculation:** every accepted change starts a new calculation, and the results update.
+
+If the panel is too small for all rows, a scroll bar appears. You can also drag the borders between the panels.
+
+More detail on the fields: [[en:doku:inputfields|Entering data]].
+
+===== The cartridge drawing =====
+
+The drawing shows the cartridge as given in its specification, with its dimensions. It is also available as a large view in its own window, either from the drawing itself or from **Load Data ▸ Cartridge drawing** (or the toolbar).
+
+For a caliber with a datasheet, **Load Data ▸ Show caliber datasheet** opens the standard's document. If GMP does not have the document yet, it downloads it and keeps a copy in its data folder, so the next time it opens at once. If the download fails, you can put the file into the datasheet folder yourself.
+
+===== The results =====
+
+The results panel holds the result values and the diagram, and the messages about implausible or dangerous inputs. Details are on [[en:doku:outputfields|Results and output]].
+
+**Do not rely on messages alone.** Nonsense input can give a clean-looking result. Check each entry, and measure your own parts: database values for case volume and bullet length are averages.

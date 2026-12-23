@@ -273,6 +273,7 @@
  <constant name="GMP_Ballistic.kWeight" value="Greutatea proiectilului" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Vânt dinspre, ca ceas (12 = vânt din față, 3 = din dreapta); debifați pentru grade" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Vânt dinspre" edited="false" />
+ <constant name="GMP_Ballistic.kWindNote" value="Devierea la vânt și corecția laterală includ deriva de rotație cât timp este bifată, și Coriolis când este activat, deci nu sunt zero pe vreme fără vânt. Saltul aerodinamic mută căderea, și doar pe vânt lateral. Ghinturile spre stânga le inversează." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Viteza vântului" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Distanța de zero" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Lungimea țevii" edited="false" />
@@ -739,6 +740,9 @@
  <constant name="GMP_Cmd.kResetWindows" value="Resetare poziții _ferestre" edited="false" />
  <constant name="GMP_Cmd.kRestartNow" value="Repornire acum" edited="false" />
  <constant name="GMP_Cmd.kResultValues" value="_Alegere rezultate afișate…" edited="false" />
+ <constant name="GMP_Cmd.kResultsLeft" value="Coloana în _stânga" edited="false" />
+ <constant name="GMP_Cmd.kResultsMiddle" value="Coloana la _mijloc" edited="false" />
+ <constant name="GMP_Cmd.kResultsRight" value="Coloana în _dreapta" edited="false" />
  <constant name="GMP_Cmd.kSave" value="Salvar_e" edited="false" />
  <constant name="GMP_Cmd.kSaveAs" value="Salvare _ca…" edited="false" />
  <constant name="GMP_Cmd.kSaveAsProject" value="_Salvare fereastră ca proiect…" edited="false" />
@@ -837,6 +841,7 @@
  <constant name="GMP_DbEdit.kUndoAsk" value="Anulați ultima modificare din partea lui Gordon?&#10;&#10;{0}&#10;({1})&#10;&#10;Fișierele ei revin la cum erau înainte." edited="false" />
  <constant name="GMP_DbEdit.kUndoChanged" value="Modificate între timp (manual sau printr-o modificare ulterioară a propriilor intrări): {0}. Anularea le readuce și pe acestea, deci acele modificări ulterioare se pierd." edited="false" />
  <constant name="GMP_DbEdit.kWrong" value="Parolă greșită." edited="false" />
+ <constant name="GMP_Drawing.kChamber" value="Desen cameră" edited="false" />
  <constant name="GMP_Drawing.kChamberWindowTitle" value="Desen cameră – {0}" edited="false" />
  <constant name="GMP_Drawing.kNoCaliber" value="Încă nu a fost ales niciun calibru." edited="false" />
  <constant name="GMP_Drawing.kNoChamber" value="Acest calibru nu are încă valori pentru cameră." edited="false" />
@@ -1778,6 +1783,7 @@
  <constant name="GMP_Synth.kLiveDiagram" value="Diagramă live" edited="false" />
  <constant name="GMP_Synth.kLoadFactor" value="Valoarea pulberii încărcăturii" edited="false" />
  <constant name="GMP_Synth.kLv" value="Raport de încărcare (%25)" edited="false" />
+ <constant name="GMP_Synth.kMakersFiltered" value="Producători căutați: {0} din {1}, după cum sunt bifați în filtrul Producător din Baza de date de pulberi." edited="false" />
  <constant name="GMP_Synth.kMany" value="Atenție, au fost selectate peste {0} intrări. Procesarea poate dura foarte mult." edited="false" />
  <constant name="GMP_Synth.kMax" value="max" edited="false" />
  <constant name="GMP_Synth.kMin" value="min" edited="false" />

@@ -1,0 +1,25 @@
+====== Make a wildcat cartridge from an existing one ======
+
+A wildcat is a cartridge you make by changing a standard one, for example by cutting the neck or removing the shoulder. In GMP you copy the parent cartridge in the cartridge database and change the copy in the Cartridge-Designer. The original is not touched.
+
+==== Steps ====
+
+  - Open **Extras ▸ Cartridge database**.
+  - Select the parent cartridge. It can be one of the entries of Gordon's Reloading Tool. Use the **Copy** command (File menu, right-click menu or the button).
+  - GMP stores the copy in your user database at once, with "Copy1" added to the name, and shows the **User Database** tab. It does not ask for a name here; you can change the name in the **General** tab of the designer.
+  - Select the copy and choose **Change in the Cartridge Designer…** (File menu, right-click menu or the button).
+  - Change the measures. The drawing follows your changes at once. The tabs **General**, **Cartridge** and **Chamber** hold the case and the chamber; change both so they fit each other.
+  - To take away the shoulder, clear the shoulder measures in the case and in the chamber. The symbols are listed on the page [[en:doku:cartridgedesigner|Cartridge-Designer]].
+  - Set the mouth and neck diameters to the new values, and enter the bullet diameter and the barrel data (groove and land diameters and so on) of the caliber you want to shoot.
+  - Enter the **case volume** of a fired case, measured with water. See [[en:faq:faq-casevolume|the case volume question]].
+  - Save, and close the window.
+
+Then use the new cartridge like any other in your load.
+
+==== Check the design ====
+
+The designer warns about missing values, impossible shapes and large differences between chamber and cartridge. Do not ignore these messages.
+
+==== Think about the case, too ====
+
+A case can be changed on paper that will not work in real life. A thin neck may not hold the bullet; the bullet then slides back in the case. Measure the wall thickness before you decide, and use strong brass.

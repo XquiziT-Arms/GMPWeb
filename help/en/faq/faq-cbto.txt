@@ -1,0 +1,24 @@
+====== Where do I enter CBTO? ======
+
+CBTO is the length from the case head to the ogive of a loaded round, measured with a comparator. It is the usual way to set seating depth.
+
+In GMP, CBTO is one of the Optional rows of the caliber and gun inputs and is saved with the load. BBTO (the same measure on the bare bullet, base to ogive) is one of the projectile's Optional rows, because it belongs to the bullet.
+
+  * Enter **CBTO** and **BBTO** and GMP works out the seating depth: case length minus CBTO plus BBTO. The overall length (OAL) follows from it.
+  * The OAL worked out from CBTO, BBTO and the projectile length is shown green (verified): it comes from your own measurements.
+  * If you type a different OAL, nothing else moves: CBTO leads. The OAL shows red, and its tip gives the length worked out from CBTO, BBTO and the projectile length. Type that length, or click ✓ if you measured yours, to make it green.
+  * If you change the seating depth later, CBTO moves with it. A new projectile or case length keeps CBTO and works out the seating depth and OAL again.
+  * Set CBTO or BBTO back to 0 and the seating depth and OAL from before come back.
+  * The values appear in the simulation report and are passed on to plugins. Gordon's Reloading Tool does not read them.
+
+===== CBTO, BBTO and COAL =====
+
+**CBTO on its own** is a place to record the value you measured. GMP keeps it with the load and prints it in reports, but without BBTO it does not change anything else.
+
+**CBTO together with BBTO**, both measured with the same comparator, tell GMP where the bullet's base sits in the case: CBTO minus BBTO is the length from the case head to the bullet base. GMP sets the seating depth from that, and the overall length (COAL) follows. This is closer to reality than working back from a COAL measured to the tip with an average bullet length or the shortest one: bullet tips differ from one bullet to the next, and the comparator does not touch the tip.
+
+**The seating depth together with the projectile's tail measurements** (tail type, tail length and diameters; see [[en:doku:assist-projectile-tail|Projectile tail assistant]]) gives the room the bullet takes up inside the case, and so a truer **eff. case volume**. The eff. case volume goes straight into the internal-ballistics calculation.
+
+To be exact about what GMP uses: the calculation works with the seating depth, not with COAL or CBTO directly. The COAL that GMP shows is worked out from the seating depth and the projectile length you entered. The ogive shape differs from one bullet to the next, so the same CBTO does not mean the same space in the case. Use BBTO together with CBTO to take that into account.
+
+To record anything else about a load, add a note tab (the **+** tab, then **Add Note**) and write it there.

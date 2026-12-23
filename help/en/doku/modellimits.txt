@@ -1,0 +1,58 @@
+====== Internal ballistics models ======
+
+//What they are good at, what they are not, and the limits on accuracy//
+
+By Geoffrey Kolbe, author of "Classical Internal Ballistics: For the Digital Age" (Pisces Press, 2025). December 2026.
+
+After a good understanding of thermodynamics and thermochemistry was achieved by the middle of the 19th century, a great deal of ingenuity was expended in developing closed analytical solutions to the internal ballistics equations. But from the beginning there were two objectives for these analytic solutions which were to some extent diametrically opposed. In the first camp were the “mathematical ballisticians” who sought exactly correct solutions to the ballistics equations compared to experiment. But the degree of complexity of these solutions increased rapidly with the degree of exactness sought. In the second camp were “practical ballisticians” who were prepared to admit simplifications and approximations to achieve useful solutions with the minimum of computational effort.
+
+A popular simplification was to treat heat loss to the barrel wall, barrel friction, losses due to recoil and spinning up the bullet, all as a single loss, which could be mimicked by increasing the weight of the bullet. This approach also had the benefit of accounting for the pressure gradient in the column of propellant gasses behind the bullet. The use of these “effective mass” models became popular for practical internal ballistics work in the first half of the 20th century. The analytic model by Mayer and Hart (1945) for example, was used for many years in various guises by the ballisticians at the Ballistics Research Laboratory in the US.
+
+The second half of the 20th century started with the invention and development of the digital computer, and suddenly ballisticians had enough fast, cheap, computing power that the internal ballistics equations could be solved numerically without having to use simplifications and approximations. The various losses could be treated as separate factors. However, it was often the case that these separate factors were not that well understood before testing a particular gun, so that predictions using these more sophisticated models were often not any better than a simple model where these factors were accounted for with a broader brush. Indeed Baer, who developed the first internal ballistics model to be run on a digital computer, wrote in 1979 that the analytical Mayer-Hart model was still the most reliable predictor of muzzle velocity.
+
+This was the background to Hartmut Broemel’s development of QuickLOAD as a general internal ballistics model in the early 1990s, capable of giving a reasonable rendering of the performance of a wide range of small-arms guns using a wide range of propellant powders. The model Broemel used was an effective mass model very similar to the analytic models of pre-computer times, but incorporating a shot-start pressure and with the ability to use dynamic vivacity curves for powders of (essentially) arbitrary shape, which could be fitted to each powder individually.
+
+Gordon’s Reloading Tool, released in June 2019, is also an effective mass model, but with the addition of a barrel friction as well as bullet rotation as separate loss terms. One important simplification was that the covolume (the volume taken up by a unit weight of propellant gas molecules) was assumed to be the reciprocal of the solid propellant density.
+
+Both QuickLOAD and Gordon’s Reloading Tool were broadly successful then because they treated losses in a simplified way, rather than in spite of it.
+
+Kolbe’s model attempts to be somewhat more sophisticated in that it treats heat loss as a separate function, using the recent work of Lawton at the Royal Military College of Science in the UK. Barrel friction is also treated as a separate function and an appropriate covolume value is used. Powder models are simplified though, by the adoption of a single generic shape for the dynamic vivacity curve for all powders. It is also assumed that all double-base powders have the same energy and all single-base powders also have the same energy. This makes generating a new powder model very simple for the Kolbe model for (as a lot of testing shows) little consequent cost in accuracy.
+
+There has recently (writing in December 2026) been a proliferation of popular internal ballistics offerings aimed at the reloading enthusiast. It is a real ‘growth industry’ for the shooting sports world! Almost all of these are ‘lumped parameter’ models which use variations of the themes described above. Lumped parameter internal ballistics models (where the powder kernels are assumed to all ignite at the same time and burn at the same rate, and the density of the propellant gasses is considered to be the same throughout the gas column) have proven remarkably successful for big guns. But for small-arms, which use powders diffused with a burning deterrent to promote more progressive burning, these lumped parameter models seem to all suffer from the same systemic failings which should be kept in mind when using these models.
+
+The most notable failing is that generally, the gradient for the increase in pressure and velocity per unit of powder added to the charge, is too steep. So, if the model gives the correct velocity for a given charge-weight, the predicted velocity for a higher charge-weight (for the same bullet) will be too high.
+
+Similarly, for increases in the bullet-weight to charge-weight ratio, velocity and pressure predictions (for a given cartridge), will tend to be too high. Restated, for any given cartridge, models that return correct velocities and pressures for ‘light’ or ‘medium’ weight bullets, will return velocities and pressures that are too high for ‘heavy’ bullet loads.
+
+There are ways to mitigate this sensitivity to changes in charge weight or bullet weight, but it is difficult to overcome it completely.
+
+The other take-away is that these models are much better at predicting muzzle velocity than maximum pressure. Errors in maximum pressure go approximately as the fourth power of errors in muzzle velocity, so they will always be much larger.
+
+To conclude then, general internal ballistics models need to make approximations to optimise results over a wide range of cartridge types, guns and powders. Various models differ on the balance of where those approximations are made.
+
+What these models are very good at is choosing the right powder for a particular gun/cartridge/bullet combination. Ideally, the powder should fill the case, achieve good working pressure and be all-burnt at bullet launch. These models also give a reasonable idea of what performance should be expected, but these models should not be regarded as reference standards and the results should always be treated with some circumspection - especially for powder charges that do not fill the case, where pressure tends to be predicted too low, for heavily compressed charges, or where bullets that are ‘heavy’ for any given cartridge or calibre are used.
+
+===== References =====
+
+  * J.E. Mayer and B.I. Hart, “Simplified equations of Interior Ballistics”, Journal of the Franklin Institute, 240, pp 401-411, (1945)
+  * “Interior Ballistics of Guns”, Progress in Astronautics and Aeronautics, Vol. 66, Ed. H.Krier, M. Sommerfield, (1979)
+
+===== GMP's own check =====
+
+This section is by the makers of GMP, not by the author of the text above.
+
+We ran 556 published maximum loads (12 powders) in both of GMP's models and compared the results with the published data. Averaged over all of them, the pressure came out about 13% too low with Kolbe's model and about right with the model of Gordon's Reloading Tool. The misses follow the same pattern in both:
+
+  * **Cases that are not full.** Below 85% full, the pressure came out too low on average: about 23% with Kolbe's model and 15% with the model of Gordon's Reloading Tool. Between 85 and 95% full it was 17% and 4%. The real pressure is then higher than the model says. Start loads fill the case less than maximum loads, so expect the same there. The emptiest of these loads filled 72% of the case, so the check says nothing about smaller charges.
+  * **Compressed charges.** Above 102% full, the pressure came out too high on average: about 4% with Kolbe's model and 20% with the model of Gordon's Reloading Tool.
+  * **Bullets seated deep, and bullets at the light and heavy ends of the weights for a calibre.**
+  * **Ball (spherical) powders.** With Kolbe's model the pressure came out about 18% too low on average, against 6% for the extruded powders.
+
+Kolbe's starting Ba values are fitted to maximum loads that fill the case (95 to 105%) wherever the makers publish enough of them, because that is where the model works best. The further a load is from that, the less its numbers mean.
+
+No fitted constant removes these errors, because the cause lies in the assumptions the models share. Treat results in those corners with extra care, and compare them with published data.
+
+===== Related =====
+
+  * [[en:doku:formalism|Interior ballistics and powder model]]
+  * [[en:doku:safetynotes|Safety notes]]

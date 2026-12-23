@@ -1,0 +1,32 @@
+====== Safety notes ======
+
+**Handloading can injure or kill. Read this page completely before you use GMP.**
+
+===== What a simulation can and cannot do =====
+
+GMP calculates a model of what happens in a cartridge. A model is a simplification. It rests on physical equations, on average values and on powder data that were fitted to measurements. Your own gun, case, bullet, primer and powder lot will differ from those averages, sometimes by a lot.
+
+  * The numbers GMP shows are **estimates**, not measurements.
+  * A result that looks safe is **not** a guarantee that the load is safe.
+  * A wrong or careless entry (case volume, bullet length, charge, powder) gives a wrong answer, and the program cannot always notice it.
+  * GMP is an extra tool for planning and understanding. It never replaces published load data.
+
+===== Rules to follow =====
+
+  - **Use published load data first.** Take your starting load from the manual of the powder or bullet maker. Treat GMP only as a second opinion and a way to see trends.
+  - **Start low and work up.** Begin at or below the published starting charge. If the manual gives only a maximum, start 10% below it. Raise the charge in small steps, never in one big jump.
+  - **Watch for pressure signs at every step.** Stop at once if you see a flattened or pierced primer, a sticky or hard bolt lift, ejector marks on the case head, a bright mark on the case head, or a case that is hard to extract. Stop if the velocity is far from what you expect.
+  - **Measure your own components.** Case volume, bullet length, overall length and charge weight should be measured on your own parts, not taken from a list.
+  - **Check every entry twice.** Look at the units, the decimal point and the powder name before you load anything.
+  - **Do not trust warnings alone.** The program shows messages when a value looks wrong. Absence of a message does not mean the load is safe.
+  - **Compare with other sources.** If GMP, the load tables and the maker's data disagree, do not load the higher value. Find the reason first, or have the ammunition tested by a qualified ballistic laboratory.
+  - **Never use someone else's load unchecked.** Load data from friends, forums or videos must be checked against published data.
+  - **Label your ammunition.** Mark every box with the load details so that loads are never mixed up.
+  - **Know your gun.** Do not use handloads in guns that the maker does not approve for them, or whose action does not hold the case securely. Some actions can fail in a way that throws the breech back towards the shooter.
+  - **Wear eye and ear protection** when you load and when you shoot.
+
+===== Responsibility =====
+
+You load and shoot at your own risk. The authors of GRTMultiPlatform accept **no responsibility and no liability** for injury, death, damage to guns or property, or any other loss that results from the use of this program, its results or its documentation.
+
+If you are unsure about any step, do not load. Ask an experienced handloader or a gunsmith first.

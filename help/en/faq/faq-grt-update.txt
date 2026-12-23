@@ -1,0 +1,35 @@
+====== Update GRTMultiPlatform to a newer version ======
+
+==== Find out if there is a new version ====
+
+Choose **Help ▸ Check for new version/update…**. The program tells you if a newer version exists and shows what changed. The first time, it also asks whether it may check by itself in future (at most once a day). If it finds one, a button appears in the toolbar.
+
+An update is a new zip file. GMP does not replace itself.
+
+==== Install the new version ====
+
+  - Download the new zip and unzip it. Do not unzip it over the old folder.
+  - **Windows and macOS:** start the new program from its own folder.
+  - **Linux:** open a terminal in the new folder and run ''./install.sh'' (or ''./install-docker.sh'' if you use Docker). The menu entry keeps working, and your loads and settings stay. A file you changed yourself, for example a saved template load or plugin settings, is kept; the new version's copy is put next to it with the ending ''.new''.
+
+==== What carries over ====
+
+The answer depends on where GMP keeps your data. At the very first start it asks you to choose.
+
+^ Mode ^ Where your data is ^ What to do for a new version ^
+| Local | In your user profile on this computer (user database, report designs, settings). | Nothing. The new version finds them. |
+| Portable | In a ''UserData'' folder next to the program. | Unzip the new version next to the old folder (or one folder away). At its first start it offers to copy the ''UserData'' folder (your user database, settings, the datasheets) and your loads from the old copy, and the database if the new folder has none. The old copy is only read, never changed. |
+
+You can also copy the ''UserData'' folder and your load files by hand.
+
+==== Back from the range: bring back changes ====
+
+Took a portable copy to the range on a USB stick and added or changed data there? On your computer's copy, use **Extras ▸ Bring back changes…** and choose the ''GRTMultiPlatform'' folder on the stick (or the ''UserData'' folder inside it). The app lists the new and changed calibers, bullets, powders, guns, Kolbe powders, files (report designs, datasheets) and loads, each with a check box. A row this copy changed later than the stick starts cleared. **Bring back** brings in the checked rows entry by entry: nothing is deleted, each replaced file keeps a ''.bak'' copy, and the stick is only read.
+
+==== The database of Gordon's Reloading Tool ====
+
+The database comes in the zip (the ''Database'' folder next to the program), so each new version brings its newest copy. The file ''GordonsReloadingTool.db'' is not in the zip. A database imported with an earlier version of GMP was moved aside once by version 0.1.439, to the folder ''Database imported before 0.1.439'' in your user data (nothing is deleted), so that Charlie's database opens; your own entries are not affected. A copied file: after a Linux update with ''install.sh'' it stays where it was. A new version unzipped into its own folder needs the file copied again, unless the portable carry-over above takes it over.
+
+==== Keep the plugins folder ====
+
+The ''plugins'' folder must stay next to the program. A new zip brings its own; copy any extra plugin folders you added into the new one.

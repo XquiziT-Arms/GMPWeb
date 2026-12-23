@@ -1,0 +1,32 @@
+====== File tabs ======
+
+Every open load file has its own tab at the top of the main window. You can keep several loads open in one window and switch between them with a click.
+
+===== Working with tabs =====
+
+  * **Switch:** click the tab you want.
+  * **Close:** click the small x on the tab, or use **Close** in the tab's context menu. If the load has unsaved changes, GMP asks whether to save them first.
+  * **Rearrange:** press a tab, hold the mouse button and drag it to a new place.
+  * **File name:** the tab shows the name of the load. Rest the mouse on it to see the full path of the file.
+  * **Many tabs:** the tabs shrink to fit. When there are too many, the row scrolls.
+
+===== Context menu =====
+
+Click a tab with the right mouse button to get this menu:
+
+^ Entry ^ What it does ^
+| New Tab | Starts a new, empty load. |
+| Create copy | Makes a copy of this load in a new tab. |
+| Create copy (with attachments) | Makes a copy that also includes the notes, pictures and other additions. |
+| Show the file in its folder | Opens the folder that holds the file. |
+| Close | Closes the tab. |
+
+===== More than one window =====
+
+Use **File ▸ New Window…** or **File ▸ Open to new window…** to work in a second main window. **File ▸ Change window** jumps between the windows.
+
+===== Projects =====
+
+The File menu also has **Open Project…**, **Save this window as Project…** and **Save Project changes**. A project remembers which files were open in a window, which tab was active, and where the window was. Opening the project later brings the same set of tabs back. A project does not store any load data itself, only the file names.
+
+**Recently used projects…**, below Open Project…, lists the last ten projects you opened or saved, newest first, so you can start GMP with an empty window and still bring back a project you had closed. Pick one and it opens in its own window, as with Open Project…. A project file that is gone is taken off the list.

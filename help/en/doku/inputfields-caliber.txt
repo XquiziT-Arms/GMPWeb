@@ -1,0 +1,36 @@
+====== Caliber and gun ======
+
+This group describes the cartridge case, the chamber and the barrel. Choose a caliber from the database first. All rows are then filled with the standard values of that caliber. After that, replace the rows marked below with your own measurements.
+
+===== Main rows =====
+
+^ Row ^ Meaning ^ Tips ^
+| Choose from database... | Picks the caliber from the [[en:doku:dbcaliber|Cartridge database]]. | The caliber tables follow the official proof-house standards. |
+| Barrel diameter (grooves) | Diameter of the bore measured across the grooves, in mm or inch. | If your barrel is not standard, enter the measured value. |
+| Max. allowed pressure | The highest working pressure the standard allows for this caliber. | Do not change it. The pressure bands and warnings in the results diagram are taken from it. |
+| eff. cross section | The area the gas pressure really pushes on, in mm2. It depends on number and shape of the grooves. | Use the star assistant ([[en:doku:assist-aeffcalculator|Aeff calculator]]) for unusual rifling. |
+| Case length | Length of your trimmed case. | The database holds the maximum length. Measure your own. |
+| Case volume | Inner volume of a **fired** case, up to the case mouth. | Measure it (for example by filling with water and weighing). It has a large effect on the result. Also see [[en:faq:faq-casevolume|Case volume]]. |
+| Cartridge length | Overall length of the loaded round (OAL), from case base to bullet tip. With CBTO and BBTO entered, GMP works it out from CBTO, BBTO and the projectile length and shows it green (verified); an OAL you type that does not match is shown red and changes nothing else. | Check it against the length your magazine accepts. |
+| Sebert factor | Share of the powder charge that moves along with the bullet, between 0.1 and 1.0. | Leave the value of the database unless you have a reason. |
+| Barrel length | Length of the barrel that the simulation is calculated for. | Measure from the bolt face to the muzzle. |
+
+GMP also shows rows that it calculates for you and that cannot be edited:
+
+  * **eff. case volume**: the space left for the powder gas once the bullet is seated.
+  * **Projectile path**: the distance the bullet travels in the barrel.
+
+The rifle symbol beside "Choose from database..." opens the gun database. A gun carries the caliber, barrel length, gun weight, twist and gas leakage together.
+
+===== Optional rows =====
+
+^ Row ^ Meaning ^
+| CBTO | Distance from the case base to the bullet ogive, measured with a comparator. On its own it is a place to record your value: it is kept with the load and printed in reports. Together with the projectile's BBTO, measured with the same comparator, it sets the seating depth (case length minus CBTO plus BBTO), and the cartridge length (COAL) follows, shown green. That is closer to reality than an average or the shortest bullet length, because the comparator does not touch the bullet tip. The seating depth with the projectile's tail measurements gives a truer eff. case volume, which goes straight into the internal-ballistics calculation. See [[en:faq:faq-cbto|CBTO]]. |
+| Barrel round count | How many rounds the barrel has fired. For your records. |
+| Barrel tuner setting | The setting of your barrel tuner, if you use one. For your records. |
+| Gun weight | Mass of the gun. It is used to calculate recoil energy, force and velocity. |
+| Twist length | Length of one full turn of the rifling. It is used to calculate the spin of the bullet at the muzzle. |
+| Gas leaks (pressure loss) | Gas that escapes along the bullet path, for example at the cylinder gap of a revolver. Use **Edit…** and read the notes in that window. |
+| Primer Impulse Jump | How far the bullet jumps before it meets the rifling. It is meant for straight-wall cartridges and is locked until you have read the warning shown for it. For any other cartridge you can unlock it to use it for that load anyway. |
+
+Caliber values can also be stored in the database. To create or change a caliber, see [[en:doku:cartridgedesigner|Cartridge designer]].

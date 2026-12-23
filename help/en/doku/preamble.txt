@@ -1,0 +1,26 @@
+====== Preamble ======
+
+===== Why a simulator? =====
+
+When you work up a load, you normally have the maker's tables, your own chronograph and a lot of care. An internal-ballistics program adds one more view: it shows what the powder is probably doing inside the case and barrel. You see when the pressure peaks, how far the bullet has traveled by then, and how much of the powder is still burning when the bullet leaves.
+
+That view helps you to understand a load, to compare charges and to spot a combination that looks unusual before you ever pull a trigger. It does not replace testing or published data (see the [[en:doku:safetynotes|Safety notes]]).
+
+===== What GMP is =====
+
+GRTMultiPlatform (GMP) is a program for Windows, macOS and Linux. It works with the load files and the database of Gordon's Reloading Tool, so existing loads, calibers, bullets and powders can be used directly.
+
+The program solves a mathematical model of the burning powder and the moving bullet. The physics behind it is described on the page [[en:doku:formalism|Model and sources]].
+
+===== How to use it well =====
+
+  * Treat GMP as a **supplement**. Its job is to make your handloading safer and better planned, not to give you permission to go further than the data allows.
+  * Enter measured values where you can. The better the inputs, the better the output.
+  * Calibrate: when you have chronograph results for a load, compare them with the simulation and adjust, as described in [[en:faq:faq-calibration|Simulation and chronograph differ]].
+  * Keep the simulation modest. Results are most trustworthy near loads that you have already fired and measured.
+
+===== Where to go next =====
+
+  * [[en:doku:overview-compact|Compact mode]] and [[en:doku:overview-expert|Expert mode]] show the two ways to arrange the main window.
+  * [[en:doku:inputfields|Entering data]] explains the input fields.
+  * [[en:doku:outputfields|Results and output]] explains what you see after a calculation.

@@ -1,0 +1,62 @@
+======Cartridge drawing: symbol reference======
+
+What each letter on the cartridge sketch stands for.
+
+=====Lengths (measured from the case head)=====
+
+^  Symbol  ^  Meaning  ^
+|  L1  |  Position of diameter **//P2//**  |
+|  L2  |  Position of the neck diameter **//H1//**  |
+|  L3  |  Case length, head to mouth  |
+|  L4  |  Position of bullet diameter **//G2//**  |
+|  L5  |  Position of bullet diameter **//F//**  |
+|  L6  |  Cartridge overall length  |
+
+=====Head and rim=====
+
+^  Symbol  ^  Meaning  ^
+|  R1  |  Rim diameter  |
+|  R  |  Thickness of the rim  |
+|  E  |  Thickness of the case head  |
+|  R3  |  Diameter of the belt  |
+|  E1  |  Diameter at the bottom of the extraction groove  |
+|  emin  |  Minimum groove width  |
+|  δ  |  Half the groove's opening angle (the flank running from **//E1//** out to **//P1//**)  |
+|  f  |  How tall the rim chamfer is  |
+|  β  |  Slope of the rim chamfer  |
+
+=====Body=====
+
+^  Symbol  ^  Meaning  ^
+|  P1  |  Body diameter just past the rim, before the groove is cut, at distance **//E//** from the head  |
+|  P2  |  Body diameter where the shoulder begins, at distance **//L1//**  |
+
+=====Shoulder=====
+
+^  Symbol  ^  Meaning  ^
+|  α  |  Shoulder angle  |
+|  S  |  Distance from the head to the top of the shoulder  |
+|  r1min  |  Smallest radius where the body runs into the shoulder, at the end of **//P2//**  |
+|  r2  |  Radius where the shoulder runs into the neck  |
+
+=====Neck=====
+
+^  Symbol  ^  Meaning  ^
+|  H1  |  Neck diameter at distance **//L2//**  |
+|  H2  |  Diameter at the case mouth, at distance **//L3//**  |
+
+=====Bullet=====
+
+^  Symbol  ^  Meaning  ^
+|  F  |  Bullet width taken **//L5//** from the head  |
+|  G1  |  Bullet width where it enters the case mouth  |
+|  G2  |  Bullet width taken **//L4//** from the head  |
+
+=====Pressure and energy limits=====
+
+^  Symbol  ^  Meaning  ^
+|  Pmax  |  Highest permitted mean pressure  |
+|  PK  |  Highest permitted single-shot pressure, **//Pmax + 15%//**  |
+|  PE  |  Mean pressure at the test (proof) load, **//Pmax + 25%//**  |
+|  EE  |  Lowest energy at the proof load, in joules  |
+|  M  |  Where the pressure-sensor hole is drilled in the case of a test barrel  |

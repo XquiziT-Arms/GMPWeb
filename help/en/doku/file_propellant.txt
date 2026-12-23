@@ -1,0 +1,45 @@
+====== Propellant file ======
+
+A propellant file holds one or more powder models. The extension is **.propellant** or **.xml**. GMP writes it when you export an entry of the [[en:doku:dbpropellant|Propellant database]] and reads it on import.
+
+===== Layout =====
+
+It is plain XML (UTF-8) with the root element ''GordonsReloadingTool''. Each powder is one ''propellantfile'' block. Every value is a ''var'' line with the attributes ''name'', ''value'', ''unit'', ''type'' (string or decimal) and ''descr'' (a short description).
+
+<code>
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<GordonsReloadingTool>
+  <propellantfile>
+    <var name="mname" value="Maker" unit="" type="string" descr="propellant manufacturer" />
+    <var name="pname" value="Example 1" unit="" type="string" descr="propellant product name" />
+    <var name="Qex" value="4000" unit="kJ/kg" type="decimal" descr="specific explosive heat" />
+    [...]
+  </propellantfile>
+</GordonsReloadingTool>
+</code>
+
+Rules:
+
+  * Text is plain or URL-encoded.
+  * Numbers use a dot as the decimal sign.
+  * For several powders in one file, repeat the ''propellantfile'' block.
+
+===== The values =====
+
+^ Name ^ Meaning ^ Unit ^
+| mname, pname, lotid | Manufacturer, product name, lot. | |
+| Bp | Progressivity factor. | |
+| Br | Brisance factor. | |
+| Brp | Combined brisance and progressivity factor. | |
+| Ba | Combustion coefficient. | |
+| Qex | Specific explosive heat. | kJ/kg |
+| k | Ratio of the specific heats of the gases (isentropic exponent). | |
+| a0 | Progressive/degressive coefficient. | |
+| z1, z2 | Limits where the burn behavior changes. | |
+| pc | Density of the powder material. | kg/m3 |
+| pcd | Bulk density. | kg/m3 |
+| pt | Temperature of the powder. | Celsius |
+| cdate, cby, mdate, mby | Creation and change date and author. | |
+| origin, descr | Where the data came from; a free note. | |
+
+For the meaning of the coefficients see [[en:doku:inputfields-propellant|Propellant fields]] and [[en:doku:formalism|Model and sources]].

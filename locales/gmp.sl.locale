@@ -273,6 +273,7 @@
  <constant name="GMP_Ballistic.kWeight" value="Teža izstrelka" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Smer vetra kot ura (12 = čelni veter, 3 = z desne); počistite polje za stopinje" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Veter piha iz" edited="false" />
+ <constant name="GMP_Ballistic.kWindNote" value="Zanos vetra in bočni popravek vključujeta zanos zaradi vrtenja, dokler je označen, in Coriolis, ko je vklopljen, zato nista nič niti v brezvetrju. Aerodinamični skok premakne padec, in to samo pri bočnem vetru. Levi navoj ju obrne." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Hitrost vetra" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Ničelna razdalja" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Dolžina cevi" edited="false" />
@@ -739,6 +740,9 @@
  <constant name="GMP_Cmd.kResetWindows" value="Pon_astavi položaje oken" edited="false" />
  <constant name="GMP_Cmd.kRestartNow" value="Znova zaženi zdaj" edited="false" />
  <constant name="GMP_Cmd.kResultValues" value="_Izberi, kateri rezultati so prikazani…" edited="false" />
+ <constant name="GMP_Cmd.kResultsLeft" value="Stolpec l_evo" edited="false" />
+ <constant name="GMP_Cmd.kResultsMiddle" value="Stolpec na _sredini" edited="false" />
+ <constant name="GMP_Cmd.kResultsRight" value="Stolpec _desno" edited="false" />
  <constant name="GMP_Cmd.kSave" value="S_hrani" edited="false" />
  <constant name="GMP_Cmd.kSaveAs" value="Shrani _kot…" edited="false" />
  <constant name="GMP_Cmd.kSaveAsProject" value="Shrani _to okno kot projekt…" edited="false" />
@@ -837,6 +841,7 @@
  <constant name="GMP_DbEdit.kUndoAsk" value="Razveljavim zadnjo spremembo na Gordonovi strani?&#10;&#10;{0}&#10;({1})&#10;&#10;Njene datoteke se vrnejo v stanje pred njo." edited="false" />
  <constant name="GMP_DbEdit.kUndoChanged" value="Spremenjeno od takrat (ročno ali s poznejšo spremembo vaših lastnih vnosov): {0}. Razveljavitev vrne tudi te, zato se poznejše spremembe izgubijo." edited="false" />
  <constant name="GMP_DbEdit.kWrong" value="Napačno geslo." edited="false" />
+ <constant name="GMP_Drawing.kChamber" value="Risba nabojnika" edited="false" />
  <constant name="GMP_Drawing.kChamberWindowTitle" value="Risba nabojnika – {0}" edited="false" />
  <constant name="GMP_Drawing.kNoCaliber" value="Kalibar še ni izbran." edited="false" />
  <constant name="GMP_Drawing.kNoChamber" value="Ta kalibar še nima vrednosti nabojnika." edited="false" />
@@ -1778,6 +1783,7 @@
  <constant name="GMP_Synth.kLiveDiagram" value="Diagram v živo" edited="false" />
  <constant name="GMP_Synth.kLoadFactor" value="Vrednost smodnika polnitve" edited="false" />
  <constant name="GMP_Synth.kLv" value="Razmerje polnitve (%25)" edited="false" />
+ <constant name="GMP_Synth.kMakersFiltered" value="Preiskani proizvajalci: {0} od {1}, kot so označeni v filtru Proizvajalec v Zbirki podatkov o smodnikih." edited="false" />
  <constant name="GMP_Synth.kMany" value="Pozor, izbranih je več kot {0} vnosov. Obdelava lahko traja zelo dolgo." edited="false" />
  <constant name="GMP_Synth.kMax" value="najv" edited="false" />
  <constant name="GMP_Synth.kMin" value="najm" edited="false" />

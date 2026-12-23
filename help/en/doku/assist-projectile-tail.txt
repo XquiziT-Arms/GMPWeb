@@ -1,0 +1,27 @@
+====== Projectile tail assistant ======
+
+The rear end of a projectile changes the room that is left inside the case. A hollow base adds volume, a boattail takes some away. The simulation needs this to get the free volume, and so the pressure, right. This assistant lets you describe the tail by picking a picture and typing up to three sizes.
+
+===== Opening it =====
+Click the star next to **Tail type** in the projectile input list.
+
+===== Choosing the tail =====
+Four cards are shown side by side. Click the one that looks like your projectile. The name of the chosen card is written above them.
+
+^ Card ^ Sizes you enter ^
+| Flatbase | none. The base is flat, nothing to enter. |
+| Hollowbase | L (depth of the cavity), A (diameter of the bullet), B (diameter at the inner end of the cavity) |
+| Hollowbase (semi-spherical) | L (depth of the cavity), A (diameter of the cavity) |
+| Boattail | L (length of the taper), A (diameter of the bullet where the taper begins), B (diameter at the base) |
+
+Only the boxes that belong to the chosen card are used. The letters are also drawn on the card, so you can see which size is meant.
+
+All lengths are in the length unit of the program (mm or inches). Measure with a caliper or take the numbers from the bullet maker's drawing.
+
+===== Checking =====
+A box turns red when a needed size is missing or is not above zero. For the cards with A and B, B must be smaller than A. **Apply** stays gray as long as a box is red.
+
+===== Applying =====
+Press **Apply**. GMP writes the tail type and the sizes (Tail length/depth, Tail diameter A and B) into the projectile data of the load. Sizes that the card does not use are stored as 0. **Cancel** closes the window without any change.
+
+See also: [[en:doku:inputfields-projectile|Projectile input fields]].

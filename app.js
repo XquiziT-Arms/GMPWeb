@@ -1076,16 +1076,14 @@ function openDb(r, onPick, q = "") {
   closePopup();
   $("db-filters").replaceChildren();
   $("db-filters").hidden = true;
-  const what = { caliber: T("Web_UseStoredCaseVolume", "Use the stored case volume"),
-    projectile: T("Web_UseStoredProjectileLength", "Use the stored projectile length") }[r.table];
   $("db-title").textContent = { caliber: T("Group_caliber", "Caliber"), projectile: T("Group_projectile", "Projectile"),
     propellant: T("Group_propellant", "Propellant") }[r.table] || r.table;
   $("db-q").value = q;   // GMP's SearchSimilar: "Show similar" of Add to DB opens the picker searching the entry's name
   $("db-all").checked = false;
   $("db-all-l").hidden = r.table !== "projectile";
-  $("db-stored-l").hidden = !what;
-  $("db-stored-what").textContent = what || "";
-  $("db-stored").checked = false;
+  // GMP 1.1.15 (KeptWindowSize): each database window keeps its own rectangle ("caliber.size", …); applyWinRect puts this table's back
+  $("db").dataset.win = "db:" + r.table;
+  $("db").removeAttribute("style");
   $("db").showModal();
   $("db-q").focus();
   searchDb();
@@ -1143,11 +1141,33 @@ function dbKeys(e) {
   e.preventDefault(); e.stopPropagation();
 }
 
-function pick(n) {
+// GMP's UseStoredAsync (DbPickerViewModel.ApplyAsync): a picked caliber or projectile asks "Important Note: ... Do you want to
+// use the stored case volume / projectile length?", Yes the default, No / ✕ / Escape keeping the load's own value, with "Don't
+// show this again", whose answer GMP's DbApplyPrefs keeps for the session (here: until the page reloads). No also skips GMP's
+// barrel length preset (DbEntry.Apply's only == null): the unticked box this replaces left the case volume, the barrel length
+// and the projectile length at 0 on a new load (#289). The page asks for every caliber or projectile, also one without a
+// stored value (GMP asks only when there is one), where either answer gives the same load.
+const storedKept = {};
+async function useStored(table) {
+  const k = { caliber: "CaseVolume", projectile: "ProjectileLength" }[table];
+  if (!k) return false;
+  if (storedKept[table] != null) return storedKept[table];
+  const a = await askTool({ title: T("Db_NoteTitle", "Important Note"),
+    text: T("Db_Note" + k, "") + "\n\n" + T("Db_Ask" + k, table === "caliber" ? "Do you want to use the stored case volume?" : "Do you want to use the stored projectile length?"),
+    buttons: [{ name: "yes", label: T("Db_Yes", "Yes") }, { name: "no", label: T("Db_No", "No") }],
+    check: T("Db_DontShowWarning", "Don't show this again") });
+  const yes = a.name === "yes";
+  if (a.checked) storedKept[table] = yes;
+  return yes;
+}
+
+async function pick(n) {
   $("db").close();
-  const stored = $("db-stored").checked;
-  if (dbPick) { const cb = dbPick; dbPick = null; return cb(n, stored); }
-  change("pick", { index: n, useStored: stored, ...(dbToken != null ? { token: dbToken } : {}) });
+  const cb = dbPick, token = dbToken, table = dbFor?.table;
+  dbPick = null;
+  const stored = await useStored(table);
+  if (cb) return cb(n, stored);
+  change("pick", { index: n, useStored: stored, ...(token != null ? { token } : {}) });
 }
 
 $("db-q").addEventListener("input", () => { clearTimeout(dbTimer); dbTimer = setTimeout(searchDb, 200); });
@@ -1225,6 +1245,10 @@ const FILL = {
   Cmd_ResultValues: { run: () => tool.open("result-values") },
   Cmd_DiagramTravel: { run: () => setAxis("Travel"), check: () => diagramAxis() === "Travel" },
   Cmd_DiagramTime: { run: () => setAxis("Time"), check: () => diagramAxis() === "Time" },
+  // GMP 1.1.8's View ▸ Results & diagram ▸ Column (PlaceResultsCommand, radio marks IsResultsLeft / Middle / Right): per mode
+  Cmd_ResultsLeft: { run: () => placeResults(0), check: () => resultsAt() === 0 },
+  Cmd_ResultsMiddle: { run: () => placeResults(1), check: () => resultsAt() === 1 },
+  Cmd_ResultsRight: { run: () => placeResults(2), check: () => resultsAt() === 2 },
   Cmd_Inspector: { run: () => setInspector(!inspectorOn()), check: inspectorOn },
   Cmd_Appearance: { run: () => GMP.appearance() },
   Cmd_MonoIcons: { run: () => setMonoIcons(!monoIcons()), check: () => monoIcons() },
@@ -1690,6 +1714,57 @@ function columnWidths(r, box) {
   });
   return box;
 }
+// GMP 1.1.11 (#6): DbWindow's GridSplitter between the list and the selected entry's values. A drag is kept per table (GMP's
+// "<table>.split" DbColumnPrefs entry, the two sides' widths as shares) in this browser; the projectile window, with no drawing
+// or picture on the right, starts with the list at 7* beside 3*, the others at 3* beside 2*. A double-click (or Home) gives
+// the table its starting shares back. A redraw during a drag (the picture asking for its new width) rebuilds the group, so a
+// move sets the shares on whichever group of the table is shown now.
+const dbSplits = (() => { try { const v = JSON.parse(pref("dbsplit", "{}")); return v && typeof v === "object" ? v : {}; } catch { return {}; } })();
+const DB_SPLIT_MIN = 160;
+const dbSplitOk = s => Array.isArray(s) && s.length === 2 && s.every(x => Number.isFinite(x) && x > 0);
+const dbSplitShares = name => dbSplitOk(dbSplits[name]) ? dbSplits[name] : name === "projectile" ? [7, 3] : [3, 2];
+const dbSplitSet = (g, s) => { g.style.setProperty("--dbl", s[0] + "fr"); g.style.setProperty("--dbr", s[1] + "fr"); };
+function dbSplitApply(name) {
+  for (const g of document.querySelectorAll(`.tgroup.cdb[data-split-table="${name}"]`)) dbSplitSet(g, dbSplitShares(name));
+}
+function dbSplit(g) {
+  const [list, details] = [...g.children].filter(c => c.classList.contains("tpanel"));
+  const name = g.querySelector("table[data-widths]")?.dataset.widths;
+  if (!list || !details || !name) return;
+  g.dataset.splitTable = name;
+  dbSplitSet(g, dbSplitShares(name));
+  const tip = T("Web_SplitterTip", "Drag to resize; double-click to reset");
+  const sp = el("div", { class: "split", title: tip });
+  list.after(sp);
+  const widths = () => {
+    const box = [...document.querySelectorAll(`.tgroup.cdb[data-split-table="${name}"] > .tpanel`)];
+    return [box[0] ?? list, box[1] ?? details].map(p => p.getBoundingClientRect().width);
+  };
+  const save = () => setPref("dbsplit", JSON.stringify(dbSplits));
+  const reset = () => { delete dbSplits[name]; save(); dbSplitApply(name); };
+  const begin = () => {
+    const [a, b] = widths();
+    return dx => {
+      const d = Math.max(Math.min(DB_SPLIT_MIN, a) - a, Math.min(b - Math.min(DB_SPLIT_MIN, b), dx));
+      if (a + d > 0 && b - d > 0) { dbSplits[name] = [Math.round(a + d), Math.round(b - d)]; dbSplitApply(name); }
+    };
+  };
+  sp.ondblclick = reset;
+  splitKeys(sp, d => { begin()(d); save(); }, reset, () => { const [a, b] = widths(); return a / (a + b || 1); });
+  sp.onpointerdown = e => {
+    if (e.button !== 0) return;
+    e.preventDefault();
+    const start = e.clientX, step = begin();
+    const move = ev => step(ev.clientX - start);
+    const up = () => {
+      window.removeEventListener("pointermove", move); window.removeEventListener("pointerup", up);
+      sp.classList.remove("dragging"); document.body.classList.remove("splitting");
+      save(); splitValue(sp);
+    };
+    sp.classList.add("dragging"); document.body.classList.add("splitting");
+    window.addEventListener("pointermove", move); window.addEventListener("pointerup", up);
+  };
+}
 // GMP's panels (View ▸ Show property fields ▸, its six check items) and its two layouts: Expert mode shows the three
 // lists, the drawing and the results; compact (Expert mode off) the compact list and the results, as Gordon's cfg. Each
 // mode keeps its own set and column shares (GRT's two arrangement strings), so a panel hidden in one stays in the other.
@@ -1700,20 +1775,34 @@ const compact = () => info.expertMode === false;
 const modePref = (k) => (compact() ? "c" : "") + k;
 const panelOn = p => pref(modePref("panel." + p), LAYOUT[compact() ? "compact" : "expert"].includes(p) ? "1" : "0") === "1";
 function togglePanel(p) { setPref(modePref("panel." + p), panelOn(p) ? "0" : "1"); applyPanels(); }
-// The columns like GMP's ApplyPanels: the compact list, caliber over the drawing, projectile over propellant, the results;
-// a column with both of its panels hidden goes, a splitter sits between each shown pair; a hidden column keeps its share.
+// GMP 1.1.8's View ▸ Results & diagram ▸ Column on the left / in the middle / on the right (PaneSplits.ResultsAt, kept per
+// mode in the "resultsat" / "cresultsat" pref): the four columns left to right as indexes into compact list (0), caliber +
+// drawing (1), projectile + propellant (2) and results (3), GMP's PaneSplits.Order. Each column keeps its own share; the
+// page places them with CSS order (the splitters between), so the DOM and its tab order stay as they are.
+const RESULTS_ORDER = [[3, 0, 1, 2], [0, 1, 3, 2], [0, 1, 2, 3]];   // PaneSplits.ResultsLeft, ResultsMiddle, ResultsRight
+const resultsAt = () => { const v = pref(modePref("resultsat"), "2"); return v === "0" ? 0 : v === "1" ? 1 : 2; };
+const colOrder = () => RESULTS_ORDER[resultsAt()];
+function placeResults(at) { setPref(modePref("resultsat"), String(at)); applyPanels(); }
+// The columns like GMP's ApplyPanels: the compact list, caliber over the drawing, projectile over propellant, the results
+// (in colOrder's order); a column with both of its panels hidden goes, a splitter sits between each shown pair; a hidden
+// column keeps its share.
 function applyPanels() {
   for (const [p] of PANEL_ITEMS) for (const e of document.querySelectorAll(".panel-" + p)) e.classList.toggle("off", !panelOn(p));
   const on = [panelOn("compact"), panelOn("caliber") || panelOn("drawing"), panelOn("projectile") || panelOn("propellant"), panelOn("results")];
-  const main = $("main"), fr = colShares(), tracks = [];
-  main.querySelectorAll(":scope > .col").forEach((c, i) => c.classList.toggle("off", !on[i]));
-  main.querySelectorAll(":scope > .split").forEach((sp, i) => sp.classList.toggle("off", !(on[i] && on.slice(i + 1).some(Boolean))));
+  const main = $("main"), fr = colShares(), tracks = [], order = colOrder(), cols = [...main.querySelectorAll(":scope > .col")];
+  cols.forEach((c, i) => c.classList.toggle("off", !on[i]));
+  order.forEach((c, k) => { cols[c].style.order = String(2 * k); });
+  // splitter k sits after the column in place k, shown when that column and a later one are
+  main.querySelectorAll(":scope > .split").forEach((sp, k) => {
+    sp.style.order = String(2 * k + 1);
+    sp.classList.toggle("off", !(on[order[k]] && order.slice(k + 1).some(c => on[c])));
+  });
   STACKS.forEach(([top, bottom], i) => {   // GMP zeroes the row of a hidden panel and the gutter between: the other panel takes the column
     const both = panelOn(top) && panelOn(bottom);
     stacks()[i].classList.toggle("single", !both);
     main.querySelector(`.vsplit[data-vsplit="${i}"]`).classList.toggle("off", !both);
   });
-  on.forEach((shown, i) => { if (shown) tracks.push(`minmax(calc(${COL_MIN[i]}px * var(--gui)), ${fr[i]}fr)`); });
+  order.forEach(i => { if (on[i]) tracks.push(`minmax(calc(${COL_MIN[i]}px * var(--gui)), ${fr[i]}fr)`); });
   main.style.setProperty("--cols", tracks.join(" 8px "));
   dispatchEvent(new Event("resize"));   // the drawing pane fits itself to its width on resize
   updateToolbar();   // the toolbar's Cartridge drawing button shows the pane's state
@@ -1748,7 +1837,7 @@ function applySaved() { applyRows(savedRows()); applyCols(savedCols()); }   // t
 // View ▸ Reset Window Positions: GMP puts every open window back to its fitted place and size and resets the pane splits of
 // both modes. Here: the shares of both modes, the editors the user resized and the windows the user moved.
 function resetWindows() {
-  for (const k of ["cols", "ccols", "rows", "crows"]) setPref(k, "");
+  for (const k of ["cols", "ccols", "rows", "crows", "resultsat", "cresultsat"]) setPref(k, "");   // the results back on the right too
   applyRows(ROWS_DEFAULT);
   applyCols(COLS_DEFAULT);
   for (const t of document.querySelectorAll("textarea")) t.style.height = "";
@@ -1762,7 +1851,7 @@ function resetWindows() {
 // puts the windows back where the stylesheet fits them. A press on a control in the header is no drag.
 const winPos = (() => { try { const v = JSON.parse(pref("wins", "{}")); return v && typeof v === "object" ? v : {}; } catch { return {}; } })();
 const winKey = dlg => dlg.dataset.win || dlg.id || dlg.className || "dialog";
-const RESIZABLE = "dialog.tool, dialog.report, dialog.find, dialog.preview, dialog.translate, dialog.trsearch, dialog.appearance, dialog.dw-zoom";
+const RESIZABLE = "dialog.tool, dialog.report, dialog.find, dialog.preview, dialog.translate, dialog.trsearch, dialog.appearance, dialog.dw-zoom, dialog.dbwin";
 const saveWins = () => setPref("wins", JSON.stringify(winPos));
 function placeWin(dlg, x, y) {
   x = Math.max(60 - dlg.offsetWidth, Math.min(innerWidth - 60, x));
@@ -1885,12 +1974,13 @@ function initSplits() {
   for (const sp of main.querySelectorAll(".split")) {
     const i = +sp.dataset.split;
     sp.ondblclick = resetCols;
-    // the column left of the divider is shown (the divider is hidden otherwise); the next shown one is on its right
-    const pair = () => { let b = i + 1; while (b < 3 && cols[b].offsetParent === null) b++; return [i, b]; };
+    // the column left of the divider (in place i of colOrder) is shown (the divider is hidden otherwise); the next shown
+    // one is on its right; both as column indexes
+    const pair = () => { const o = colOrder(); let b = i + 1; while (b < 3 && cols[o[b]].offsetParent === null) b++; return [o[i], o[b]]; };
     // a move from the sizes now: step(d) puts the divider d px to the right
     const begin = () => {
       const [a, b] = pair(), w = cols.map(c => c.getBoundingClientRect().width), fr = colShares();
-      const pxPerFr = (w[a] + w[b]) / fr.slice(a, b + 1).reduce((s, x) => s + x, 0);
+      const pxPerFr = (w[a] + w[b]) / (fr[a] + fr[b]);   // the two shown columns' shares (a hidden one between keeps its own)
       return dx => {
         const g = sizes().gui, d = Math.max(COL_MIN[a] * g - w[a], Math.min(w[b] - COL_MIN[b] * g, dx));
         const c = fr.slice(); c[a] += d / pxPerFr; c[b] -= d / pxPerFr;
@@ -2038,15 +2128,19 @@ function renderToolbar() {
     if (t.kind === "modelPanel") return el("button", { class: "bnp1", title: modelTip(), "aria-haspopup": "dialog", "aria-expanded": "false",
         "aria-description": modelTip(), "data-text": t.name,
         onclick: e => { e.stopPropagation(); openModelPanel(e.currentTarget); } }, modelText());
-    return el("button", { title: toolbarTip(t), "aria-label": T(t.key), hidden: !!toolbarItem(t)?.hidden?.(), "data-text": t.key,
+    return el("button", { title: toolbarTip(t), "aria-label": toolbarText(t), hidden: !!toolbarItem(t)?.hidden?.(), "data-text": t.key,
         onclick: () => { const it = toolbarItem(t); if (it) it.run(); } },
       el("span", { class: "ico", style: `--ico: url(${assetUrl(`icons/${t.icon}.png`)}); --mono: url(${assetUrl(`icons/mono/${t.icon}.png`)})` }));
   }));
 }
+// the button's text: GMP's command text, or what its TipPath names (GMP 1.1.10's DrawingTip: "Chamber drawing" while the
+// drawing pane's Chamber tab is picked, js/drawing.js, which calls updateToolbar when the tab changes)
+const TIP_PATH = { DrawingTip: () => GMP.drawing?.tip?.() };
+const toolbarText = t => TIP_PATH[t.tipPath]?.() || T(t.key);
 // the tip with its key (GMP's toolbar tips are its command texts, {l:Str Cmd_…}); the features fill their menu items after
 // the toolbar is drawn, so updateToolbar sets it again
 function toolbarTip(t) {
-  const text = T(t.key), key = shownKey(itemKey({ key: webKey(t.gesture), mac: webKey(t.macGesture) }));
+  const text = toolbarText(t), key = shownKey(itemKey({ key: webKey(t.gesture), mac: webKey(t.macGesture) }));
   const tip = key ? `${text} (${key})` : text;
   return toolbarItem(t) ? tip : T("Web_NotOnWebYet", "{0} – not on the web page yet").replace("{0}", tip);
 }
@@ -2064,7 +2158,7 @@ function updateToolbar() {
     }
     b.disabled = !it || (it.needsLoad && !state) || (it.enabled && !it.enabled());
     b.title = toolbarTip(t);
-    b.setAttribute("aria-label", T(t.key));   // 07 row 94: GMP's text, like the tip
+    b.setAttribute("aria-label", toolbarText(t));   // 07 row 94: GMP's text, like the tip
     if (it?.check) b.setAttribute("aria-pressed", it.check() ? "true" : "false"); else b.removeAttribute("aria-pressed");
   });
 }
@@ -2848,6 +2942,7 @@ const tool = {
       }
       groups.get(r.group).append(node);
     }
+    for (const g of groups.values()) if (g.classList.contains("cdb")) dbSplit(g);   // a database window's divider (GMP 1.1.11)
     return rows;
   },
   row(r, onSet, onDo) {
@@ -3034,7 +3129,6 @@ const tool = {
         }
         if (key) tool.handles(d, key, onSet);
         GMP.shotgroups?.(d, key, onSet, onDo);   // the shot groups window's target (js/shotgroups.js)
-        GMP.printpreview?.(d, key, onSet, onDo); // the print preview's bar and pages (js/printpreview.js)
         GMP.bpgraphs?.(d);                       // the black powder graphs' pointer (js/bpgraphs.js)
         GMP.burnrate?.(d, key, onSet);           // the burn rate chart's ranked list: its keys (js/extras.js)
         return d;

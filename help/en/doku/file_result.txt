@@ -1,0 +1,36 @@
+====== Results export ======
+
+**File ▸ Save the simulation results as…** writes the results of the active load to a file. You pick what goes into it in the export window:
+
+^ Choice ^ Meaning ^
+| Cartridge specifications | Include the caliber, gun, projectile and propellant data. |
+| Result values | Which of the result values to include (pressure, velocity, energy, barrel time, recoil and more). |
+| Loads | The currently active load only, or the complete loading ladder (all charges). |
+| File format | XML, JSON, CSV or ODS. |
+| Simulation diagram (Curves) | Also write the calculated curve points. |
+| Resolution of the curves | Use 1 for every point, or a smaller number to thin the points out. |
+
+The pressure diagram can be saved as a picture with **File ▸ Save the results chart as an image…**.
+
+===== Formats =====
+
+^ Format ^ What you get ^
+| XML | One file. Raw data in the layout below. |
+| JSON | One file with the same content. |
+| CSV | A folder with several small CSV files: one for each specification, and for each load a results file, a messages file and the curve points. |
+| ODS | A spreadsheet for OpenOffice, LibreOffice or Excel: a sheet with the cartridge specifications, for a ladder a **Ladder** sheet with every charge side by side (one column per charge, named Charge 1, Charge 2 and so on, and one row per value), then a sheet for each charge. |
+
+===== XML layout =====
+
+The root element is ''GordonsReloadingTool''. Inside it you find:
+
+  * the file name,
+  * the sections ''caliber'', ''gun'', ''projectile'' and ''propellant'' (if you checked them),
+  * ''results'' with the chosen values as text in your current units,
+  * ''messages'' with the errors, warnings and notes,
+  * ''datapointsinfo'' with the units of the curve columns and the positions of the key points: start of the degressive burn, peak pressure, burnout and 95 percent energy transfer,
+  * ''datapoints'' with one ''point'' for each calculated step. Each point has the distance traveled, the burned fraction of the powder, the pressure in bar, the velocity in m/s, the energy in joules and the time in ms.
+
+With the whole ladder, there is one ''ladder'' block per charge.
+
+Strings are plain text or URL-encoded and numbers use a dot as the decimal sign. Open the file in a text editor to see the exact names.

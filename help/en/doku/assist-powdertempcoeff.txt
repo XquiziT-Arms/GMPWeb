@@ -1,0 +1,35 @@
+====== Powder temperature coefficients assistant ======
+
+Powder burns differently when it is cold or hot. A propellant model describes this with two numbers: **tcc** for the cold side and **tch** for the hot side. Each is the relative change of the burn-up coefficient Ba over the whole span, not a change per degree: Ba is multiplied by (1 + tcc) at -41 °C below 21 °C (that is -20 °C), and by (1 + tch) at 39 °C above it (that is 60 °C). In between, the change is spread evenly. See [[en:doku:formalism|Formalism]].
+
+If tcc or tch of a powder is 0, GMP uses the standard value (tcc = -0.0214, tch = 0.0381) for that one. Each is taken on its own. Most modern powders are temperature-stabilized, but some still change more than expected. If you shoot at very different temperatures, measured coefficients make the simulation follow the real behavior much better.
+
+This assistant calculates tcc and tch from your own chronograph readings.
+
+===== Opening it =====
+Click the star next to **Powder temperature (Pt)** in the propellant input list. The load must already calculate a result, because the assistant compares against it. If the load has no result yet, the window shows a note to fix the load first, and **Calculate temperature coefficients** stays off.
+
+===== What you need =====
+Three groups of the same load, shot at three powder temperatures, each with its average muzzle velocity:
+
+^ Group ^ Temperature ^ Velocity ^
+| Cold | below 21 °C (70 °F) | measured |
+| Normal | fixed at 21 °C (70 °F) | measured |
+| Hot | above 21 °C and up to 60 °C | measured |
+
+Use the same rifle, projectile, case and charge in all three groups, and let the powder reach the temperature before you shoot. Velocities have to be above 0 and not above 2999 m/s. Temperatures are rounded to whole degrees.
+
+The temperature is shown in the unit set for the powder temperature, the velocity in the unit set for the result (for example °C or °F, m/s or ft/s). The Normal temperature is shown but cannot be changed. A box turns red when its value is not allowed.
+
+===== Steps =====
+  - Enter the cold and the hot temperature. The default is -20 °C cold and 60 °C hot.
+  - Enter the three velocities.
+  - Press **Calculate temperature coefficients**.
+  - The new values for tcc and tch appear under "New calculated coefficients".
+  - Press **OK** to store them in the powder data of the load. **OK** stays gray until the values are calculated, and also if both values are 0. **Cancel** closes the window without any change.
+
+If a velocity cannot be matched by any coefficient, the assistant says so for the cold or the hot side. Editing any input erases the calculated values, so press Calculate again after a change.
+
+With Kolbe's model on, the model name is shown at the top of the window.
+
+See also: [[en:doku:inputfields-propellant|Propellant input fields]].

@@ -1,0 +1,123 @@
+====== GRTMultiPlatform Help ======
+
+Welcome to the help for **GRTMultiPlatform** (short: **GMP**). Please read the [[en:doku:safetynotes|Safety notes]] before you use any result for real ammunition.
+
+===== What is GMP? =====
+
+GMP is an internal-ballistics simulator for handloaders. You describe a load: cartridge, bullet and powder. GMP then calculates how the powder burns inside the case and barrel, and shows the pressure curve, the bullet speed and many related values.
+
+GMP runs on Windows, macOS and Linux. It opens the load files made by Gordon's Reloading Tool and uses its database of calibers, bullets and powders. GMP comes with that database, kept up to date by Charlie.
+
+What you can do with it:
+
+  * Simulate a load and see pressure, velocity, energy, barrel time and recoil.
+  * Step through a loading ladder (several charges in a row) and compare the charges in one diagram.
+  * Pick calibers, bullets and powders from the databases, or keep your own entries.
+  * Look at the cartridge drawing and open the datasheet of the caliber.
+  * Keep notes, pictures, chronograph data and shot groups together with the load.
+  * Print or export a report of the results.
+  * Use the extra tools listed below: unit converter, powder search, shot group analysis and more.
+
+===== Contents =====
+
+==== Start here ====
+
+^ Page ^ What it covers ^
+| [[en:doku:safetynotes|Safety notes]] | Read this first. |
+| [[en:doku:preamble|Preamble]] | The idea behind the program. |
+| [[en:tribute|Tribute to Gordon’s Legacy]] | Charlie's words about Gordon, and how Gordon's Reloading Tool grew. |
+| [[en:doku:overview-compact|Compact mode]] | The simple layout. |
+| [[en:doku:overview-expert|Expert mode]] | The layout with all fields. |
+| [[en:faq:faq|FAQ and how-to]] | The list of questions and answers. |
+
+==== Working with the program ====
+
+^ Page ^ What it covers ^
+| [[en:doku:toolbar|Toolbar and menus]] | The icons and the main menu. |
+| [[en:doku:tabs|File tabs]] | Several loads at once. |
+| [[en:doku:resulttabs|Result tabs]] | Notes, pictures, measurements and shot groups. |
+| [[en:doku:inputfields|Entering data]] | General rules for all input fields. |
+| [[en:doku:inputfields-caliber|Caliber fields]] | The cartridge values. |
+| [[en:doku:inputfields-projectile|Projectile fields]] | The bullet values. |
+| [[en:doku:inputfields-propellant|Propellant fields]] | The powder values. |
+| [[en:doku:outputfields|Results and output]] | What the result values mean. |
+| [[en:syntax|Page syntax]] | How these help pages are written. |
+
+==== Databases ====
+
+^ Page ^ What it covers ^
+| [[en:doku:dbcaliber|Cartridge database]] | Find and manage cartridges. |
+| [[en:doku:dbprojectile|Projectile database]] | Find and manage bullets. |
+| [[en:doku:dbpropellant|Propellant database]] | Find and manage powders. |
+
+==== Tools ====
+
+^ Page ^ What it covers ^
+| [[en:doku:unitcalculator|Unit converter]] | Convert between units. |
+| [[en:doku:burnratechart|Burn rate chart]] | Compare how fast powders burn. |
+| [[en:doku:ppsearch|Powder search]] | Search powders by their properties. |
+| [[en:doku:bpcalculator|Black powder calculator]] | Loads with black powder. |
+| [[en:doku:shotgroup|Shot group analysis]] | Measure group size from a picture. |
+| [[en:doku:obtconcept|Optimal Barrel Time]] | The OBT idea and the OBT tool. |
+| [[en:doku:cartridgedesigner|Cartridge designer]] | Draw and check a cartridge. |
+
+==== Input assistants ====
+
+These small helpers open from the input fields marked with a star.
+
+^ Page ^ What it covers ^
+| [[en:doku:assist-aeffcalculator|Effective cross section]] | Bore area from the barrel profile. |
+| [[en:doku:assist-projectile-tail|Projectile tail]] | Boat tail and similar shapes. |
+| [[en:doku:assist-initialpressure|Initial pressure]] | Start pressure of the bullet. |
+| [[en:doku:assist-powdermass|Powder mass]] | Find a charge weight. |
+| [[en:doku:assist-powdertempcoeff|Powder temperature coefficients]] | How temperature changes the powder. |
+
+==== Reports ====
+
+^ Page ^ What it covers ^
+| [[en:doku:report|Results report]] | Show, print and save a report. |
+| [[en:doku:report-info|Own reports]] | How to build your own report pages. |
+| [[en:doku:report-file|Report values: file]] | Information about the load file. |
+| [[en:doku:report-work|Report values: input]] | The values you entered. |
+| [[en:doku:report-pragmas|Report placeholders]] | Insert values and results into a page. |
+| [[en:doku:report-formatstring|Format strings]] | Control how numbers are written. |
+| [[en:doku:report-caliber|Report values: caliber]] | The original caliber data. |
+| [[en:doku:report-result|Report values: result]] | The simulation results. |
+
+==== Background ====
+
+^ Page ^ What it covers ^
+| [[en:doku:formalism|Model and sources]] | The physics behind the simulation. |
+| [[en:doku:modellimits|Internal ballistics models]] | What the models are good at, what they are not, and the limits on accuracy. By Geoffrey Kolbe. |
+
+==== File formats ====
+
+^ Page ^ What it covers ^
+| [[en:doku:file_caliber|Caliber file]] | XML file for a caliber. |
+| [[en:doku:file_projectile|Projectile file]] | XML file for a bullet. |
+| [[en:doku:file_propellant|Propellant file]] | XML file for a powder. |
+| [[en:doku:file_result|Results export]] | The exported simulation results. |
+
+==== Questions and answers ====
+
+^ Page ^ What it covers ^
+| [[en:faq:faq-simaccuracy|How close is the simulation to a real shot?]] | What to expect from the numbers. |
+| [[en:faq:faq-calibration|The simulated and the measured velocity differ. What do I change first?]] | Bring the simulation in line with your chronograph. |
+| [[en:faq:faq-propellant-modeling|Calibrate a powder model with your own measurements]] | Fit a powder model to your own shots. |
+| [[en:faq:faq-qlpowder|Can I use powder data from QuickLOAD?]] | Why QuickLOAD powder data cannot be used. |
+| [[en:faq:faq-powderavailable|Why is my powder not in the database?]] | When new powders appear. |
+| [[en:faq:faq-casevolume|Why must I measure the case volume of a fired case?]] | Why to measure a fired case. |
+| [[en:faq:faq-cbto|Where do I enter CBTO?]] | Seating depth by CBTO. |
+| [[en:faq:faq-primer|Is there an input for the primer?]] | How the primer is taken into account. |
+| [[en:faq:faq-createbullet|Add a new bullet to your own database]] | Make your own bullet entry. |
+| [[en:faq:faq-createwildcat|Make a wildcat cartridge from an existing one]] | Copy a cartridge and change the copy. |
+| [[en:faq:faq-obt-tool|Work with the OBT tool (optimal barrel time)]] | A step-by-step walk-through. |
+| [[en:faq:faq-another-os|Which operating systems does GRTMultiPlatform run on?]] | Which systems are supported. |
+| [[en:faq:faq-grt-update|Update GRTMultiPlatform to a newer version]] | Install a newer version. |
+| [[en:faq:faq-grtlab|Plugins, and how to share your measurements]] | Plugins, and sharing your measurements. |
+
+===== Getting help =====
+
+Press **F1** at any time to open this help. If something is still unclear, ask on the GRTMultiPlatform Discord channel.
+
+This is the [[en:doku:start|start page]] of the help; every page links back here through the help window.

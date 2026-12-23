@@ -273,6 +273,7 @@
  <constant name="GMP_Ballistic.kWeight" value="Luodin paino" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Tuulen tulosuunta kellotauluna (12 = vastatuuli, 3 = oikealta); poista valinta käyttääksesi asteita" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Tuulen tulosuunta" edited="false" />
+ <constant name="GMP_Ballistic.kWindNote" value="Tuulen sivusiirtymä ja sivukorjaus sisältävät pyörimisliikkeen sivusiirtymän, kun se on valittuna, ja Corioliksen, kun se on päällä, joten ne eivät ole nolla tyynessä. Aerodynaaminen hyppy siirtää pudotusta, ja vain sivutuulessa. Vasenkätinen rihlakierre kääntää ne toisin päin." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Tuulen nopeus" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Nollausetäisyys" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Piipun pituus" edited="false" />
@@ -739,6 +740,9 @@
  <constant name="GMP_Cmd.kResetWindows" value="_Palauta ikkunoiden sijainnit" edited="false" />
  <constant name="GMP_Cmd.kRestartNow" value="Käynnistä uudelleen nyt" edited="false" />
  <constant name="GMP_Cmd.kResultValues" value="_Valitse näytettävät tulokset…" edited="false" />
+ <constant name="GMP_Cmd.kResultsLeft" value="Sarake v_asemmalla" edited="false" />
+ <constant name="GMP_Cmd.kResultsMiddle" value="Sarake _keskellä" edited="false" />
+ <constant name="GMP_Cmd.kResultsRight" value="Sarake _oikealla" edited="false" />
  <constant name="GMP_Cmd.kSave" value="Tall_enna" edited="false" />
  <constant name="GMP_Cmd.kSaveAs" value="Tallenna _nimellä…" edited="false" />
  <constant name="GMP_Cmd.kSaveAsProject" value="Tallenna tämä ikkuna p_rojektina…" edited="false" />
@@ -837,6 +841,7 @@
  <constant name="GMP_DbEdit.kUndoAsk" value="Kumotaanko viimeisin muutos Gordonin puolella?&#10;&#10;{0}&#10;({1})&#10;&#10;Sen tiedostot palautetaan sellaisiksi kuin ne olivat ennen sitä." edited="false" />
  <constant name="GMP_DbEdit.kUndoChanged" value="Muutettu sen jälkeen (käsin tai myöhemmällä omien merkintöjesi muutoksella): {0}. Kumoaminen palauttaa nämäkin, joten myöhemmät muutokset menetetään." edited="false" />
  <constant name="GMP_DbEdit.kWrong" value="Väärä salasana." edited="false" />
+ <constant name="GMP_Drawing.kChamber" value="Patruunapesän piirros" edited="false" />
  <constant name="GMP_Drawing.kChamberWindowTitle" value="Patruunapesän piirros – {0}" edited="false" />
  <constant name="GMP_Drawing.kNoCaliber" value="Kaliiperia ei ole vielä valittu." edited="false" />
  <constant name="GMP_Drawing.kNoChamber" value="Tällä kaliiperilla ei ole vielä patruunapesän arvoja." edited="false" />
@@ -1778,6 +1783,7 @@
  <constant name="GMP_Synth.kLiveDiagram" value="Reaaliaikainen kaavio" edited="false" />
  <constant name="GMP_Synth.kLoadFactor" value="Latauksen ruudin arvo" edited="false" />
  <constant name="GMP_Synth.kLv" value="Täyttösuhde (%25)" edited="false" />
+ <constant name="GMP_Synth.kMakersFiltered" value="Haetut valmistajat: {0}/{1}, Ruutitietokannan Valmistaja-suodattimessa valittujen mukaan." edited="false" />
  <constant name="GMP_Synth.kMany" value="Huomio, valittuna on yli {0} kohdetta. Käsittely voi kestää hyvin kauan." edited="false" />
  <constant name="GMP_Synth.kMax" value="maks." edited="false" />
  <constant name="GMP_Synth.kMin" value="min" edited="false" />

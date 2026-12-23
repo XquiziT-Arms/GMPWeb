@@ -273,6 +273,7 @@
  <constant name="GMP_Ballistic.kWeight" value="弾頭重量" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="風向を時計の文字盤で指定 (12 = 向かい風、3 = 右から); チェックを外すと度数で指定" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="風向" edited="false" />
+ <constant name="GMP_Ballistic.kWindNote" value="風による偏流と左右修正には、スピンドリフトのチェック中はスピンドリフトが、コリオリがオンのときはコリオリが含まれるため、無風でもゼロになりません。空力ジャンプは落下量を動かし、横風のときだけ働きます。左回りのライフリングでは向きが逆になります。" edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="風速" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="ゼロイン距離" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="バレル長" edited="false" />
@@ -739,6 +740,9 @@
  <constant name="GMP_Cmd.kResetWindows" value="ウィンドウ位置をリセット(_W)" edited="false" />
  <constant name="GMP_Cmd.kRestartNow" value="今すぐ再起動" edited="false" />
  <constant name="GMP_Cmd.kResultValues" value="表示する結果を選択(_A)…" edited="false" />
+ <constant name="GMP_Cmd.kResultsLeft" value="列を左に(_E)" edited="false" />
+ <constant name="GMP_Cmd.kResultsMiddle" value="列を中央に(_M)" edited="false" />
+ <constant name="GMP_Cmd.kResultsRight" value="列を右に(_R)" edited="false" />
  <constant name="GMP_Cmd.kSave" value="保存(_S)" edited="false" />
  <constant name="GMP_Cmd.kSaveAs" value="名前を付けて保存(_A)…" edited="false" />
  <constant name="GMP_Cmd.kSaveAsProject" value="このウィンドウをプロジェクトとして保存(_E)…" edited="false" />
@@ -837,6 +841,7 @@
  <constant name="GMP_DbEdit.kUndoAsk" value="Gordon 側の最後の変更を元に戻しますか？&#10;&#10;{0}&#10;({1})&#10;&#10;そのファイルは変更前の状態に戻ります。" edited="false" />
  <constant name="GMP_DbEdit.kUndoChanged" value="その後に変更されています（手作業、またはご自分の項目の後の変更による）：{0}。元に戻すとこれらも戻るため、その後の変更は失われます。" edited="false" />
  <constant name="GMP_DbEdit.kWrong" value="パスワードが違います。" edited="false" />
+ <constant name="GMP_Drawing.kChamber" value="チャンバー図面" edited="false" />
  <constant name="GMP_Drawing.kChamberWindowTitle" value="チャンバー図面 – {0}" edited="false" />
  <constant name="GMP_Drawing.kNoCaliber" value="口径がまだ選択されていません。" edited="false" />
  <constant name="GMP_Drawing.kNoChamber" value="この口径にはまだチャンバーの値がありません。" edited="false" />
@@ -1778,6 +1783,7 @@
  <constant name="GMP_Synth.kLiveDiagram" value="ライブダイアグラム" edited="false" />
  <constant name="GMP_Synth.kLoadFactor" value="ロードの火薬の値" edited="false" />
  <constant name="GMP_Synth.kLv" value="装填率 (%25)" edited="false" />
+ <constant name="GMP_Synth.kMakersFiltered" value="検索するメーカー: {1} 社中 {0} 社 (火薬データベースのメーカーフィルターでチェックしたもの)。" edited="false" />
  <constant name="GMP_Synth.kMany" value="注意: {0} 件を超える項目が選択されています。処理に非常に時間がかかる場合があります。" edited="false" />
  <constant name="GMP_Synth.kMax" value="最大" edited="false" />
  <constant name="GMP_Synth.kMin" value="最小" edited="false" />

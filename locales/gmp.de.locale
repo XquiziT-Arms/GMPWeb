@@ -273,6 +273,7 @@
  <constant name="GMP_Ballistic.kWeight" value="Geschossgewicht" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Wind aus als Uhrzeit (12 = Gegenwind, 3 = von rechts); abwählen für Grad" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Wind aus" edited="false" />
+ <constant name="GMP_Ballistic.kWindNote" value="Windabdrift und Seitenkorrektur enthalten die Drall-Drift, solange sie angehakt ist, und Coriolis, wenn eingeschaltet, daher sind sie auch bei Windstille nicht null. Der aerodynamische Sprung verschiebt den Fall, und nur bei Seitenwind. Linksdrall kehrt beides um." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Windgeschwindigkeit" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Einschießentfernung" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Lauflänge" edited="false" />
@@ -739,6 +740,9 @@
  <constant name="GMP_Cmd.kResetWindows" value="Fensterpositionen _zurücksetzen" edited="false" />
  <constant name="GMP_Cmd.kRestartNow" value="Jetzt neu starten" edited="false" />
  <constant name="GMP_Cmd.kResultValues" value="Angezeigte Ergebnisse _wählen…" edited="false" />
+ <constant name="GMP_Cmd.kResultsLeft" value="Spalte li_nks" edited="false" />
+ <constant name="GMP_Cmd.kResultsMiddle" value="Spalte in der _Mitte" edited="false" />
+ <constant name="GMP_Cmd.kResultsRight" value="Spalte _rechts" edited="false" />
  <constant name="GMP_Cmd.kSave" value="Speic_hern" edited="false" />
  <constant name="GMP_Cmd.kSaveAs" value="Speichern _unter…" edited="false" />
  <constant name="GMP_Cmd.kSaveAsProject" value="_Dieses Fenster als Projekt speichern…" edited="false" />
@@ -837,6 +841,7 @@
  <constant name="GMP_DbEdit.kUndoAsk" value="Die letzte Änderung auf Gordons Seite rückgängig machen?&#10;&#10;{0}&#10;({1})&#10;&#10;Ihre Dateien werden wieder so, wie sie davor waren." edited="false" />
  <constant name="GMP_DbEdit.kUndoChanged" value="Seitdem geändert (von Hand oder durch eine spätere Änderung Ihrer eigenen Einträge): {0}. Rückgängig setzt auch diese zurück, die späteren Änderungen gehen also verloren." edited="false" />
  <constant name="GMP_DbEdit.kWrong" value="Falsches Passwort." edited="false" />
+ <constant name="GMP_Drawing.kChamber" value="Kammerzeichnung" edited="false" />
  <constant name="GMP_Drawing.kChamberWindowTitle" value="Kammerzeichnung – {0}" edited="false" />
  <constant name="GMP_Drawing.kNoCaliber" value="Noch kein Kaliber gewählt." edited="false" />
  <constant name="GMP_Drawing.kNoChamber" value="Dieses Kaliber hat noch keine Kammerwerte." edited="false" />
@@ -1778,6 +1783,7 @@
  <constant name="GMP_Synth.kLiveDiagram" value="Live-Diagramm" edited="false" />
  <constant name="GMP_Synth.kLoadFactor" value="Wert des Pulvers der Ladung" edited="false" />
  <constant name="GMP_Synth.kLv" value="Ladeverhältnis (%25)" edited="false" />
+ <constant name="GMP_Synth.kMakersFiltered" value="Durchsuchte Hersteller: {0} von {1}, wie im Hersteller-Filter der Pulverdatenbank angehakt." edited="false" />
  <constant name="GMP_Synth.kMany" value="Achtung, es wurden über {0} Einträge ausgewählt. Die Verarbeitung kann sehr lange dauern." edited="false" />
  <constant name="GMP_Synth.kMax" value="max" edited="false" />
  <constant name="GMP_Synth.kMin" value="min" edited="false" />

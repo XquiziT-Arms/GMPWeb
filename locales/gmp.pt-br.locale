@@ -273,6 +273,7 @@
  <constant name="GMP_Ballistic.kWeight" value="Peso do projétil" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Vento de, como relógio (12 = de frente, 3 = da direita); desmarque para usar graus" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Vento de" edited="false" />
+ <constant name="GMP_Ballistic.kWindNote" value="A deriva pelo vento e a correção lateral incluem a deriva por giro enquanto estiver marcada, e Coriolis quando estiver ativado, por isso não são zero sem vento. O salto aerodinâmico desloca a queda, e só com vento lateral. Um raiamento à esquerda os inverte." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Velocidade do vento" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Distância de zeragem" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Comprimento do cano" edited="false" />
@@ -739,6 +740,9 @@
  <constant name="GMP_Cmd.kResetWindows" value="Redefinir posições das _janelas" edited="false" />
  <constant name="GMP_Cmd.kRestartNow" value="Reiniciar agora" edited="false" />
  <constant name="GMP_Cmd.kResultValues" value="_Escolher os resultados exibidos…" edited="false" />
+ <constant name="GMP_Cmd.kResultsLeft" value="Coluna à es_querda" edited="false" />
+ <constant name="GMP_Cmd.kResultsMiddle" value="Coluna no _meio" edited="false" />
+ <constant name="GMP_Cmd.kResultsRight" value="Coluna à _direita" edited="false" />
  <constant name="GMP_Cmd.kSave" value="Sa_lvar" edited="false" />
  <constant name="GMP_Cmd.kSaveAs" value="Salvar _como…" edited="false" />
  <constant name="GMP_Cmd.kSaveAsProject" value="_Salvar esta janela como projeto…" edited="false" />
@@ -837,6 +841,7 @@
  <constant name="GMP_DbEdit.kUndoAsk" value="Desfazer a última alteração do lado do Gordon?&#10;&#10;{0}&#10;({1})&#10;&#10;Os arquivos dela voltam a ficar como estavam antes." edited="false" />
  <constant name="GMP_DbEdit.kUndoChanged" value="Alterados desde então (à mão ou por uma alteração posterior nas suas próprias entradas): {0}. Desfazer também os restaura, então essas alterações posteriores são perdidas." edited="false" />
  <constant name="GMP_DbEdit.kWrong" value="Senha errada." edited="false" />
+ <constant name="GMP_Drawing.kChamber" value="Desenho da câmara" edited="false" />
  <constant name="GMP_Drawing.kChamberWindowTitle" value="Desenho da câmara – {0}" edited="false" />
  <constant name="GMP_Drawing.kNoCaliber" value="Nenhum calibre escolhido ainda." edited="false" />
  <constant name="GMP_Drawing.kNoChamber" value="Este calibre ainda não tem valores de câmara." edited="false" />
@@ -1778,6 +1783,7 @@
  <constant name="GMP_Synth.kLiveDiagram" value="Diagrama ao vivo" edited="false" />
  <constant name="GMP_Synth.kLoadFactor" value="Valor da pólvora da carga" edited="false" />
  <constant name="GMP_Synth.kLv" value="Razão de carga (%25)" edited="false" />
+ <constant name="GMP_Synth.kMakersFiltered" value="Fabricantes pesquisados: {0} de {1}, conforme marcados no filtro Fabricante do Banco de dados de pólvoras." edited="false" />
  <constant name="GMP_Synth.kMany" value="Atenção: mais de {0} entradas foram selecionadas. O processamento pode demorar muito." edited="false" />
  <constant name="GMP_Synth.kMax" value="máx" edited="false" />
  <constant name="GMP_Synth.kMin" value="mín" edited="false" />

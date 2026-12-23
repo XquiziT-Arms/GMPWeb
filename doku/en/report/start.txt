@@ -1,0 +1,14 @@
+======Reports======
+
+Each page below is a ready-made report, filled with the values of the load you have open.
+
+  * [[report:default-full|Detailed report]]
+  * [[report:default-compact|Compact report]]
+  * [[report:cartridge_drawing|Cartridge drawing: symbol reference]]
+  * [[report:chamber_drawing|Chamber drawing: symbol reference]]
+
+=====Making your own=====
+
+A report can live inside the load file. In the result window click the "+" tab and choose **Add a report (in place of the standard one)**, then edit the page text.
+
+**See also:** [[doku:report-info|Writing your own reports]]

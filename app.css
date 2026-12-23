@@ -291,6 +291,8 @@ dialog header button, dialog header input, dialog header select, dialog header a
 .section { font-weight: 600; margin: 10px 0 4px; padding-top: 6px; border-top: 1px solid var(--line); }
 .search { display: flex; align-items: center; gap: 6px; margin-bottom: 6px; }
 .search button { flex: 1; text-align: left; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* GMP 1.1.4: the cartridge, projectile and powder rows that start a section are tinted with the accent at 25 % (GrtAccentSoft) */
+.search button:not(:hover) { background: color-mix(in srgb, var(--accent) 25%, var(--btn, var(--panel))); }
 .row.bnp1 .unit.note { font-size: calc(11px * var(--gui)); }
 .row.bnp1.gas .text { padding: 0 4px; color: var(--derived); align-self: center; white-space: nowrap; font-variant-numeric: tabular-nums; }   /* GMP 0.1.403 (#269): Kolbe γ / n, read-only like PropertyGrid's TextBlock */
 .row.bnp1.differs { display: flex; align-items: center; gap: 4px; padding: 2px 4px; }   /* GMP 0.1.391 (#258): the note wraps, its "Use …" button docked right */
@@ -390,7 +392,10 @@ dialog header button, dialog header input, dialog header select, dialog header a
 
 dialog { border: 1px solid var(--line); border-radius: 10px; padding: 0; background: var(--panel); color: var(--ink); width: min(820px, calc(100vw - 32px)); }
 dialog::backdrop { background: rgb(0 0 0 / .35); }
-.db { display: flex; flex-direction: column; gap: 8px; padding: 12px; height: 80vh; box-sizing: border-box; }   /* a fixed height like GMP's window: a short list must not move the dialog under an open filter panel */
+/* a fixed height like GMP's window: a short list must not move the dialog under an open filter panel; the dialog carries it so the
+   corner grip (GMP 1.1.15: each database window keeps the size it was given) resizes the window and the form fills it */
+dialog.dbwin { height: 80vh; }
+.db { display: flex; flex-direction: column; gap: 8px; padding: 12px; height: 100%; box-sizing: border-box; }
 .db header { display: flex; justify-content: space-between; align-items: center; }
 .db header button { border: none; }
 .db-opts { display: flex; gap: 16px; flex-wrap: wrap; }
@@ -432,7 +437,7 @@ dialog.preview .preview-body { flex: 1; min-height: 0; }
 /* GMP's dialog windows, drawn from the server's rows (Tools.cs) */
 /* GMP's windows resize by their corner (PromptWindow and TextSizeWindow don't): the browser's grip on the dialogs that stand for
    them; a dragged height makes the body fill the window and its rows scroll like GMP's content in a smaller window */
-dialog.tool, dialog.report, dialog.find, dialog.preview, dialog.translate, dialog.trsearch, dialog.appearance { resize: both; overflow: hidden; max-width: calc(100vw - 32px); max-height: calc(100vh - 40px); min-width: 200px; min-height: 100px; }
+dialog.tool, dialog.report, dialog.find, dialog.preview, dialog.translate, dialog.trsearch, dialog.appearance, dialog.dbwin { resize: both; overflow: hidden; max-width: calc(100vw - 32px); max-height: calc(100vh - 40px); min-width: 200px; min-height: 100px; }
 dialog.find, dialog.translate, dialog.trsearch, dialog.appearance { overflow: auto; }
 dialog.tool[open], dialog.report[open] { display: flex; flex-direction: column; }
 dialog.tool .tbody, dialog.report .rep-frame { flex: 1; min-height: 0; box-sizing: border-box; }
@@ -511,8 +516,11 @@ dialog.tool.wide { width: min(980px, calc(100vw - 32px)); }
 dialog.tool.wide:has(.tgroup.ccad) { width: min(1340px, calc(100vw - 32px)); }
 .tgroup.ccad { grid-template-columns: minmax(0, 1fr) 460px; align-items: start; }
 /* the Report Designer: GMP's 200 / * / 260 columns; its button rows (lb / mb / ib groups) are buttons side by side */
-dialog.tool.wide:has(.tgroup.cdb) { width: min(1100px, calc(100vw - 32px)); }   /* GMP's DbWindow 1100 wide: the list 3* beside the details 2* */
-.tgroup.cdb { grid-template-columns: 3fr 2fr; align-items: start; }
+dialog.tool.wide:has(.tgroup.cdb) { width: min(1100px, calc(100vw - 32px)); }   /* GMP's DbWindow 1100 wide */
+/* the list beside the details with GMP's GridSplitter between: 3* / 2*, the projectiles' 7* / 3* (GMP 1.1.11), or the table's
+   kept shares (--dbl / --dbr, set by app.js dbSplit) */
+.tgroup.cdb { grid-template-columns: minmax(0, var(--dbl, 3fr)) 8px minmax(0, var(--dbr, 2fr)); align-items: start; column-gap: 4px; }
+.tgroup.cdb > .split { display: block; }   /* kept in a narrow page too (the main window's .split hides there), the dialog keeps its two columns */
 .tgroup.cdb .tpanel { max-height: none; overflow: visible; }
 .tgroup.cdb .ttable { height: 62vh; min-height: 10em; }   /* a fixed height like GMP's window: a filter or search that lists less must not move the dialog under an open filter panel */
 .ttable table[data-widths=caliber]:not(.sized) td:first-child { min-width: calc(220px * var(--gui)); }   /* the names keep GMP's readable width */
@@ -887,7 +895,22 @@ dialog.about .about-name { font-size: 1.5em; }
 dialog.about .tbody > p { margin: 6px 0; }
 dialog.about .about-text { height: 320px; overflow: auto; white-space: pre; font-size: .85em; }
 .rep-pre { white-space: pre-wrap; font-size: calc(11px * var(--gui)); max-height: 40vh; overflow: auto; }
-@media print { .rep-body.print table.doku th, .rep-body.print table.doku td { border-color: #999; } .rep-body.print .pagebreak { border: 0; } }
+/* Print… / Save as PDF… on the report and help window (js/reports.js): the browser prints the shown page only, its
+   text and pictures at full length on white; the app, the window's bar, the search hits and any other window stay off paper */
+@media print {
+  body.rep-printing > :not(dialog#report) { display: none !important; }
+  body.rep-printing { background: #fff; }
+  body.rep-printing dialog#report { position: static; inset: auto; transform: none; margin: 0; padding: 0; border: 0; box-shadow: none;
+    width: auto; height: auto; max-width: none; max-height: none; overflow: visible; resize: none; display: block; background: #fff; color: #000; }
+  body.rep-printing dialog#report::backdrop { display: none; }
+  body.rep-printing #report .rep-bar, body.rep-printing #report .rep-hits, body.rep-printing #report .rep-credit { display: none !important; }
+  body.rep-printing #report .rep-frame, body.rep-printing #report .rep-main { display: block; max-height: none; overflow: visible; }
+  body.rep-printing #report .rep-body { overflow: visible; padding: 0; }
+  body.rep-printing #report table.doku th, body.rep-printing #report table.doku td { border-color: #999; }
+  body.rep-printing #report table, body.rep-printing #report img, body.rep-printing #report svg, body.rep-printing #report figure { break-inside: avoid; }
+  body.rep-printing #report h1, body.rep-printing #report h2, body.rep-printing #report h3 { break-after: avoid; }
+  body.rep-printing #report .pagebreak { border: 0; break-after: page; }
+}
 
 /* ---------- the Measurement tab's Chart sub-tab (GMP's MeasurementChart) ---------- */
 .mchart { display: flex; flex-direction: column; gap: 4px; min-width: 240px; }
@@ -1044,17 +1067,6 @@ dialog.ask.update textarea { width: 100%; box-sizing: border-box; resize: vertic
 /* the database window's picture of a propellant / its editor's picture */
 .tphoto { max-width: 100%; max-height: 260px; display: block; margin: 4px 0; border: 1px solid var(--line); }
 .tphoto.tshow { cursor: pointer; }   /* GMP's Cursor="Hand": a click shows the picture */
-
-/* GMP's print preview (js/printpreview.js): the bar, the grey page area with the pages as PNGs at the zoom */
-dialog.tool.wide:has(.tsvg.print) { width: min(1100px, calc(100vw - 32px)); }
-.tsvg.print { display: flex; flex-direction: column; gap: 8px; }
-.ppbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-.ppbar input[type=text] { width: 5em; }
-.ppbar input[type=range] { width: 120px; }
-.ppbar .ppsp { flex: 1; }
-.pppages { height: calc(86vh - 150px); min-height: 240px; overflow: auto; background: #a9a9a9; display: flex; flex-wrap: wrap;
-  justify-content: center; align-content: flex-start; gap: 32px; padding: 32px; box-sizing: border-box; }
-.tsvg.print .pppages img { max-width: none; flex: none; display: block; background: #fff; box-shadow: 0 1px 4px rgba(0,0,0,.45); }
 
 /* the black powder graphs window (js/bpgraphs.js) */
 svg.bpgraphs { display: block; max-width: 100%; height: auto; touch-action: none; }

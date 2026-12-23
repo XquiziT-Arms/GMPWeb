@@ -1,0 +1,50 @@
+====== Burn rate chart of powders ======
+
+The chart lists every powder of the propellant database, and your own ones, ordered by how fast it is expected to burn. Use it to get a quick overview or to find powders from different makers that sit near each other.
+
+===== Opening it =====
+Choose **Extras ▸ Burn rate chart of powders** or use the toolbar button of the same name. When the window opens for the first time, a note is shown. You can check "Do not show this note again" to hide it.
+
+===== Read this first =====
+There is no standard way to sort powders by burn rate. Every maker and dealer publishes a different order. The chart of GMP is calculated from the powder data in the database, so it can differ from printed charts.
+
+The chart is a rough guide only. It does not show how a powder behaves in the pressure curve. Two powders next to each other are **not** replacements for each other. They are only likely to suit a similar job. Always work up a new load from the beginning.
+
+===== Ranked list =====
+The window opens with one line per powder, the fastest on top:
+
+  * **#** is the place, 1 is the fastest. Powders with the same value share a place. The place stays the same when you search or filter.
+  * An orange flag marks your own powders.
+  * The value is the factor you sort by. Its color runs from fast to slow, in the colors of your color preset.
+  * The strip on the right shows how far apart the powders really are. The scale is logarithmic, so the same distance always means the same ratio. A narrow window leaves out the lot and the strip.
+
+**Compare powders:** click a powder. The column next to the value then shows how much higher or lower every other powder is, in percent, and an upright line in the strip marks the one you clicked.
+
+**Your load:** when a load is open, a dot marks its powder and the list opens at it. **Your load** brings you back to it at any time.
+
+**Search** finds powders by name, maker or lot. **Maker** lets you tick the makers you want to see.
+
+===== Table by maker =====
+**Table by maker** shows the same powders as Gordon's Reloading Tool does, with one column per maker. Powders with the same value stand on one line. The search and the maker filter work here too. GMP remembers which of the two views you used last.
+
+===== Three ways to sort =====
+The buttons at the top select the sorting, for both views. The default is the combined factor.
+
+==== Progressivity (Bp) ====
+Says how the burn rate rises while the powder burns. The more it rises, the higher the value.
+
+<code>Bp = sqrt( (2 * (k - 1)) * (Ba * phi(z1) * Qex)^2 ) / 10000</code>
+
+==== Brisance (Br) ====
+Says how fast and fierce the first part of the burn is.
+
+<code>Br = sqrt( (2 * (k - 1)) * (Ba * Qex)^2 ) / 10000</code>
+
+==== Brisance and progressivity combined (Brp) ====
+The quadratic mean of both factors. It combines the start and the further course of the burn in one number and is the most practical of the three.
+
+<code>Brp = sqrt( (Br^2 + Bp^2) / 2 )</code>
+
+In the formulas, k is the isentropic exponent of the powder, Ba the combustion coefficient, Qex the explosion heat and phi(z1) a grain-form term evaluated at z1.
+
+See also: [[en:doku:ppsearch|Parametric powder search]], which uses the same factors.

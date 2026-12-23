@@ -1,0 +1,7 @@
+====== Can I use powder data from QuickLOAD? ======
+
+No. GMP cannot import QuickLOAD powder data, and you should not type it in by hand.
+
+The two programs calculate the interior ballistics in different ways. The numbers that describe a powder (its model) only work together with the method they were made for. The values may look alike, but they are not interchangeable. If you copy them across, the results will very probably be wrong.
+
+If a powder is missing, see [[en:faq:faq-powderavailable|Why is my powder not in the database?]].

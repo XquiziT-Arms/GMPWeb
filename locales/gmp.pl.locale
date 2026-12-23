@@ -273,6 +273,7 @@
  <constant name="GMP_Ballistic.kWeight" value="Masa pocisku" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Wiatr z kierunku jako zegar (12 = wiatr w twarz, 3 = z prawej); odznacz dla stopni" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Wiatr z kierunku" edited="false" />
+ <constant name="GMP_Ballistic.kWindNote" value="Znoszenie przez wiatr i poprawka boczna obejmują znoszenie od obrotu, gdy jest zaznaczone, oraz Coriolisa, gdy jest włączony, więc nie są zerowe przy bezwietrznej pogodzie. Skok aerodynamiczny przesuwa opad, i tylko przy bocznym wietrze. Lewoskrętny gwint je odwraca." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Prędkość wiatru" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Odległość zerowania" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Długość lufy" edited="false" />
@@ -739,6 +740,9 @@
  <constant name="GMP_Cmd.kResetWindows" value="_Resetuj pozycje okien" edited="false" />
  <constant name="GMP_Cmd.kRestartNow" value="Uruchom ponownie teraz" edited="false" />
  <constant name="GMP_Cmd.kResultValues" value="_Wybierz, które wyniki są pokazywane…" edited="false" />
+ <constant name="GMP_Cmd.kResultsLeft" value="Kolumna po l_ewej" edited="false" />
+ <constant name="GMP_Cmd.kResultsMiddle" value="Kolumna p_ośrodku" edited="false" />
+ <constant name="GMP_Cmd.kResultsRight" value="Kolumna po p_rawej" edited="false" />
  <constant name="GMP_Cmd.kSave" value="Zap_isz" edited="false" />
  <constant name="GMP_Cmd.kSaveAs" value="Zapisz _jako…" edited="false" />
  <constant name="GMP_Cmd.kSaveAsProject" value="Zapisz _to okno jako projekt…" edited="false" />
@@ -837,6 +841,7 @@
  <constant name="GMP_DbEdit.kUndoAsk" value="Cofnąć ostatnią zmianę po stronie Gordona?&#10;&#10;{0}&#10;({1})&#10;&#10;Jej pliki wrócą do stanu sprzed niej." edited="false" />
  <constant name="GMP_DbEdit.kUndoChanged" value="Zmienione od tego czasu (ręcznie lub późniejszą zmianą twoich własnych wpisów): {0}. Cofnięcie przywraca także je, więc te późniejsze zmiany zostaną utracone." edited="false" />
  <constant name="GMP_DbEdit.kWrong" value="Złe hasło." edited="false" />
+ <constant name="GMP_Drawing.kChamber" value="Rysunek komory" edited="false" />
  <constant name="GMP_Drawing.kChamberWindowTitle" value="Rysunek komory – {0}" edited="false" />
  <constant name="GMP_Drawing.kNoCaliber" value="Nie wybrano jeszcze kalibru." edited="false" />
  <constant name="GMP_Drawing.kNoChamber" value="Ten kaliber nie ma jeszcze wartości komory." edited="false" />
@@ -1778,6 +1783,7 @@
  <constant name="GMP_Synth.kLiveDiagram" value="Diagram na żywo" edited="false" />
  <constant name="GMP_Synth.kLoadFactor" value="Wartość prochu elaboracji" edited="false" />
  <constant name="GMP_Synth.kLv" value="Współczynnik wypełnienia (%25)" edited="false" />
+ <constant name="GMP_Synth.kMakersFiltered" value="Przeszukiwani producenci: {0} z {1}, zgodnie z zaznaczeniem w filtrze Producent w Bazie prochów." edited="false" />
  <constant name="GMP_Synth.kMany" value="Uwaga, wybrano ponad {0} wpisów. Przetwarzanie może trwać bardzo długo." edited="false" />
  <constant name="GMP_Synth.kMax" value="maks." edited="false" />
  <constant name="GMP_Synth.kMin" value="min." edited="false" />

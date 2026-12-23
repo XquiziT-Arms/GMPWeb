@@ -1,0 +1,12 @@
+======Rapports======
+
+Chaque page ci-dessous est un rapport prêt à l’emploi, rempli avec les valeurs du chargement ouvert.
+
+  * [[report:default-full|Rapport détaillé]]
+  * [[report:default-compact|Rapport compact]]
+
+=====Créer le vôtre=====
+
+Un rapport peut être conservé dans le fichier de chargement. Dans la fenêtre des résultats, cliquez sur l’onglet "+", choisissez **Ajouter un rapport**, puis modifiez le texte de la page.
+
+**Voir aussi:** [[doku:report-info|Écrire ses propres rapports]]

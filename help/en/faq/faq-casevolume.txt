@@ -1,0 +1,15 @@
+====== Why must I measure the case volume of a fired case? ======
+
+During the burn, the powder gas fills the space inside the case after the case has swelled to the shape of your chamber. That space is what the simulation needs. A new case, or a value from a table, is smaller and gives a different result.
+
+How much pressure does it take to press the case against the chamber wall? Only about a tenth of the peak pressure: roughly 350 bar (5000 psi) in a rifle case, and about half of that in a pistol case. The exact figure depends on the maker and the case design. So almost the whole burn happens in the **fired** volume.
+
+Think of the rifle as an engine: the simulation must know the true size of its cylinder. A wrong volume gives a wrong pressure and a wrong velocity.
+
+==== How to measure ====
+
+  - Fire the case in your own rifle once (a normal load is fine).
+  - Fill the empty case with water up to the brim, level and very slightly domed.
+  - Find the volume of the water (by weighing it) and enter it in the field **Case volume**. The field shows **grains of water** (grain H2O) at first, in the metric setting too. 1 grain of water is 0.0648 cm³ of water, so a case that holds 50 grains of water holds about 3.24 cm³. You can change the unit with the unit button at the edge of the field (for example to cm³ or g H2O); GMP remembers your choice. It means the empty fired case without a bullet, filled brimfull.
+
+When you pick a cartridge from the database, the program warns that its stored case volume is an average that can be far from your real one, and asks if you want to use it. Measure your own and enter it.

@@ -1,0 +1,76 @@
+====== Toolbar and menus ======
+
+The main window has a menu bar and, below it, a toolbar. The toolbar holds the commands you use most. Rest the mouse on an icon to see its name. Apart from the **Model** button, every toolbar command is also in a menu.
+
+===== Menus =====
+
+^ Menu ^ Contents ^
+| File | New, open, save, refresh, projects, export of results and diagram, windows, quit. |
+| Edit | Undo, redo, cut, copy, paste, delete, select all, find/replace. |
+| View | Units, language, drawing options, result display, Inspector / Tool Tips, colors, text size, Expert mode, the panels. |
+| Load Data | Pick caliber, projectile and propellant; datasheet, cartridge drawing, report, report designer, gas-leakage edit. |
+| Extras | Databases and all tools. The model and Kolbe's options are in the toolbar's **Model** button, below. |
+| Plugins | Commands added by installed plugins. |
+| Help | Documentation, keyboard shortcuts, Discord, update check, about. |
+
+===== Toolbar, from left to right =====
+
+==== Model ====
+
+The first button, on its own, names the model the loads run with: **Model: Gordon's** (the model of Gordon's Reloading Tool, the default) or **Model: Kolbe's** (Kolbe's model). Click it (or press Enter or Space on it) to open the Model panel below it; Esc or a click outside closes it. At the top, under **Interior ballistics model**, pick **Gordon's Reloading Tool** or **Kolbe's model**; the one in use is filled in. Under **Model applies to**, **This tab only** (the default) lets each load tab keep its own model and Kolbe options, so a load opens in the model it was saved with: the button and the panel then show the selected tab's, a change changes only that tab, a new tab starts with the current tab's model, and the load remembers its model when saved; **All load tabs** runs every load tab, in every window, with one model, and a load's saved model is not used. Every tab running Kolbe's model shows a small **Kolbe** tag, under either choice. Going back to All load tabs gives every tab the current tab's model. While Kolbe's model is picked, **Kolbe's model options** are shown below them: **Heat loss** (100% to 0%, as Ctrl+H), **Covolume** (On or Off, as Ctrl+Shift+V) and **Compare with Gordon's Reloading Tool** (On or Off, as Ctrl+Shift+B). The panel follows these keys while it is open. **Kolbe powders…** opens the list of every powder's Kolbe Ba, under either model. Ctrl+B changes from one model to the other; changing to Kolbe's opens the panel, so its options are in view.
+
+==== Files ====
+
+^ Icon tip ^ Same as ^
+| New | File ▸ New |
+| Open… | File ▸ Open… (in a new tab) |
+| Open to new window… | File ▸ Open to new window… |
+| Save | File ▸ Save |
+| Save as… | File ▸ Save as… |
+| Refresh | File ▸ Refresh: reloads the last saved version and drops unsaved changes. Shortcut F5 or Ctrl+R. |
+
+==== The current load ====
+
+^ Icon tip ^ What it does ^
+| Show caliber datasheet | Opens the standard's document for the caliber (the document is downloaded once and kept). |
+| Cartridge drawing | Shows the cartridge drawing in a big window. |
+| Show simulation report | Opens the [[en:doku:report|results report]]. |
+
+==== Databases ====
+
+^ Icon tip ^ Opens ^
+| Gun Database | Your guns (barrel length, twist, weight). |
+| Cartridge database | [[en:doku:dbcaliber|Cartridge database]] |
+| Projectile database | [[en:doku:dbprojectile|Projectile database]] |
+| Propellant database | [[en:doku:dbpropellant|Propellant database]] |
+
+==== Tools ====
+
+^ Icon tip ^ Opens ^
+| Unit converter | [[en:doku:unitcalculator|Unit converter]] |
+| Burn rate chart of powders | [[en:doku:burnratechart|Burn rate chart]] |
+| Effective bore area calculator (barrel) | [[en:doku:assist-aeffcalculator|Effective cross section]] |
+| Black Powder Calculator | [[en:doku:bpcalculator|Black powder calculator]] |
+| Calculate shot groups | [[en:doku:shotgroup|Group size from a target picture]] |
+| Optimal Barrel Time (OBT) | [[en:doku:obtconcept|The OBT tool and its theory]] |
+| Parametric powder search | [[en:doku:ppsearch|Powder search]] |
+| Cartridge Designer… | [[en:doku:cartridgedesigner|Cartridge designer]] |
+
+==== Units ====
+
+One button switches all units between **Metric** and **Imperial**, projectile and powder mass included. Its tip tells you which set is in use. **View** also has **Default units** (metric, with masses in grains).
+
+==== Further buttons ====
+
+  * **Ballistic calculator…** (also in Extras): flight path calculations for the current load.
+  * **Powder Calibration…** (also in Extras): fits powder data to your own measurements.
+  * **Plugin buttons:** each installed plugin may add its own icon at the end.
+  * When a new version is available, a button with the version number appears.
+
+Some buttons are gray until a load is open.
+
+===== Keyboard shortcuts =====
+
+**Help ▸ Keyboard shortcuts…** (Ctrl+/, on a Mac Cmd+/) lists every shortcut in one window: grouped like the menus, then the Model panel's keys, then the keys that only work in one window or tab ("In this window: …"), and the keys of lists and value boxes. On a Mac it shows the Mac keys (⌘ ⇧ ⌥ ⌃). Type in the box at the top to find an action or a key; **Print** prints the list as shown, **Copy** puts it on the clipboard as plain text; Esc closes the window.
+
+The most used ones: Ctrl+N new, Ctrl+O open, Ctrl+S save, Ctrl+Shift+S save as, Ctrl+Z undo, Ctrl+F find, F5 or Ctrl+R refresh, F1 help. Kolbe's model: Ctrl+B changes the model (Gordon's Reloading Tool or Kolbe's), Ctrl+Shift+B Compare with Gordon's Reloading Tool, Ctrl+H the next Kolbe heat loss choice (on a Mac, Cmd+Shift+H). On a Mac, use Cmd instead of Ctrl.

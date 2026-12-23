@@ -1,0 +1,35 @@
+====== Powder mass assistant ======
+
+This assistant finds a powder charge that fits a target you name, for instance "about 85 % of the maximum pressure" or "2700 ft/s". You tell it the limit, and it increases the charge until the limit is reached.
+
+**Warning:** the charge you get can be useless or even dangerous. The assistant only compares numbers. It does not know your rifle, your components or your safe limits. Always check a result against a reliable loading source. See [[en:doku:safetynotes|Safety notes]].
+
+===== Opening it =====
+Click the star next to **Powder mass (mc)** in the propellant input list. Everything else in the load (caliber, projectile, powder, case) is used as it is now.
+
+===== Targets =====
+There are five rows. Fill in one or more; empty rows are ignored.
+
+^ Row ^ Meaning ^
+| Load ratio | How full the case is with powder, in percent. A slider (0 to 150 %) is next to the box. |
+| maximum pressure | The highest pressure the shot may reach |
+| Muzzle velocity | The speed at the muzzle |
+| Barrel time, total (BT) | Time the projectile needs to leave the barrel, in ms |
+| Barrel time from 10% pmax (BLT) | Time from 10 % of the maximum pressure until the projectile leaves the barrel, in ms |
+
+Two small buttons sit in front of each row:
+  * the trash can clears the row,
+  * the green arrow copies the value from the load's current result.
+
+Under the rows, **Pmax −15%** and **Pmax −25%** fill the pressure row with 85 % or 75 % of the allowed maximum pressure of the caliber.
+
+===== Calculating =====
+Press **Calculate**. While GMP is searching, "Calculating..." is shown. The search stops as soon as one of your targets is reached. The result appears in **Propellant mass result**. The rows whose target was reached get a green frame.
+
+If nothing can be found you get a short message instead, for example that no target is reached with this load, or that the targets are already reached with the smallest charge. When the program runs with Kolbe's model, the model name is shown at the top of the window.
+
+===== Apply =====
+**Apply** writes the result into the powder mass of the load. It is gray until a result exists. Changing any target erases the result, so calculate again.
+
+===== Limits =====
+The method is a plain search, "increase until a limit is hit". For several limits at once, or for comparing many powders, use the [[en:doku:ppsearch|Parametric powder search]] with its tolerance synthesis.

@@ -1,0 +1,42 @@
+====== Projectile ======
+
+The projectile group holds the bullet's size, mass and shape and the resistance it puts up in the barrel. Pick the bullet from the [[en:doku:dbprojectile|Projectile database]] and then check its length, mass and diameter against your own bullets. Bullets vary from lot to lot.
+
+===== Main rows =====
+
+^ Row ^ Meaning ^ Tips ^
+| Choose from database... | Picks the bullet. The row shows the maker and name. | If the database has no match, use **Add to DB**. |
+| Projectile diameter | Bullet diameter. | |
+| Projectile mass | Mass of the bullet (grain, gram). | Weigh a few bullets. |
+| Projectile length | Total length of the bullet. | Measure it. It decides how deep the bullet sits in the case. |
+| Seating depth | How far the bullet base reaches into the case. | The cartridge length follows from case length, bullet length and seating depth. |
+| Guided seating depth | Calculated, not editable. The straight (cylindrical) part of the bullet that sits inside the case. | A warning appears when it becomes too small. |
+| Tail type | flatbase, hollowbase or boattail. | The star opens the [[en:doku:assist-projectile-tail|tail assistant]]. |
+| Tail length/depth, Tail diameter A, Tail diameter B | Size of the tail. | Grayed out for a flatbase bullet. |
+| Initial pressure | Pressure at which the bullet starts to move: it covers the force needed to push the bullet into the rifling and the primer start. | The star opens the [[en:doku:assist-initialpressure|Initial pressure assistant]]. |
+| Bullet resistance | The frictional pressure that acts on the bullet while it passes through the barrel. | Enter a value that fits your bullet, or take it from the projectile database. |
+
+===== Typical values =====
+
+The numbers below are rough guides for the **initial pressure** only. The [[en:doku:assist-initialpressure|Initial pressure assistant]] uses one fixed value from each range; they are listed on its page.
+
+^ Ammunition ^ Bullet type ^ Pressure (bar) ^
+| Pistol and revolver | Jacketed | 80 to 150 |
+| Pistol and revolver | Lead, standard | 50 to 80 |
+| Pistol and revolver | Lead, soft | 20 to 50 |
+| Rifle | Jacketed | about 250 |
+| Rifle | Lead, soft | 20 to 80 |
+| Rifle | Lead, hard or brittle | 80 to 150 |
+| Rifle | Solid copper or brass | 250 to 750, depending on construction and material |
+| Shotgun | Shot or slug with cup or wad | 10 to 60 |
+| Shotgun | Full-bore slug | 30 to 80 |
+
+Solid bullets with driving bands need other values than plain solid bullets. The assistant gives an estimate for each type.
+
+===== Optional rows =====
+
+^ Row ^ Meaning ^
+| Construction / Material | A short code that describes the bullet. The button beside it opens a chart for it. |
+| G1 BC, G7 BC | Ballistic coefficients for the two standard drag models. They are used for the flight, not for the pressure calculation. |
+| BBTO | Distance from the bullet base to the ogive, measured with a comparator. Together with CBTO (caliber input fields), measured with the same comparator, it sets the seating depth. See [[en:faq:faq-cbto|CBTO]]. |
+| Sectional Density (gsd) | Calculated, not editable: bullet mass in relation to its cross section. |

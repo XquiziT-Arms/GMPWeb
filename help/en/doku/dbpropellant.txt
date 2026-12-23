@@ -1,0 +1,42 @@
+====== Propellant database ======
+
+The propellant database holds the powder constants the simulation needs. Open it with **Extras ▸ Propellant database**, or click "Choose from database..." in the propellant group of a load.
+
+GMP comes with the database of Gordon's Reloading Tool, kept up to date by Charlie: the ''Database'' folder next to the program (inside ''GRTMultiPlatform.app'' on macOS). Powders you add or fit are kept in your user database, and the file of Gordon's Reloading Tool is never changed.
+
+===== Finding a powder =====
+
+  - Type in the search box. Every word must appear in the maker, the product name or the lot.
+  - Use %%*%% for any text and %%?%% for one character. Capitals do not matter. Example: %%varget*2%%.
+  - An empty box lists everything.
+  - The line under the list shows the number of propellants.
+
+The list is grouped by maker. Click a maker to open or close it. While you search, every maker with a hit is open. Columns: product name and lot or charge. Click a header to sort. A picture symbol means the entry has a photo; click it to see it.
+
+===== Looking at a powder =====
+
+Select an entry to see its constants, with the same names as in the load grid ([[en:doku:inputfields-propellant|Propellant and charge]]). Three tabs sit above the values:
+
+  * **Propellant vivacity**: the burn rate chart of the powder (see [[en:doku:burnratechart|Burn rate chart]]).
+  * **Picture**: a photo of the powder.
+  * **Detail Picture**: a close-up.
+
+===== Using a powder =====
+
+Select it and click **Use in the load**; from the Extras menu the button reads **Close**. GMP copies all constants into your load.
+
+Lots of one powder differ. If your lot is not listed, use a nearby entry only to start, and test with reduced charges.
+
+===== Your own powders =====
+
+The **File** menu and the right-click menu offer:
+
+  * **New**: opens the entry editor with empty fields.
+  * **Copy**: copies any entry into your user database (name plus "Copy1"). Use it before you change constants.
+  * **Edit**: changes one of your entries (or double click). The entries of Gordon's Reloading Tool are read-only.
+  * **Delete**: removes your entry, or all your entries below a selected maker.
+  * **Import…**, **Export all your own entries…**, **Export selected…**: exchange entries as a file. **Export selected…** takes the selected entry, or all your entries below a selected maker. With **Edit database** on it takes the entries of Gordon's Reloading Tool below that maker too. If you searched, only the entries listed are exported.
+
+The editor lists every constant, including the covolume, a1 and GMP's pressure exponent (pn), a box for notes and the two pictures. A blank pressure exponent means 1, the value that gives the numbers of Gordon's Reloading Tool, so the entries of Gordon's Reloading Tool and older entries all read as 1. Picking a powder sets the load's pressure exponent to the powder's value, or back to 1 when its field is blank. Maker, product name and lot together must be unique. The field **Date/Lot/ID** tells lots apart.
+
+You can also add a powder from a load: type the names and choose **Add to DB** from the menu of the propellant row. To fit a powder to your measured velocities, use Powder Calibration in the Extras menu and save the result to your user database. When the fit includes the pressure exponent, the saved entry keeps it, so there is no need to write it in a note.

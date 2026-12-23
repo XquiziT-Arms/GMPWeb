@@ -1,0 +1,27 @@
+====== File placeholders ======
+
+The source ''file'' tells a report which load file is open. It has three properties and takes no format.
+
+^ Placeholder ^ Gives you ^
+| ''~~file.name~~'' | The file name with its ending. If the load is not saved yet, the caption is used instead. |
+| ''~~file.caption~~'' | The name of the load without its ending. |
+| ''~~file.path~~'' | The folder that holds the file. |
+
+===== Example =====
+
+A report heading that shows the load name:
+
+  ''====== ~~file.caption~~ ======''
+
+The placeholder is filled before the page is read, so the name becomes the page title.
+
+===== Tips =====
+
+  * Use ''caption'' in titles. It is shorter and has no file ending.
+  * Use ''name'' when the reader needs to find the file again.
+  * The PDF you save from the report window gets a default file name made from the load name plus the date and time.
+
+===== Related =====
+
+  * [[en:doku:report-pragmas|Report placeholders]]
+  * [[en:doku:report|Reports]]

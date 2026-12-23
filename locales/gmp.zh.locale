@@ -273,6 +273,7 @@
  <constant name="GMP_Ballistic.kWeight" value="弹头重量" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="风向按钟点表示（12 = 迎面风，3 = 来自右侧）; 取消勾选则按角度" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="风向" edited="false" />
+ <constant name="GMP_Ballistic.kWindNote" value="风偏和左右修正在勾选旋转偏移时包含旋转偏移，开启科里奥利力时也包含它，所以无风时也不为零。空气动力跳跃改变的是下坠，而且只在侧风时出现。左旋膛线会使它们方向相反。" edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="风速" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="归零距离" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="枪管长度" edited="false" />
@@ -739,6 +740,9 @@
  <constant name="GMP_Cmd.kResetWindows" value="重置窗口位置(_W)" edited="false" />
  <constant name="GMP_Cmd.kRestartNow" value="立即重新启动" edited="false" />
  <constant name="GMP_Cmd.kResultValues" value="选择要显示的结果(_A)…" edited="false" />
+ <constant name="GMP_Cmd.kResultsLeft" value="列在左侧(_E)" edited="false" />
+ <constant name="GMP_Cmd.kResultsMiddle" value="列在中间(_M)" edited="false" />
+ <constant name="GMP_Cmd.kResultsRight" value="列在右侧(_R)" edited="false" />
  <constant name="GMP_Cmd.kSave" value="保存(_S)" edited="false" />
  <constant name="GMP_Cmd.kSaveAs" value="另存为(_A)…" edited="false" />
  <constant name="GMP_Cmd.kSaveAsProject" value="将此窗口另存为项目(_E)…" edited="false" />
@@ -837,6 +841,7 @@
  <constant name="GMP_DbEdit.kUndoAsk" value="撤销 Gordon 一侧的最后一次更改？&#10;&#10;{0}&#10;({1})&#10;&#10;其文件将恢复为更改前的状态。" edited="false" />
  <constant name="GMP_DbEdit.kUndoChanged" value="此后已更改（手动更改，或之后对您自己条目的更改）：{0}。撤销也会恢复这些文件，因此之后的更改会丢失。" edited="false" />
  <constant name="GMP_DbEdit.kWrong" value="密码错误。" edited="false" />
+ <constant name="GMP_Drawing.kChamber" value="弹膛图纸" edited="false" />
  <constant name="GMP_Drawing.kChamberWindowTitle" value="弹膛图纸 – {0}" edited="false" />
  <constant name="GMP_Drawing.kNoCaliber" value="尚未选择口径。" edited="false" />
  <constant name="GMP_Drawing.kNoChamber" value="此口径尚无弹膛数值。" edited="false" />
@@ -1778,6 +1783,7 @@
  <constant name="GMP_Synth.kLiveDiagram" value="实时图表" edited="false" />
  <constant name="GMP_Synth.kLoadFactor" value="装药所用火药的值" edited="false" />
  <constant name="GMP_Synth.kLv" value="装填密度 (%25)" edited="false" />
+ <constant name="GMP_Synth.kMakersFiltered" value="搜索的制造商：{1} 家中的 {0} 家（按发射药数据库“制造商”筛选器中的勾选）。" edited="false" />
  <constant name="GMP_Synth.kMany" value="注意，已选择超过 {0} 个条目。处理可能需要很长时间。" edited="false" />
  <constant name="GMP_Synth.kMax" value="最大" edited="false" />
  <constant name="GMP_Synth.kMin" value="最小" edited="false" />

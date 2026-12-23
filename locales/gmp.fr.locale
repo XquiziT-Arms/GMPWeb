@@ -3,7 +3,7 @@
  <localization isocode="fr">
  <config name="lastEditGroup" value="" />
  <config name="lastEditName" value="" />
- <constant name="GMP.kAppTitle" value="GRTMultiPlatform" edited="false" />
+ <constant name="GMP.kAppTitle" value="GRTMultiPlatforme" edited="false" />
  <constant name="GMP.kCancel" value="Annule_r" edited="false" />
  <constant name="GMP.kChooseFromDb" value="Choisir dans la base de données…" edited="false" />
  <constant name="GMP.kNo" value="non" edited="false" />
@@ -26,12 +26,12 @@
  <constant name="GMP_App.kNoName" value="sans nom" edited="false" />
  <constant name="GMP_App.kOldImportMoved" value="GMP ouvre désormais la base de données de Charlie, fournie avec GMP. Votre ancienne copie importée a été conservée sous le nom « {0} » dans votre dossier utilisateur. Vos propres entrées ne sont pas concernées." edited="false" />
  <constant name="GMP_App.kProjectName" value="Projet" edited="false" />
- <constant name="GMP_App.kRecovered" value="GRTMultiPlatform s'est fermé de façon inattendue la dernière fois. Vos charges non enregistrées ont été sauvegardées sous :&#10;&#10;{0}" edited="false" />
+ <constant name="GMP_App.kRecovered" value="GRTMultiPlatforme s'est fermé de façon inattendue la dernière fois. Vos charges non enregistrées ont été sauvegardées sous :&#10;&#10;{0}" edited="false" />
  <constant name="GMP_App.kStartFailed" value="Une erreur s'est produite au démarrage : {0}" edited="false" />
  <constant name="GMP_App.kTranslocated" value="macOS exécute GRTMultiPlatform depuis une copie temporaire, il ne trouve donc pas la base de données ni les plugins à côté de l'application. Quittez, puis exécutez une fois ceci dans le Terminal, dans le dossier GRTMultiPlatform :&#10;&#10;    {0}&#10;&#10;et rouvrez l'application." edited="false" />
  <constant name="GMP_Appendix.kAddCharge" value="Charge" edited="false" />
  <constant name="GMP_Appendix.kAddShot" value="Tir" edited="false" />
- <constant name="GMP_Appendix.kAvg" value="moy" edited="false" />
+ <constant name="GMP_Appendix.kAvg" value="moyenne" edited="false" />
  <constant name="GMP_Appendix.kCard" value="{0} ({1} × {2} px, {3} Ko)" edited="false" />
  <constant name="GMP_Appendix.kChart" value="Graphique" edited="false" />
  <constant name="GMP_Appendix.kClose" value="Fermer" edited="false" />
@@ -63,9 +63,9 @@
  <constant name="GMP_Assist.kAeff_Angle" value="Angle de la section des rayures" edited="false" />
  <constant name="GMP_Assist.kAeff_B" value="Largeur de rayure (b)" edited="false" />
  <constant name="GMP_Assist.kAeff_Descr" value="Cet assistant calcule et/ou vérifie la section efficace.&#10;&#10;IMPORTANT : cette surface est fixée par les organismes de normalisation (par exemple la CIP). La valeur de la spécification du calibre peut donc différer de la surface obtenue en calculant avec les cotes de la spécification. Si vous connaissez les dimensions réelles, par exemple d'un canon polygonal, ou si le nombre de rayures n'est pas le nombre standard, ajuster la valeur peut améliorer les résultats." edited="false" />
- <constant name="GMP_Assist.kAeff_F" value="Diamètre des pleins (F)" edited="false" />
- <constant name="GMP_Assist.kAeff_LandHeight" value="Hauteur de cloison" edited="false" />
- <constant name="GMP_Assist.kAeff_LandWidth" value="Largeur de cloison" edited="false" />
+ <constant name="GMP_Assist.kAeff_F" value="Diamètre  (F)" edited="false" />
+ <constant name="GMP_Assist.kAeff_LandHeight" value="Hauteur du fond de rayure" edited="false" />
+ <constant name="GMP_Assist.kAeff_LandWidth" value="Largeur de fond de rayure" edited="false" />
  <constant name="GMP_Assist.kAeff_N" value="Nombre de rayures (N)" edited="false" />
  <constant name="GMP_Assist.kAeff_Result" value="Section efficace du canon (Aeff)" edited="false" />
  <constant name="GMP_Assist.kAeff_Round" value="Polygonal (lobes arrondis)" edited="false" />
@@ -83,10 +83,10 @@
  <constant name="GMP_Assist.kMc_Cancelled" value="Annulé." edited="false" />
  <constant name="GMP_Assist.kMc_Clear" value="Effacer" edited="false" />
  <constant name="GMP_Assist.kMc_Intro" value="Cet assistant vous permet de calculer la masse de poudre en fonction d'un autre paramètre, p. ex. le rapport de chargement ou une pression maximale. " edited="false" />
- <constant name="GMP_Assist.kMc_LoadRatio" value="Rapport de chargement" edited="false" />
+ <constant name="GMP_Assist.kMc_LoadRatio" value="Rapport volume/charge poudre" edited="false" />
  <constant name="GMP_Assist.kMc_MaxPressure" value="pression maximale" edited="false" />
  <constant name="GMP_Assist.kMc_Method" value="La masse de poudre est déterminée par une comparaison simple et approximative des valeurs limites et s'arrête dès qu'une des valeurs maximales indiquées est atteinte. Pour un calcul intelligent et précis, utilisez les fonctions de la recherche paramétrique de poudre et de la synthèse générique de tolérances." edited="false" />
- <constant name="GMP_Assist.kMc_MuzzleVelocity" value="Vitesse initiale" edited="false" />
+ <constant name="GMP_Assist.kMc_MuzzleVelocity" value="Vitesse initiale V0" edited="false" />
  <constant name="GMP_Assist.kMc_NoTarget" value="Définissez au moins une cible." edited="false" />
  <constant name="GMP_Assist.kMc_NotReached" value="Aucune cible n'est atteinte avec cette charge." edited="false" />
  <constant name="GMP_Assist.kMc_Pmax15" value="Pmax −15%25" edited="false" />
@@ -114,14 +114,14 @@
  <constant name="GMP_Assist.kPs_Descr" value="**La pression initiale** fixe le point de départ du calcul de balistique intérieure. Elle représente surtout la pression à laquelle le projectile se met en mouvement, la force nécessaire pour l'engager dans les rayures, le serrage du collet, le type d'amorce, les écarts entre lots de poudre et d'autres tolérances.&#10;&#10;**Le plus souvent**, la pression initiale sert à **ajuster la simulation sur des valeurs réellement mesurées**. Vous pouvez aussi utiliser l'**outil OBT** pour étalonner sur des mesures. Notez toutefois qu'un tel ajustement ne vaut alors que pour l'arme utilisée et la charge actuelle." edited="false" />
  <constant name="GMP_Assist.kPs_Magnum" value="Magnum" edited="false" />
  <constant name="GMP_Assist.kPs_Pistol" value="Pistolet/Revolver" edited="false" />
- <constant name="GMP_Assist.kPs_Pistol0" value="Balle blindée" edited="false" />
+ <constant name="GMP_Assist.kPs_Pistol0" value="Balle chemisée/blindée" edited="false" />
  <constant name="GMP_Assist.kPs_Pistol1" value="Balle en plomb" edited="false" />
  <constant name="GMP_Assist.kPs_Pistol2" value="Balle en plomb (tendre)" edited="false" />
  <constant name="GMP_Assist.kPs_PrimerType" value="Type d'amorce" edited="false" />
  <constant name="GMP_Assist.kPs_ProjectileType" value="Type de projectile" edited="false" />
  <constant name="GMP_Assist.kPs_Result" value="Pression initiale estimée" edited="false" />
  <constant name="GMP_Assist.kPs_Rifle" value="Carabine" edited="false" />
- <constant name="GMP_Assist.kPs_Rifle0" value="Balle blindée" edited="false" />
+ <constant name="GMP_Assist.kPs_Rifle0" value="Balle chemisée/blindée" edited="false" />
  <constant name="GMP_Assist.kPs_Rifle1" value="Balle en plomb (tendre)" edited="false" />
  <constant name="GMP_Assist.kPs_Rifle2" value="Balle en plomb (standard à cassant)" edited="false" />
  <constant name="GMP_Assist.kPs_Rifle3" value="Cuivre ou laiton massif, ou paroi épaisse" edited="false" />
@@ -169,7 +169,7 @@
  <constant name="GMP_AutoFit.kFailed" value="Le calcul n'a pas pu s'exécuter : {0}" edited="false" />
  <constant name="GMP_AutoFit.kFit" value="_Ajuster" edited="false" />
  <constant name="GMP_AutoFit.kFitWith" value="Modèles à ajuster :" edited="false" />
- <constant name="GMP_AutoFit.kFromDb" value="Départ de la poudre d'origine de la base de données : {0}." edited="false" />
+ <constant name="GMP_AutoFit.kFromDb" value="Départ de la poudre d'origine dans la base de données : {0}." edited="false" />
  <constant name="GMP_AutoFit.kFromLoad" value="{0} n'est pas dans les bases de données, l'outil part donc de la poudre de cette charge." edited="false" />
  <constant name="GMP_AutoFit.kFromUser" value="Départ de votre propre poudre de la base de données utilisateur : {0}." edited="false" />
  <constant name="GMP_AutoFit.kGap" value="Écart" edited="false" />
@@ -180,7 +180,7 @@
  <constant name="GMP_AutoFit.kHelp3" value="Comparez les prédictions avant et après l'ajustement. Si les deux modèles ont été ajustés, basculez le tableau de l'un à l'autre. Si elles vous conviennent, cliquez sur Utiliser cette poudre. Votre poudre d'origine reste telle quelle." edited="false" />
  <constant name="GMP_AutoFit.kKolbeAdded" value="Le Ba ajusté de Kolbe a été enregistré comme ligne utilisateur « {0} » de {1}." edited="false" />
  <constant name="GMP_AutoFit.kModelGordons" value="Gordon's" edited="false" />
- <constant name="GMP_AutoFit.kModelKolbe" value="Kolbe" edited="false" />
+ <constant name="GMP_AutoFit.kModelKolbe" value="Kolbe's" edited="false" />
  <constant name="GMP_AutoFit.kMuzzleHeader" value="Mesurée ({0})" edited="false" />
  <constant name="GMP_AutoFit.kNeedModel" value="Cochez au moins un modèle à ajuster." edited="false" />
  <constant name="GMP_AutoFit.kNeedTwo" value="Cochez au moins deux séries." edited="false" />
@@ -257,7 +257,7 @@
  <constant name="GMP_Ballistic.kRangeStep" value="Pas" edited="false" />
  <constant name="GMP_Ballistic.kRifle" value="Arme et lunette" edited="false" />
  <constant name="GMP_Ballistic.kRightHand" value="Rayures à droite" edited="false" />
- <constant name="GMP_Ballistic.kSightHeight" value="Hauteur de visée" edited="false" />
+ <constant name="GMP_Ballistic.kSightHeight" value="Hauteur de visée/lunette " edited="false" />
  <constant name="GMP_Ballistic.kSpinDrift" value="Dérive gyroscopique" edited="false" />
  <constant name="GMP_Ballistic.kSubsonic" value="{0} subsonique" edited="false" />
  <constant name="GMP_Ballistic.kSummaryMv" value="Vitesse initiale {0} {1}" edited="false" />
@@ -269,14 +269,15 @@
  <constant name="GMP_Ballistic.kTooManyRows" value="Trop de lignes : augmentez le pas ou raccourcissez la distance (1000 lignes au maximum)." edited="false" />
  <constant name="GMP_Ballistic.kTwist" value="Pas de rayure du canon" edited="false" />
  <constant name="GMP_Ballistic.kUseAltitude" value="Altitude" edited="false" />
- <constant name="GMP_Ballistic.kUsePressure" value="Pression de station" edited="false" />
+ <constant name="GMP_Ballistic.kUsePressure" value="Pression Baro de la station" edited="false" />
  <constant name="GMP_Ballistic.kWeight" value="Poids de la balle" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Vent venant de, en heures d'horloge (12 = vent de face, 3 = de droite) ; décochez pour des degrés" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Vent venant de" edited="false" />
+ <constant name="GMP_Ballistic.kWindNote" value="La dérive due au vent et la correction latérale incluent la dérive gyroscopique tant qu'elle est cochée, et Coriolis lorsqu'il est activé : elles ne sont donc pas nulles sans vent. Le saut aérodynamique déplace la chute, et seulement par vent de travers. Un pas à gauche les inverse." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Vitesse du vent" edited="false" />
- <constant name="GMP_Ballistic.kZero" value="Distance de réglage" edited="false" />
+ <constant name="GMP_Ballistic.kZero" value="Distance de réglage du zero" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Longueur du canon" edited="false" />
- <constant name="GMP_BlackPowder.kBoreDiameter" value="Diamètre de l'âme" edited="false" />
+ <constant name="GMP_BlackPowder.kBoreDiameter" value="Diamètre de l'âme du canon" edited="false" />
  <constant name="GMP_BlackPowder.kBulletType" value="Type de balle" edited="false" />
  <constant name="GMP_BlackPowder.kBulletWeight" value="Poids de la balle" edited="false" />
  <constant name="GMP_BlackPowder.kCartridge" value="Cartouche à poudre noire" edited="false" />
@@ -285,7 +286,7 @@
  <constant name="GMP_BlackPowder.kFormula" value="Formule" edited="false" />
  <constant name="GMP_BlackPowder.kGrain" value="gr" edited="false" />
  <constant name="GMP_BlackPowder.kGraphs" value="Graphiques" edited="false" />
- <constant name="GMP_BlackPowder.kGraphsTip" value="Graphiques de pression et de vitesse du modèle de Kolbe (nécessite le diamètre de l'âme)" edited="false" />
+ <constant name="GMP_BlackPowder.kGraphsTip" value="Graphiques de pression et de vitesse du modèle de Kolbe (nécessite le diamètre de l'âme du canon)" edited="false" />
  <constant name="GMP_BlackPowder.kGraphsTitle" value="Modèle de Kolbe : pression et vitesse" edited="false" />
  <constant name="GMP_BlackPowder.kInch" value="in" edited="false" />
  <constant name="GMP_BlackPowder.kKolbe" value="Modèle de Kolbe : {0} m/s ({1} ft/s), pic {2} bar ({3} psi)" edited="false" />
@@ -424,7 +425,7 @@
  <constant name="GMP_BringBack.kLoad" value="Charge" edited="false" />
  <constant name="GMP_BringBack.kName" value="Nom" edited="false" />
  <constant name="GMP_BringBack.kNew" value="Nouveau" edited="false" />
- <constant name="GMP_BringBack.kNewer" value="Modifié plus tard là-bas" edited="false" />
+ <constant name="GMP_BringBack.kNewer" value="Modifié plus tard " edited="false" />
  <constant name="GMP_BringBack.kNone" value="Tout décocher" edited="false" />
  <constant name="GMP_BringBack.kNotFound" value="Aucune donnée GMP n'a été trouvée dans {0}. Choisissez le dossier GRTMultiPlatform de la clé USB ou le dossier UserData qu'il contient." edited="false" />
  <constant name="GMP_BringBack.kNothing" value="Rien à rapatrier : {0} ne contient rien qui manque à cette copie ou qu'elle possède différemment." edited="false" />
@@ -453,10 +454,10 @@
  <constant name="GMP_BurnRate.kTitle" value="Tableau des vitesses de combustion des poudres - Appuyez sur F1 pour l'aide !" edited="false" />
  <constant name="GMP_BurnRate.kYourLoad" value="Votre charge : {0}" edited="false" />
  <constant name="GMP_Cad.kBarrel" value="Canon" edited="false" />
- <constant name="GMP_Cad.kBeginOfRifling" value="Début du rayage" edited="false" />
+ <constant name="GMP_Cad.kBeginOfRifling" value="Début des rayures" edited="false" />
  <constant name="GMP_Cad.kBreech" value="Culasse" edited="false" />
  <constant name="GMP_Cad.kCartridgeTitle" value="Cartouche (max.)" edited="false" />
- <constant name="GMP_Cad.kCaseHead" value="Culot de l'étui" edited="false" />
+ <constant name="GMP_Cad.kCaseHead" value="Culot de l'etuis" edited="false" />
  <constant name="GMP_Cad.kChamberTitle" value="Chambre (min.)" edited="false" />
  <constant name="GMP_Cad.kCollar" value="Collet" edited="false" />
  <constant name="GMP_Cad.kDate" value="Date" edited="false" />
@@ -467,9 +468,9 @@
  <constant name="GMP_Cad.kPressuresEnergy" value="Pressions, énergie" edited="false" />
  <constant name="GMP_Cad.kProjectile" value="Projectile" edited="false" />
  <constant name="GMP_Cad.kRevDate" value="Date rév." edited="false" />
- <constant name="GMP_Cad.kRifling" value="Rayage" edited="false" />
+ <constant name="GMP_Cad.kRifling" value="Rayure" edited="false" />
  <constant name="GMP_Cad.kScale" value="Échelle" edited="false" />
- <constant name="GMP_Cad.kStandard" value="Norme" edited="false" />
+ <constant name="GMP_Cad.kStandard" value="Standard" edited="false" />
  <constant name="GMP_Cad.kType" value="Type" edited="false" />
  <constant name="GMP_Calibration.kAbort" value="Abandonner" edited="false" />
  <constant name="GMP_Calibration.kAborted" value="Ajustement abandonné après {0} exécutions : le meilleur modèle obtenu est affiché." edited="false" />
@@ -510,7 +511,7 @@
  <constant name="GMP_Calibration.kFitDropped" value="Ajustement de {0} abandonné : une autre poudre a été choisie pendant son exécution." edited="false" />
  <constant name="GMP_Calibration.kFitted" value="Ajustement terminé après {0} exécutions : score {1}." edited="false" />
  <constant name="GMP_Calibration.kFitting" value="Ajustement : exécution {0} sur {1}, meilleur score {2}." edited="false" />
- <constant name="GMP_Calibration.kHint" value="Faites glisser les poignées Ba, z1 et z2, ou saisissez les valeurs. Maj-glisser z1 conserve a0." edited="false" />
+ <constant name="GMP_Calibration.kHint" value="Faites glisser les curseurs Ba, z1 et z2, ou saisissez les valeurs. Maj-glisser z1 conserve a0." edited="false" />
  <constant name="GMP_Calibration.kLocked" value="Verrouiller" edited="false" />
  <constant name="GMP_Calibration.kModelLog" value="{0} : {1}" edited="false" />
  <constant name="GMP_Calibration.kNoPressure" value="pas de pression" edited="false" />
@@ -528,7 +529,7 @@
  <constant name="GMP_Calibration.kSaveFirst" value="Enregistrez d'abord la charge : le calibrage de poudre travaille sur des fichiers de charge enregistrés." edited="false" />
  <constant name="GMP_Calibration.kSaveUserDb" value="Enregistrer dans la base de données utilisateur" edited="false" />
  <constant name="GMP_Calibration.kSaved" value="{0} : enregistré dans la base de données utilisateur." edited="false" />
- <constant name="GMP_Calibration.kSwitchAnyway" value="Afficher l'autre poudre" edited="false" />
+ <constant name="GMP_Calibration.kSwitchAnyway" value="Afficher autre poudre" edited="false" />
  <constant name="GMP_Calibration.kSwitchUnsaved" value="Le modèle n'est pas encore enregistré ni appliqué aux fichiers de charge. Afficher l'autre poudre et le perdre ?" edited="false" />
  <constant name="GMP_Calibration.kTitle" value="Analyse &amp; calibrage du modèle de poudre" edited="false" />
  <constant name="GMP_Calibration.kUndo" value="Annuler" edited="false" />
@@ -566,7 +567,7 @@
  <constant name="GMP_Cd.kF_descr" value="Description/Note" edited="false" />
  <constant name="GMP_Cd.kF_mby" value="Éditeur" edited="false" />
  <constant name="GMP_Cd.kF_sebert" value="Facteur de Sebert" edited="false" />
- <constant name="GMP_Cd.kF_standard" value="Norme" edited="false" />
+ <constant name="GMP_Cd.kF_standard" value="Standard" edited="false" />
  <constant name="GMP_Cd.kF_status" value="Statut" edited="false" />
  <constant name="GMP_Cd.kG_Barrel" value="Canon" edited="false" />
  <constant name="GMP_Cd.kG_Breech" value="Culasse" edited="false" />
@@ -584,7 +585,7 @@
  <constant name="GMP_Cd.kG_Neck" value="Collet de l'étui" edited="false" />
  <constant name="GMP_Cd.kG_PowderChamber" value="Chambre à poudre" edited="false" />
  <constant name="GMP_Cd.kG_Pressures" value="Pressions, énergie" edited="false" />
- <constant name="GMP_Cd.kG_Rifling" value="Début du rayage" edited="false" />
+ <constant name="GMP_Cd.kG_Rifling" value="Début des rayures" edited="false" />
  <constant name="GMP_Cd.kG_Shoulder" value="Cône d'épaulement" edited="false" />
  <constant name="GMP_Cd.kGordonsChanged" value="« {0} » a été modifié du côté de Gordon après que vous l'avez ouvert ici (ou la modification a été annulée). Le remplacer par cette version ?" edited="false" />
  <constant name="GMP_Cd.kImpossible" value="Semble physiquement impossible." edited="false" />
@@ -739,6 +740,9 @@
  <constant name="GMP_Cmd.kResetWindows" value="Réinitialiser les _positions des fenêtres" edited="false" />
  <constant name="GMP_Cmd.kRestartNow" value="Redémarrer maintenant" edited="false" />
  <constant name="GMP_Cmd.kResultValues" value="Choisir les résultats _affichés…" edited="false" />
+ <constant name="GMP_Cmd.kResultsLeft" value="Colonne à _gauche" edited="false" />
+ <constant name="GMP_Cmd.kResultsMiddle" value="Colonne au _centre" edited="false" />
+ <constant name="GMP_Cmd.kResultsRight" value="Colonne à _droite" edited="false" />
  <constant name="GMP_Cmd.kSave" value="Enregi_strer" edited="false" />
  <constant name="GMP_Cmd.kSaveAs" value="Enre_gistrer sous…" edited="false" />
  <constant name="GMP_Cmd.kSaveAsProject" value="_Enregistrer cette fenêtre comme projet…" edited="false" />
@@ -837,6 +841,7 @@
  <constant name="GMP_DbEdit.kUndoAsk" value="Annuler la dernière modification du côté de Gordon ?&#10;&#10;{0}&#10;({1})&#10;&#10;Ses fichiers reviennent à leur état d'avant." edited="false" />
  <constant name="GMP_DbEdit.kUndoChanged" value="Modifiés depuis (à la main, ou par une modification ultérieure de vos propres entrées) : {0}. L'annulation les rétablit aussi, ces modifications ultérieures sont donc perdues." edited="false" />
  <constant name="GMP_DbEdit.kWrong" value="Mot de passe incorrect." edited="false" />
+ <constant name="GMP_Drawing.kChamber" value="Dessin de la chambre" edited="false" />
  <constant name="GMP_Drawing.kChamberWindowTitle" value="Dessin de la chambre – {0}" edited="false" />
  <constant name="GMP_Drawing.kNoCaliber" value="Aucun calibre choisi pour l'instant." edited="false" />
  <constant name="GMP_Drawing.kNoChamber" value="Ce calibre n'a pas encore de valeurs de chambre." edited="false" />
@@ -970,8 +975,8 @@
  <constant name="GMP_Field.kprojectile_gTailDiaB" value="Diamètre de queue B" edited="false" />
  <constant name="GMP_Field.kprojectile_gTailType" value="Type de queue" edited="false" />
  <constant name="GMP_Field.kprojectile_gUBCS" value="Construction / Matériau" edited="false" />
- <constant name="GMP_Field.kprojectile_gdepth" value="Profondeur de sertissage" edited="false" />
- <constant name="GMP_Field.kprojectile_gfriction" value="Résistance de la balle" edited="false" />
+ <constant name="GMP_Field.kprojectile_gdepth" value="Profondeur de siegeage" edited="false" />
+ <constant name="GMP_Field.kprojectile_gfriction" value="Résistance/frottement de la balle" edited="false" />
  <constant name="GMP_Field.kprojectile_glen" value="Longueur du projectile" edited="false" />
  <constant name="GMP_Field.kprojectile_gpressure" value="Pression initiale" edited="false" />
  <constant name="GMP_Field.kprojectile_gtailh" value="Longueur/profondeur de la queue" edited="false" />
@@ -1778,6 +1783,7 @@
  <constant name="GMP_Synth.kLiveDiagram" value="Diagramme en direct" edited="false" />
  <constant name="GMP_Synth.kLoadFactor" value="Valeur de la poudre de la charge" edited="false" />
  <constant name="GMP_Synth.kLv" value="Rapport de chargement (%25)" edited="false" />
+ <constant name="GMP_Synth.kMakersFiltered" value="Fabricants recherchés : {0} sur {1}, selon les cases cochées dans le filtre Fabricant de la Base de données des poudres." edited="false" />
  <constant name="GMP_Synth.kMany" value="Attention, plus de {0} entrées ont été sélectionnées. Le traitement peut prendre très longtemps." edited="false" />
  <constant name="GMP_Synth.kMax" value="max" edited="false" />
  <constant name="GMP_Synth.kMin" value="min" edited="false" />

@@ -3,8 +3,8 @@
 "use strict";
 // GMP's report window (Load Data ▸ Report), help window (Help ▸ Documentation, F1) and About box. The server turns
 // the DokuWiki pages into HTML (Features/Reports.cs); this file shows them in one dialog with back/forward/home,
-// a design picker, GMP's Edit this Page (a dialog), Save as PDF… (the server writes GMP's PDF) and Print… (GMP's print preview,
-// js/printpreview.js).
+// a design picker, GMP's Edit this Page (a dialog), Save as PDF… and Print… (both the browser's own print of the shown
+// page: its print window has Save as PDF).
 (() => {
   const { el, call, notice, menu, state } = GMP;
 
@@ -20,8 +20,8 @@
     ui.design = el("select", { class: "rep-design", title: GMP.T("Web_ReportDesign", "Report design"), "aria-label": GMP.T("Web_ReportDesign", "Report design"),   // 01 W-10, final report 11
       onchange: e => load({ design: e.target.value }) });
     ui.edit = el("button", { onclick: () => edit() }, GMP.info()?.reportEdit || "Edit this Page");   // GMP's Report_Edit
-    ui.pdf = el("button", { onclick: () => savePdf() }, GMP.T("Report_SavePdf", "Save as PDF…"));
-    ui.print = el("button", { onclick: () => preview() }, GMP.T("Report_Print", "Print…"));
+    ui.pdf = el("button", { onclick: () => print(true) }, GMP.T("Report_SavePdf", "Save as PDF…"));
+    ui.print = el("button", { onclick: () => print(false) }, GMP.T("Report_Print", "Print…"));
     // GMP 0.1.434's Copy page (HelpWindow, help only): the shown page's text (the server's HelpViewModel.PageText) on the
     // clipboard; a refusal leaves it as it was, as GMP's CopyText does
     ui.copy = el("button", { onclick: () => GMP.tool.copy(page?.text ? Promise.resolve(page.text) : Promise.reject()) }, GMP.T("Help_CopyPage", "Copy page"));
@@ -261,19 +261,28 @@
   }
 
   // ---------- GMP's Save as PDF… and Print… ----------
-  // Save as PDF…: GMP's ReportViewModel.SavePdfCommand = the PDF at the print text size, a download named by GMP
-  async function savePdf() {
-    const s = state();
-    if (!page || mode !== "report" || !s) return;
-    const q = page.design ? "design=" + encodeURIComponent(page.design) : page.id ? "page=" + encodeURIComponent(page.id) : "";
-    try { GMP.tool.save(await call("GET", `api/s/${s.id}/report/pdf${q ? "?" + q : ""}`)); }
-    catch (e) { notice(e.message, "error"); }
-  }
-  // Print…: GMP's print preview window on this page (PrintPreviewViewModel), opened without a load gate
-  function preview() {
-    if (!page) return;
-    const args = mode === "help" ? { help: "1", page: page.id } : { load: state()?.id, page: page.id, design: page.design || "" };
-    GMP.tool.open("print-preview", args, { session: null });
+  // The browser's own print of the shown page (2026-12-23; was GMP's print preview and PDF writer on the server): only the
+  // page's text and pictures print (app.css, body.rep-printing), in the light colours, on white. Save as PDF… is the same
+  // print window, whose destination Save as PDF writes the file; the window's title is GMP's PDF file name (the load's name
+  // and the time), which browsers offer as the file name.
+  function print(pdf) {
+    if (!page || !dlg?.open) return;
+    if (pdf) notice(GMP.T("Web_PrintSavePdf", "In the print window, choose Save as PDF as the printer."));
+    const root = document.documentElement, theme = root.dataset.theme, title = document.title;
+    let done = false;
+    const restore = () => {
+      if (done) return;
+      done = true;
+      document.body.classList.remove("rep-printing");
+      if (theme == null) delete root.dataset.theme; else root.dataset.theme = theme;
+      document.title = title;
+    };
+    root.dataset.theme = "light";
+    document.body.classList.add("rep-printing");
+    document.title = mode === "report" && page.pdfName ? page.pdfName : page.title || title;
+    window.addEventListener("afterprint", restore, { once: true });
+    // the browser may show its window only after this returns (Safari, Firefox): the page stays set up until afterprint
+    setTimeout(() => window.print(), 0);
   }
 
   // ---------- about ----------
@@ -319,7 +328,7 @@
   // the menu keys (F1, Shift+F1, Ctrl+Shift+R) run through app.js's menu-key dispatcher like the other items
   document.addEventListener("keydown", e => {
     // GMP's ReportWindow / HelpWindow: Ctrl+P = Print… while the window is open
-    if ((e.ctrlKey || e.metaKey) && !e.shiftKey && e.key.toLowerCase() === "p" && dlg?.open && !document.querySelector("dialog.tool[open]")) { e.preventDefault(); preview(); }
+    if ((e.ctrlKey || e.metaKey) && !e.shiftKey && e.key.toLowerCase() === "p" && dlg?.open && !document.querySelector("dialog.tool[open]")) { e.preventDefault(); print(false); }
   });
 
   // GMP's Help.Topic for the report window: F1 on a report opens doku:report, on the help window itself nothing

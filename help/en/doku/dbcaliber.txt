@@ -1,0 +1,73 @@
+====== Cartridge database ======
+
+The cartridge database lists cartridges with their standard dimensions and pressure limits. Open it with **Extras ▸ Cartridge database**, or click "Choose from database..." in the caliber group of a load.
+
+GMP comes with the database of Gordon's Reloading Tool, kept up to date by Charlie: the ''Database'' folder next to the program (inside ''GRTMultiPlatform.app'' on macOS). A database imported with an earlier version of GMP was moved aside once by version 0.1.439, to the folder ''Database imported before 0.1.439'' in your user data (nothing is deleted), so that Charlie's database opens; your own entries are not affected. Entries you add yourself are kept apart, in your user database, and never change the file of Gordon's Reloading Tool.
+
+===== Finding a caliber =====
+
+  - Type in the search box. Every word you type must appear somewhere in the name, other names, standard, country or type of the cartridge. Upper and lower case do not matter.
+  - Use %%*%% for any text and %%?%% for one character. Example: %%.30*06%% finds ".30-06 Springfield".
+  - Leave the box empty to list everything.
+  - The line under the list shows the number of calibers in the database.
+
+Three filters above the list narrow it down by organization, type and origin. Click **Org.**, **Type** or **Origin** and check the groups you want to see: one, several or all. The number behind a group is how many calibers it has. At first everything is checked; uncheck **All** to start from nothing, then check only the groups you want. The filters work together with each other and with the search box, and a button with a filter in use is colored. Beside the filters you see how many calibers are listed now.
+
+The list is flat and sorted by name. Click a column header to sort by that column: name, organization, type, origin, date of creation, date of change. Click it again to turn the order around. A button in the info area opens the original data sheet (PDF) of the standard, if there is one.
+
+===== The two tabs =====
+
+^ Tab ^ Shows ^
+| Gordon's Reloading Tool Database | The database of Gordon's Reloading Tool and your own entries together. |
+| User Database | Only the entries you made. |
+
+===== Details =====
+
+Select a caliber to see its values on the right. Two tabs switch between the drawing of the **cartridge** and of the **chamber**. Click a dimension in the drawing to see its row in the value list. The values are shown in the unit set of your load.
+
+===== Using a caliber in your load =====
+
+When the window was opened from a load, select the caliber and click **Use in the load**. GMP fills the caliber group with the standard values. If the caliber has a stored case volume, GMP first asks whether to use it, because the stored volume is an average: your own fired cases will differ. Answer No to keep your own value. You can check "Do not show this warning again".
+
+When the window was opened from the Extras menu there is nothing to apply and the button reads **Close**.
+
+===== Your own calibers =====
+
+Calibers are created and edited in the [[en:doku:cartridgedesigner|Cartridge designer]], not in a table. In this window:
+
+  * **New** opens the designer with a blank cartridge.
+  * **Copy** stores any entry, those of Gordon's Reloading Tool too, in your user database under the name with "Copy1" added. This is the quickest way to start a variant of a standard cartridge.
+  * **Change in the Cartridge Designer…** opens the selected entry in the designer. It works for the entries of Gordon's Reloading Tool too. The plain **Edit** command is not offered for calibers; all editing is done in the designer. When you save an entry of the database of Gordon's Reloading Tool, GMP stores it as a new entry in your user database, with "Copy1" added to the name as long as you have not given it another name, and the entry of Gordon's Reloading Tool stays as it is. Only with **Edit database** on, on the first tab, does Save change the entry of Gordon's Reloading Tool itself, under its own name; **Undo last change on Gordon's side** takes it back. Your own entries are saved in place.
+  * **Delete** removes the selected entry of your own after a question. It is grayed out for the entries of Gordon's Reloading Tool.
+  * **File ▸ Import…** reads entries from an exchange file; an entry identical to one you have is skipped, and one with the same name but other values is added with "Copy1" in its name.
+  * **File ▸ Export all your own entries…** and **Export selected…** write entries to a file you can share. With **Edit database** on, **File ▸ Export all of Gordon's side…** saves the other tab, with the changes you made there, and **Export selected…** takes a single entry of it.
+
+  * **File ▸ Set datasheet link for all listed…** puts one link on every caliber the list shows. See below.
+  * **File ▸ Remove (SAAMI) from all listed names…** takes "(SAAMI)" off the end of the names of the SAAMI calibers the list shows. The Org. column still tells them apart from the CIP calibers of the same name. A name another SAAMI caliber already has stays as it is. A load saved with the old name still finds its caliber.
+  * **File ▸ Move all listed to Gordon's side…** is there while **Edit database** is on. It moves every entry of your own that the first tab lists to the database in one step, after a question. See below.
+
+All of these are also in the right-click menu of the list. A double click opens the entry in the designer, one of Gordon's Reloading Tool or your own.
+
+A name must be unique within its organization: a CIP and a SAAMI caliber may have the same name. If it is taken, GMP asks you for another one.
+
+===== One datasheet link for many calibers =====
+
+SAAMI publishes most of its drawings as booklets, one PDF for many cartridges. To give them all the same link:
+
+  - Use the filters and the search box until the list shows only the calibers that belong to the booklet. Check the number beside the filters.
+  - Choose **File ▸ Set datasheet link for all listed…** and paste the web address of the PDF or picture, starting with %%https://%%. The name of a file in the datasheet folder works too.
+  - GMP says how many calibers will change and how many have another link now. Answer Yes to change them.
+
+Both commands for all listed calibers change your own entries only. With Edit database on, the first tab changes the entries of Gordon's Reloading Tool as well, and **Undo last change on Gordon's side** takes the whole change back in one step.
+
+===== Starting a database of your own =====
+
+Without any database, GMP still lists the entries of your own. To turn them into a database:
+
+  - Choose **Extras ▸ Edit database…** and enter the password. GMP offers to start an empty database in your user folder. Answer OK; GMP restarts with Edit database on. Your own entries stay as they are.
+  - Open the Caliber database, first tab. Use the filters and the search box if you want to move only some of your calibers.
+  - Choose **File ▸ Move all listed to Gordon's side…** and answer Yes.
+
+The moved entries leave your own entries and are in the database from then on. **Undo last change on Gordon's side** takes the whole move back in one step. The Projectile and Propellant databases have the same command.
+
+GMP offers the empty database only when it finds none at all (a copy of GMP without its ''Database'' folder).

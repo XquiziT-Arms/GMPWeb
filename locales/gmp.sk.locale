@@ -273,6 +273,7 @@
  <constant name="GMP_Ballistic.kWeight" value="Hmotnosť strely" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Vietor od ako hodiny (12 = čelný vietor, 3 = sprava); zrušte začiarknutie pre stupne" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Vietor od" edited="false" />
+ <constant name="GMP_Ballistic.kWindNote" value="Vychýlenie vetrom a bočná korekcia zahŕňajú deriváciu, kým je zaškrtnutá, a Coriolisovu silu, keď je zapnutá, preto nie sú nulové ani za bezvetria. Aerodynamický skok posúva pokles, a to len pri bočnom vetre. Ľavotočivé drážkovanie ich obracia." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Rýchlosť vetra" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Nastrelovacia vzdialenosť" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Dĺžka hlavne" edited="false" />
@@ -739,6 +740,9 @@
  <constant name="GMP_Cmd.kResetWindows" value="_Obnoviť polohy okien" edited="false" />
  <constant name="GMP_Cmd.kRestartNow" value="Reštartovať teraz" edited="false" />
  <constant name="GMP_Cmd.kResultValues" value="_Vybrať, ktoré výsledky sa zobrazia…" edited="false" />
+ <constant name="GMP_Cmd.kResultsLeft" value="Stĺpec vľ_avo" edited="false" />
+ <constant name="GMP_Cmd.kResultsMiddle" value="Stĺpec v _strede" edited="false" />
+ <constant name="GMP_Cmd.kResultsRight" value="Stĺpec vp_ravo" edited="false" />
  <constant name="GMP_Cmd.kSave" value="Ulož_iť" edited="false" />
  <constant name="GMP_Cmd.kSaveAs" value="Uložiť _ako…" edited="false" />
  <constant name="GMP_Cmd.kSaveAsProject" value="Uložiť _toto okno ako projekt…" edited="false" />
@@ -837,6 +841,7 @@
  <constant name="GMP_DbEdit.kUndoAsk" value="Vrátiť poslednú zmenu na Gordonovej strane?&#10;&#10;{0}&#10;({1})&#10;&#10;Jej súbory sa vrátia do stavu pred ňou." edited="false" />
  <constant name="GMP_DbEdit.kUndoChanged" value="Odvtedy zmenené (ručne alebo neskoršou zmenou vašich vlastných záznamov): {0}. Vrátenie obnoví aj tieto, takže neskoršie zmeny sa stratia." edited="false" />
  <constant name="GMP_DbEdit.kWrong" value="Nesprávne heslo." edited="false" />
+ <constant name="GMP_Drawing.kChamber" value="Výkres komory" edited="false" />
  <constant name="GMP_Drawing.kChamberWindowTitle" value="Výkres komory – {0}" edited="false" />
  <constant name="GMP_Drawing.kNoCaliber" value="Zatiaľ nie je vybraný žiadny kaliber." edited="false" />
  <constant name="GMP_Drawing.kNoChamber" value="Tento kaliber zatiaľ nemá hodnoty komory." edited="false" />
@@ -1778,6 +1783,7 @@
  <constant name="GMP_Synth.kLiveDiagram" value="Živý diagram" edited="false" />
  <constant name="GMP_Synth.kLoadFactor" value="Hodnota pušného prachu nálože" edited="false" />
  <constant name="GMP_Synth.kLv" value="Pomer nálože (%25)" edited="false" />
+ <constant name="GMP_Synth.kMakersFiltered" value="Prehľadávaní výrobcovia: {0} z {1}, podľa začiarknutia vo filtri Výrobca v Databáze pušných prachov." edited="false" />
  <constant name="GMP_Synth.kMany" value="Pozor, bolo vybraných viac ako {0} položiek. Spracovanie môže trvať veľmi dlho." edited="false" />
  <constant name="GMP_Synth.kMax" value="max" edited="false" />
  <constant name="GMP_Synth.kMin" value="min" edited="false" />

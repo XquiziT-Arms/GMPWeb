@@ -1,0 +1,78 @@
+====== Propellant and charge ======
+
+This group describes the powder and how much of it you load. The powder constants come from the [[en:doku:dbpropellant|Propellant database]]. They describe how one powder lot burns, and the simulation depends on them. Do not edit them by hand unless you know what you are doing. A better way to match a powder to your own chronograph readings is Powder Calibration (Extras menu).
+
+===== Rows =====
+
+^ Row ^ Meaning ^ Unit ^ Tips ^
+| Choose from database... | Picks the powder. The row shows maker, product name and lot. | | Use **Add to DB** for a powder that is missing. |
+| Heat of explosion per mass (Qex) | Heat released per kilogram of powder. | kJ/kg | |
+| Isentropic exponent (k) | Property of the powder gas; it describes how the gas cools while it expands. | | |
+| Combustion coefficient (Ba) | How fast the powder burns (its vivacity). A larger value means faster burning. | | The main value to fit to measured velocities. |
+| Burn progression factor (a0) | Shape of the burn: whether the burning surface grows (progressive) or shrinks (degressive). | | |
+| Transition limit (z1), (z2) | The burnt fractions where the burn behavior changes. | | z1 is smaller than z2. |
+| Material density (Pc) | Density of a single powder grain. | kg/m3 | |
+| Bulk density (Pcd) | Density of the loose powder, as it lies in the case. | kg/m3 | Used for the load ratio. |
+| Powder temperature (Pt) | Temperature of the powder at the shot. | deg C | Powder burns faster when warm. |
+| Cold temp. coefficient (tcc), Hot temp. coefficient (tch) | How strongly the burn rate reacts to temperature below and above the reference temperature. | | A value of 0 means the standard value is used. Use the star ([[en:doku:assist-powdertempcoeff|Powder temperature coefficients]]) to find your own. |
+| Powder mass (mc) | The powder charge. | grain, gram | The star opens the [[en:doku:assist-powdermass|Powder mass assistant]]. |
+| Loading ladder steps | Number of charges in a ladder: 1 means off, 2 or more adds lighter charges. | | See the ladder in [[en:doku:outputfields|Results]]. |
+| Step size | Powder mass removed from the charge at each step of the ladder. | grain, gram | The star opens the ladder dialog, where the steps can be set automatically or by hand. |
+
+The database also stores two more constants that the grid does not list: the covolume of the powder gas (eta, in cm3/kg) and the second burn coefficient a1. They are filled in with the database entry and can be changed in the entry editor.
+
+===== Kolbe's model =====
+
+When Kolbe's model is on, extra rows appear below the choice row: the base and Ba of the powder, the gas values (γ and n), and the force with the heat of explosion (Qex) that goes with it. Force, Qex, γ and n follow from the base and cannot be typed. See [[en:doku:formalism|Calculation model]] for the models.
+
+The choice row then names the Kolbe value the load runs with: "Kolbe default", or the name of your User line. Click it to open the Kolbe powders list at this powder. In Gordon's model it opens the propellant database, as always. **Load Data ▸ Propellant…** opens the database in both models; while Kolbe's model is on, its powder details show Kolbe's values in place of the ones only Gordon's model uses, and with Compare on they show both.
+
+Kolbe's model does not use the powder constants of Gordon's Reloading Tool. While Kolbe's model is on and **Compare with Gordon's Reloading Tool** (under the toolbar's **Model** button) is off, the grid shows only what Kolbe's model uses: the base, Ba, gas values, force and Qex of Kolbe's model, Bulk density (Pcd, for the load ratio and the fill), Powder temperature with its coefficients, Powder mass and the loading ladder. Gordon's Qex, k, Ba, a0, z1, z2, Pc and the pressure exponent are hidden, and so are Initial pressure and Bullet resistance in the projectile group. Their values stay in the load and come back when you set the **Model** button to Gordon's or turn Compare on.
+
+==== Kolbe defaults and User lines ====
+
+The Kolbe powders list (**Model ▸ Kolbe powders…** in the toolbar, or a click on the choice row) has two kinds of lines:
+
+  * **Kolbe default.** The value GMP comes with, one for each powder. It is locked. Only someone with the Editor's password can change it, with **Extras ▸ Edit database…** on. **Back to starting value** puts a changed default back to the issued value, and needs no password.
+  * **User line.** A Ba of your own, with a name such as the rifle and the load, and marked with the User flag. A powder can have as many as you like. Powder Calibration saves its result as one, and **Add User line…** adds one by hand. You can change its name, base, Ba and note in the list, or delete it. Until you write a note of your own, the line shows the powder's note; emptying yours brings that one back.
+
+A new load starts on the Kolbe default. To use another line, select it and press **Use in the load**, or double-click it. The load then takes that line's base, Ba and name. Choosing the default takes them out again. If the line belongs to another powder, that powder comes into the load too. Undo takes the choice back in one step.
+
+When a powder has User lines and the load runs on the default, a line below the Ba row says so and offers your line, or opens the list when there are several.
+
+A load keeps the Ba it was given in its own file, so it gives the same results on another computer. Changing or deleting a User line never changes a load. If the load's Ba and your line with that name no longer agree, the line below the Ba row says so, with a button that takes your line's value.
+
+Typing a Ba or choosing a base in this group changes only this load. Emptying the box puts the load back on the Kolbe default; the box's tooltip says which value that is.
+
+A calibrated User line remembers the heat loss and covolume settings it was found with. When GMP is set differently, a note says so, because the Ba then no longer gives the measured speed.
+
+The Kolbe powders list saves the two kinds of lines in files of their own, as CSV files a spreadsheet opens:
+
+  * **Export User lines…** saves all your User lines, with their names, sources, settings and notes. Use it as a backup, or to take your lines to another computer. Everyone can use it, without a password. Delete the rows you don't want from the file before you import it, if you like.
+  * **Export defaults…** saves the Kolbe defaults, for example to check them.
+
+**Import…** takes either file and sees which one it is. From a file of User lines, you tick the lines you want, one by one or all at once. A line with the same powder and name as one of yours replaces it, and is not ticked when yours is newer. The Kolbe defaults and your loads stay as they are. A file of defaults changes only the defaults, after it has listed every change and you agree. Your User lines stay.
+
+==== Where the Kolbe defaults come from ====
+
+Most defaults come from published load data. They are fitted to the muzzle speeds of ten maximum loads per powder (fewer where the maker publishes fewer), with a case that is 95 to 105% full and at least 95% of the powder burnt; where a powder has too few of those, the nearest ones make up the ten. The data is, for the Hodgdon, IMR and Winchester powders in Kolbe's book, in Hodgdon's Annual Manuals of 2024 and 2017; for the Vihtavuori powders, in Vihtavuori's 2026 Reloading Guide; for Alliant Reloder 7, in the Lyman Reloading Handbook (44th edition, two loads); for Alliant's other powders, Ramshot's, Lovex's, ADI's, Reload Swiss's, Vectan's and Somchem's, in the load data these makers publish online (Alliant's 2023 Reloader's Guide, the Western Powders Handloading Guide 8th edition, Explosia's 2020 guide, the ADI Handloaders' Guide 6th edition, Reload Swiss's 2025 load data, Vectan's tables and Somchem's online load data). The book's other powders (Norma's, and a few without load data) start from Table A4.1 less 3%.
+
+GMP also has defaults for powders that are not in Kolbe's book but whose makers publish load data: most of Accurate's, RWS's and Shooters World's rifle powders, and a few of ADI's, Alliant's, Hodgdon's, IMR's, Lovex's, Somchem's, Vihtavuori's and Winchester's. They are fitted the same way, to load data only (Accurate's to the Western Powders Handloading Guide 8th edition, Hodgdon's, IMR's and Winchester's to Hodgdon's Annual Manuals of 2017 and 2024, RWS's to the load data on its website, Shooters World's to its Reload Guide of 2023), and the tip of the Ba value says that the powder is not in the book. A powder without load data from its maker has no default: each load gets its own seed.
+
+A powder with neither a default nor a User line is seeded from Gordon's Reloading Tool and marked "seeded from Gordon's Reloading Tool for this load". The seed belongs to this load and is saved with the load file, not with the powder. A powder without a default but with User lines uses the newest one in a new load until you choose another. A load that already runs on its seed stays on it until you choose a line.
+
+The note beside Ba says where the value came from; "(this load's)" or "(this load's, fitted)" is the load's own. Gordon's Reloading Tool keeps the load's own Ba in the "GMP fields" note.
+
+==== User lines from older versions ====
+
+Up to GMP 0.1.411 a powder had one Ba of your own, and it took the place of the default in every new load. These values are now User lines. A load that was saved with its own Ba keeps it. A load that never had one now runs on the Kolbe default, so its results can change; choose your line for it with the button below the Ba row.
+
+===== Optional rows =====
+
+^ Row ^ Meaning ^
+| Primer / Type | The primer you use. For your records and the report. |
+| Brass / Type | The brass you use. For your records and the report. |
+
+===== Safety =====
+
+Every simulation is only as good as its inputs. Powder lots differ, so a new lot always needs a new start with reduced charges. Read [[en:doku:safetynotes|Safety notes]] before you load.

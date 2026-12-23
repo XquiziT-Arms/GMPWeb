@@ -1,0 +1,43 @@
+====== Reports ======
+
+A report collects the inputs, the calculated results and the diagrams of one load on a page you can read, print or save as a PDF.
+
+===== Open the report =====
+
+Use the menu command "Show simulation report" or the report button in the toolbar. The report always shows the load that is open, for the ladder step that is selected.
+
+===== The report window =====
+
+^ Control ^ Use ^
+| Back, Forward | Go back and forth through the pages you visited. |
+| Home | Return to the start page of the report. |
+| Save as PDF | Write the report to a PDF file. The suggested file name is the load name plus the date and time. |
+| Print (Ctrl+P, on a Mac Cmd+P) | Open the print preview. |
+| Edit this Page | Change the text of the page you are looking at. See [[en:doku:report-info|Making your own report]]. |
+| Report design | Choose how the report tables look. |
+| Report Designer | Make or change a design. |
+
+The print preview has these controls: Text size, Zoom, Fit width, Fit page and Pages. The text size starts at 85 percent. For print, the diagrams are redrawn in light colors with dark lines on white.
+
+===== Report designs =====
+
+A design says which sections the standard report has, what their headings are, how many label and value pairs sit in one row, and how wide the label and value columns are in percent.
+
+  * The built-in design "GMP standard" cannot be changed. Duplicate it to start your own.
+  * Your own designs are saved as files with the ending ''.gmpreport'' in the ''reports'' folder of your user data.
+  * The Report Designer is opened from the report window.
+
+===== Pages =====
+
+The report is a set of linked pages. The first one is called ''report:start''. It leads to the compact and the full report, and to the drawings of the cartridge and the chamber. The pages are text. They use [[en:syntax|page syntax]] and [[en:doku:report-pragmas|placeholders]], which GMP replaces with the values of your load.
+
+===== Your own report in a load =====
+
+A load can carry its own report. Click "+" at the end of the tab row and choose "Add a report (in place of the standard one)". The report then opens from this page instead of the default one. See [[en:doku:report-info|Making your own report]].
+
+===== Related =====
+
+  * [[en:doku:report-info|Making your own report]]
+  * [[en:doku:report-pragmas|Report placeholders]]
+  * [[en:syntax|Page syntax]]
+  * [[en:doku:resulttabs|Result tabs]]

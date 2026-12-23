@@ -1,0 +1,62 @@
+====== Parametric powder search ======
+
+This window helps you answer the question "which other powders could I try for this load?" It has two jobs, which work together:
+
+  * **Search**: find powders in the database whose burn factors are close to those of a powder you name.
+  * **Synthesis**: for each powder on a list, work out the charge that best meets targets you set, such as a pressure range or a muzzle velocity.
+
+===== Opening it =====
+Choose **Extras ▸ Parametric powder search** or use the toolbar button of the same name. A load file must be open. The window starts from that load: its caliber, projectile, case, seating and its current powder are used. Shotshells are not supported by the synthesis.
+
+The window has three tabs: **Via powder data**, **Via shot development** and **Synthesis results**.
+
+===== Tab 1: Via powder data (search) =====
+This works like the [[en:doku:burnratechart|burn rate chart]], but you can set how close a match must be.
+
+  - **Search by**: choose the factor to compare. "Combined factor Brp" is the best choice for finding similar powders. "Progressivity Bp" and "Brisance Br" look at one side only.
+  - The box "Value of the load's powder" shows the number for the powder of your load. You can search around another powder instead.
+  - **Tolerance (per mille)**: how far away from that value a powder may be.
+  - **Range**: above and below, above only, or below only.
+  - **Powders**: all, database powders only, or only your own.
+  - **Manufacturers**: Find searches only the manufacturers ticked in the [[en:doku:dbpropellant|Propellant Database]]'s Manufacturer filter, so you can leave out the makers you can't buy. Change that filter to search more or fewer makers; while it leaves some out, a line under the boxes says how many are searched. Tick "Remember my settings" in the database window to keep the filter for the next start.
+  - Press **Find**. The matches appear in the list and the status line shows how many were found.
+  - **Add to shot development** moves the selected powders over to the second tab.
+
+A "similar" powder can still behave quite differently in your load. Each of them needs its own charge, and the second tab is made for that.
+
+===== Tab 2: Via shot development (synthesis) =====
+Here you set the targets. For each row you can give a minimum and a maximum; leave a value empty to leave that limit open.
+
+^ Target ^ Meaning ^
+| Pressure (Pmax) | Maximum pressure |
+| Velocity (v0) | Muzzle velocity |
+| Barrel time (BT) | Time in the barrel |
+| Bullet lead time (BLT) | Time from 10 % of the maximum pressure to the muzzle |
+| Load ratio (%) | How full the case is |
+| Burnt at muzzle, min (%) | Least share of the powder that has burnt when the bullet leaves |
+
+At least one of pressure, velocity, BT or BLT must be set. A field with an input error is framed in red.
+
+**Set a minimum load ratio.** Without one, the synthesis has to search through a large range of charges for each powder, which makes it much slower, especially with rifle calibers.
+
+Under the targets is the list of powders to develop. Use the list's context menu or the Delete button to remove entries. The live diagram on the right shows the calculation while it runs.
+
+Press **Start synthesis**. For every powder GMP calculates a shot with your load, compares the result with your targets, changes the charge and calculates again, until as many targets as possible are met together. A progress line shows which powder is being worked on, and **Cancel process** stops it. If you select a very large number of powders, GMP warns you that this can take a long time.
+
+Results can be filtered automatically. The "Discard results with..." boxes drop results whose pressure, velocity, BT, BLT, load ratio or burnt share lies outside your min or max.
+
+**Caution:** depending on the tolerance windows and the powders chosen, the charges found can exceed the allowed maximum pressure, or be meaningless or dangerous. Treat every result as a lead for further checking, never as a recipe. Test any new charge in the normal careful way and see [[en:doku:safetynotes|Safety notes]].
+
+===== Tab 3: Synthesis results =====
+Each finished powder is added to a list with charge, fill, pressure, velocity, energy, burnt share, efficiency, BT, BLT and recoil. Warnings such as over-pressure, a charge that is pressed, or a result outside the tolerance, are shown with the entry.
+
+  * Click an entry to see a short preview above the list; open its diagram for the full picture.
+  * **Sort by** pressure, velocity, BT or BLT, up or down.
+  * Delete removes an entry.
+  * BLT is marked invalid when the initial pressure is higher than 10 % of Pmax.
+
+===== File menu =====
+  * **Open configuration / Save configuration as**: store the search and target settings in a file, and load them later together with your load file.
+  * **Show the result list (plain text / HTML)…**: look at the list in a window.
+  * **Save the result list as plain text / HTML…**: save it. The HTML file holds all the diagrams inside it, so it is a single file that you can pass on.
+  * **Show results diagram…**.

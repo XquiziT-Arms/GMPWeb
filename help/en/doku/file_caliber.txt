@@ -1,0 +1,56 @@
+====== Caliber file ======
+
+A caliber file holds one or more cartridge specifications. The extension is **.caliber** or **.xml**. GMP writes this file when you export an entry from the [[en:doku:dbcaliber|Cartridge database]], and reads it when you import one.
+
+===== Layout =====
+
+The file is plain XML (UTF-8). The root element is ''GordonsReloadingTool''. Inside it, each cartridge is one ''caliberfile'' block. Every value is one ''var'' line with a ''name'' and a ''value''.
+
+<code>
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<GordonsReloadingTool>
+  <caliberfile>
+    <var name="cipname" value="Example%20Cartridge" />
+    <var name="L3" value="22.80" />
+    <var name="Pmax" value="1300.00" />
+    [...]
+  </caliberfile>
+</GordonsReloadingTool>
+</code>
+
+Rules:
+
+  * Text is written plain or URL-encoded (a space becomes ''%20'').
+  * Numbers use a dot as the decimal sign, never a comma.
+  * For several cartridges in one file, repeat the ''caliberfile'' block.
+  * Lengths are in millimeters, pressures in bar, energies in joule, the case volume in grains of water (grain H2O), angles in degrees.
+
+===== The most important values =====
+
+^ Name ^ Meaning ^
+| cipname | Name of the cartridge. |
+| altname | Other name for the same cartridge. |
+| standard | The standard the data come from (for example CIP). |
+| ciporigin, ciptype | Country of origin and type of the cartridge. |
+| cipdate, ciprevdate | Dates of the specification and of its last revision. |
+| cippdf | Datasheet URL: a web address (http or https) or a plain file name. See below. |
+| L3 | Case length. |
+| L6 | Overall cartridge length. |
+| V | Case volume, in grains of water. A value of 0 means it is not given. |
+| Pmax | Maximum permitted pressure. |
+| PK, PE | Two more pressure values of the specification, in bar. GMP only shows them in the values table of the caliber; the simulation does not use them. |
+| EE | Energy value of the specification, in joule. Shown only, not used in the calculation. |
+| c_F, c_Z | Barrel diameter over the lands (F) and over the grooves (Z). |
+| c_b_, c_N, c_u_ | Groove width (b), number of grooves (N) and twist length (u). |
+| c_Q | Effective cross section of the bore (Q), in mm². |
+| sebert | Sebert factor. |
+| L0, L1, L2, L4, L5, R, R1, R3, E, E1, Emin, f, beta, delta, alpha, P0, P1, P2, S, r1min, r2, H1, H2, G1, G2 and more | The dimensions from the drawing of the specification. A value of 0 or less means the dimension is not given: GMP leaves it out of the cartridge drawing and of the values table. |
+| c_ plus a name | The same kind of dimensions for the chamber (the c_ columns, for example c_L3, c_R1, c_P1). |
+| cdate, cby, mdate, mby | When the entry was created or changed, and by whom. |
+| origin, descr | Where the data came from, and a free note. |
+
+===== Datasheet =====
+
+GMP reads the datasheet from cippdf. If the file is already in the datasheet folder (in GMP's data folder, or next to the program), it opens at once. If it is not there and cippdf is a web address, GMP downloads it. A small window with a progress bar shows the download; GMP does not ask you first. When the download is done, the file opens in the program of your system for that file type. This works for PDFs and for pictures (jpg, png, gif, bmp, webp, tif). A web address that does not end in one of these file types, such as a Google Drive share link, or that leads to a web page opens in your browser instead, and no copy is kept. If cippdf is only a file name, GMP cannot download it: it shows a message that tells you the folders where to put the file.
+
+Not every cartridge uses every value. Open a file in a text editor to see exactly what it holds.

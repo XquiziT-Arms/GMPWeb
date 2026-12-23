@@ -1,0 +1,38 @@
+====== Projectile database ======
+
+The projectile database lists bullets with diameter, mass, length, tail data, ballistic coefficients and pressure values. Open it with **Extras ▸ Projectile database**, or click "Choose from database..." in the projectile group of a load.
+
+GMP comes with the database of Gordon's Reloading Tool, kept up to date by Charlie: the ''Database'' folder next to the program (inside ''GRTMultiPlatform.app'' on macOS). Bullets you add are kept in your user database and do not change the file of Gordon's Reloading Tool.
+
+===== Finding a bullet =====
+
+  - Type in the search box. Every word must appear in the maker, product name, lot, caliber, diameter, length, mass, construction, or in who made and changed the entry.
+  - Use %%*%% for any text and %%?%% for one character. Capitals do not matter. Example: %%sierra 168*%% .
+  - An empty box lists everything.
+  - The line under the list shows the number of projectiles.
+
+The list is grouped by maker, and a bullet is listed under its caliber. Click a maker to open or close it. While you search, all groups with a hit are open.
+
+When the window was opened from a load, a check box restricts the list to bullets with the diameter of your load, within 0.03 mm. Clear it to see all.
+
+Columns: name, caliber, diameter in mm, mass in grain, G1 and G7 coefficients, construction (UBCS), lot, date of creation and date of change. Click a header to sort.
+
+===== Using a bullet =====
+
+Select it and click **Use in the load** (**Close** if opened from the Extras menu). GMP copies diameter, mass, tail data, pressure, friction and ballistic coefficients into your load. If the entry has a stored length, GMP asks whether to use it, since lengths vary between lots. Answer No to keep your measured length.
+
+===== Your own bullets =====
+
+Use the **File** menu or the right-click menu:
+
+  * **New** opens the entry editor with empty fields.
+  * **Copy** makes a copy of any entry in your user database (name plus "Copy1"). Start here if a bullet is almost right.
+  * **Edit** changes one of your entries. A double click does the same. The entries of Gordon's Reloading Tool are read-only; copy first.
+  * **Delete** removes your entry, or all your entries below a selected maker or caliber row. The entries of Gordon's Reloading Tool stay.
+  * **Import…**, **Export all your own entries…** and **Export selected…** exchange entries as a file. **Export selected…** takes the selected entry, or all your entries below a selected maker or caliber row. With **Edit database** on it takes the entries of Gordon's Reloading Tool below that row too. If you searched, only the entries listed are exported.
+
+The editor shows the same rows as the load grid ([[en:doku:inputfields-projectile|Projectile]]), the tail type with its star assistant, a **Construction / Material** field with its chart button, and a box for notes. **Save** is grayed out while a value is red.
+
+Maker, name and lot together must be unique in the whole database. If they match another entry, change the name or the lot.
+
+You can also create an entry straight from a load: type the maker and name, open the menu of the projectile row and choose **Add to DB**.

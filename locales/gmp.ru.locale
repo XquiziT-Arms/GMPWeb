@@ -273,6 +273,7 @@
  <constant name="GMP_Ballistic.kWeight" value="Масса пули" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Ветер от как на часах (12 = встречный, 3 = справа); снимите флажок для градусов" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Ветер от" edited="false" />
+ <constant name="GMP_Ballistic.kWindNote" value="Снос ветром и боковая поправка включают деривацию, пока она отмечена, и Кориолис, когда он включён, поэтому они не равны нулю в безветрие. Аэродинамический джамп смещает понижение, и только при боковом ветре. Левый шаг нарезов меняет их направление." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Скорость ветра" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Дистанция пристрелки" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Длина ствола" edited="false" />
@@ -739,6 +740,9 @@
  <constant name="GMP_Cmd.kResetWindows" value="Сбросить положения _окон" edited="false" />
  <constant name="GMP_Cmd.kRestartNow" value="Перезапустить сейчас" edited="false" />
  <constant name="GMP_Cmd.kResultValues" value="_Выбор отображаемых результатов…" edited="false" />
+ <constant name="GMP_Cmd.kResultsLeft" value="Столбец _слева" edited="false" />
+ <constant name="GMP_Cmd.kResultsMiddle" value="Столбец по _центру" edited="false" />
+ <constant name="GMP_Cmd.kResultsRight" value="Столбец спр_ава" edited="false" />
  <constant name="GMP_Cmd.kSave" value="Со_хранить" edited="false" />
  <constant name="GMP_Cmd.kSaveAs" value="Сохранить _как…" edited="false" />
  <constant name="GMP_Cmd.kSaveAsProject" value="Сохранить _это окно как проект…" edited="false" />
@@ -837,6 +841,7 @@
  <constant name="GMP_DbEdit.kUndoAsk" value="Отменить последнее изменение на стороне Gordon?&#10;&#10;{0}&#10;({1})&#10;&#10;Его файлы вернутся к состоянию до него." edited="false" />
  <constant name="GMP_DbEdit.kUndoChanged" value="Изменены с тех пор (вручную или более поздним изменением ваших собственных записей): {0}. Отмена вернёт и их, поэтому эти более поздние изменения будут потеряны." edited="false" />
  <constant name="GMP_DbEdit.kWrong" value="Неверный пароль." edited="false" />
+ <constant name="GMP_Drawing.kChamber" value="Чертёж патронника" edited="false" />
  <constant name="GMP_Drawing.kChamberWindowTitle" value="Чертёж патронника – {0}" edited="false" />
  <constant name="GMP_Drawing.kNoCaliber" value="Калибр ещё не выбран." edited="false" />
  <constant name="GMP_Drawing.kNoChamber" value="Для этого калибра ещё нет значений патронника." edited="false" />
@@ -1778,6 +1783,7 @@
  <constant name="GMP_Synth.kLiveDiagram" value="Живая диаграмма" edited="false" />
  <constant name="GMP_Synth.kLoadFactor" value="Значение пороха снаряжения" edited="false" />
  <constant name="GMP_Synth.kLv" value="Коэфф. заполнения (%25)" edited="false" />
+ <constant name="GMP_Synth.kMakersFiltered" value="Производители в поиске: {0} из {1}, как отмечено в фильтре «Производитель» Базы порохов." edited="false" />
  <constant name="GMP_Synth.kMany" value="Внимание, выбрано более {0} записей. Обработка может занять очень много времени." edited="false" />
  <constant name="GMP_Synth.kMax" value="макс." edited="false" />
  <constant name="GMP_Synth.kMin" value="мин." edited="false" />

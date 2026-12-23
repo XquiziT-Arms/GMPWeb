@@ -1,0 +1,32 @@
+====== Black Powder Calculator ======
+
+Black powder burns very differently from smokeless powder, and no reliable internal-ballistics model exists for it. This tool therefore gives an estimate of the muzzle velocity, not a full simulation. It is meant for planning, and the result is only as good as the formula behind it.
+
+===== Opening it =====
+Choose **Extras ▸ Black Powder Calculator** or use the toolbar button of the same name. The window does not depend on a load file. It keeps your last inputs for the next time.
+
+===== Inputs =====
+^ Box ^ What to enter ^
+| Formula | Muzzle loader or Black Powder Cartridge |
+| Powder type | Goex Fg, FFg or FFFg |
+| Barrel Length | in inches |
+| Bullet weight | in grains |
+| Bullet type | Round ball, Round nose or Minié-ball (any of them may be used with either formula) |
+| Powder charge | in grains |
+| Bore diameter | in inches. Optional, see below |
+
+A box with something that is not a number above zero is marked.
+
+===== Result =====
+The velocity is calculated as soon as all boxes are filled and again after every change. It is shown in m/s and ft/s.
+
+The equations are based on the work of Don Miller (Black Powder Cartridge News, number 76, 2011), with forms for more bullet types. The powder factor of each grade is fitted to Miller's formula as given in Geoffrey Kolbe's book "Classical Internal Ballistics: For the Digital Age" (Pisces Press, 2025, eq. 9.71).
+
+===== Second estimate with the bore diameter =====
+If you also enter the **Bore diameter**, a second line appears. It comes from a numerical model of black powder combustion (the Kolbe model) and gives the muzzle velocity together with the peak pressure, in bar and psi. Comparing the two lines is a good plausibility check. If they are far apart, look at your inputs again.
+
+===== Graphs of the Kolbe model =====
+While the second line is shown, **Graphs** opens the Kolbe model in its own window with three graphs, as for a full simulation: pressure over time, pressure over bullet travel and velocity over bullet travel, from ignition to the muzzle. The pressure is the chamber pressure. Time is in milliseconds; travel, pressure and velocity follow **View ▸ Metric / Imperial**. The graphs follow every change in the calculator. Point at a graph to see the time, travel, velocity and pressure at that moment, marked on all three graphs. Drag to zoom or pan.
+
+===== Safety =====
+These are estimates. Never load black powder by an estimate alone. Follow the guidance for your firearm and see [[en:doku:safetynotes|Safety notes]].

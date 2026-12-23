@@ -1,0 +1,53 @@
+====== Optimal Barrel Time (OBT) ======
+
+===== The idea =====
+When a shot is fired, the pressure wave runs through the steel of the barrel. The barrel does not only whip up and down; its steel also swells and shrinks a tiny bit along its whole length, in time with that wave. This means the muzzle opening is slightly wider or narrower at different moments. The OBT idea says there are certain moments when the muzzle size is steady, and that a bullet which leaves the muzzle at one of those moments gets the same send-off every time. Such moments are called **nodes**.
+
+Be clear about what OBT is not: it is not about barrel whip or harmonics. It is only about the diameter of the muzzle at the moment the bullet leaves.
+
+GMP connects this to something it can calculate: the **Bullet Lead Time (BLT)**, the time the bullet spends in motion in the barrel, counted from 10 % of the maximum pressure. If the BLT of a load lands on a node, that load may shoot well. Because BLT changes with the powder charge (more powder, shorter time), you can move a load onto a node by changing the charge.
+
+The idea was published by Christopher Long in 2003.
+
+===== What the tool does for you =====
+  - It first adjusts the powder model so that the simulated velocity equals the velocity you measured. Without this you would have to tune the powder numbers k and Ba by hand until they fit.
+  - It computes the nodes for your barrel length.
+  - It finds the charge whose BLT hits the node you pick.
+
+===== Why it can save time =====
+A node charge can be a good place to start your load work. Instead of a long ladder, you test around a small number of calculated charges. Experience reported by users is that you then vary the charge only a little, roughly 0.1 to 0.2 grains up or down. These are claims of the theory, not guarantees. Your own barrel decides.
+
+===== Before you start =====
+  * Open a load file with your real **barrel length**, the real projectile and a **starting charge**. Take a charge you trust, often in the lower to middle range of published loads.
+  * Shoot that charge over a chronograph and note the average velocity.
+  * The initial pressure must be lower than 10 % of Pmax. If it is not, the BLT is meaningless and the tool reports an error. Lower the initial pressure in the load and try again.
+  * Calibration works with GMP's own powder model. With Kolbe's model in use, the tool asks you to set the model to Gordon's with the **Model** button on the toolbar, or to use **Extras ▸ Powder Calibration…**, which fits Kolbe's Ba to the measured velocities of several load files at once.
+
+===== Opening it =====
+Choose **Extras ▸ Optimal Barrel Time (OBT)** or use the toolbar button of the same name. The tool works on a copy of your load and never changes the load itself.
+
+===== Step by step =====
+==== Page 1: inputs ====
+  - Check the **Barrel length** and the load shown.
+  - Enter the **Measured velocity** for this charge. If the load has a Measurements tab with this charge, the average velocity is filled in for you.
+  - If your chronograph was some distance away from the muzzle, enter the **distance from the muzzle to the middle of the chronograph** and the projectile's **BC (G1)**. The tool then works back to the **Muzzle velocity (recalculated)**.
+  - Press **Find OBT & adjust the charge (self-calibrating)**.
+
+==== Page 2: results ====
+  - The window shows the calibrated result: powder mass, maximum pressure, BLT, load ratio, burnt share, the powder values k and Ba and how much they had to move (deviation). Notes tell you if the calibration worked. A large deviation of k or Ba is flagged as an error: the measured velocity then does not agree well with the model, so check the load data and the measurement.
+  - Open the node list. It shows the nodes nearest to your BLT, each with its time and how far your load is from it, and whether you would need more or less powder.
+  - Check **include half-nodes** if you also want the points halfway between nodes. These are an extension of the original idea; some shooters report good groups there, and this may depend on the rifle.
+  - Select the node you want and press **Adjust the charge to the node**.
+  - The **Charge** that results is the powder mass that puts your BLT on that node. You can choose another node at any time and calculate again.
+  - **Save a copy of the .grtload file with the calibrated values** writes a new load with the calibrated powder model, so you can work with it. **Back** returns to page 1.
+
+===== Auto Fit: all your strings at once =====
+The OBT calibration fits the powder to one measured velocity. If the load has a Measurements tab with several charges, **Auto Fit…** (next to the Compute button on page 1) fits the powder to all of them at once. A window takes you through it in three steps, and nothing is saved until you say so.
+  - **Step 1: choose the strings.** Each row is one charge you shot, with the velocity you measured, the velocity the original powder predicts and the gap between them. Auto Fit always starts from the original powder in the database, even if the load already holds a fitted copy. The tool ticks the strings where the predictions follow the shape of your data. Untick any string shot with another powder lot, another barrel or at another temperature, and keep at least two. The chronograph distance and BC from page 1 are used to work each string back to the muzzle. Press **Fit**.
+  - **Step 2: fitting.** The tool changes Ba, a0 and k (and z1 and z2 when your strings have pressures) until the predicted velocities match your strings. This takes a minute or two. **Stop** cancels it and changes nothing.
+  - **Step 3: check the result.** The table and chart show the gaps before and after the fit, and a line tells you whether every ticked string is now close. The tool also lists what changed and the charge range to trust the fitted powder in: only the range you fitted. **Use this powder** saves it to your user database as "Powder name (fitted date)" and puts it in the load (Edit ▸ Undo takes it out again). Gordon's database is never changed. **Back** lets you change the ticks and fit again; **Don't use** closes the window without changing anything.
+Like the calibration, Auto Fit works only with GMP's own powder model, not with Kolbe's model. In Kolbe's model, use **Extras ▸ Powder Calibration…** instead: it fits the powder's Ba to the measured velocities of all the load files you add, with other cartridges and bullets too.
+
+Nodes above number 7 are less reliable, because the vibration in the barrel dies out and the echoes mix. GMP shows a note if you pick one. Pay attention to the warnings and error messages the tool shows.
+
+See also: [[en:faq:faq-obt-tool|OBT FAQ]], [[en:doku:assist-initialpressure|Initial pressure assistant]].

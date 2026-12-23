@@ -1,0 +1,64 @@
+======Chamber drawing: symbol reference======
+
+What each letter on the chamber sketch stands for.
+
+=====Bore=====
+
+^  Symbol  ^  Meaning  ^
+|  F  |  Bore diameter measured across the lands  |
+|  Z  |  Bore diameter measured across the grooves  |
+
+=====Chamber lengths=====
+
+^  Symbol  ^  Meaning  ^
+|  L1  |  Chamber depth at which diameter **//P2//** applies  |
+|  L2  |  Chamber depth at which diameter **//H1//** applies  |
+|  L3  |  Chamber depth at which diameter **//H2//** applies  |
+
+=====Breech end=====
+
+^  Symbol  ^  Meaning  ^
+|  R  |  Distance from the breech face back to the rear edge of the barrel  |
+|  R1  |  Breech recess diameter  |
+|  R2  |  Breech recess depth  |
+|  r  |  Radius blending into the chamber mouth  |
+|  R3  |  Diameter ahead of the recess, for belted cartridges  |
+
+=====Body of the chamber=====
+
+^  Symbol  ^  Meaning  ^
+|  E  |  Distance from the breech face to the chamber entrance  |
+|  P1  |  Chamber diameter at its entrance, or at distance **//E//**  |
+|  P2  |  Chamber diameter where the shoulder cone starts, at distance **//L1//**  |
+
+=====Shoulder cone=====
+
+^  Symbol  ^  Meaning  ^
+|  α  |  Cone angle  |
+|  S  |  Distance to the point where the cone ends  |
+|  r1max  |  Largest radius at the end of diameter **//P2//**  |
+|  r2  |  Radius where the cone meets the neck section  |
+
+=====Neck section=====
+
+^  Symbol  ^  Meaning  ^
+|  H1  |  Diameter where the neck section starts (depth **//L2//**)  |
+|  H2  |  Diameter at the far end of the neck section (depth **//L3//**)  |
+
+=====Throat=====
+
+^  Symbol  ^  Meaning  ^
+|  G1  |  Diameter where the throat starts  |
+|  α1  |  Angle of the step from **//H2//** down to **//G1//**  |
+|  h  |  Axial run of that step, **//H2//** to **//G1//**, at angle **//α1//**  |
+|  s  |  Axial run from **//H2//** to the point where diameter **//G1//** begins (freebore length)  |
+|  G  |  Axial run from **//H2//** to **//F//**  |
+|  i  |  Half-angle of the throat's taper  |
+
+=====Rifling=====
+
+^  Symbol  ^  Meaning  ^
+|  N  |  How many grooves  |
+|  b  |  Width of one groove  |
+|  Q  |  Usable cross-section of the bore  |
+|  u  |  Length of one full twist  |

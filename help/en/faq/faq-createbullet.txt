@@ -1,0 +1,20 @@
+====== Add a new bullet to your own database ======
+
+If your bullet is not in the projectile database, make your own entry.
+
+  - Open **Extras ▸ Projectile database**.
+  - Go to the **User Database** tab. To start from a similar bullet, select it and use **Copy**. For a completely new one, use **New**.
+  - Fill in the data. See [[en:doku:inputfields-projectile|Projectile input fields]] for each field and [[en:doku:dbprojectile|Projectile database]] for the window.
+  - Close the window and pick the new bullet in your load.
+
+==== Measure the bullet yourself ====
+
+Do not trust the length on the box. Measure a sample of your lot:
+
+  * the weight of several bullets (use the average),
+  * the total length of the bullet,
+  * the tail length and diameters, if it has a boat tail.
+
+The bullet length matters: it sets how much space is left in the case. A short error in length changes the calculated pressure noticeably.
+
+Optional values such as the ballistic coefficients, CBTO and BBTO are not needed for the pressure calculation. See [[en:faq:faq-cbto|CBTO]].

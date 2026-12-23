@@ -1,0 +1,23 @@
+====== The simulated and the measured velocity differ. What do I change first? ======
+
+You have entered the barrel, the cartridge and the bullet correctly, but the simulated muzzle velocity (V0) still differs from your chronograph. Change things in this order.
+
+==== 1. Small difference: the initial pressure ====
+
+Change **Initial pressure** (IP) until the simulated velocity equals the measured one. IP covers everything that holds the bullet back at the start: primer, how hard the bullet is seated, the grip of the case neck, the push into the rifling. The helper [[en:doku:assist-initialpressure|Assist - Initial Pressure]] gives a starting value.
+
+==== 2. Larger difference: the OBT tool ====
+
+Open **Extras ▸ Optimal Barrel Time (OBT)** and enter your measured velocity. The tool then changes the powder model (the combustion coefficient Ba and the isentropic exponent k) until the simulation fits. You can ignore the barrel-time (OBT) part when you only want to calibrate. Read [[en:faq:faq-obt-tool|Work with the OBT tool]].
+
+==== 3. Several loads, or a powder not in the database ====
+
+**Extras ▸ Powder Calibration…** fits a powder to many loads at once. See [[en:faq:faq-propellant-modeling|Calibrate a powder model with your own measurements]].
+
+==== Check the inputs first ====
+
+Before you tune anything, check the **fired** [[en:faq:faq-casevolume|case volume]], the bullet length and the seating depth. These are the usual causes of a large error.
+
+==== Revolvers: be careful ====
+
+Do not tune a revolver load with IP or with the OBT tool alone. Gas escapes through the gap between cylinder and barrel, and the program cannot know that. Tuning would hide the loss and the calculated pressure would come out too low. First enter the gap with **Load Data ▸ Gas leaks (pressure loss)…**; only then compare with your measurements.

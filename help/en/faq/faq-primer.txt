@@ -1,0 +1,13 @@
+====== Is there an input for the primer? ======
+
+For the calculation, no. The primer is not a number that the simulation uses. Its effect is covered by the **Initial pressure** (IP).
+
+==== What you can enter ====
+
+  * **Primer / Type** in the propellant data: for example "Federal 210M". It is only information. It is saved with the load and printed under the propellant in the simulation report. It does not change the result.
+  * **Initial pressure** (IP): the pressure at which the bullet starts to move. It depends on the primer, but also on how hard the bullet is seated and how tight the case neck holds it. [[en:doku:assist-initialpressure|Assist - Initial Pressure]] suggests a start value, which is only an estimate.
+  * **Primer Impulse Jump** in the gun data (meant for straight-wall cartridges): the distance the primer alone pushes the bullet before the powder is fully lit.
+
+==== Make the simulation match your gun ====
+
+Fire a few shots over a chronograph. Then change the initial pressure until the simulated velocity matches the measured one. If you have several loads, the same IP should fit them all. If a real load looks too hot in the simulation, check this value before you doubt the powder. See [[en:faq:faq-calibration|the calibration question]].

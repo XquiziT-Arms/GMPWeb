@@ -273,6 +273,7 @@
  <constant name="GMP_Ballistic.kWeight" value="탄두 중량" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="바람 방향을 시계 방향으로 표시(12 = 정면 바람, 3 = 오른쪽에서); 해제하면 각도로 표시" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="바람 방향" edited="false" />
+ <constant name="GMP_Ballistic.kWindNote" value="풍편과 좌우 보정에는 스핀 편류가 체크되어 있으면 스핀 편류가, 코리올리가 켜져 있으면 코리올리가 포함되므로 바람이 없어도 0이 아닙니다. 공력 점프는 낙차를 움직이며, 측풍이 있을 때만 생깁니다. 왼쪽 강선이면 방향이 반대가 됩니다." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="풍속" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="영점 거리" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="총열 길이" edited="false" />
@@ -739,6 +740,9 @@
  <constant name="GMP_Cmd.kResetWindows" value="창 위치 초기화(_W)" edited="false" />
  <constant name="GMP_Cmd.kRestartNow" value="지금 다시 시작" edited="false" />
  <constant name="GMP_Cmd.kResultValues" value="표시할 결과 선택(_A)…" edited="false" />
+ <constant name="GMP_Cmd.kResultsLeft" value="열을 왼쪽에(_E)" edited="false" />
+ <constant name="GMP_Cmd.kResultsMiddle" value="열을 가운데에(_M)" edited="false" />
+ <constant name="GMP_Cmd.kResultsRight" value="열을 오른쪽에(_R)" edited="false" />
  <constant name="GMP_Cmd.kSave" value="저장(_S)" edited="false" />
  <constant name="GMP_Cmd.kSaveAs" value="다른 이름으로 저장(_A)…" edited="false" />
  <constant name="GMP_Cmd.kSaveAsProject" value="이 창을 프로젝트로 저장(_E)…" edited="false" />
@@ -837,6 +841,7 @@
  <constant name="GMP_DbEdit.kUndoAsk" value="Gordon 쪽의 마지막 변경을 실행 취소하시겠습니까?&#10;&#10;{0}&#10;({1})&#10;&#10;해당 파일이 변경 전 상태로 돌아갑니다." edited="false" />
  <constant name="GMP_DbEdit.kUndoChanged" value="그 후 변경됨(직접 또는 사용자 항목의 이후 변경으로): {0}. 실행 취소하면 이 파일도 되돌아가므로 이후 변경 내용은 사라집니다." edited="false" />
  <constant name="GMP_DbEdit.kWrong" value="암호가 틀렸습니다." edited="false" />
+ <constant name="GMP_Drawing.kChamber" value="약실 도면" edited="false" />
  <constant name="GMP_Drawing.kChamberWindowTitle" value="약실 도면 – {0}" edited="false" />
  <constant name="GMP_Drawing.kNoCaliber" value="아직 구경을 선택하지 않았습니다." edited="false" />
  <constant name="GMP_Drawing.kNoChamber" value="이 구경에는 아직 약실 값이 없습니다." edited="false" />
@@ -1778,6 +1783,7 @@
  <constant name="GMP_Synth.kLiveDiagram" value="실시간 다이어그램" edited="false" />
  <constant name="GMP_Synth.kLoadFactor" value="로드 화약의 값" edited="false" />
  <constant name="GMP_Synth.kLv" value="충전율 (%25)" edited="false" />
+ <constant name="GMP_Synth.kMakersFiltered" value="검색하는 제조사: {1}곳 중 {0}곳 (화약 데이터베이스의 제조사 필터에서 선택한 대로)." edited="false" />
  <constant name="GMP_Synth.kMany" value="주의: {0}개가 넘는 항목이 선택되었습니다. 처리에 매우 오랜 시간이 걸릴 수 있습니다." edited="false" />
  <constant name="GMP_Synth.kMax" value="최대" edited="false" />
  <constant name="GMP_Synth.kMin" value="최소" edited="false" />

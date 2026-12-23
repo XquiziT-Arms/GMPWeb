@@ -1,0 +1,36 @@
+====== How close is the simulation to a real shot? ======
+
+A simulation is a calculation, not a measurement. Do not expect it to hit the chronograph exactly with the first try. How close it comes depends mostly on how well you measured your inputs.
+
+==== Without calibration ====
+
+"Calibration" here means: you adjust the initial pressure, or the powder model's Ba and k with the OBT tool, until the simulated velocity equals a measured one. Before such a step, the difference between simulated and measured velocity is rated like this:
+
+^ Cartridge ^ Excellent ^ Very good ^ Good / acceptable ^
+| Rifle | up to 3 % | up to 5 % | under 10 % |
+| Pistol | up to 6 % | up to 10 % | under 20 % |
+
+A pistol case holds much less powder, so every small error weighs more. That is why its limits are wider.
+
+If you use the database values for everything (for example the average case volume and the catalogue bullet length) and never check them, expect a worse result.
+
+==== Why real loads vary ====
+
+Even with good components, the real shot is not the same every time. Typical sizes of the effects, as a share of the velocity or pressure:
+
+^ Cause ^ Typical size ^
+| Powder, lot to lot | 1 to 2 % or more |
+| Case volume | 1.5 % or more |
+| Loading tools and method | 1.5 % or more |
+| Bullet length | up to 3 % |
+| Bullet weight | about 1 % |
+| Unusual bullet design or material | 1 to 10 % or more |
+| Temperature, humidity | 1 to 5 % |
+| Barrel and gun wear | 1 to 2 % or more |
+| Chronograph | up to 5 % |
+| Primer | 1 to 2 % |
+| Bullet moved forward by the primer before the powder is lit (straight-wall cases, large bores) | up to 10 % |
+
+==== What to take from this ====
+
+When several of these add up in the wrong direction, the real result can be far from the calculation. That is why you should start a new load development at 25 % below the calculated maximum pressure, or lower, and work up. Use the simulation as a tool next to careful loading, not instead of it.

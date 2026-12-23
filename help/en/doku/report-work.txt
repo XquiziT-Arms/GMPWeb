@@ -1,0 +1,83 @@
+====== Work placeholders ======
+
+The source ''work'' reads the inputs of the open load. Each name is an input field. The value is written in the unit of the field, unless you ask for another unit of the same kind.
+
+  * ''~~work.oal~~'' gives the cartridge length in the field's own unit.
+  * ''~~work.oal("0.00 in")~~'' gives it with two decimals, in inches.
+
+Names are not case sensitive. For the format and unit part see [[en:doku:report-formatstring|Format strings]].
+
+===== Special names =====
+
+These names are built by GMP and do not map to one field.
+
+^ Name ^ Gives you ^
+| ProjectileName | The text in the ProjectileName field. If that is empty, the maker and name of the projectile. |
+| PropellantName | The maker and product name of the propellant. |
+| ifladder | The text " (Loading ladder)" when the load has ladder steps, otherwise nothing. |
+| ladderlist | The main charge and all step charges, separated by commas. The selected step is underlined and bold. Without a ladder it is the main charge only. |
+| mc | The charge of the selected ladder step. It takes a format and a unit. |
+| primer, brass, roundcount, tuner | The text you entered for these. |
+| cbto, bbto | The measured length, blank until you enter a value above zero. |
+| gdepthc | The guided seating depth. |
+| vb | The effective case volume, which is the free volume of the seated cartridge. |
+
+===== Caliber names =====
+
+CaliberName, oal, caselen, casevol, Dz, Aeff, pMaxZul, sebert, ps and shotshell. See [[en:doku:report-caliber|Caliber placeholders]] for what they mean.
+
+===== Gun names =====
+
+GunName, xe (barrel length), twistlen (twist length), mgun (gun weight), gjump (primer impulse jump, for straight-wall cartridges), roundcount and tuner.
+
+===== Projectile names =====
+
+^ Name ^ Meaning ^
+| ProjectileName | Name of the projectile. |
+| mname, pname | Maker and product. |
+| lotid | Lot number. |
+| Dbul | Projectile diameter. |
+| mp | Projectile mass. |
+| gdepth | Seating depth. |
+| glen | Projectile length. |
+| gpressure | Initial pressure of the shot start. |
+| gtailh | Tail length or depth. |
+| gTailDiaA, gTailDiaB | Tail diameters A and B. |
+| gTailType | Tail type. |
+| g1bc, g7bc | Ballistic coefficients G1 and G7. |
+| gUBCS | Construction and material (a UBCS code, for information only). |
+| gfriction | Bullet resistance. |
+| cbto, bbto | Cartridge base to ogive and base to ogive measures. |
+
+Note: the names ''mname'', ''pname'' and ''lotid'' exist for the projectile and for the propellant. With ''work'' you always get the projectile one. To get the propellant one, use ''propellant.mname'' and so on.
+
+===== Propellant names =====
+
+^ Name ^ Meaning ^
+| mname, pname, lotid | Maker, product and lot. |
+| Ba | Burn-up coefficient (the vivacity of the powder). |
+| Qex | Specific explosive heat. |
+| k | Isentropic exponent. |
+| a0, a1 | Progressive and degressive coefficients of the burn-up function. |
+| z1, z2 | Limits where the burn-up function changes its stage. |
+| eta | Covolume of the powder gases. |
+| pc | Material density of the powder. |
+| pcd | Bulk density of the powder. |
+| pt | Powder temperature the coefficients refer to. |
+| tcc, tch | Temperature coefficients, cold and hot. See [[en:doku:assist-powdertempcoeff|Temperature coefficients]]. |
+| mc | Charge mass. |
+| laddercnt | Number of ladder steps. |
+| laddermc | Step size of the ladder. |
+| primer, brass | Primer and brass texts. |
+
+See [[en:doku:inputfields-propellant|Propellant input fields]] for the meaning of each value.
+
+===== Panel sources =====
+
+The sources ''gun'', ''projectile'' and ''propellant'' read the same inputs as the panels show them. Text stays as typed, a flag becomes Yes or No, a choice gives its name, and CBTO and BBTO are blank if you did not enter them. The argument is a number of decimals only, for example ''~~projectile.mp(2)~~''.
+
+===== Related =====
+
+  * [[en:doku:report-pragmas|Report placeholders]]
+  * [[en:doku:report-formatstring|Format strings]]
+  * [[en:doku:inputfields|Input fields]]

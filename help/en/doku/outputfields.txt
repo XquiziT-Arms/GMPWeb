@@ -1,0 +1,57 @@
+====== Results and result values ======
+
+The Results tab shows what the simulation calculated for the current load. From top to bottom it holds a heading with a short summary of the load, the list of result values, the charge ladder (if switched on) and the diagram.
+
+===== Heading =====
+
+The heading names the caliber, bullet and powder and repeats the key measures: case length (L3/CL), cartridge length (L6/OAL), seating depth, bullet length and case volume. You can change its text with **View ▸ Results & diagram ▸ Choose which results are shown…**. The dialog has Add menus for the placeholders.
+
+===== Result values =====
+
+Which values appear is up to you. The same dialog has a text box with the value names, one per line, and a blank line starts a new column. Press Reset to get the standard list back. The units can be switched with **Change Units** in that menu.
+
+^ Value ^ Meaning ^
+| maximum pressure | Highest gas pressure in the simulation. Compare it to the max. allowed pressure of the caliber. |
+| Muzzle pressure | Gas pressure at the moment the bullet leaves the barrel. |
+| Projectile energy | Kinetic energy of the bullet at the muzzle. |
+| Muzzle velocity | Speed of the bullet at the muzzle. Compare it to your chronograph. |
+| Barrel time, total (BT) | Time the bullet needs from start to muzzle. |
+| Barrel time from 10% pmax (BLT) | Time from the moment the pressure reaches 10 % of its peak until the bullet is at the muzzle. |
+| Optimal Barrel Time (OBT) | The nearest barrel time at which the muzzle is calmest, with the node number. See [[en:doku:obtconcept|OBT concept]]. |
+| Gas outflow velocity | Speed of the gas leaving the muzzle. |
+| Projectile spin (muzzle RPM) | Rotation of the bullet at the muzzle. It needs the twist length. |
+| Recoil energy | Energy the gun gets from the shot. It needs the gun weight. |
+| Recoil force, Recoil velocity | Force and speed of the recoil. |
+| Overall impulse, Projectile impulse, Propellant impulse | Momentum of the whole shot, of the bullet and of the powder gas. |
+| IPSC factor | Bullet mass in grain times muzzle velocity in feet per second, divided by 1000. |
+| MIP factor | Bullet mass in gram times muzzle velocity in m/s, divided by 10. |
+| Load ratio | Powder charge compared to the space in the case. Above 100 % the powder is compressed. |
+| Burn ratio (burnt propellant) | Share of the powder that has burnt when the bullet leaves the barrel. |
+| Effective efficiency rate | Bullet energy at the muzzle divided by the heat energy of the powder charge. |
+| Burnout position, Burnout time | Where in the barrel, and when, the powder is burnt up. |
+
+===== Warnings =====
+
+GMP prints a warning under the values when something looks wrong, for example:
+
+  * the pressure is at or above the maximum allowed pressure, or close to it,
+  * the powder charge is too large for the case or too small to burn well,
+  * the powder does not burn out in the barrel,
+  * the guided seating depth is too small,
+  * the case is not full (load ratio below 0.9).
+
+Take every warning seriously. A load shown with the overpressure message must not be loaded.
+
+===== Charge ladder =====
+
+If **Loading ladder steps** is 2 or more (see [[en:doku:inputfields-propellant|Propellant and charge]]), the Results tab lists the main load and the lighter charges with their pressure, velocity and load ratio. The arrow button turns the order around: lowest or highest charge first. Select a step to bring its curves forward in the diagram.
+
+===== Diagram =====
+
+The diagram plots pressure and velocity against bullet travel. A button switches the horizontal axis between bullet travel and time. Energy can be shown too.
+
+  * Colored bands mark the pressure range: above the max. allowed pressure, 15 % below it and 25 % below it.
+  * Marks show the peak pressure (Pmax), the transition points z1 and z2 of the burn, the points where the pressure is 10 % and 95 % and the burnout.
+  * Chronograph or pressure-trace data can be laid over the curves: menu entry **Overlay GRTrace/PressureTrace II file**.
+
+You can show a printable report with **Show simulation report**, save the values with **Export results as…** or export the results diagram as a picture. See [[en:doku:report|Reports]] and [[en:doku:resulttabs|Result tabs]].

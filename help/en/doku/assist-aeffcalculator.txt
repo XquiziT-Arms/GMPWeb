@@ -1,0 +1,43 @@
+====== Effective cross-section (Aeff) assistant ======
+
+Aeff is the area that the gas pressure pushes on while the projectile travels down the barrel. It is a single number, but it comes from the shape of the bore: how wide the grooves are, how many there are, and how deep they cut. This assistant works Aeff out from your own bore measurements.
+
+===== Why use it =====
+A caliber specification usually lists an Aeff that comes from the standard (for example CIP). That figure is correct for a standard barrel, but it is not always the barrel you shoot. Use the assistant when:
+  * your barrel is polygonal, or
+  * your barrel has a different number of grooves than the standard assumes, or
+  * you have measured the bore and want the calculation to follow your numbers.
+
+If the caliber specification contains an Aeff, the assistant shows it as "Specification value" so you can compare it with your own result.
+
+===== Opening it =====
+There are two ways:
+  * Click the star next to the field **eff. cross section** in the input list.
+  * Use the toolbar button "Effective bore area calculator (barrel)".
+
+The boxes start filled with the bore values stored in the current load, so you only change what differs.
+
+===== Inputs =====
+^ Box ^ Meaning ^
+| Shape | Standard (lands and grooves), Polygonal (rounded lobes) or Polygonal (flat sides) |
+| Grooves diameter (Z) | Diameter measured at the bottom of the grooves |
+| Lands diameter (F) | Diameter measured across the lands |
+| Groove width (b) | Width of one groove |
+| Groove count (N) | How many grooves the barrel has |
+
+Lengths are shown in the length unit that your Barrel diameter field uses (mm or inches).
+
+===== Results =====
+Three values are worked out beside the inputs and are for information only:
+  * the groove section angle,
+  * the width of a land,
+  * the height of a land.
+
+The last box, **Effective bore area (Aeff)**, is the result. It is recalculated each time you change a box. As long as an input is empty or unusable, the result box keeps its last value.
+
+A box turns red when its value cannot be right, for example when the lands diameter is not smaller than the grooves diameter, or when the grooves are so wide that no land is left.
+
+===== Using the result =====
+Press **Apply**. GMP writes Aeff into the load and also stores the bore values (Z, F, b and N) in the load's caliber data. **Cancel** closes the window and changes nothing. Apply stays gray while any box is red.
+
+See also: [[en:doku:cartridgedesigner|Cartridge Designer]], [[en:doku:inputfields-caliber|Caliber input fields]].

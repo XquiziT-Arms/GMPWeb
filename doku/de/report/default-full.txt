@@ -1,0 +1,46 @@
+======~~file.Caption~~======
+
+Quelldatei: //"~~file.path~~"//
+
+=====Ergebnisse (~~work.mc~~)=====
+
+^  Spitzendruck (Pmax)  |  ~~result.MaxPressure("-#")~~  ^  Mündungsdruck (P0)  |  ~~result.MuzzlePressure("-#")~~  |
+^  Mündungsgeschwindigkeit (V0)  |  ~~result.MuzzleVelocity("-#")~~  ^  Mündungsenergie (E0)  |  ~~result.MuzzleEnergy("-#")~~  |
+^  Laufzeit (BT)  |  ~~result.BarrelTime("#.0000")~~  ^  Geschossdurchlaufzeit bis 10 % Pmax (BLT)  |  ~~result.BulletLeadTime("#.0000")~~  |
+^  Optimale Laufzeit (OBT)  |  ~~result.OBT("#.0000")~~  ^  Ladeverhältnis  |  ~~result.LoadRatio("-#.0%")~~  |
+^  Umgesetzter Ladungsanteil  |  ~~result.BurnRatio("-#.0%")~~  ^  Rückstoßenergie  |  ~~result.RecoilEnergy~~  |
+^  IPSC/BDS-Faktor  |  ~~result.IPSCFactor~~  ^  MIP-Faktor  |  ~~result.MIPFactor~~  |
+
+=====Ladung=====
+
+====Patrone====
+
+|  Kaliber  |  ~~work.CaliberName~~  |
+|  Hülsenvolumen  |  ~~work.casevol~~  |
+|  Hülsenlänge (L3/CL)  |  ~~work.caselen~~  |
+|  Gesamtlänge (L6/OAL)  |  ~~work.oal~~  |
+|  CBTO  |    |
+
+====Geschoss====
+
+|  Geschoss  |  ~~work.ProjectileName~~  |
+|  Geschosslänge  |  ~~work.glen~~  |
+|  Setztiefe  |  ~~work.gdepth~~  |
+
+====Treibladung====
+
+|  Treibladung  |  ~~work.mc~~, ~~work.PropellantName~~  |
+|  Ladeleiter  |  ~~work.ladderlist~~  |
+
+=====Patronenzeichnung=====
+
+{{ ~~caliber.drawing.png~~?360x360 }}
+
+=====Kurven=====
+
+{{~~result.diagramcurves.png~~?100%}}
+
+//Reiter des Ergebnisfensters, bei denen **Im Report anzeigen** angehakt ist, werden unten in der Reihenfolge der Reiter ausgegeben.//
+
+~~PrinterPageBreak~~
+~~result.Tabs~~

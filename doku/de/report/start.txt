@@ -1,0 +1,12 @@
+======Reports======
+
+Jede der folgenden Seiten ist ein fertiger Report, der mit den Werten der geöffneten Ladung gefüllt wird.
+
+  * [[report:default-full|Ausführlicher Report (mit Anhang)]]
+  * [[report:default-compact|Kompakter Report]]
+
+=====Eigene Reports=====
+
+Ein Report kann in der Ladungsdatei gespeichert werden. Klicken Sie im Ergebnisfenster auf den Reiter "+", wählen Sie **Custom-Report hinzufügen** und bearbeiten Sie dann den Seitentext.
+
+**Siehe auch:** [[doku:report-info|Eigene Reports schreiben]]

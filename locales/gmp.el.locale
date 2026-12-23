@@ -273,6 +273,7 @@
  <constant name="GMP_Ballistic.kWeight" value="Βάρος βλήματος" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Διεύθυνση ανέμου ως ώρα ρολογιού (12 = κατά μέτωπο, 3 = από δεξιά); αποεπιλέξτε για μοίρες" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Άνεμος από" edited="false" />
+ <constant name="GMP_Ballistic.kWindNote" value="Η εκτροπή από άνεμο και η πλευρική διόρθωση περιλαμβάνουν την εκτροπή λόγω περιστροφής όταν είναι επιλεγμένη, και το Coriolis όταν είναι ενεργό, οπότε δεν είναι μηδέν σε άπνοια. Το αεροδυναμικό άλμα μετακινεί την πτώση, και μόνο με πλάγιο άνεμο. Η αριστερόστροφη ραβδώση τα αντιστρέφει." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Ταχύτητα ανέμου" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Απόσταση μηδενισμού" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Μήκος κάννης" edited="false" />
@@ -739,6 +740,9 @@
  <constant name="GMP_Cmd.kResetWindows" value="Επαναφορά _θέσεων παραθύρων" edited="false" />
  <constant name="GMP_Cmd.kRestartNow" value="Επανεκκίνηση τώρα" edited="false" />
  <constant name="GMP_Cmd.kResultValues" value="Επιλογή των αποτελεσμάτων _που εμφανίζονται…" edited="false" />
+ <constant name="GMP_Cmd.kResultsLeft" value="Στήλη _αριστερά" edited="false" />
+ <constant name="GMP_Cmd.kResultsMiddle" value="Στήλη στη _μέση" edited="false" />
+ <constant name="GMP_Cmd.kResultsRight" value="Στήλη _δεξιά" edited="false" />
  <constant name="GMP_Cmd.kSave" value="Αποθήκευσ_η" edited="false" />
  <constant name="GMP_Cmd.kSaveAs" value="Αποθήκευση _ως…" edited="false" />
  <constant name="GMP_Cmd.kSaveAsProject" value="Αποθήκευση αυτού _του παραθύρου ως έργου…" edited="false" />
@@ -837,6 +841,7 @@
  <constant name="GMP_DbEdit.kUndoAsk" value="Αναίρεση της τελευταίας αλλαγής στην πλευρά του Gordon?&#10;&#10;{0}&#10;({1})&#10;&#10;Τα αρχεία της επιστρέφουν όπως ήταν πριν από αυτήν." edited="false" />
  <constant name="GMP_DbEdit.kUndoChanged" value="Άλλαξαν έκτοτε (με το χέρι ή από μεταγενέστερη αλλαγή στις δικές σας καταχωρίσεις): {0}. Η αναίρεση επαναφέρει και αυτά, οπότε οι μεταγενέστερες αλλαγές χάνονται." edited="false" />
  <constant name="GMP_DbEdit.kWrong" value="Λάθος κωδικός." edited="false" />
+ <constant name="GMP_Drawing.kChamber" value="Σχέδιο θαλάμου" edited="false" />
  <constant name="GMP_Drawing.kChamberWindowTitle" value="Σχέδιο θαλάμου – {0}" edited="false" />
  <constant name="GMP_Drawing.kNoCaliber" value="Δεν έχει επιλεγεί ακόμη διαμέτρημα." edited="false" />
  <constant name="GMP_Drawing.kNoChamber" value="Αυτό το διαμέτρημα δεν έχει ακόμη τιμές θαλάμου." edited="false" />
@@ -1778,6 +1783,7 @@
  <constant name="GMP_Synth.kLiveDiagram" value="Ζωντανό διάγραμμα" edited="false" />
  <constant name="GMP_Synth.kLoadFactor" value="Τιμή του προωθητικού της γόμωσης" edited="false" />
  <constant name="GMP_Synth.kLv" value="Λόγος πλήρωσης (%25)" edited="false" />
+ <constant name="GMP_Synth.kMakersFiltered" value="Κατασκευαστές στην αναζήτηση: {0} από {1}, όπως είναι επιλεγμένοι στο φίλτρο Κατασκευαστής της Βάσης δεδομένων προωθητικών." edited="false" />
  <constant name="GMP_Synth.kMany" value="Προσοχή, έχουν επιλεγεί πάνω από {0} εγγραφές. Η επεξεργασία μπορεί να διαρκέσει πολύ." edited="false" />
  <constant name="GMP_Synth.kMax" value="μέγ." edited="false" />
  <constant name="GMP_Synth.kMin" value="ελάχ." edited="false" />

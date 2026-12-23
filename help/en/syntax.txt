@@ -1,0 +1,157 @@
+====== Page syntax ======
+
+Help and report pages are plain text. GMP reads a small set of markup, close to the one used by DokuWiki. This page lists everything that works, with a short example. Anything not listed here is shown as plain text.
+
+Where an example cannot be shown directly, the markup is written in a monospaced font, and the result is shown next to it.
+
+===== Paragraphs and line breaks =====
+
+A blank line starts a new paragraph. Lines that follow each other without a blank line are joined into one paragraph, with a space between them.
+
+To break a line inside a paragraph, write two backslashes. A space right after them is dropped.
+
+^ Write ^ Result |
+| ''%%first line\\ second line%%'' | first line\\ second line |
+
+Notes you type in a note tab are the exception: each line of a note stays on its own line.
+
+===== Text style =====
+
+^ Write ^ Result ^
+| ''%%**bold**%%'' | **bold** |
+| ''%%//italic//%%'' | //italic// |
+| ''%%__underline__%%'' | __underline__ |
+| ''%%''mono''%%'' | ''mono'' |
+| ''%%**__//all three//__**%%'' | **__//all three//__** |
+
+Styles can be nested. A style needs a closing mark in the same paragraph. A double slash right after a colon, as in a web address, is not read as italic.
+
+===== Plain text =====
+
+To show markup as it is, put two percent signs before it and two after it. The text between them is not read. For example, the bold marks in %%**this text**%% are shown as typed, and the text is not bold.
+
+===== Headings =====
+
+A heading is a line with equal signs at both ends. More signs mean a bigger heading. One sign is not enough.
+
+^ Equal signs ^ Level ^
+| 6 | 1 (largest) |
+| 5 | 2 |
+| 4 | 3 |
+| 3 | 4 |
+| 2 | 5 (smallest) |
+
+Example: ''%%==== Section ====%%'' is a level 3 heading. A heading has to be alone on its line.
+
+===== Horizontal rule =====
+
+A line of four or more dashes draws a line across the page.
+
+===== Lists =====
+
+A list item is a line that starts with two or more spaces, then a mark, then a space. Use ''*'' for a bullet and ''-'' for a number. Every two extra spaces make a deeper level.
+
+''%%  * first bullet%%''\\
+''%%    * sub item%%''\\
+''%%  * second bullet%%''\\
+''%%  - first number%%''\\
+''%%  - second number%%''
+
+Result:
+
+  * first bullet
+    * sub item
+  * second bullet
+
+  - first number
+  - second number
+
+Tabs also work: each tab is one level.
+
+===== Links =====
+
+A link has the page id, and after a bar the text to show.
+
+^ Write ^ Meaning ^
+| ''%%[[en:doku:report|Reports]]%%'' | A link to the page "report" in the "doku" group, in English. |
+| ''%%[[report:start]]%%'' | A link without text shows the id. |
+
+A link target that starts with http:// or https:// opens in your web browser. Page ids are written in lower case. A space becomes an underscore. A link without a group, such as ''%%[[mypage]]%%'', points to a page next to the current one.
+
+===== Pictures =====
+
+A picture goes between double curly braces. After a question mark you can set the size:
+
+^ Write ^ Meaning ^
+| ''%%{{name.png}}%%'' | The picture in its own size, but never wider than the page. |
+| ''%%{{name.png?300}}%%'' | 300 pixels wide. |
+| ''%%{{name.png?300x150}}%%'' | 300 wide and 150 high. |
+| ''%%{{name.png?50%}}%%'' | Half of the page width. |
+
+Spaces inside the braces set the alignment: a space after the name puts the picture on the left, a space before the name puts it on the right, and a space on both sides centers it. After a bar you can add a title: ''%%{{name.png?300|My title}}%%''.
+
+A picture alone on a line is a block. Pictures in a report can also be made by a [[en:doku:report-pragmas|placeholder]], such as ''%%{{result.diagram.png?600}}%%''. Help pages in this package carry no pictures.
+
+Three more options belong to measurement pictures and are joined with &: appendixID=, group= and shot=. They pick a measurement, a group and a shot, as in ''%%{{appendix.MeasurementTrackDiagram.png?appendixID=1&group=1&shot=1}}%%''.
+
+===== Tables =====
+
+A row starts with a bar ''|'' for normal cells or a caret ''^'' for header cells. Each cell ends with the same marks. A row must end with one of them.
+
+''%%^ Name ^ Value ^%%''\\
+''%%| mass | 9.5 g |%%''\\
+''%%| length | 29 mm |%%''
+
+^ Name ^ Value ^
+| mass | 9.5 g |
+| length | 29 mm |
+
+=== Joined cells ===
+
+An empty cell joins with the cell on its left. A cell that holds only three colons joins with the cell above it.
+
+''%%^ One ^ Two ^ Three ^%%''\\
+''%%| wide cell | | end |%%''\\
+''%%| tall cell | b | c |%%''\\
+''%%| ::: | d | e |%%''
+
+^ One ^ Two ^ Three ^
+| wide cell | | end |
+| tall cell | b | c |
+| ::: | d | e |
+
+=== Alignment ===
+
+Two or more spaces on the left of the cell text align it to the right. Two or more spaces on the right align it to the left. Spaces on both sides center it.
+
+^ Right ^ Center ^ Left ^
+|        right |    center    | left         |
+
+=== Width ===
+
+By default a table is as wide as its content. These lines change that. Each goes on its own line, after the table or at the end of a row.
+
+^ Write ^ Meaning ^
+| ''%%~~~%%'' | The table fills the full width. |
+| ''%%~~~>%%'' | The last column runs to the right margin. |
+| ''%%~~~ 30 70%%'' | Column widths in percent of the page, each from 1 to 100. A star means automatic. Both cannot be stars. |
+
+===== Page break =====
+
+For print, a line that holds only the page break placeholder starts a new page. The placeholder is the word PrinterPageBreak between two pairs of tildes. Written inside other text it is just removed.
+
+===== Placeholders =====
+
+Report pages can hold placeholders in the form ''%%~~source.property~~%%''. GMP replaces them with values before it reads the page. They are described in [[en:doku:report-pragmas|Report placeholders]].
+
+===== Not supported =====
+
+  * Colors, text sizes, fonts and code blocks. The tags for them are removed and their text stays as normal text. A text indented by spaces is still normal text.
+  * Footnotes with double round brackets.
+  * Automatic replacement of characters such as arrows or the copyright sign.
+  * Pictures in the help pages that come with GMP.
+
+===== Related =====
+
+  * [[en:doku:report|Reports]]
+  * [[en:doku:report-info|Making your own report]]

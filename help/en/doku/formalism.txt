@@ -1,0 +1,218 @@
+====== Interior ballistics and powder model ======
+
+This page describes the calculation behind GRTMultiPlatform (GMP) in the form an engineer needs to judge it: the state variables, the equations, the powder model and the limits. It names the published methods the model follows. The equations are written in plain text, with ''*'' for multiplication and ''^'' for a power.
+
+GMP has two solvers. The main one is the lumped-parameter model described in the first sections. An optional second one, Kolbe's model, is described near the end.
+
+===== Overview of the main model =====
+
+The model is of the "lumped parameter" type, in the spirit of the IBHVG2 program. All gas and powder in the case is treated as one uniform body at one pressure. There is no gas-flow equation along the barrel. Sources of the approach are the German handbook "Waffentechnisches Taschenbuch" (Rheinmetall), and the books "Ballistik - Theorie und Praxis" (Kneubuehl) and "Ballistik" (Kutterer).
+
+The shot is split into two phases:
+
+  * Phase A, while the powder burns. The pressure follows from the amount of powder burnt and the volume the gas fills.
+  * Phase B, after burn-out. The gas expands without more heat added, and the pressure follows from an energy balance.
+
+The calculation steps along the bore in dimensionless travel, ξ = x / l0, where x is the travel of the projectile base and l0 is the length of the free chamber volume divided by the bore area. The pressure curve is smoothed with a first-order filter, with the weight 0.27 in phase A and 0.18 in phase B.
+
+===== Inputs that enter the model =====
+
+^ Symbol ^ Meaning ^
+| mp | Projectile mass. |
+| mc | Charge mass of the propellant. |
+| Aeff | Effective cross section of the bore. |
+| Vb | Case volume that is free for the gas when the load is seated. |
+| Qex | Specific explosive heat of the powder. |
+| Ba | Burn-up coefficient (vivacity) of the powder. |
+| k | Isentropic exponent of the powder gas. |
+| η | Covolume of the powder gas. |
+| pc | Material density of the powder. |
+| a0, a1, z1, z2 | Shape values of the form function. |
+| ps | Initial pressure at which the projectile starts to move. |
+| sebert | Sebert factor, which takes the kinetic energy of the gas flow into account. |
+
+===== Volume and mass =====
+
+Free volume for the gas at the start:
+
+''V_free = Vb - mc / pc''
+
+The case volume Vb is the seated volume of the cartridge. It is the case volume minus the part of the projectile inside the case, plus the volume of a boat tail or tail, times a factor of 0.9975.
+
+Effective mass that is accelerated:
+
+''m* = mp + sebert * mc + (friction, air and start-pressure terms)''
+
+The friction term is Aeff * gfriction / g0, with g0 the standard acceleration of gravity.
+
+The covolume volume that the burnt gas takes is
+
+''V_co = z * mc * η / 1000''
+
+with z the burnt fraction of the powder.
+
+===== Phase A: burning =====
+
+With the isentropic exponent k, the model uses the expansion function
+
+''θ = 1 - (1 + ξ)^(-(k-1)/2)''
+
+and gets the pressure from
+
+''p = 10 * pAbs * (θ - θ^2) / (1 + ξ)''
+
+where the scale pressure is
+
+''pAbs = 2 * (k-1) * m* * (Qex * mc * Ba)^2 / (Aeff^2 * p0^2 * V_free)''
+
+and p0 = 98066.5 Pa is the reference pressure. The shot-start pressure fades out as the powder burns: ''p = p + (1 - z) * ps''.
+
+The burnt fraction follows from the projectile velocity v:
+
+''z = v * m* * Ba / (Aeff * p0)''
+
+The model reads this as a vivacity law: the burn rate is proportional to the pressure, with Ba * φ(z) as the factor, and φ is the form function.
+
+===== The form function φ(z) =====
+
+The form function describes how the burning surface changes while the grain burns. GMP uses three steps.
+
+  - Progressive stage, from z = 0 up to z1: ''φ_prog(z) = (1 + a0 * z)^0.3571''.
+  - Degressive stage, above z1: ''φ_deg(z) = zb * ((1 - z) * A)^e''. The exponent e is a1 when a1 lies between 0.1 and 0.9, otherwise 0.3051. The factor zb is adjusted in steps of 1e-4 until both branches meet at z1.
+  - Final stage, from z2: the value is held at φ_deg(z2) and not allowed to fall below it. If z2 is not given, it is taken as ''z1 + clamp(0.792 * (1 - z1) - z1^0.8 / 10, 0, 0.99)''.
+
+The vivacity used in the step is ''Ba * φ(z)'', smoothed in time with two filter weights (0.9 and 0.8). A pressure-dependent part of it is raised by the factor ''1 + Ba * 0.000329635 * ps''. This factor is not used for shotshell loads.
+
+===== Phase B: after burn-out =====
+
+When the powder is gone (z = 1) the gas expands without added heat. The model uses
+
+''σ = 1 - 1 / ((1 + ξ)^(k-1) * (1 - θ_B))''
+
+and takes the pressure from the energy left in the gas:
+
+''p = (E_prop - E_tran) / (V_g * 1e5)''   with   ''V_g = (V_x + V_free) / (k - 1)''
+
+E_prop is the energy released by the powder, z * Qex * mc * 1000. E_tran is the kinetic energy of the moving mass, ½ * m* * v^2. V_x is the volume swept by the projectile.
+
+===== Further effects in the model =====
+
+  * **Spin energy.** The rotation of the projectile takes energy from the twist length.
+  * **Air drag and friction.** Both are carried as energy losses and as parts of m*.
+  * **Seating jump.** For straight-wall cartridges the primer impulse jump (gjump) moves the start of the shot.
+  * **Gas leakage.** For a revolver, gas escapes through the gap between cylinder and barrel. The leak area opens as the base of the projectile uncovers the gap.
+  * **Shotshell.** Shot loads use the same frame with a different pressure factor, as noted above.
+
+===== Powder characteristics =====
+
+The values Ba, Qex, k, η, a0, a1, z1 and z2 describe the powder. They are found from a closed-vessel test (manometric bomb), in which a charge burns in a rigid chamber of known volume while the pressure is recorded.
+
+=== Gas law ===
+
+For the powder gas the model uses the Noble-Abel equation, also called the Abel equation:
+
+''p = δ * F / (1 - δ * b)''
+
+where δ is the loading density, F = R * T_ex is the powder force (the specific energy) and b is the covolume. If you measure the pressure at several loading densities and fit a straight line to p * (1 - δ * b) against δ, you get F from the slope. The loading density has a practical upper limit, δ * Qex of about 545 kcal per dm3, given by Gallwitz and quoted in the German handbook "Explosivstoffe" (Köhler and Meyer).
+
+=== Vivacity from the pressure curve ===
+
+The burn-up coefficient is found from the rising part of the closed-vessel curve:
+
+''(Ba * φ(z)) / p0 = (dp/dt / p) * (1 - b * z * δ - (1 - z) * δ / pc)^2 / (δ * F * (1 - δ / pc))''
+
+The raw curve is noisy and has to be smoothed before it is differentiated. Savitzky-Golay filtering and LOWESS are the usual choices. In GMP they are used in the offline lab tools only, not in the shot solver.
+
+===== Temperature =====
+
+The model corrects the burn-up coefficient for the powder temperature T, with the reference temperature 21 °C and dT = T - 21:
+
+  * above the reference: ''Ba_T = Ba + tch * dT * Ba / 39''
+  * below the reference: ''Ba_T = Ba + tcc * dT * Ba / (-41)''
+  * at the reference: ''Ba_T = Ba''
+
+So tcc and tch are the relative change of Ba over the whole range, and not a change per degree. At -20 °C the value is ''Ba * (1 + tcc)'', and at +60 °C it is ''Ba * (1 + tch)''. When a coefficient is zero, GMP uses a default for it (tcc = -0.0214, tch = 0.0381), each on its own. See [[en:doku:assist-powdertempcoeff|Temperature coefficients]].
+
+===== Energy at the shot =====
+
+The energy of the powder is shared out between these parts: translation of the projectile, rotation, gas flow, internal energy of the gas, heat loss to the walls, losses from escaping gas, friction, bore engraving, recoil and cycling of the action. In GMP the Sebert factor carries the gas-flow energy. Recoil is calculated but not fed back into the shot. Efficiency is the muzzle energy divided by Qex * mc * 1000.
+
+===== Recoil and outflow =====
+
+The velocity of the gas leaving the muzzle is
+
+''vm = sqrt( k * Vr * pm / (2 * mc) * (2 / (k + 1))^(k / (k - 1)) )''
+
+where pm is the pressure at the muzzle and Vr is the bore volume plus the case volume. The velocity used for the outflow is ''va = sqrt(v0^2 + vm^2)''. The impulse of the projectile is ''ip = v0 * mp'', that of the charge by the Sebert factor is ''ic = v0 * mc * sebert'' and that of the outflow is ''in = va * mc''. The recoil values need the gun weight.
+
+===== Optimal barrel time =====
+
+The optimal barrel time (OBT) follows the paper by Long on tuning of a barrel. The model uses the linear form
+
+''OBT = (A * N + B) * L + C * N + D''
+
+with L the barrel length, N the number of the vibration node, and coefficients that differ for odd and even N. GMP computes the barrel time of the nodes from -6 to 25 (and the half nodes, if you enable them) and reports the node whose time is nearest to the lead time of the projectile. The barrel time itself is counted from the point where the pressure reaches 10 percent of its peak until the projectile leaves the barrel. See [[en:doku:obtconcept|OBT concept]].
+
+===== Warnings =====
+
+The program warns when its own limits are met, for example when the charge is too large (a caution for a loading ratio above 1.03, a stronger warning from 1.15, and a charge-too-high message above 1.2), when the guided seating depth is below a third of the projectile diameter, when the burnt fraction at the muzzle is below 0.85, or when the charge is too small to move the projectile.
+
+===== Kolbe's model =====
+
+Kolbe's model is an optional second model, picked with the **Model** button on the toolbar. It follows the book "Classical Internal Ballistics" by Geoffrey Kolbe. It is a lumped-parameter model too, but it steps in time and uses different physics.
+
+  * **Integration.** Fixed-step fourth-order Runge-Kutta in time, with a step of 2e-8 s and a limit of 20 ms.
+  * **Free volume.** ''V = V0 + A * x - (C / ρ) * (1 - Z) - η * C * Z'', with C the charge, ρ the powder density, Z the burnt fraction and η the covolume of the burnt gas.
+  * **Energy balance** (Résal): ''F * C * Z = Pb * V + (k - 1) * (KE + E_heat + E_fric)'', with the kinetic energy ''KE = ½ * W * v^2 + C * v^2 / 6'' (W is the projectile mass).
+  * **Burn law.** ''dZ/dt = (Ba / po) * f(Z) * Pb * (Pb / Pr)^(n - 1)'', with the model's own form function f(Z) made of two polynomials, the pressure exponent n = 0.9 and the reference pressure Pr = 2500 bar (below 50 bar the factor uses 50 bar). Ba is corrected for the temperature as above.
+  * **Base pressure.** The pressure ratio ''Φ = 1 / (1 + C * Z / (2 * W))'' links the pressure in the chamber to the pressure on the base of the projectile. The pressure shown is the chamber pressure.
+  * **Powder constants.** Single-base: k = 1.24, F = 909 kJ/kg, T0 = 2515 K. Double-base: k = 1.22, F = 984 kJ/kg, T0 = 2722 K, used when Qex is 4100 kJ/kg or more. Covolume 9.2e-4 m3/kg and density 1616 kg/m3.
+  * **Shot start.** 3500 psi for a jacketed lead projectile.
+  * **Friction.** A constant force ''F = 2.5 * s * (m / ρ) / D'' with s = 100 psi.
+  * **Heat loss.** ''4500 * (T0 - 1.8 * T_wall) * x * D^1.5 / (1 + 342 * D^2.22 / C^0.86)''.
+  * **Heat loss factor.** **Heat loss**, under the toolbar's **Model** button, scales the heat loss from 0 to 100%. 100% is the default. 0% leaves the heat loss out; that comes closest to the numbers of Gordon's Reloading Tool and to the measured pressure traces of a Sig Hybrid test load.
+  * **Covolume.** **Covolume**, under the toolbar's **Model** button, is on by default: in Kolbe's model, the molecular volume of the propellant gas is accounted for by using the Noble-Abel covolume, η = 9.2e-4 m3/kg (0.92 cm³/g). Off sets η = 1/ρ, an ideal gas whose burnt powder keeps its grains' own volume, the same gas law as Gordon's Reloading Tool. Use it to see how much of a difference from Gordon's Reloading Tool comes from the covolume. When it is off, the chart legend shows "no covolume" after the heat loss.
+  * **Left out.** Leakage, air drag, spin, smoothing and the Sebert factor.
+
+The burn-up coefficient Ba of Kolbe's model is the powder's Kolbe default unless you choose a User line (a fit or a value of your own) or type one into the load; see [[en:doku:inputfields-propellant|Propellant and charge]]. The Kolbe defaults are GMP's starting values. The starting values are fitted to the muzzle speeds of up to ten maximum loads per powder, with cases as near to full as the maker's data allows: in Hodgdon's Annual Manuals of 2024 and 2017 for the Hodgdon, IMR and Winchester powders, in Vihtavuori's 2026 load data for the Vihtavuori powders, in the Lyman Reloading Handbook (44th edition) for Alliant Reloder 7, and in the load data Alliant, Western (Ramshot), Explosia (Lovex), ADI, Reload Swiss, Vectan and Somchem publish online for their powders. Kolbe's book's other powders (Norma's and a few without load data) start from Table A4.1 less 3% until they are fitted to load data. Powders the book does not list start from a fit too where their maker publishes load data (Accurate's, RWS's and a few of other makers); those values come from load data only, not from the book.
+
+When the powder has none of these, GMP seeds Ba from Gordon's Reloading Tool: it finds the Ba that gives Kolbe's model the muzzle speed Gordon's Reloading Tool gives for this load. The seed belongs to the load, not to the powder. GMP keeps it in the load and writes it to the .grtload file the next time you save the load, so each load keeps its own seed and never takes the seed of another rifle. When you change the barrel, the charge, the case, the projectile, the powder, the heat loss or the covolume, GMP seeds the load again and the new seed takes the place of the old one. The steps of a loading ladder use the seed of the load. Seeds that older GMP versions saved with the powder are no longer used.
+
+===== Black powder =====
+
+The Black Powder calculator uses a separate model for a sphere of black powder that burns from the outside inwards. The burn-back rate is
+
+''dr/dt = 0.65 * P^0.3''   (r in inches, t in seconds, P in psi)
+
+with the constants of Table 10.6 of the same book and Geoffrey Kolbe's own settings for black powder:
+
+  * **Force.** 1.1 million in-lb/lb (the book's page 32).
+  * **Bulk density.** 0.033 lb/in³. The charge fills the chamber at this density, and the ball sits on top of it.
+  * **Shot start.** 500 psi.
+  * **Base pressure.** The full pressure ratio ''Φ = (1 - C * v * Λ / (2 * A)) / (1 + C * Z / (2 * W))'', with Λ = (dZ/dt) / Pb and A the bore area.
+  * **Friction.** A constant resisting pressure of about 204 psi (40 lb on a .50 ball). The friction force is that pressure times the bore area, so it is smaller in smaller bores. Its work comes out of the gas energy.
+  * **Heat loss.** The heat loss formula above, with a flame temperature of 1053 K and a barrel wall at 60°F.
+
+Against 21 measured round-ball loads (.36, .45 and .50 bores, FFg and FFFg) the model is 1.4% off on average, 4.5% at worst. It was also compared with Don Miller's formula. See [[en:doku:bpcalculator|Black Powder calculator]].
+
+===== Limits =====
+
+  * The model is a lumped model. It has no gas dynamics along the barrel, so it does not see pressure waves.
+  * Results are only as good as the input. Check the case volume and the projectile length against your own measurements, and compare the results with real data.
+  * The Ba value of a powder depends on the lot. Treat a database value as a start, and fit your own powder if you can.
+  * Never load by calculation alone. See [[en:doku:safetynotes|Safety notes]].
+  * See also the next section, on where lumped models are weakest.
+
+===== Where lumped models are weakest =====
+
+Both of GMP's models are lumped-parameter models: every grain is taken to light at once, and the gas behind the bullet to have the same density everywhere. That works well for big guns and less well for small arms. Expect the largest errors in cases that are not full, in compressed charges, with bullets that are light or heavy for the calibre, and with ball (spherical) powders. Compare results there with published data.
+
+The page [[en:doku:modellimits|Internal ballistics models]], by Geoffrey Kolbe, explains where these models come from, what they are good at and what they are not. It also has the numbers of our own check against 556 published loads.
+
+===== Related =====
+
+  * [[en:doku:modellimits|Internal ballistics models]]
+  * [[en:doku:outputfields|Output fields]]
+  * [[en:doku:inputfields-propellant|Propellant input fields]]
+  * [[en:doku:assist-powdertempcoeff|Temperature coefficients]]
+  * [[en:doku:obtconcept|OBT concept]]

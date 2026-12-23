@@ -1,0 +1,50 @@
+====== Calibrate a powder model with your own measurements ======
+
+Use **Extras ▸ Powder Calibration…** (window "Powder-Model Analysis & Calibration") when the simulation does not fit your shots, or when a powder is not in the database. The window fits the powder model to the measured velocities, and to the pressures if you have them, of several of your loads at once.
+
+==== What you need ====
+
+Good data is more important than much data.
+
+  * One load file (''.grtload'') per bullet and cartridge, all with the **same powder**. The files must be saved; the window works on saved files.
+  * A **measurement tab** in each file with the charges and the measured velocities. Each charge needs several shots. Pressures are optional.
+  * Velocities from a good chronograph. A radar or magnetic unit is much more consistent than a simple optical one.
+  * Careful inputs: the **fired** case volume ([[en:faq:faq-casevolume|why]]), the real bullet length and the real overall length. The fit makes the powder absorb every error in these, so errors in them spoil the model.
+  * Name the files so you can tell cartridge, bullet and powder from the name.
+
+A suggested plan for a new powder: two cartridges, two bullet weights in each, two charges per bullet (a start load and a near-maximum load), five shots per charge. That makes 20 shots per cartridge.
+
+==== How to import chronograph data ====
+
+In the load, add a measurement tab with the **+** tab. GMP can import files from Caldwell, Labradar (a file or a folder), MagnetoSpeed, ProChrono, Garmin Xero, FX Chronograph and Athlon Rangecraft, and pressure curves from PressureTrace II and GRTrace. You can also type the values into the universal measurement tab. If a file does not say whether it uses metric or imperial units, GMP asks.
+
+The tab **Chrono vs Sim** (button **Chrono vs Sim…** on the measurement tab) shows the measured average velocity and the simulated velocity for each charge, and the difference, SD and ES.
+
+==== Fit the powder ====
+
+  - Open the window. It is empty at first. Press **Add files…** and choose **From open loads** or **From files…**, or drop load files into the window. They are listed in a tree, sorted by powder, and every file has a check box. **Remove** takes the selected file or powder off the list, **Clear** empties the list. The files themselves are not changed.
+  - Select a powder and press **Fit**. The progress is shown; **Abort** stops it and keeps the best model so far.
+  - Look at the chart. It shows the burn-rate curve of the model, with handles for **Ba**, **z1** and **z2**. You can drag them or type the values. Shift-drag z1 keeps a0. This is how you do the fit by hand.
+  - The table of offsets shows for every file how far the simulation is from the measurement at each charge. You can switch single charges off.
+  - **Options** opens the **Pressure weight** slider. It sets how much the pressures count against the velocities: 0 uses velocities only, 1 counts both equally.
+  - A **Lock** keeps a value fixed while the fit changes the others. **Reset** goes back to the original.
+
+==== Save the result ====
+
+  * **Save to user DB** writes the new model into your user database. If a powder with that name already exists you choose **Update** or **Save copy** (a dated copy).
+  * **Apply to load files** puts the calibrated powder into the files on the list, after you confirm. Their charges stay as they are.
+  * **Undo** takes back the last Save or Apply made in the window, one at a time: the load files, the user database entry or the Kolbe value go back to what they were. A file or entry changed since then is left as it is. The values on screen stay.
+
+If you close the window with a model that is neither saved nor applied, GMP asks first.
+
+The database of Gordon's Reloading Tool is never changed.
+
+==== Kolbe's model ====
+
+The window has a **Kolbe's model** box (the **Model** button on the toolbar does the same for the program). With it checked, the window uses a fixed form, only fits Ba, and you choose the Kolbe base (single or double). **Save to user DB** then asks for a name, such as the rifle and the load, and saves the base and Ba as a User line in the Kolbe powders list, not as a powder model of Gordon's Reloading Tool. The Kolbe default and your load files stay as they are: choose the line in the Kolbe powders list to use it in a load. It can be started from manual load data too; the window explains how.
+
+**Fit** in Kolbe's model always starts from the powder's original Ba (Kolbe's book or a maker's fit, else the value seeded from Gordon's model for the load), not from the Ba you saved, and the log shows that start. It first tries 25 Ba values from a quarter to four times that start, then narrows in from the best one, about 44 runs of every ticked charge in all. Kolbe's model compares speeds at the muzzle: when a chronograph distance is set in Extras ▸ Optimal Barrel Time (OBT), each measured speed is worked back to the muzzle with the load's bullet BC (G1, else G7), as OBT does, and the Kolbe panel shows the distance. A load with no BC, or no distance set, uses its speeds as measured.
+
+==== A word of warning ====
+
+A calibrated model is correct only inside the range of your measurements. Do not go far above the highest charge you measured. Always work up carefully, with a safe reference.

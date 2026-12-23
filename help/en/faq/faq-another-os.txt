@@ -1,0 +1,34 @@
+====== Which operating systems does GRTMultiPlatform run on? ======
+
+GRTMultiPlatform (GMP) is a native program for three desktop systems:
+
+^ System ^ How to start it ^
+| Windows | Unzip the folder and double-click ''GRTMultiPlatform.exe''. If SmartScreen warns you, choose "More info" and then "Run anyway". |
+| macOS | Unzip the folder, follow the steps under "First start on macOS" below, then double-click ''GRTMultiPlatform.app''. |
+| Linux | Open a terminal in the unzipped folder and run ''./install.sh''. It tests that the program starts, copies it to ''~/.local/share/GRTMultiPlatform'' and adds it to your applications menu and desktop. You can also run ''./GRTMultiPlatform'' straight from the folder. |
+
+==== First start on macOS ====
+
+The program is not notarised by Apple, so macOS blocks a fresh download. Do this once for each new version, before you open it:
+
+  - Put the ''GRTMultiPlatform'' folder where you want to keep it.
+  - Open Terminal (press Cmd+Space, type Terminal, press Return).
+  - Type ''xattr -dr com.apple.quarantine'' and a space, and don't press Return yet.
+  - Drag the ''GRTMultiPlatform'' folder from Finder onto the Terminal window, then press Return. If it worked, Terminal shows no message.
+  - Double-click ''GRTMultiPlatform.app''.
+
+If you skip this, macOS may say that it can't check the program or that it is damaged. If you see that message, choose Cancel or Done, not Move to Trash, and do the steps above. Don't use "Open Anyway" in System Settings: macOS may then run the program from a temporary copy that can't see the database or plugins.
+
+==== Linux details ====
+
+  * It was tested on Ubuntu 24.04, 22.04 and 20.04 (and so Zorin OS 16 and 17).
+  * It needs OpenSSL 3 (libssl3) and ICU (libicu). Desktop distributions have them already. If the program says "No usable version of libssl was found", install libssl3 with your package manager.
+  * On any other distribution, or when ''install.sh'' says it cannot start the program, run ''./install-docker.sh''. It installs Docker if needed (it asks first) and runs GMP inside Docker with all libraries included. Your files and printers work as usual. Web links and "show in folder" do not open from inside Docker.
+
+==== Your database ====
+
+GMP comes with the database of Gordon's Reloading Tool, kept up to date by Charlie, in the ''Database'' folder next to the program (inside ''GRTMultiPlatform.app'' on macOS). A database imported with an earlier version of GMP was moved aside once by version 0.1.439, to the folder ''Database imported before 0.1.439'' in your user data (nothing is deleted), so that Charlie's database opens; your own entries are not affected.
+
+==== Other systems ====
+
+There is no version for Android, iOS or BSD.

@@ -1,0 +1,32 @@
+====== Compact mode ======
+
+Compact mode is the simple layout of the main window. It is meant for everyday work: you choose a cartridge, a bullet and a powder, set the charge, and read the result.
+
+You switch between the two layouts with **View ▸ Expert mode**. The first time you start GMP, a small window asks which layout you prefer. You can change your mind at any time.
+
+===== The two halves of the window =====
+
+^ Side ^ Contains ^
+| Left | One input panel with the main values of caliber, projectile and propellant. |
+| Right | The results and the pressure diagram. |
+
+Detailed values, for example the many coefficients of a powder, are hidden in this mode. If you need them, switch to [[en:doku:overview-expert|Expert mode]].
+
+===== Entering values =====
+
+  * **Choosing from a database:** use the entries **Caliber…**, **Projectile…** and **Propellant…** in the menu **Load Data**, or the small search buttons next to the fields. See [[en:doku:dbcaliber|Cartridge database]], [[en:doku:dbprojectile|Projectile database]] and [[en:doku:dbpropellant|Propellant database]].
+  * **Typing a value:** click into a field, type the new number and confirm with **Enter** or by clicking somewhere else.
+  * **Undo:** use **Edit ▸ Undo** (Ctrl+Z, Cmd+Z on a Mac) to step back.
+  * **Changing a unit:** click the unit button at the edge of a field. GMP remembers your choice. The toolbar also has a button that switches all units between default, metric and imperial.
+  * **Automatic calculation:** as soon as you accept a value, GMP calculates again and updates the results at once.
+
+More about each field is in [[en:doku:inputfields|Entering data]].
+
+===== Reading the results =====
+
+The right side shows the result values and the diagram. The program also puts messages here when an input looks unlikely or a result exceeds a limit. See [[en:doku:outputfields|Results and output]] for the meaning of every value.
+
+**Do not rely on the messages alone.** It is possible to enter nonsense that does not trigger any message, and the answer is then nonsense too.
+
+  * Check your entries more than once.
+  * Measure your own parts. Case volume and bullet length from a database are averages. They vary between makers and lots, and a fired case differs from a new one.

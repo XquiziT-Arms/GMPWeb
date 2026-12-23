@@ -1,0 +1,57 @@
+====== Entering data: how the input grids work ======
+
+A load is described by four groups of values: caliber (with the gun), projectile, propellant (powder) and the powder charge. GMP shows them as grids of rows. Every row has a name on the left and a value on the right, with its unit next to it.
+
+Details for each group:
+
+  * [[en:doku:inputfields-caliber|Caliber and gun]]
+  * [[en:doku:inputfields-projectile|Projectile]]
+  * [[en:doku:inputfields-propellant|Propellant and charge]]
+
+In expert mode (View menu) the grids are shown in full. With expert mode off you get one short list with the most important values only. See [[en:doku:overview-expert|Expert mode]] and [[en:doku:overview-compact|Compact mode]].
+
+===== Typing values =====
+
+  * Click a value, type the new number and press Enter or Tab.
+  * The decimal sign can be a dot or a comma.
+  * A value that is not a number, or is too large for its field, turns red and shows a short message. Correct it before you go on.
+  * Click the unit next to a value to change it (for example mm to inch, or bar to psi). This changes only what you see. The number is converted, not lost.
+  * Rows that are calculated by GMP (for example the projectile path or the sectional density) cannot be edited.
+
+===== Colors =====
+
+^ Color ^ Meaning ^
+| Red label and value | A pressure value (maximum allowed pressure, initial pressure, bullet resistance) |
+| Green label and value | Temperature and the Sebert factor |
+| Gray | A value of minor importance, or a row that does not apply (for example the tail sizes of a flatbase bullet) |
+
+Some values carry a small mark that tells you where the number came from:
+
+  * **Red** mark: not verified. It is the value from the database or the cartridge standard.
+  * **Orange** mark: you have typed your own value.
+  * **Green** mark: you have measured it with your own gun and components and confirmed it with the check mark. The cross takes the confirmation back.
+
+Measure case length, case volume and barrel length yourself. Standard values give only a rough result.
+
+When you open a load that still has values to verify, a message explains these marks and lists the values that are left. It also appears once a new load has its caliber, projectile and powder. Tick **Don't show this again** to turn it off; **View ▸ Explain the "user verified" boxes** turns it back on.
+
+===== Choosing from a database =====
+
+The first row of the caliber, projectile and propellant groups reads "Choose from database...". Click it to search the database and apply an entry to your load. After you have chosen, the row shows the name of the entry. More on this in the database pages: [[en:doku:dbcaliber|Cartridge database]], [[en:doku:dbprojectile|Projectile database]], [[en:doku:dbpropellant|Propellant database]].
+
+If you typed a name that the database does not know, the menu of that row offers **Add to DB**. It opens the entry editor with your values, and when you save, the entry is stored in your user database.
+
+===== Assistants =====
+
+A star next to a row means there is an assistant for it. Click the star to open it. The assistants help with these values:
+
+^ Row ^ Assistant ^
+| Effective cross section | [[en:doku:assist-aeffcalculator|Aeff calculator]] |
+| Initial pressure (projectile) | [[en:doku:assist-initialpressure|Initial pressure]] |
+| Tail type | [[en:doku:assist-projectile-tail|Projectile tail]] |
+| Powder mass | [[en:doku:assist-powdermass|Powder mass]] |
+| Powder temperature | [[en:doku:assist-powdertempcoeff|Powder temperature coefficients]] |
+
+===== Optional rows =====
+
+At the bottom of each grid, under "Optional Parameters / Info", you find values that are not needed for a basic calculation: construction and ballistic coefficients of the bullet, gun weight, twist length, gas leakage, primer and brass notes.

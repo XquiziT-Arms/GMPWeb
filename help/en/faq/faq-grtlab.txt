@@ -1,0 +1,18 @@
+====== Plugins, and how to share your measurements ======
+
+==== Plugins ====
+
+GMP runs plugins that were written for Gordon's Reloading Tool. A plugin is a separate program in its own folder inside the ''plugins'' folder next to GMP. GMP lists the plugins in its **Plugins** menu at start. A plugin can also add a button to the toolbar.
+
+  * Each plugin folder has a description file named ''com.grt.plugin.xml''. It gives the name, the menu and toolbar entries and the program to start on your system.
+  * A plugin started from GMP connects to GMP by itself (through a local network port, on Linux through a socket file).
+  * To add a plugin, copy its folder into ''plugins'' and restart GMP.
+  * Windows plugins run on Windows only.
+
+Every zip comes with two plugins: Miller Stability and ShotMarker Import. The license of each plugin and where it comes from is listed in the file ''LICENSES.txt'' in the ''plugins'' folder.
+
+==== Sharing measurements ====
+
+GMP has no upload plugin. If you want others to look at your results, ask on the Discord channel.
+
+Your measurements are valuable for yourself, too. Add a measurement tab to your load (the **+** tab, then a chronograph import or **Add measurement results (universal)**) with the charge weights and the velocities, and the pressures if you have them. Even a single velocity helps. You can then compare them with the simulation or use them in **Extras ▸ Powder Calibration…** (see [[en:faq:faq-propellant-modeling|Calibrate a powder model with your own measurements]]).

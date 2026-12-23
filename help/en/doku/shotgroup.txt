@@ -1,0 +1,68 @@
+====== Shot group analysis ======
+
+This tool measures the groups on a photo of your target. You mark the bullet holes and tell the tool one real distance, and it works out the size of each group, in mm or inches, in MOA and in MIL.
+
+===== Two ways to use it =====
+  * **Inside a load**: a Shot group tab can be added to the results of a load file. It is saved in the .grtload file with everything else. See [[en:doku:resulttabs|Result tabs]].
+  * **Stand alone**: choose **Extras ▸ Calculate shot groups** or use the target button of the toolbar. This window has its own File menu and saves its own shot group file. It does not depend on the load that is open. You can use it to analyze any target.
+
+The two work the same way.
+
+===== Getting the picture in =====
+Use a sharp, flat photo or scan of the target. A higher resolution lets the tool measure more precisely. Add the picture by:
+  * dragging a picture file into the window,
+  * **File ▸ Load Picture**,
+  * **Edit ▸ Paste picture** (from the clipboard).
+
+The picture can be rotated left or right and fitted to the window from the Edit menu. The mouse wheel zooms. With the hand cursor you can move the picture. "Darken image" lowers the brightness, which can help to see light marks.
+
+===== Setting up =====
+Do these steps in this order.
+
+==== 1. Reference distance ====
+Pick the **Reference** mode and click two points on the picture whose real distance you know, for example two rings or two lines of the target grid. Then enter that distance. All measurements are scaled with it. Without it the results cannot be given in mm, MOA and MIL, and the tool asks you to set it. Click the unit beside the box (the small ruler) to switch between mm and inches; the group sizes follow it, and the choice is kept until you click it back.
+
+==== 2. Shoot distance ====
+Enter the distance the target was shot at (default 100 m, or 100 yards when the program is set to inches). Click the unit beside the box (the small ruler) to switch between yards and metres. The choice is kept until you click it back.
+
+==== 3. Point of aim ====
+Pick **POA** mode and click where you aimed.
+
+==== 4. Groups and shots ====
+  - Click **(+) Group** to add a group. You can have several groups on a sheet.
+  - Pick **Shots** mode and click each bullet hole to add a shot. You can drag a shot to correct it.
+  - The size of the shot mark starts at the bullet diameter. Hold Ctrl and turn the mouse wheel to change it.
+  - To leave a stray shot out of the calculation, select the shot and check **Flyer (left out of the group)**.
+  - Each shot can have a score (miss, 1 to 10, 10X) if you want to score the target.
+
+Every change can be undone with Ctrl+Z (Cmd+Z on a Mac).
+
+===== Options =====
+Open **Options** to switch things on or off for the selected group:
+  * POA marker,
+  * circles for one, two and three standard deviations (SD1, SD2, SD3),
+  * ES circle (the extreme spread),
+  * a rectangle for width and height,
+  * flyer tendency,
+  * shot captions,
+  * the statistics text on the picture. You can drag it where you like.
+
+===== Statistics =====
+^ Value ^ Meaning ^
+| ES (Maximum) | Extreme spread: the greatest distance between two shots |
+| SD (Variation) | Standard deviation of the hits |
+| Minimum | Smallest distance between two shots |
+| Mean | Mean distance between shots |
+| Width | Width of the group across the shot centers |
+| Height | Height of the group across the shot centers |
+| POA (Horizontal) / (Vertical) | Offset of the group center from the point of aim |
+
+Values are shown in mm (or inches, see the reference distance's unit), in MOA and in MIL.
+
+===== Notes =====
+Click **(+) note** to put a text note on the picture. Drag it to place it. **edit** or a double click opens the note editor: font, size, colors, border and opacity. You can insert placeholders (pragmas) that are replaced with the numbers of the group; see [[en:doku:report-pragmas|Report pragmas]].
+
+===== Saving =====
+  * **File ▸ Save / Save As** stores the shot group file with the picture, groups, marks and notes.
+  * **File ▸ Save shot group picture…** writes the picture with the markings as an image file.
+  * Deleting the picture resets the groups and the reference distance, so GMP asks first.

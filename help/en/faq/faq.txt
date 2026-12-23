@@ -1,0 +1,25 @@
+====== Questions and answers ======
+
+Short answers to common questions, and step-by-step guides.
+
+===== Questions =====
+
+  * [[en:faq:faq-simaccuracy|How close is the simulation to a real shot?]]
+  * [[en:faq:faq-calibration|The simulated and the measured velocity differ. What do I change first?]]
+  * [[en:faq:faq-casevolume|Why must I measure the case volume of a fired case?]]
+  * [[en:faq:faq-primer|Is there an input for the primer?]]
+  * [[en:faq:faq-cbto|Where do I enter CBTO?]]
+  * [[en:faq:faq-powderavailable|Why is my powder not in the database?]]
+  * [[en:faq:faq-qlpowder|Can I use powder data from QuickLOAD?]]
+  * [[en:faq:faq-another-os|Which operating systems does GRTMultiPlatform run on?]]
+
+===== How to =====
+
+  * [[en:faq:faq-grt-update|Update GRTMultiPlatform to a newer version]]
+  * [[en:faq:faq-grtlab|Plugins, and how to share your measurements]]
+  * [[en:faq:faq-propellant-modeling|Calibrate a powder model with your own measurements]]
+  * [[en:faq:faq-obt-tool|Work with the OBT tool (optimal barrel time)]]
+  * [[en:faq:faq-createwildcat|Make a wildcat cartridge from an existing one]]
+  * [[en:faq:faq-createbullet|Add a new bullet to your own database]]
+
+See also the [[en:doku:start|start page]] of the help.

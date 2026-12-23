@@ -1,0 +1,30 @@
+====== Unit converter ======
+
+A small calculator for the units that handloaders use every day. It runs on its own and does not change your load.
+
+===== Opening it =====
+Choose **Extras ▸ Unit converter** or click the toolbar button of the same name. The window remembers its last settings.
+
+===== How to use it =====
+  - In the **From** list, choose the unit you have.
+  - In the **To** list, choose the unit you want. Only units of the same kind are offered.
+  - Type a number into either value box. The other box shows the converted value at once. You can type in both directions.
+  - **Decimal places (at most)** (1 to 14) rounds the result.
+
+Both ways of typing work, so you can convert back without changing the lists.
+
+===== Available units =====
+^ Kind ^ Units ^
+| Pressure | bar, psi |
+| Length | mm, cm, m, in |
+| Area | mm², cm², m², in² |
+| Volume | mm³, cm³, m³, in³ |
+| Mass | g, kg, gr (grain), gr H2O, g H2O, cm³ H2O, in³ H2O |
+| Temperature | °C, °F |
+| Velocity | m/s, ft/s |
+| Energy | J, ft-lb |
+| Angle | degrees (decimal), degrees-minutes-seconds |
+
+The "H2O" units are the case capacity in water. Case volume is often given as the weight of the water that fills the case, so these units let you change between weight and volume.
+
+A comma is accepted as decimal point.

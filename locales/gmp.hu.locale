@@ -273,6 +273,7 @@
  <constant name="GMP_Ballistic.kWeight" value="Lövedéktömeg" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Szél iránya óraállásként (12 = szembeszél, 3 = jobbról); törölje a jelölést fokokhoz" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Szél iránya" edited="false" />
+ <constant name="GMP_Ballistic.kWindNote" value="A szélsodrás és az oldalirányú korrekció tartalmazza a forgásból eredő sodródást, amíg be van jelölve, és a Coriolist, ha be van kapcsolva, így szélcsendben sem nulla. Az aerodinamikai ugrás az esést mozdítja el, és csak oldalszélben. A balos csavarulat megfordítja őket." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Szélsebesség" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Belövési távolság" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Csőhossz" edited="false" />
@@ -739,6 +740,9 @@
  <constant name="GMP_Cmd.kResetWindows" value="Ablakpozíciók _visszaállítása" edited="false" />
  <constant name="GMP_Cmd.kRestartNow" value="Újraindítás most" edited="false" />
  <constant name="GMP_Cmd.kResultValues" value="_A megjelenített eredmények kiválasztása…" edited="false" />
+ <constant name="GMP_Cmd.kResultsLeft" value="Oszlop _balra" edited="false" />
+ <constant name="GMP_Cmd.kResultsMiddle" value="Oszlop _középen" edited="false" />
+ <constant name="GMP_Cmd.kResultsRight" value="Oszlop _jobbra" edited="false" />
  <constant name="GMP_Cmd.kSave" value="M_entés" edited="false" />
  <constant name="GMP_Cmd.kSaveAs" value="_Mentés másként…" edited="false" />
  <constant name="GMP_Cmd.kSaveAsProject" value="_Ablak mentése projektként…" edited="false" />
@@ -837,6 +841,7 @@
  <constant name="GMP_DbEdit.kUndoAsk" value="Visszavonja az utolsó módosítást Gordon oldalán?&#10;&#10;{0}&#10;({1})&#10;&#10;A fájljai visszaállnak az előtte lévő állapotra." edited="false" />
  <constant name="GMP_DbEdit.kUndoChanged" value="Azóta módosítva (kézzel, vagy a saját bejegyzései későbbi módosításával): {0}. A visszavonás ezeket is visszaállítja, így a későbbi módosítások elvesznek." edited="false" />
  <constant name="GMP_DbEdit.kWrong" value="Hibás jelszó." edited="false" />
+ <constant name="GMP_Drawing.kChamber" value="Töltényűr rajza" edited="false" />
  <constant name="GMP_Drawing.kChamberWindowTitle" value="Töltényűr rajza – {0}" edited="false" />
  <constant name="GMP_Drawing.kNoCaliber" value="Még nincs kaliber kiválasztva." edited="false" />
  <constant name="GMP_Drawing.kNoChamber" value="Ennek a kalibernek még nincsenek töltényűr-értékei." edited="false" />
@@ -1778,6 +1783,7 @@
  <constant name="GMP_Synth.kLiveDiagram" value="Élő diagram" edited="false" />
  <constant name="GMP_Synth.kLoadFactor" value="A töltet lőporának értéke" edited="false" />
  <constant name="GMP_Synth.kLv" value="Töltési arány (%25)" edited="false" />
+ <constant name="GMP_Synth.kMakersFiltered" value="Keresett gyártók: {0} / {1}, a Lőpor-adatbázis Gyártó szűrőjében bejelöltek szerint." edited="false" />
  <constant name="GMP_Synth.kMany" value="Figyelem, több mint {0} elem van kijelölve. A feldolgozás nagyon sokáig tarthat." edited="false" />
  <constant name="GMP_Synth.kMax" value="max" edited="false" />
  <constant name="GMP_Synth.kMin" value="min" edited="false" />

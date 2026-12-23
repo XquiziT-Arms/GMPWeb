@@ -273,6 +273,7 @@
  <constant name="GMP_Ballistic.kWeight" value="Kuglens vægt" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Vind fra som urskive (12 = modvind, 3 = fra højre); fjern markeringen for grader" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Vind fra" edited="false" />
+ <constant name="GMP_Ballistic.kWindNote" value="Vindafdrift og sidekorrektion omfatter rotationsafdrift, når den er markeret, og Coriolis, når den er slået til, så de er ikke nul i stille luft. Aerodynamisk spring flytter faldet, og kun i sidevind. Venstredrejet rifling vender dem om." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Vindhastighed" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Indskydningsafstand" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Løbslængde" edited="false" />
@@ -739,6 +740,9 @@
  <constant name="GMP_Cmd.kResetWindows" value="_Nulstil vinduespositioner" edited="false" />
  <constant name="GMP_Cmd.kRestartNow" value="Genstart nu" edited="false" />
  <constant name="GMP_Cmd.kResultValues" value="_Vælg, hvilke resultater der vises…" edited="false" />
+ <constant name="GMP_Cmd.kResultsLeft" value="Kolonne til v_enstre" edited="false" />
+ <constant name="GMP_Cmd.kResultsMiddle" value="Kolonne i _midten" edited="false" />
+ <constant name="GMP_Cmd.kResultsRight" value="Kolonne til _højre" edited="false" />
  <constant name="GMP_Cmd.kSave" value="G_em" edited="false" />
  <constant name="GMP_Cmd.kSaveAs" value="Ge_m som…" edited="false" />
  <constant name="GMP_Cmd.kSaveAsProject" value="Gem _dette vindue som projekt…" edited="false" />
@@ -837,6 +841,7 @@
  <constant name="GMP_DbEdit.kUndoAsk" value="Fortryd den sidste ændring på Gordons side?&#10;&#10;{0}&#10;({1})&#10;&#10;Dens filer går tilbage til, hvordan de var før den." edited="false" />
  <constant name="GMP_DbEdit.kUndoChanged" value="Ændret siden (manuelt eller ved en senere ændring af dine egne poster): {0}. Fortryd sætter også disse tilbage, så de senere ændringer går tabt." edited="false" />
  <constant name="GMP_DbEdit.kWrong" value="Forkert adgangskode." edited="false" />
+ <constant name="GMP_Drawing.kChamber" value="Patronlejetegning" edited="false" />
  <constant name="GMP_Drawing.kChamberWindowTitle" value="Patronlejetegning – {0}" edited="false" />
  <constant name="GMP_Drawing.kNoCaliber" value="Der er endnu ikke valgt noget kaliber." edited="false" />
  <constant name="GMP_Drawing.kNoChamber" value="Denne kaliber har endnu ingen værdier for patronlejet." edited="false" />
@@ -1778,6 +1783,7 @@
  <constant name="GMP_Synth.kLiveDiagram" value="Live-diagram" edited="false" />
  <constant name="GMP_Synth.kLoadFactor" value="Værdi for ladningens krudt" edited="false" />
  <constant name="GMP_Synth.kLv" value="Fyldningsgrad (%25)" edited="false" />
+ <constant name="GMP_Synth.kMakersFiltered" value="Producenter i søgningen: {0} af {1}, som afkrydset i Krudtdatabasens Producent-filter." edited="false" />
  <constant name="GMP_Synth.kMany" value="Obs, der er valgt over {0} poster. Behandlingen kan tage meget lang tid." edited="false" />
  <constant name="GMP_Synth.kMax" value="maks" edited="false" />
  <constant name="GMP_Synth.kMin" value="min" edited="false" />

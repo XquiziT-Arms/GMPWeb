@@ -1,0 +1,35 @@
+======~~file.Caption~~======
+
+Исходный файл: //"~~file.path~~"//
+
+=====Результаты (~~work.mc~~)=====
+
+^  Максимальное давление (Pmax)  |  ~~result.MaxPressure("-#")~~  ^  Давление на срезе ствола (P0)  |  ~~result.MuzzlePressure("-#")~~  |
+^  Начальная скорость (V0)  |  ~~result.MuzzleVelocity("-#")~~  ^  Дульная энергия (E0)  |  ~~result.MuzzleEnergy("-#")~~  |
+^  Время в стволе (BT)  |  ~~result.BarrelTime("#.0000")~~  ^  Время опережения пули (BLT)  |  ~~result.BulletLeadTime("#.0000")~~  |
+^  Оптимальное время в стволе (OBT)  |  ~~result.OBT("#.0000")~~  ^  Коэффициент заполнения  |  ~~result.LoadRatio("-#.0%")~~  |
+^  Сгоревшая часть  |  ~~result.BurnRatio("-#.0%")~~  ^  Энергия отдачи  |  ~~result.RecoilEnergy~~  |
+^  Коэффициент IPSC/BDS  |  ~~result.IPSCFactor~~  ^  Коэффициент MIP  |  ~~result.MIPFactor~~  |
+
+=====Снаряжение=====
+
+====Патрон====
+
+|  Калибр  |  ~~work.CaliberName~~  |
+|  Объём гильзы  |  ~~work.casevol~~  |
+|  Длина гильзы (L3/CL)  |  ~~work.caselen~~  |
+|  Общая длина (L6/OAL)  |  ~~work.oal~~  |
+|  CBTO  |    |
+
+====Пуля====
+
+|  Пуля  |  ~~work.ProjectileName~~  |
+|  Длина пули  |  ~~work.glen~~  |
+|  Глубина посадки  |  ~~work.gdepth~~  |
+
+====Заряд====
+
+|  Порох  |  ~~work.mc~~, ~~work.PropellantName~~  |
+|  Ступени заряда  |  ~~work.ladderlist~~  |
+
+{{  ~~caliber.drawing.png~~?280x400}}

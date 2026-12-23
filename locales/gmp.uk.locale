@@ -273,6 +273,7 @@
  <constant name="GMP_Ballistic.kWeight" value="Маса кулі" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Вітер з за годинником (12 = зустрічний, 3 = справа); зніміть прапорець для градусів" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Вітер з" edited="false" />
+ <constant name="GMP_Ballistic.kWindNote" value="Знесення вітром і бокова поправка враховують деривацію, поки її позначено, і Коріоліс, коли його ввімкнено, тому вони не дорівнюють нулю за безвітря. Аеродинамічний стрибок зміщує зниження, і лише за бокового вітру. Лівий крок нарізів змінює їхній напрямок." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Швидкість вітру" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Дистанція пристрілки" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Довжина ствола" edited="false" />
@@ -739,6 +740,9 @@
  <constant name="GMP_Cmd.kResetWindows" value="_Скинути положення вікон" edited="false" />
  <constant name="GMP_Cmd.kRestartNow" value="Перезапустити зараз" edited="false" />
  <constant name="GMP_Cmd.kResultValues" value="Вибір результатів _для показу…" edited="false" />
+ <constant name="GMP_Cmd.kResultsLeft" value="Стовпець _ліворуч" edited="false" />
+ <constant name="GMP_Cmd.kResultsMiddle" value="Стовпець по _центру" edited="false" />
+ <constant name="GMP_Cmd.kResultsRight" value="Стовпець _праворуч" edited="false" />
  <constant name="GMP_Cmd.kSave" value="З_берегти" edited="false" />
  <constant name="GMP_Cmd.kSaveAs" value="Зберегти _як…" edited="false" />
  <constant name="GMP_Cmd.kSaveAsProject" value="Зберегти _це вікно як проєкт…" edited="false" />
@@ -837,6 +841,7 @@
  <constant name="GMP_DbEdit.kUndoAsk" value="Скасувати останню зміну на боці Gordon?&#10;&#10;{0}&#10;({1})&#10;&#10;Її файли повернуться до стану перед нею." edited="false" />
  <constant name="GMP_DbEdit.kUndoChanged" value="Змінено відтоді (вручну або пізнішою зміною ваших власних записів): {0}. Скасування поверне й їх, тож ці пізніші зміни буде втрачено." edited="false" />
  <constant name="GMP_DbEdit.kWrong" value="Неправильний пароль." edited="false" />
+ <constant name="GMP_Drawing.kChamber" value="Креслення патронника" edited="false" />
  <constant name="GMP_Drawing.kChamberWindowTitle" value="Креслення патронника – {0}" edited="false" />
  <constant name="GMP_Drawing.kNoCaliber" value="Калібр ще не вибрано." edited="false" />
  <constant name="GMP_Drawing.kNoChamber" value="Цей калібр ще не має значень патронника." edited="false" />
@@ -1778,6 +1783,7 @@
  <constant name="GMP_Synth.kLiveDiagram" value="Жива діаграма" edited="false" />
  <constant name="GMP_Synth.kLoadFactor" value="Значення пороху навіски" edited="false" />
  <constant name="GMP_Synth.kLv" value="Коеф. заповнення (%25)" edited="false" />
+ <constant name="GMP_Synth.kMakersFiltered" value="Виробники в пошуку: {0} з {1}, як позначено у фільтрі «Виробник» Бази порохів." edited="false" />
  <constant name="GMP_Synth.kMany" value="Увага, вибрано понад {0} записів. Обробка може тривати дуже довго." edited="false" />
  <constant name="GMP_Synth.kMax" value="макс." edited="false" />
  <constant name="GMP_Synth.kMin" value="мін." edited="false" />

@@ -1,0 +1,45 @@
+======~~file.Caption~~======
+
+Source file: //"~~file.path~~"//
+
+=====Results (~~work.mc~~)=====
+
+^  Peak pressure (Pmax)  |  ~~result.MaxPressure("-#")~~  ^  Muzzle pressure (P0)  |  ~~result.MuzzlePressure("-#")~~  |
+^  Muzzle velocity (V0)  |  ~~result.MuzzleVelocity("-#")~~  ^  Muzzle energy (E0)  |  ~~result.MuzzleEnergy("-#")~~  |
+^  Barrel time (BT)  |  ~~result.BarrelTime("#.0000")~~  ^  Bullet lead time (BLT)  |  ~~result.BulletLeadTime("#.0000")~~  |
+^  Optimal barrel time (OBT)  |  ~~result.OBT("#.0000")~~  ^  Load ratio  |  ~~result.LoadRatio("-#.0%")~~  |
+^  Burnt fraction  |  ~~result.BurnRatio("-#.0%")~~  ^  Recoil energy  |  ~~result.RecoilEnergy~~  |
+^  IPSC/BDS factor  |  ~~result.IPSCFactor~~  ^  MIP factor  |  ~~result.MIPFactor~~  |
+
+=====Load=====
+
+====Cartridge====
+
+|  Caliber  |  ~~work.CaliberName~~  |
+|  Case volume  |  ~~work.casevol~~  |
+|  Case length (L3/CL)  |  ~~work.caselen~~  |
+|  Overall length (L6/OAL)  |  ~~work.oal~~  |
+|  CBTO  |    |
+
+====Projectile====
+
+|  Projectile  |  ~~work.ProjectileName~~  |
+|  Projectile length  |  ~~work.glen~~  |
+|  Seating depth  |  ~~work.gdepth~~  |
+
+====Charge====
+
+|  Propellant  |  ~~work.mc~~, ~~work.PropellantName~~  |
+|  Ladder steps  |  ~~work.ladderlist~~  |
+
+=====Cartridge drawing=====
+
+{{ ~~caliber.drawing.png~~?360x360 }}
+
+=====Curves=====
+
+{{~~result.diagramcurves.png~~?100%}}
+
+//Result tabs that have **Show in report** checked are printed below, in tab order.//
+
+~~result.Tabs~~

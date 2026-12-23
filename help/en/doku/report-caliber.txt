@@ -1,0 +1,40 @@
+====== Caliber placeholders ======
+
+The source ''caliber'' belongs to the cartridge. It reads the inputs of the Caliber panel and gives you the cartridge drawing.
+
+===== Drawing =====
+
+The drawing is a picture, so you use it inside curly braces:
+
+  %%{{caliber.drawing.png?500}}%%
+
+The number is the width in pixels. You may also write ''?WxH'' for width and height, or ''?60%'' for a share of the page width. Without a size the drawing is shown in its own size (800 by 800 pixels), but never wider than the page. See [[en:syntax|Page syntax]] for all size options.
+
+It is the cartridge drawing of your load, drawn from the values you entered. For print it is drawn in light colors, with dark lines on white.
+
+===== Inputs =====
+
+The input fields of the Caliber panel can be read with ''caliber'' or with ''work''. The names are the same:
+
+^ Name ^ Value ^
+| CaliberName | The name of the caliber. |
+| oal | Overall cartridge length. |
+| caselen | Case length. |
+| casevol | Case volume. |
+| Dz | Barrel diameter over the grooves. |
+| Aeff | Effective cross section of the bore. |
+| pMaxZul | Maximum allowed pressure. |
+| sebert | Sebert factor. |
+| ps | Initial pressure of the shot start. |
+| shotshell | Whether the caliber is a shotshell. |
+
+Two forms are possible:
+
+  * ''~~caliber.oal~~'' writes the value as the panel shows it. A number takes a count of decimals, for example ''~~caliber.oal(1)~~''. A flag becomes Yes or No.
+  * ''~~work.oal("0.00 in")~~'' writes the value with a format and a unit of your choice. See [[en:doku:report-work|Work placeholders]].
+
+===== Related =====
+
+  * [[en:doku:report-pragmas|Report placeholders]]
+  * [[en:doku:report-work|Work placeholders]]
+  * [[en:doku:inputfields-caliber|Caliber input fields]]

@@ -1,0 +1,66 @@
+====== Report placeholders (pragmas) ======
+
+A report page is plain text with //placeholders// in it. When you open the page, GRTMultiPlatform (GMP) swaps each placeholder for a value from your current load. The text is filled in first and read as page text after that. A value can therefore carry bold text, a table or a picture.
+
+===== Form =====
+
+A placeholder sits between two pairs of tildes:
+
+  * ''~~source.property~~'' gives the value in its default look.
+  * ''~~source.property("format unit")~~'' gives the value in the look and unit you ask for.
+
+Example: ''~~result.maxpressure("0.0 bar")~~'' prints the peak pressure with one decimal, in bar.
+
+The parts:
+
+^ Part ^ Meaning ^
+| source | Where the value comes from. See the list below. |
+| property | Which value of that source. |
+| format | The first word in the quotes. A mask such as ''0.00'' or ''#,##0''. See [[en:doku:report-formatstring|Format strings]]. |
+| unit | The rest of the text in the quotes. It must be a unit of the same kind as the value, for example ''bar'' for a pressure. |
+
+The quotes and the brackets are optional. Without them the value is shown in its default look. Write ''%'' as the unit to print a ratio as a percent. Numbers always use a decimal point, whatever your language is.
+
+===== Rules =====
+
+  * Source and property names are not case sensitive.
+  * A name with no dot, such as ''~~NOTOC~~'', is removed and leaves nothing. The one exception is the placeholder PrinterPageBreak. Written alone on a line, it starts a new printed page. See [[en:syntax|Page syntax]].
+  * A name that GMP does not know, or a value that cannot be read, becomes empty text. Nothing is shown and there is no error.
+  * A name that ends in ''.png'', ''.jpg'', ''.jpeg'', ''.gif'' or ''.bmp'', or that starts with ''result.picture.'', is kept as a picture name. Use it inside a picture line. See [[en:doku:report-result|Result placeholders]].
+
+===== Sources =====
+
+^ Source ^ Gives you ^ Page ^
+| ''file'' | The name and place of the open load file. | [[en:doku:report-file|File]] |
+| ''result'' | Calculated results, texts from tabs and the diagrams. | [[en:doku:report-result|Result]] |
+| ''work'' | Any input field of the load, with the unit you choose. | [[en:doku:report-work|Work]] |
+| ''caliber'' | The cartridge drawing and the caliber inputs. | [[en:doku:report-caliber|Caliber]] |
+| ''gun'' | The inputs of the Gun panel, as the panel shows them. | [[en:doku:report-work|Work]] |
+| ''projectile'' | The inputs of the Projectile panel, as the panel shows them. | [[en:doku:report-work|Work]] |
+| ''propellant'' | The inputs of the Propellant panel, as the panel shows them. | [[en:doku:report-work|Work]] |
+| ''results'' | The values of the Results panel, with a number of decimals. | [[en:doku:report-result|Result]] |
+| ''gmp'' | Tab content: ''gmp.tabs'', ''gmp.notes'' and ''gmp.pictures''. | [[en:doku:report-result|Result]] |
+
+The sources ''gun'', ''projectile'', ''propellant'' and ''results'' are special to GMP. They give a value as the screen shows it. The argument is then only a count of decimals, for example ''~~results.muzzlevelocity(1)~~''.
+
+===== Examples =====
+
+  * ''~~file.caption~~'' is the name of the load without its ending.
+  * ''~~work.mp("0.00 g")~~'' is the projectile mass with two decimals, in grams.
+  * ''~~result.muzzleenergy("0 J")~~'' is the muzzle energy in whole joules.
+  * ''~~result.efficiency~~'' is the efficiency in percent. Its look is fixed.
+  * ''~~gmp.tabs~~'' adds all the tabs you marked with "Show in report".
+
+===== What is filled in for you =====
+
+When you press Expand in the page editor, empty rows for CBTO, BBTO, Primer, Brass, Round count and Tuner are added for the values you entered. The Primer and Brass rows go below the propellant row. The Round count and Tuner rows go below the CBTO row. If the **Model** button is set to Kolbe's model, the page starts with a short line in italics that names the model.
+
+===== Pictures =====
+
+A picture is also a placeholder. Put it in curly braces, for example ''%%{{result.diagram.png?600}}%%''. The number after the question mark is the width in pixels. See [[en:doku:report-result|Result placeholders]] for all picture names, and [[en:syntax|Page syntax]] for the size options.
+
+===== Related =====
+
+  * [[en:doku:report|Reports]]
+  * [[en:doku:report-formatstring|Format strings]]
+  * [[en:doku:report-info|Report information]]

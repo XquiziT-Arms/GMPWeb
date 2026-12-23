@@ -1,0 +1,25 @@
+====== Work with the OBT tool (optimal barrel time) ======
+
+The tool is in the menu **Extras ▸ Optimal Barrel Time (OBT)** (also a button in the toolbar). It works on the load that is open. It does two jobs.
+
+==== 1. Calibrate the powder model to a measured velocity ====
+
+  - The first page shows the load file, the barrel length and the bullet lead time. These two are taken from the load; you cannot type in them. Type the muzzle velocity you measured for the load, the distance from the muzzle to the middle of your chronograph, and the bullet G1 BC. The BC box is filled from the load, but you can change it. The recalculated muzzle velocity is shown below.
+  - Press **Find OBT & adjust the charge (self-calibrating)**.
+  - The tool changes the combustion coefficient (Ba) and the isentropic exponent (k) of the powder until the simulated velocity matches. The window then shows a second page with the new values and how far Ba and k moved from the original. If it cannot match, or if a value moves more than 4.5 %, it tells you. **Back** returns to the first page.
+  - The measured velocity is corrected back to the muzzle using the bullet's G1 ballistic coefficient (that is why the chronograph distance and the G1 BC matter).
+  - **Create grtload file copy with the calibrated values.** saves the result as a new load file. The original stays as it was.
+
+Calibration works with the powder model of Gordon's Reloading Tool. With Kolbe's model in use, the window says so and does not calibrate; first set the model to Gordon's with the **Model** button on the toolbar.
+
+==== 2. Find a charge for an optimal barrel time ====
+
+The idea of optimal barrel time (OBT): the barrel vibrates, and a bullet that leaves the muzzle at a quiet point of the vibration may group better. The vibration has nodes at fixed times. The tool shows the nodes and compares them with the bullet lead time (BLT) of your load, the time the bullet needs to leave the barrel measured from 10 % of the peak pressure.
+
+  - On the second page, pick a target node in the list. Check **include half-nodes** to add the half nodes. Each line shows the node number, its time in ms and how far your current barrel time is from it, in percent.
+  - Press **Adjust the charge to the node**. The tool shows the charge that moves the bullet lead time onto that node. It also shows whether the node needs more or less powder than now.
+  - Nodes beyond number 7 are shown in yellow and are doubtful, because the vibration dies away. Beyond number 10 they are shown in red.
+
+The OBT value is not valid when the initial pressure is above 10 % of the peak pressure; the tool then shows an error.
+
+OBT is an idea, not a proven rule. Check any charge against safe load data and with real shots.

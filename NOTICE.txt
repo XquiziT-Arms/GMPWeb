@@ -60,17 +60,27 @@ below.
 
 Credits
 -------
-  - Gordon, who wrote Gordon's Reloading Tool. GRTMultiPlatform follows his
-    program, its calculations and its help pages.
+  - Richard Gordon Faika, who wrote Gordon's Reloading Tool. 
+    GRTMultiPlatform follows his program, its calculations and its help pages.
+
+  - XquiziT Arms, who wrote GRTMultiPlatform.
+
   - Charlie, who keeps the database up to date, tests every build and
     reports what doesn't match Gordon's Reloading Tool.
+
   - John Perry, who made the powder pictures for Gordon's Reloading Tool
     and gave them to the public domain. Never use the pictures to identify
     an unknown powder.
+
   - Geoffrey Kolbe (BNP1), author of "Classical Internal Ballistics: For the
     Digital Age" (Pisces Press, 2025). GRTMultiPlatform's BNP1 model and its
     Black Powder Calculator are built on his book, used with his permission.
-  - XquiziT Arms, who wrote GRTMultiPlatform.
+  
+  - Dewey, who greatly helped in updating the Cartridge/Caliber database by 
+    scanning parameters, and adding equivalent SAAMI versions to complement
+    the existing mostly CIP based data.
+
+  - Mat30260, who reviewed and corrected the French translation.
 
 
 Not covered by the GPL: material of Gordon's Reloading Tool

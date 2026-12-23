@@ -1,0 +1,28 @@
+====== Result tabs ======
+
+In the results area, each load file has its own row of tabs. The first one is **Results**. The others are extras you add yourself; they are saved inside the load file, so notes and data stay with the load they belong to.
+
+===== Adding a tab =====
+
+Click the **+** symbol at the end of the tab row. A menu offers these items:
+
+^ Menu entry ^ Purpose ^
+| Add Note | A free text note. |
+| Add a report (in place of the standard one) | An own report page. It replaces the standard report. See [[en:doku:report|Results report]]. |
+| Add Pictures/Files | A gallery for pictures and other files. |
+| New shot group (calculator)… | Measure and compare group sizes. See [[en:doku:shotgroup|Shot group analysis]]. |
+| Add measurement results (universal) | A table for your own chronograph or range results, to compare with the simulation. |
+| Import Caldwell readings (*.csv)… | Import from a Caldwell chronograph file. |
+| Labradar File / Folder | Import a LabRadar file, or a whole folder with its tracking data. |
+| Import MagnetoSpeed readings (*.csv)… | Import from a MagnetoSpeed file. |
+| Add ProChrono measurements | Import from a ProChrono. |
+| Garmin Xero, FX and Athlon imports | Import from those devices. |
+| Add GRTrace measurements | Import a GRTrace pressure measurement. |
+| Import PressureTrace II readings | Import a PressureTrace II measurement. |
+
+You can add the same kind of tab more than once. If a load is locked, the menu entries are disabled.
+
+===== Working with a tab =====
+
+  * Click a tab to see it. Its content is saved with the load file when you save.
+  * Measurement tabs let you compare your real velocities with the simulation, to judge how well the model fits your gun (see [[en:faq:faq-calibration|Simulation and chronograph differ]]).

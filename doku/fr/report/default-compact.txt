@@ -1,0 +1,35 @@
+======~~file.Caption~~======
+
+Fichier source: //"~~file.path~~"//
+
+=====Résultats (~~work.mc~~)=====
+
+^  Pression maximale (Pmax)  |  ~~result.MaxPressure("-#")~~  ^  Pression à la bouche (P0)  |  ~~result.MuzzlePressure("-#")~~  |
+^  Vitesse initiale (V0)  |  ~~result.MuzzleVelocity("-#")~~  ^  Énergie à la bouche (E0)  |  ~~result.MuzzleEnergy("-#")~~  |
+^  Temps dans le canon (BT)  |  ~~result.BarrelTime("#.0000")~~  ^  Temps d’avance du projectile (BLT)  |  ~~result.BulletLeadTime("#.0000")~~  |
+^  Temps de canon optimal (OBT)  |  ~~result.OBT("#.0000")~~  ^  Taux de remplissage  |  ~~result.LoadRatio("-#.0%")~~  |
+^  Part brûlée  |  ~~result.BurnRatio("-#.0%")~~  ^  Énergie de recul  |  ~~result.RecoilEnergy~~  |
+^  Facteur IPSC/BDS  |  ~~result.IPSCFactor~~  ^  Facteur MIP  |  ~~result.MIPFactor~~  |
+
+=====Chargement=====
+
+====Cartouche====
+
+|  Calibre  |  ~~work.CaliberName~~  |
+|  Volume de la douille  |  ~~work.casevol~~  |
+|  Longueur de la douille (L3/CL)  |  ~~work.caselen~~  |
+|  Longueur totale (L6/OAL)  |  ~~work.oal~~  |
+|  CBTO  |    |
+
+====Projectile====
+
+|  Projectile  |  ~~work.ProjectileName~~  |
+|  Longueur du projectile  |  ~~work.glen~~  |
+|  Profondeur d’enfoncement  |  ~~work.gdepth~~  |
+
+====Charge====
+
+|  Poudre  |  ~~work.mc~~, ~~work.PropellantName~~  |
+|  Paliers de charge  |  ~~work.ladderlist~~  |
+
+{{  ~~caliber.drawing.png~~?280x400}}

@@ -1,0 +1,45 @@
+======~~file.Caption~~======
+
+Файл-джерело: //"~~file.path~~"//
+
+=====Результати (~~work.mc~~)=====
+
+^  Максимальний тиск (Pmax)  |  ~~result.MaxPressure("-#")~~  ^  Тиск на зрізі дула (P0)  |  ~~result.MuzzlePressure("-#")~~  |
+^  Початкова швидкість (V0)  |  ~~result.MuzzleVelocity("-#")~~  ^  Дульна енергія (E0)  |  ~~result.MuzzleEnergy("-#")~~  |
+^  Час у стволі (BT)  |  ~~result.BarrelTime("#.0000")~~  ^  Час випередження кулі (BLT)  |  ~~result.BulletLeadTime("#.0000")~~  |
+^  Оптимальний час у стволі (OBT)  |  ~~result.OBT("#.0000")~~  ^  Коефіцієнт заповнення  |  ~~result.LoadRatio("-#.0%")~~  |
+^  Згоріла частка  |  ~~result.BurnRatio("-#.0%")~~  ^  Енергія віддачі  |  ~~result.RecoilEnergy~~  |
+^  Коефіцієнт IPSC/BDS  |  ~~result.IPSCFactor~~  ^  Коефіцієнт MIP  |  ~~result.MIPFactor~~  |
+
+=====Спорядження=====
+
+====Патрон====
+
+|  Калібр  |  ~~work.CaliberName~~  |
+|  Об’єм гільзи  |  ~~work.casevol~~  |
+|  Довжина гільзи (L3/CL)  |  ~~work.caselen~~  |
+|  Загальна довжина (L6/OAL)  |  ~~work.oal~~  |
+|  CBTO  |    |
+
+====Куля====
+
+|  Куля  |  ~~work.ProjectileName~~  |
+|  Довжина кулі  |  ~~work.glen~~  |
+|  Глибина посадки  |  ~~work.gdepth~~  |
+
+====Заряд====
+
+|  Порох  |  ~~work.mc~~, ~~work.PropellantName~~  |
+|  Кроки навісок  |  ~~work.ladderlist~~  |
+
+=====Креслення патрона=====
+
+{{ ~~caliber.drawing.png~~?360x360 }}
+
+=====Криві=====
+
+{{~~result.diagramcurves.png~~?100%}}
+
+//Вкладки вікна результатів із позначкою **Показати у звіті** друкуються нижче, у порядку вкладок.//
+
+~~result.Tabs~~

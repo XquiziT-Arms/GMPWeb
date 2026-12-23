@@ -273,6 +273,7 @@
  <constant name="GMP_Ballistic.kWeight" value="Koeëlgewig" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Wind vanaf as 'n horlosie (12 = teenwind, 3 = van regs); verwyder die merk vir grade" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Wind vanaf" edited="false" />
+ <constant name="GMP_Ballistic.kWindNote" value="Windverskuiwing en windregstelling sluit draaiverskuiwing in terwyl dit gemerk is, en Coriolis wanneer dit aan is, so hulle is nie nul in stil lug nie. Aerodinamiese sprong skuif die val, en net in 'n dwarswind. 'n Linkse draai keer hulle om." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Windspoed" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Nulstel afstand" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Looplengte" edited="false" />
@@ -739,6 +740,9 @@
  <constant name="GMP_Cmd.kResetWindows" value="_Herstel Venster Posisies" edited="false" />
  <constant name="GMP_Cmd.kRestartNow" value="Herbegin nou" edited="false" />
  <constant name="GMP_Cmd.kResultValues" value="Kies watter resultate _gewys word…" edited="false" />
+ <constant name="GMP_Cmd.kResultsLeft" value="Kolom li_nks" edited="false" />
+ <constant name="GMP_Cmd.kResultsMiddle" value="Kolom in die _middel" edited="false" />
+ <constant name="GMP_Cmd.kResultsRight" value="Kolom _regs" edited="false" />
  <constant name="GMP_Cmd.kSave" value="S_toor" edited="false" />
  <constant name="GMP_Cmd.kSaveAs" value="Stoor _as…" edited="false" />
  <constant name="GMP_Cmd.kSaveAsProject" value="Stoor _hierdie venster as projek…" edited="false" />
@@ -837,6 +841,7 @@
  <constant name="GMP_DbEdit.kUndoAsk" value="Ontdoen die laaste verandering aan Gordon se kant?&#10;&#10;{0}&#10;({1})&#10;&#10;Sy lêers gaan terug na hoe hulle voor dit was." edited="false" />
  <constant name="GMP_DbEdit.kUndoChanged" value="Sedertdien verander (met die hand, of deur 'n latere verandering aan jou eie inskrywings): {0}. Ontdoen sit dit ook terug, so daardie latere veranderinge gaan verlore." edited="false" />
  <constant name="GMP_DbEdit.kWrong" value="Verkeerde wagwoord." edited="false" />
+ <constant name="GMP_Drawing.kChamber" value="Kamertekening" edited="false" />
  <constant name="GMP_Drawing.kChamberWindowTitle" value="Kamertekening – {0}" edited="false" />
  <constant name="GMP_Drawing.kNoCaliber" value="Nog geen kaliber gekies nie." edited="false" />
  <constant name="GMP_Drawing.kNoChamber" value="Hierdie kaliber het nog geen kamerwaardes nie." edited="false" />
@@ -1778,6 +1783,7 @@
  <constant name="GMP_Synth.kLiveDiagram" value="Lewendige diagram" edited="false" />
  <constant name="GMP_Synth.kLoadFactor" value="Waarde van die lading se kruit" edited="false" />
  <constant name="GMP_Synth.kLv" value="Ladingsverhouding (%25)" edited="false" />
+ <constant name="GMP_Synth.kMakersFiltered" value="Vervaardigers deursoek: {0} van {1}, soos aangevink in die Kruitdatabasis se Vervaardiger-filter." edited="false" />
  <constant name="GMP_Synth.kMany" value="Aandag, meer as {0} inskrywings is gekies. Die verwerking kan baie lank neem." edited="false" />
  <constant name="GMP_Synth.kMax" value="maks" edited="false" />
  <constant name="GMP_Synth.kMin" value="min" edited="false" />

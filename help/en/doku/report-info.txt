@@ -1,0 +1,50 @@
+====== Making your own report ======
+
+You can change the pages of the report, or give a single load a report of its own. This page shows how.
+
+===== Edit a page =====
+
+  - Open the report and go to the page you want to change.
+  - Click "Edit this Page". The page text opens in an editor.
+  - Change the text. Use [[en:syntax|page syntax]] for the layout and [[en:doku:report-pragmas|placeholders]] for the values.
+  - Save. The page shows the new text.
+
+The pages that come with GMP are never overwritten. Your change is saved as a copy in the ''doku'' folder of your user data. The editor offers "Restore original" to drop your copy and return to the shipped page. If a page has no text in your language, GMP uses the English page.
+
+===== Make a new page =====
+
+Write a link to a page that does not exist yet, for example ''%%[[report:mypage|My page]]%%'', and save. Click the link, then edit the new page and save it.
+
+===== Expand =====
+
+The editor has an Expand step. It adds empty rows for the values you entered: CBTO, BBTO, Primer, Brass, Round count and Tuner. Primer and Brass go below the propellant row. Round count and Tuner go below the CBTO row.
+
+===== A report that lives in the load =====
+
+  - Click "+" at the end of the tab row.
+  - Choose "Add a report (in place of the standard one)".
+  - A note tab opens, marked as a report template. Write the report in it.
+
+This report is saved inside the load file, so it travels with the load. It is shown in the report window under the page ''custom-report'' instead of the default start page. Editing it from the report window saves the change into the load as one step that you can undo.
+
+===== Show tabs in the report =====
+
+Check "Show in report" on a note, a measurement or a picture tab. Then add one of these lines:
+
+  * ''~~gmp.tabs~~'' for all marked tabs.
+  * ''~~gmp.notes("Label")~~'' for the marked notes, with a bold label.
+  * ''~~gmp.pictures~~'' for the marked pictures.
+
+===== Tips =====
+
+  * Start from a copy of a shipped page and change a little at a time.
+  * Put every picture on its own line, with a width, such as ''%%{{result.diagram.png?600}}%%''.
+  * Put the page break placeholder alone on a line where a new printed page should begin. See [[en:syntax|Page syntax]].
+  * Check the result in the print preview. It can differ a little from the screen.
+
+===== Related =====
+
+  * [[en:doku:report|Reports]]
+  * [[en:doku:report-pragmas|Report placeholders]]
+  * [[en:doku:report-result|Result placeholders]]
+  * [[en:syntax|Page syntax]]

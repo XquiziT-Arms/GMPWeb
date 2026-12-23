@@ -1,0 +1,63 @@
+====== Cartridge Designer ======
+
+The Cartridge Designer is the full editor for a caliber specification: the dimensions of the cartridge case and of the chamber that holds it. While you type, a technical drawing follows your numbers, so you see at once what the change does.
+
+The simple editor in the cartridge database offers the same data as a plain list. The designer adds the drawing and helps you find mistakes.
+
+===== What does it edit? =====
+It depends on how you open it. The top right of the window tells you.
+  * **Extras ▸ Cartridge Designer** (or the toolbar button): you edit the caliber data stored in the load file that is open now.
+  * **Cartridge database, right click on an entry, "Change in the Cartridge Designer..."**: you edit that database entry. An entry of Gordon's Reloading Tool is saved as a copy in your user database. With **Edit database** on, an entry opened from the first tab is changed in place instead: same name, no copy, and **Undo last change on Gordon's side** in the database window takes it back.
+  * A caliber file opened from disk is edited as an external file. Use Save As to write a .caliber file.
+
+If the load that a caliber came from has been closed, use Save As to keep the changes.
+
+===== Making a new caliber =====
+A cartridge has many dimensions, so do not start from nothing. Start from a similar one:
+  - Open the cartridge database and select a similar entry.
+  - Right click and choose the copy command (New with copy).
+  - Give the copy its own name in the simple editor and save it. The name must be new; a name that already exists is refused.
+  - The copy now shows up as a user entry. Right click it and choose "Change in the Cartridge Designer…".
+
+===== Working in the window =====
+The right side has three tabs:
+  * **General**: name, type, standard, dates, origin, description, pressures and energy, coefficients.
+  * **Cartridge**: dimensions of the case.
+  * **Chamber**: dimensions of the chamber and the barrel start.
+
+The drawing shows the cartridge, the chamber, or both together. Click a dimension in the drawing and the matching entry on the right is selected.
+
+Problems are marked in the entry fields:
+  * "Missing input value"
+  * "Invalid input value" (not a number)
+  * "Seems physically impossible"
+  * "Deviation appears too large (Chamber / Cartridge)": the chamber and the case do not fit together
+
+Hold the mouse over a marked line to read the message.
+
+===== Symbols: the case =====
+Diameters sit at a measured distance from the case base. The distances are the lengths L1 to L5.
+
+  * **L1 to L5**: the distances from the base at which P2, H1, G2 and F are taken (L1 for P2, L2 for H1, L4 for G2, L5 for F). **L3** is the full case length and **L6** the full cartridge length.
+  * **Head**: rim thickness **R**, rim diameter **R1**, belt diameter **R3**, base thickness **E**. For a cartridge with an extractor groove: groove diameter **E1**, groove width **emin**, groove half angle **δ**. The rim edge may have a chamfer with height **f** and angle **β**.
+  * **Body**: **P1** is the diameter near the rim (or at distance E from the base) and **P2** the diameter at the end of the body, at L1.
+  * **Shoulder**: shoulder angle **α**, shoulder length **S**, rounding radius **r1min** where the body ends, rounding radius **r2** where the shoulder meets the neck.
+  * **Neck**: **H1** inside the neck at L2, **H2** at the case mouth.
+  * **Bullet**: seated bullet diameters **G1** (at the mouth), **G2** (at L4) and **F** (at L5).
+  * **Limits**: **Pmax** is the average maximum pressure allowed. **PK** is the highest single value allowed (under C.I.P. rules, Pmax plus 15 %). **PE** is the proof-test pressure (under C.I.P. rules, Pmax plus 25 %). **EE** is the smallest proof-test energy in joules. **M** is where the sensor hole sits on a proof barrel.
+
+===== Symbols: the chamber =====
+  * **Bore**: **F** is the diameter over the lands, **Z** over the grooves. Rifling data: groove width **b**, number of grooves **N**, twist length **u**, effective cross-section **Q**.
+  * **Chamber lengths**: **L1**, **L2** and **L3** reach to the places where the chamber has diameters P2, H1 and H2.
+  * **Body of the chamber**: **E** is the distance from the breech face to the chamber entrance. **P1** is the diameter there, **P2** the diameter at L1 where the cone starts.
+  * **Cone to the shoulder**: angle **α**, length **S**, radius **r1max** at the end of P2, radius **r2** into the collar.
+  * **Collar**: **H1** at L2 and **H2** at L3.
+  * **Throat (transition to the bore)**: **G1** diameter at its start, **G** the distance from H2 to F, **α1** and **h** the angle and distance between H2 and G1, **s** the distance from H2 to where G1 begins, **i** the half angle of the slope.
+  * **Breech**: **R** distance from the breech face to the rear edge of the barrel, **R1** breech diameter, **R2** breech depth, **r** rounding where the chamber mouth begins, and for belted cases **R3**, the diameter just ahead of the breech.
+
+The effective cross-section Q can be worked out with the [[en:doku:assist-aeffcalculator|Aeff assistant]].
+
+===== Saving =====
+Save writes back to where the data came from: the load, the database or the file. Fields that do not hold a number are listed, and you must correct them before the save works.
+
+See also: [[en:doku:dbcaliber|Cartridge database]], [[en:doku:inputfields-caliber|Caliber input fields]].

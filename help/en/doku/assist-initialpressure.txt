@@ -1,0 +1,45 @@
+====== Initial pressure assistant ======
+
+The initial pressure (ps) is the gas pressure at which the projectile starts to move. Before that moment the bullet is held by the case neck, by the force needed to press it into the rifling, and by the primer's own push. The simulation starts from this value, so it has a small but real effect on the whole result.
+
+This assistant gives you a sensible estimate. It adds two parts together: a part for the projectile and a part for the primer.
+
+===== Opening it =====
+Click the star next to **Initial pressure** in the projectile input list.
+
+At the top you will see the "base value from the projectile specification". It is only shown for your information. It is the initial pressure of the projectile entry in the load. If that is empty, GMP shows 80 bar for caliber types 4 and 7 of the standard, 250 bar for other types, and 0 when the caliber has no type.
+
+===== How to use it =====
+  - Choose the **Caliber type**: Pistol/Revolver, Rifle or Shotgun.
+  - Choose the **Projectile type**. The list depends on the caliber type. Examples are jacketed bullet, lead bullet (soft or hard), solid copper or brass, shot or slug with wads. The pressure for that type appears in the box beside it.
+  - Choose the **Primer type**: Standard or Magnum. Its pressure appears in the box beside it.
+  - The **Estimated initial pressure** is the sum of the two boxes.
+  - Press **Apply**.
+
+The values the boxes show come from GMP's own tables. They are in bar here; GMP shows them in the pressure unit you have chosen.
+
+^ Caliber type ^ Projectile type ^ Projectile part (bar) ^
+| Pistol/Revolver | Jacketed Bullet | 150 |
+| Pistol/Revolver | Lead Bullet | 80 |
+| Pistol/Revolver | Lead Bullet (soft) | 50 |
+| Rifle | Jacketed Bullet | 250 |
+| Rifle | Lead Bullet (soft) | 80 |
+| Rifle | Lead Bullet (standard to brittle) | 150 |
+| Rifle | Copper/-Brass (Solid) or thick-wall | 450 |
+| Rifle | Copper/-Brass (Solid) with thin driving bands | 150 |
+| Rifle | Copper/-Brass (Solid) with wide driving bands | 200 |
+| Shotgun | Shot/Slug with cup/wads | 20 |
+| Shotgun | Full-Bore-Slug | 60 |
+
+The primer part is 0 for a Standard primer. For a Magnum primer it is 110 bar (rifle), 50 bar (pistol/revolver) or 20 bar (shotgun).
+
+Both boxes can be edited by hand. If you type your own number for the projectile or the primer, the result follows at once. Apply stays gray until the result is above zero.
+
+All numbers are in the pressure unit you have selected for the program.
+
+===== What Apply does =====
+Apply writes the result into the initial pressure of the load (both stored places that hold it). You can undo this like any other change.
+
+===== Good to know =====
+  * The estimate is a starting point. Where you have chronograph measurements, tune the simulation to them instead, for example with the [[en:doku:obtconcept|OBT tool]]. Such a tuning is only valid for the barrel and load you measured.
+  * A very high initial pressure can make some calculations fail, because the bullet lead time is taken at 10 % of the maximum pressure. If a tool complains about this, lower the value.

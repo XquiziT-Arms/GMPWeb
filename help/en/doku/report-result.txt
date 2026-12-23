@@ -1,0 +1,76 @@
+====== Result placeholders ======
+
+The source ''result'' gives the calculated values of the load, the notes and measurements you marked for the report, and the diagrams. All values belong to the ladder step that is selected right now.
+
+===== Numbers =====
+
+Each of these takes an optional ''"format unit"'' argument. See [[en:doku:report-formatstring|Format strings]].
+
+^ Name (short name) ^ Value ^
+| MaxPressure (Pmax) | Peak chamber pressure. |
+| MuzzlePressure (P0) | Pressure when the projectile leaves the barrel. |
+| MuzzleEnergy (E0) | Kinetic energy at the muzzle. |
+| MuzzleVelocity (V0) | Velocity at the muzzle. |
+| OutflowVelocity | Velocity of the gas leaving the muzzle. |
+| BurnOutPos | Position in the barrel where the powder is fully burnt. Shows N/A if the powder is not burnt out in the barrel. |
+| RecoilEnergy | Free recoil energy. |
+| RecoilVelocity | Free recoil velocity of the gun. |
+| RecoilForce | Mean recoil force. |
+| Impulse | Total recoil impulse. |
+| ImpulseProjectile | Impulse of the projectile. |
+| ImpulsePropellant | Impulse of the powder gas. |
+
+The recoil and impulse values need a gun weight above zero in the Gun panel. Without it they are blank.
+
+===== Fixed look =====
+
+These values have a fixed unit. A format is allowed, but a unit is not.
+
+^ Name (short name) ^ Value ^ Default look ^
+| MuzzleRPM | Spin at the muzzle. | whole number, rpm |
+| BarrelTime (BT, MuzzleTime) | Time from the start of the shot to the muzzle. | 4 decimals, ms |
+| BulletLeadTime (BLT, MuzzleTime10) | Time from 10% of peak pressure to the muzzle. | 4 decimals, ms |
+| OBT | Optimal barrel time. | 4 decimals, ms |
+| LoadRatio (Lv) | Charge fill ratio. | 1 decimal, % |
+| BurnRatio (z) | Share of the powder burnt at the muzzle. | 1 decimal, % |
+| BurnOutTime | Time of full burn-out. Shows N/A if there is none in the barrel. | 4 decimals, ms |
+| Efficiency | Muzzle energy divided by the energy of the powder. | percent |
+| IPSCFactor | IPSC power factor. | whole number |
+| MIPFactor | MIP power factor. | whole number |
+| Factors | Both factors as "IPSC / MIP". | text |
+
+===== Texts =====
+
+  * ''~~result.tabs~~'' adds every note or measurement tab with "Show in report" checked. Each gets a small heading, then its text or table.
+  * ''~~result.notes~~'' adds the text of all notes, one after the other. Empty notes are skipped.
+  * ''~~result.note("Title")~~'' adds only the note whose title is "Title". Upper and lower case do not matter.
+
+===== Panel values and tabs =====
+
+The sources ''results'' and ''gmp'' are special to GMP.
+
+^ Placeholder ^ Gives you ^
+| ''~~results.name(n)~~'' | A value of the Results panel, with n decimals. Names: maxpressure, muzzlepressure, muzzleenergy, muzzlevelocity, muzzletime, bulletleadtime, optimalbarreltime, outflowvelocity, muzzlerpm, recoilenergy, factors, factoripsc, factormip, loadratio, burnratio, efficiency, impulse, impulseprojectile, impulsepropellant, recoilforce, recoilvelocity. |
+| ''~~gmp.tabs~~'' | All tabs with "Show in report" checked: notes, measurements and pictures. |
+| ''~~gmp.notes("Label")~~'' | The checked notes, with a bold label above them. |
+| ''~~gmp.pictures~~'' | The picture tabs with "Show in report" checked. |
+
+===== Pictures =====
+
+Pictures are written in curly braces, with a size after a question mark: ''?600'' is the width in pixels, ''?600x300'' is width and height, and ''?50%'' is a share of the page.
+
+^ Picture ^ Shows ^
+| ''%%{{result.diagram.png?600}}%%'' | The pressure and velocity diagram. |
+| ''%%{{result.diagramCurves.png?600}}%%'' | The curves diagram. |
+| ''%%{{result.diagramPropellant.png?400}}%%'' | The burn-up chart of the propellant. |
+| ''%%{{result.picture.Name?400}}%%'' | A picture from the Pictures tab, found by its name. |
+| ''%%{{appendix.MeasurementTrackDiagram.png?appendixID=1&group=1&shot=1}}%%'' | The track diagram of a measurement. It needs the options appendixID, group and shot. |
+
+For print, the diagrams are drawn in light colors, with dark lines and text on white, and without buttons.
+
+===== Related =====
+
+  * [[en:doku:report-pragmas|Report placeholders]]
+  * [[en:doku:report-formatstring|Format strings]]
+  * [[en:doku:outputfields|Output fields]]
+  * [[en:doku:resulttabs|Result tabs]]

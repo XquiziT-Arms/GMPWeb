@@ -11,8 +11,8 @@ namespace GmpWeb.Features;
 
 /// <summary>GMP's report window, help window and About box for the browser. The pages (DokuWiki text, the report's
 /// placeholders expanded by GMP's ReportViewModel) are turned into HTML here; GMP's own pictures (the drawing, the
-/// results diagram, appendix pictures) come in through the drawing and gallery routes. Printing and PDF export are GMP's
-/// own (Features/PrintPreview.cs runs GMP's PDF writer on a headless Avalonia).</summary>
+/// results diagram, appendix pictures) come in through the drawing and gallery routes. Print… and Save as PDF… are the
+/// browser's own print of the shown page (js/reports.js; in place of GMP's PDF writer on a headless Avalonia).</summary>
 public static class Reports
 {
     public record PreviewRequest(string? Title, string? Text);
@@ -100,6 +100,8 @@ public static class Reports
                     return Results.Json(new
                     {
                         title = vm.Title, id = vm.CurrentId, html,
+                        // GMP's Save as PDF… file name (the load's name and the time), the print window's title (js/reports.js)
+                        pdfName = Path.GetFileNameWithoutExtension(ReportViewModel.SuggestedPdfName(s.Document.Path, vm.Title, DateTime.Now)),
                         designs = vm.DesignNames, design = vm.CurrentDesign,
                         isTemplate = vm.IsTemplatePage, isDesign = vm.IsDesignPage, canRestore = vm.CanRestore,
                         start = ReportPages.StartPage(LoadAppendix.Read(s.Document)),

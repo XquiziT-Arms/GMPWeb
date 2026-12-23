@@ -88,8 +88,6 @@ public class WebDialogs : DispatchProxy
     /// <summary>The powder search's Open configuration.. (an uploaded file) and Save configuration as.. (a path for the suggested name).</summary>
     public string? NextSearchConfigPath { get; set; }
     public Func<string, string?>? SearchConfigSavePath { get; set; }
-    /// <summary>SavePdfAsync (the print preview's Save as PDF…): the path for the suggested name, null = cancelled.</summary>
-    public Func<string, string?>? PdfSavePath { get; set; }
     /// <summary>The powder search's Save the result list as.. (suggested name, html) answered with a path.</summary>
     public Func<string, bool, string?>? ResultsSavePath { get; set; }
     public Func<string, string, string?>? UserFileSavePath { get; set; }
@@ -321,7 +319,7 @@ public class WebDialogs : DispatchProxy
             case nameof(IDialogs.SaveExportAsync):
                 return Task.FromResult(ExportSavePath?.Invoke((string)args![0]!, (string)args[1]!));
             case nameof(IDialogs.SavePdfAsync):
-                return Task.FromResult(PdfSavePath?.Invoke((string)args![0]!));
+                return Task.FromResult<string?>(null);   // Save as PDF… is the browser's print window (js/reports.js)
             case nameof(IDialogs.SaveSearchConfigAsync):
                 return Task.FromResult(SearchConfigSavePath?.Invoke((string)args![0]!));
             case nameof(IDialogs.SaveResultsAsync):

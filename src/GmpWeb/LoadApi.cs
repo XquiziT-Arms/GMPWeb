@@ -13,6 +13,7 @@ public static class LoadApi
     public static void Map(RouteGroupBuilder api, AppState st)
     {
         // every API request's GMP messages are its own (WebDialogs.Notices): the browser that acted sees them
+        st.User.Changed += _ => Interlocked.Increment(ref _userChanges);
         api.AddEndpointFilter(async (ctx, next) =>
         {
             using var notices = WebDialogs.BeginRequest(ctx.HttpContext.RequestAborted);
@@ -362,9 +363,24 @@ public static class LoadApi
                     return Results.NotFound(new { error = $"{group} has no database." });
                 lock (st.DbGate)
                 {
-                    // The filters start as left in the app's DbFilterPrefs (NewPicker passes DbFilters)
-                    var picker = DbPickerViewModel.Create(st.Db, st.User, table, s.DialogsProxy, () => s.Workspace.Units, filterPrefs: st.DbFilters);
-                    if (table == "projectile" && all != true) picker.DiameterFilter = Math.Max(0, s.Document.GetNumber("projectile", "Dbul"));
+                    // the page's open window searching again (set=true) searches its picker again, as GMP's window does: a new
+                    // picker lists the whole table again (about 0.3 s a search for projectiles in the browser). Its first search,
+                    // another table, diameter or database, or a change to the user's entries makes a new one.
+                    var diameter = table == "projectile" && all != true ? Math.Max(0, s.Document.GetNumber("projectile", "Dbul")) : -1;
+                    var pickerKey = (table, diameter, st.Db, Volatile.Read(ref _userChanges));
+                    DbPickerViewModel picker;
+                    if (ReusePickers && set == true && s.Picker is { } kept && kept.Key.Equals(pickerKey))
+                    {
+                        picker = kept.Picker;
+                        picker.SelectedRow = null;   // as a new one: nothing selected
+                    }
+                    else
+                    {
+                        // The filters start as left in the app's DbFilterPrefs (NewPicker passes DbFilters)
+                        picker = DbPickerViewModel.Create(st.Db, st.User, table, s.DialogsProxy, () => s.Workspace.Units, filterPrefs: st.DbFilters);
+                        if (diameter >= 0) picker.DiameterFilter = diameter;
+                        s.Picker = (pickerKey, picker);
+                    }
                     picker.SearchText = q ?? "";
                     Untick(picker, off, set == true);
                     if (current == true && string.IsNullOrEmpty(q) && string.IsNullOrEmpty(off) && all != true)
@@ -501,6 +517,12 @@ public static class LoadApi
 
     /// <summary>The database searches so far: each list's number, for its picks.</summary>
     static int _searches;
+
+    /// <summary>The user's entries' changes so far (UserDb.Changed): a kept picker from before one is not searched again.</summary>
+    static int _userChanges;
+
+    /// <summary>Off in the tests that compare a kept picker's lists with a new one's.</summary>
+    public static bool ReusePickers { get; set; } = true;
 
     /// <summary>The picker's column filters with these groups unticked ("filter number, tab, group key" lines; other lines are
     /// skipped). <paramref name="exact"/>: the rest ticked, so the page's list replaces GMP's kept filters the picker started

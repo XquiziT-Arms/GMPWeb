@@ -88,13 +88,12 @@
 
 <div id="notices" class="notices" aria-live="polite"></div>
 
-<dialog id="db">
+<dialog id="db" class="dbwin">
   <form method="dialog" class="db">
     <header><strong id="db-title"></strong><button value="cancel" aria-label="Close">✕</button></header>
     <input id="db-q" type="search" placeholder="Search" autocomplete="off">
     <div class="db-opts">
       <label id="db-all-l"><input id="db-all" type="checkbox"> <span data-t-text="Web_AllDiameters">All diameters</span> <span id="db-dia" class="dim"></span></label>
-      <label id="db-stored-l"><input id="db-stored" type="checkbox"> <span id="db-stored-what"></span></label>
     </div>
     <div id="db-filters" class="tbuttons filters" hidden></div>
     <div class="db-list"><table><tbody id="db-rows"></tbody></table></div>
@@ -120,7 +119,6 @@
 <script src="js/textsize.js?v=0"></script>
 <script src="js/arrangement.js?v=0"></script>
 <script src="js/reports.js?v=0"></script>
-<script src="js/printpreview.js?v=0"></script>
 <script src="js/update.js?v=0"></script>
 <script src="js/dokuwin.js?v=0"></script>
 <script src="js/results.js?v=0"></script>

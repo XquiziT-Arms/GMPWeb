@@ -36,6 +36,7 @@ public sealed class ShotGroupsTool : ITool
     static readonly CultureInfo Inv = CultureInfo.InvariantCulture;
 
     readonly ShotGroupViewModel _vm;
+    readonly AppState _app;
     readonly WebDialogs _d;
     readonly string _tmp = Path.Combine(Path.GetTempPath(), "gmpweb-shotgroups-" + Guid.NewGuid().ToString("N"));
     (string Text, IReadOnlyList<ToolAction> Choices)? _question;
@@ -56,7 +57,8 @@ public sealed class ShotGroupsTool : ITool
         var (dialogs, d) = WebDialogs.New();
         _d = d;
         var imperial = c.Session is { } s && s.Workspace.Units[Quantity.Length] == UnitCatalog.Inch;
-        _vm = new ShotGroupViewModel(dialogs, new ShotGroupPrefs(), imperial);
+        _app = c.App;
+        _vm = new ShotGroupViewModel(dialogs, c.App.Prefs.ShotGroups, imperial);   // GMP's MainWindowViewModel.ShotGroups, shared with the tabs
         // GMP's Yes / Discard / Back (New, Open.., Close with changes): without an answer the question goes to the page
         // and the command is cancelled; the answer runs the same action again and is used once
         d.ShotGroupChanged = file =>
@@ -116,8 +118,10 @@ public sealed class ShotGroupsTool : ITool
     {
         var rows = new List<ToolRow>();
         if (vm.HasSheets) rows.Add(ToolRow.Select("sheet", S("Sg_NewSheet"), vm.SheetNames, vm.SheetIndex));
-        rows.Add(ToolRow.Input("shootdist", S("Sg_ShootDistance"), vm.ShootDistanceText, vm.DistanceUnit));
-        rows.Add(ToolRow.Input("refdist", S("Sg_ReferenceDistance"), vm.RefDistanceText, vm.LengthUnit, tip: S("Sg_HintRef1"), readOnly: !vm.HasPicture));
+        // GMP 1.1.2: the unit with the ruler switches yards ↔ metres / inches ↔ mm (ChangeDistanceUnit / ChangeLengthUnit)
+        rows.Add(ToolRow.Input("shootdist", S("Sg_ShootDistance"), vm.ShootDistanceText, vm.DistanceUnit, ruler: ("unit:dist", S("Field_ChangeUnit"))));
+        rows.Add(ToolRow.Input("refdist", S("Sg_ReferenceDistance"), vm.RefDistanceText, vm.LengthUnit, tip: S("Sg_HintRef1"), readOnly: !vm.HasPicture,
+            ruler: ("unit:length", S("Field_ChangeUnit"))));
         rows.Add(ToolRow.Select("darken", S("Sg_Darken"), ShotGroupViewModel.DarkenSteps, vm.DarkenIndex));
         rows.Add(ToolRow.Heading(S("Sg_Groups")));
         rows.Add(ToolRow.Select("group", S("Sg_Groups"), vm.GroupNames, vm.GroupIndex));
@@ -243,6 +247,18 @@ public sealed class ShotGroupsTool : ITool
         if (_question != null) return;
         if (_note is { } n) { (_note, _pragma) = SetNote(n, _pragmas, _pragma, key, input); return; }
         Set(_vm, key, input);
+    }
+
+    /// <summary>GMP 1.1.2's click on a distance's unit, the window's and the tab's: only the display changes,
+    /// kept in the shared ShotGroupPrefs; the caller writes the prefs. False: not a unit action.</summary>
+    internal static bool Unit(ShotGroupViewModel vm, string action)
+    {
+        switch (action)
+        {
+            case "unit:dist": vm.ChangeDistanceUnitCommand.Execute(null); return true;
+            case "unit:length": vm.ChangeLengthUnitCommand.Execute(null); return true;
+            default: return false;
+        }
     }
 
     /// <summary>One of GMP's panel inputs into the view model (the tab uses it too).</summary>
@@ -410,6 +426,7 @@ public sealed class ShotGroupsTool : ITool
 
         var vm = _vm;
         var result = ToolResult.Stay;
+        if (Unit(vm, action)) { _app.Prefs.Save(); return result; }
         switch (action)
         {
             case "new": await vm.NewCommand.ExecuteAsync(null); break;

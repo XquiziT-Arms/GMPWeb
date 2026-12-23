@@ -718,6 +718,8 @@ sealed class BallisticTool : ITool
             rows.Add(ToolRow.Table("table", Pick(_vm.Headers), _vm.Rows.Select(r => Pick(
                 [r.Range, r.Drop, r.ElevationMil, r.ElevationMoa, r.Wind, r.WindageMil, r.WindageMoa, r.Velocity + (r.Subsonic ? " ▽" : ""), r.Energy, r.Time, r.Mach])).ToList()));
         }
+        // GMP 1.1.1: the note under the table, in GrtDerived, while spin drift or Coriolis is on
+        if (_vm.WindNoteShown) rows.Add(ToolRow.Note(Extras.S("Ballistic_WindNote"), "dim"));
         return rows;
     }
 
@@ -830,9 +832,10 @@ sealed class PowderSearchTool : ITool
     {
         rows.Add(ToolRow.Check(key + ".on", r.Label + (r.Unit.Length > 0 ? $" ({r.Unit})" : ""), r.Enabled, group));
         if (!r.Enabled) { Pad(rows, group, 3); return; }
-        rows.Add(ToolRow.Input(key + ".target", Extras.S("Synth_Target"), r.TargetText, r.Unit, group: group));
-        rows.Add(ToolRow.Input(key + ".min", Extras.S("Synth_Min"), r.MinText, r.Unit, group: group));
-        rows.Add(ToolRow.Input(key + ".max", Extras.S("Synth_Max"), r.MaxText, r.Unit, group: group));
+        // GMP 1.1.14: the boxes have FieldKeys.EnterCommits / SelectOnClick, as the main window's
+        rows.Add(ToolRow.Input(key + ".target", Extras.S("Synth_Target"), r.TargetText, r.Unit, group: group, fieldKeys: true));
+        rows.Add(ToolRow.Input(key + ".min", Extras.S("Synth_Min"), r.MinText, r.Unit, group: group, fieldKeys: true));
+        rows.Add(ToolRow.Input(key + ".max", Extras.S("Synth_Max"), r.MaxText, r.Unit, group: group, fieldKeys: true));
     }
 
     /// <summary>Empty cells so every target or filter keeps its own line of the grid (the group name ends in the column count).</summary>
@@ -852,8 +855,11 @@ sealed class PowderSearchTool : ITool
         rows.Add(ToolRow.Info(Extras.S("Synth_LoadFactor"), _vm.LoadFactorText, null, data));
         rows.Add(ToolRow.Select("range", Extras.S("Synth_Range"), [Extras.S("Synth_RangeBoth"), Extras.S("Synth_RangeAbove"), Extras.S("Synth_RangeBelow")], _vm.RangeIndex, data));
         rows.Add(ToolRow.Select("source", Extras.S("Synth_Source"), [Extras.S("Synth_SourceAll"), Extras.S("Synth_SourceDb"), Extras.S("Synth_SourceUser")], _vm.SourceIndex, data));
-        rows.Add(ToolRow.Input("tolerance", Extras.S("Synth_Tolerance"), _vm.ToleranceText, null, _vm.FindCommand.CanExecute(null) ? null : "Check this value.", group: data));
+        rows.Add(ToolRow.Input("tolerance", Extras.S("Synth_Tolerance"), _vm.ToleranceText, null, _vm.FindCommand.CanExecute(null) ? null : "Check this value.", group: data, fieldKeys: true));
         rows.Add(ToolRow.Button(Extras.S("Synth_Find"), "find", data));
+        // GMP 1.1.16: Find searches only the makers ticked in the Propellant Database's Manufacturer filter (the shared
+        // DbFilters, passed by NewPowderSynthesis); this line says how many while some are left out
+        if (_vm.HasMakersText) rows.Add(ToolRow.Note(_vm.MakersText, "dim", data));
         if (_vm.FindStatus.Length > 0) rows.Add(ToolRow.Note(_vm.FindStatus, "dim", data));
         if (_vm.Found.Count > 0)
         {
@@ -873,12 +879,12 @@ sealed class PowderSearchTool : ITool
         rows.Add(ToolRow.Check("lv.on", Extras.S("Synth_Lv"), _vm.LvEnabled, target));
         if (_vm.LvEnabled)
         {
-            rows.Add(ToolRow.Input("lv.min", Extras.S("Synth_Min"), _vm.LvMinText, "%", group: target));
-            rows.Add(ToolRow.Input("lv.max", Extras.S("Synth_Max"), _vm.LvMaxText, "%", group: target));
+            rows.Add(ToolRow.Input("lv.min", Extras.S("Synth_Min"), _vm.LvMinText, "%", group: target, fieldKeys: true));
+            rows.Add(ToolRow.Input("lv.max", Extras.S("Synth_Max"), _vm.LvMaxText, "%", group: target, fieldKeys: true));
         }
         Pad(rows, target, _vm.LvEnabled ? 1 : 3);
         rows.Add(ToolRow.Check("z.on", Extras.S("Synth_Z"), _vm.ZEnabled, target));
-        if (_vm.ZEnabled) rows.Add(ToolRow.Input("z.min", Extras.S("Synth_Min"), _vm.ZMinText, "%", group: target));
+        if (_vm.ZEnabled) rows.Add(ToolRow.Input("z.min", Extras.S("Synth_Min"), _vm.ZMinText, "%", group: target, fieldKeys: true));
         Pad(rows, target, _vm.ZEnabled ? 2 : 3);
         rows.Add(ToolRow.Heading(Extras.S("Synth_FilterMin") + " / " + Extras.S("Synth_FilterMax")));
         for (int i = 0; i < _vm.Filters.Count; i++)

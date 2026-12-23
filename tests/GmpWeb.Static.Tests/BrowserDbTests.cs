@@ -35,13 +35,52 @@ public class BrowserDbTests
     public void GmpPiecesUnchanged()
     {
         var hash = Convert.ToHexStringLower(SHA256.HashData(File.ReadAllBytes(Path.Combine(GmpRoot, "src/Shared/SqliteImage.cs"))));
-        Assert.Equal("1b5bae69a5ac8dd99aa7ffd33092e4d1d3e1424c16f2253647b215e6b39fad09", hash);
+        // the whole hash in the message (Assert.Equal cuts long strings), so a changed file's new hash can be copied from the log
+        Assert.True(hash == SqliteImageHash, $"src/Shared/SqliteImage.cs changed, its SHA-256 is now {hash}");
         var open = Convert.ToHexStringLower(SHA256.HashData(System.Text.Encoding.UTF8.GetBytes(OpenSource())));
-        Assert.Equal(OpenHash, open);
+        Assert.True(open == OpenHash, $"ReloadingDb.Open changed, its SHA-256 is now {open}");
         const BindingFlags Own = BindingFlags.NonPublic | BindingFlags.Instance;
         Assert.NotNull(typeof(ReloadingDb).GetConstructor(Own, [typeof(SqliteConnection), typeof(IntPtr), typeof(string)]));
         Assert.NotNull(typeof(ReloadingDb).GetConstructor(Own, [typeof(string)]));
+        Assert.NotNull(typeof(ReloadingDb).GetConstructor(Own, [typeof(SqliteConnection), typeof(string)]));
+        Assert.Equal(typeof(SqliteConnection), typeof(ReloadingDb).GetField("_db", Own)?.FieldType);
     }
+
+    /// <summary>The shipped folder from the browser's kept tables: the same lists as GMP's, and no kept tables or bad
+    /// ones read the files again.</summary>
+    [Theory, InlineData("none kept"), InlineData("kept"), InlineData("bad ones kept")]
+    public void FolderFromKeptTables(string what)
+    {
+        var dir = Directory.CreateTempSubdirectory("gmpweb-dbcache-").FullName;
+        try
+        {
+            var cache = Path.Combine(dir, "Database.sqlite");
+            if (what == "kept")
+            {
+                using (BrowserDb.OpenFolder(Db, cache)) { }
+                File.Move(BrowserDb.NewCache(cache), cache);
+            }
+            else if (what == "bad ones kept") File.WriteAllBytes(cache, new byte[4096]);
+            using var gmp = ReloadingDb.Open(Db);
+            using var ours = BrowserDb.OpenFolder(Db, cache);
+            Assert.True(ours.Available, ours.Reason);
+            Assert.Equal(gmp.Source, ours.Source);
+            Assert.Equal(gmp.Folder, ours.Folder);
+            Assert.False(File.Exists(cache));   // taken
+            Assert.Equal(what != "kept", File.Exists(BrowserDb.NewCache(cache)));   // read from the files: kept for next time
+            foreach (var list in new Func<ReloadingDb, IReadOnlyList<DbItem>>[]
+                     { d => d.SearchPropellants("", int.MaxValue), d => d.SearchProjectiles("", null, int.MaxValue), d => d.SearchCalibers("", int.MaxValue) })
+                Assert.Equal(JsonSerializer.Serialize(list(gmp)), JsonSerializer.Serialize(list(ours)));
+            var row = gmp.SearchProjectiles("", null, 1)[0];
+            static string Fields(UserEntry e) => string.Join("\n", e.Fields.Select(f => $"{f.Item1}={f.Item2}"));
+            Assert.Equal(Fields(gmp.Entry("projectile", row.Id)), Fields(ours.Entry("projectile", row.Id)));
+        }
+        finally { Directory.Delete(dir, true); }
+    }
+
+    // GMP's src/Shared/SqliteImage.cs (v1.1.17, which removed the old database-update tools; OpenReadOnly, all BrowserDb
+    // uses, is as before)
+    const string SqliteImageHash = "d868918dffc412b919ee980694c6984823e3f2ac7b6aba305c7e9fb778eda40e";
 
     // ReloadingDb.Open and DecryptToImage as written in GMP's ReloadingDb.cs (from "public static ReloadingDb Open(" to
     // the next "public "), whose steps and words BrowserDb follows

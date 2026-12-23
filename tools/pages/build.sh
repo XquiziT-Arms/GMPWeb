@@ -15,6 +15,8 @@
 #     update check reads it, "build": the stamp}); .nojekyll (Jekyll on GitHub Pages drops _framework/ without it);
 #     Database/: the shipped database (GMP's git-ignored bundled-database, or GMP_DATABASE: the Database folder GMP ships) and Database/files.json, its list
 # (gmp-worker.js: the .xml files at the start, a picture when shown;
+#     help/ and doku/<lang>/report/: GMP's handbook and report pages, where Grt.App.csproj ships them beside the program,
+#     and pages.json, their list with each file's size (gmp-worker.js: each a lazy file, fetched when GMP reads it);
 #     dist/ is git-ignored and nothing here deploys);
 #     The stamp is <version>-w<GMP Web's commit count>, with -dirty when GMP Web's files differ from that commit
 #     (src/GmpWeb's ?v= stamp changes with every rebuild for the same reason): a new GMP Web build on the same GMP
@@ -146,6 +148,29 @@ pics = {n: os.path.getsize(os.path.join(d, "pictures", n)) for n in sorted(os.li
 json.dump({"xml": xml, "pictures": pics}, open(os.path.join(d, "files.json"), "w"))
 print(f"pages: Database: {len(xml)} .xml files, {len(pics)} pictures (fetched when shown)")
 EOF
+# GMP's handbook (help/) and report pages (reports/<lang>/report -> doku/<lang>/report), as Grt.App.csproj ships them
+python3 -I - "$src" "$site" <<'EOF2'
+import json, os, shutil, sys
+src, site = sys.argv[1], sys.argv[2]
+pairs = [(os.path.join(src, "help"), "help")]
+for lang in sorted(os.listdir(os.path.join(src, "reports"))):
+    if os.path.isdir(os.path.join(src, "reports", lang, "report")):
+        pairs.append((os.path.join(src, "reports", lang, "report"), f"doku/{lang}/report"))
+sizes = {}
+for frm, to in pairs:
+    for d, _, names in os.walk(frm):
+        for n in sorted(names):
+            if n.startswith("."):
+                continue
+            rel = to + "/" + os.path.relpath(os.path.join(d, n), frm).replace(os.sep, "/")
+            os.makedirs(os.path.dirname(os.path.join(site, rel)), exist_ok=True)
+            shutil.copyfile(os.path.join(d, n), os.path.join(site, rel))
+            sizes[rel] = os.path.getsize(os.path.join(site, rel))
+if not any(k.startswith("help/en/") for k in sizes) or "doku/en/report/start.txt" not in sizes:
+    sys.exit("pages: no help/en or doku/en/report/start.txt in " + src)
+json.dump(dict(sorted(sizes.items())), open(os.path.join(site, "pages.json"), "w"))
+print(f"pages: help and report pages: {len(sizes)} files (fetched when read)")
+EOF2
 
 # 5. nothing of the secret in the site (only the offending file's path is printed, never the text)
 python3 -I "$here/secret-scan.py" "$src/grt-db.secret" "$site"

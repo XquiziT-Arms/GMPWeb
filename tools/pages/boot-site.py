@@ -101,7 +101,8 @@ def main():
     (site / "locales").mkdir(exist_ok=True)
     for f in shipped:
         shutil.copyfile(f, site / "locales" / f.name)
-    (site / "locales" / "locales.json").write_text(json.dumps([f.name for f in shipped]), encoding="utf-8")
+    # each file's size: gmp-worker.js makes a lazy file of it (only the chosen language is downloaded)
+    (site / "locales" / "locales.json").write_text(json.dumps({f.name: f.stat().st_size for f in shipped}), encoding="utf-8")
 
     sw = site / "sw.js"
     text = sw.read_text(encoding="utf-8")

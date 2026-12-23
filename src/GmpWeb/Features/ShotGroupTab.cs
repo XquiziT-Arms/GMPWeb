@@ -282,6 +282,8 @@ public static class ShotGroupTab
                     return Api.Bad("Unknown note action.");
                 case "sgdo":
                     if (n.Note != null) return null;
+                    // GMP 1.1.2: a unit click changes the display only, so a locked load allows it too
+                    if (ShotGroupsTool.Unit(sg.Calc, r.Field ?? "")) { s.ShotGroupUnitsChanged?.Invoke(); return null; }
                     return Do(s, sg, n, r.Field ?? "", r.Text, r.Item, r.On, out pending);
             }
         }

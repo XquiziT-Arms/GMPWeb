@@ -107,36 +107,48 @@ public static class StateJson
     /// of the tool dialogs (the powder search's results diagram) draw from the same shape. <paramref name="size"/> is the
     /// diagram's pixel size and text factor on the page: the layout is GMP's ResultsChartLayout there,
     /// with the frame ScottPlot's render gives it (data area, ticks), so the page paints what ChartPainter draws.</summary>
-    public static object Chart(IChartSource vm, ChartSize size) => new
+    public static object Chart(IChartSource vm, ChartSize size)
     {
-        axis = vm.Axis.ToString(),
-        xLabel = vm.XLabel,
-        pressureLabel = vm.PressureLabel,
-        velocityLabel = vm.VelocityLabel,
-        energyLabel = vm.EnergyLabel,
-        // The curves are most of a state (2 × 2000 points × 6 arrays was 440 kB of 500): each value is sent with
-        // 7 significant digits, more where the readout's last digit could tip (see Compact), and x is left out when
-        // it is the time or travel array itself (xFrom names which; the page takes that one)
-        curves = vm.Curves.Select(c => new
+        var l = Grt.App.Views.ChartPainter.Measure(vm, size.W, size.H, size.Text) ?? Grt.App.Views.ResultsChartLayout.Of(vm, size.W, size.H, size.Text);
+        var curves = vm.Curves;
+        // the samples each curve sends (ChartThinning: what the drawn lines and the readout need, not all ~2000)
+        var keep = new int[curves.Count][];
+        for (int i = 0; i < curves.Count; i++)
+            keep[i] = ChartThinning.Keep(l, i, curves[i], i == l.EnergySquaresCurve ? l.EnergySquares : null);
+        return new
         {
-            label = c.Label, isMain = c.IsMain, isCompare = c.IsCompare,
-            x = ReferenceEquals(c.X, c.Time) || ReferenceEquals(c.X, c.Travel) ? null : Compact(c.X, 3),
-            xFrom = ReferenceEquals(c.X, c.Time) ? "t" : ReferenceEquals(c.X, c.Travel) ? "s" : null,
-            p = Compact(c.Pressure, 0), v = Compact(c.Velocity, 1), e = Compact(c.Energy, 0), t = Compact(c.Time, 3), s = Compact(c.Travel, 2),
-        }).ToList(),
-        // the pointer readout's unit symbols (ChartSeries.ReadoutAt: v, p, e, t, x)
-        units = new { v = vm.Units.Result(Quantity.Velocity).Symbol, p = vm.Units.Result(Quantity.Pressure).Symbol, e = vm.Units.Result(Quantity.Energy).Symbol, x = vm.Units.Result(Quantity.Length).Symbol },
-        markers = vm.Markers.Select(m => new { label = m.Label, x = m.X, value = m.Value }).ToList(),
-        bands = vm.Bands.Select(b => new { label = b.Label, p = b.Pressure }).ToList(),
-        layout = Layout(vm, size),
-    };
+            axis = vm.Axis.ToString(),
+            xLabel = vm.XLabel,
+            pressureLabel = vm.PressureLabel,
+            velocityLabel = vm.VelocityLabel,
+            energyLabel = vm.EnergyLabel,
+            // The curves are most of a state (2 × 2000 points × 6 arrays was 440 kB of 500): each value is sent with
+            // 7 significant digits, more where the readout's last digit could tip (see Compact), and x is left out when
+            // it is the time or travel array itself (xFrom names which; the page takes that one)
+            curves = curves.Select((c, i) => new
+            {
+                label = c.Label, isMain = c.IsMain, isCompare = c.IsCompare,
+                x = ReferenceEquals(c.X, c.Time) || ReferenceEquals(c.X, c.Travel) ? null : Compact(Pick(c.X, keep[i]), 3),
+                xFrom = ReferenceEquals(c.X, c.Time) ? "t" : ReferenceEquals(c.X, c.Travel) ? "s" : null,
+                p = Compact(Pick(c.Pressure, keep[i]), 0), v = Compact(Pick(c.Velocity, keep[i]), 1), e = Compact(Pick(c.Energy, keep[i]), 0),
+                t = Compact(Pick(c.Time, keep[i]), 3), s = Compact(Pick(c.Travel, keep[i]), 2),
+            }).ToList(),
+            // the pointer readout's unit symbols (ChartSeries.ReadoutAt: v, p, e, t, x)
+            units = new { v = vm.Units.Result(Quantity.Velocity).Symbol, p = vm.Units.Result(Quantity.Pressure).Symbol, e = vm.Units.Result(Quantity.Energy).Symbol, x = vm.Units.Result(Quantity.Length).Symbol },
+            markers = vm.Markers.Select(m => new { label = m.Label, x = m.X, value = m.Value }).ToList(),
+            bands = vm.Bands.Select(b => new { label = b.Label, p = b.Pressure }).ToList(),
+            layout = Layout(l, l.EnergySquaresCurve >= 0 && l.EnergySquaresCurve < keep.Length ? keep[l.EnergySquaresCurve] : null),
+        };
+    }
+
+    /// <summary>The kept samples of one of a curve's arrays (all of an array of another length, such as no energy).</summary>
+    static double[] Pick(double[] a, int[] keep) => a.Length == 0 || keep.Length == a.Length ? a : [.. keep.Select(j => j < a.Length ? a[j] : double.NaN)];
 
     /// <summary>ResultsChartLayout as the page paints it: the lines in drawing order (a curve's by its index and quantity,
     /// the curves' arrays sent once above; a trace's thinned points with it), the energy squares, the band and marker label
     /// places, the axes' ranges and ScottPlot's frame; null fields are left out of the JSON.</summary>
-    static object Layout(IChartSource vm, ChartSize size)
+    static object Layout(Grt.App.Views.ResultsChartLayout l, int[]? squaresKeep)
     {
-        var l = Grt.App.Views.ChartPainter.Measure(vm, size.W, size.H, size.Text) ?? Grt.App.Views.ResultsChartLayout.Of(vm, size.W, size.H, size.Text);
         static double[]? R(Grt.App.Views.ResultsChartRange? r) => r is { } v ? [v.Min, v.Max] : null;
         static object[] T(IReadOnlyList<Grt.App.Views.ResultsChartTick> ticks) => [.. ticks.Select(t => new object[] { t.Value, t.Label })];
         var f = l.Frame;
@@ -149,7 +161,7 @@ public static class StateJson
                 d = k.Dashed ? true : (bool?)null, s = k.Smooth ? true : (bool?)null, c = k.Hex, legend = k.Legend,
                 x = k.Quantity == "trace" ? Compact(k.X, 3) : null, y = k.Quantity == "trace" ? Compact(k.Y, 0) : null,
             }).ToList(),
-            squares = l.EnergySquares, squaresCurve = l.EnergySquaresCurve,
+            squares = ChartThinning.Renumber(l.EnergySquares, squaresKeep), squaresCurve = l.EnergySquaresCurve,
             bands = l.Bands.Select(b => new { a = b.Alpha, d = b.Dashed, below = b.Below }).ToList(),
             rows = l.Markers.Select(m => m.Row).ToList(),
             top = l.TopMargin, legend = l.ShowLegend, note = l.Note,

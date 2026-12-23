@@ -54,16 +54,19 @@ const known = new Map();   // path -> "size/mtime" (or "dir") as last stored
 const stamp = st => FS.isDir(st.mode) ? "dir" : `${st.size}/${st.mtime.getTime()}`;
 
 // GMP's GUI languages (beside the program on the desktop): the site's locales/ (tools/pages/boot-site.py, its list in
-// locales.json), where GuiLanguages looks (AppContext.BaseDirectory/locales). One that doesn't come is left out, as a
-// missing file is in GMP (its language isn't offered; English always is).
+// locales.json with each file's size), where GuiLanguages looks (AppContext.BaseDirectory/locales). Each is a lazy file:
+// the language list needs only the names, and a file's bytes come when GMP reads it (the chosen language, or the
+// translation editor), so a start downloads one language, not all of them. One that doesn't come is skipped, as an
+// unreadable file is in GMP; English is always there.
 const LOCALES = "/locales";
 async function locales() {
   FS.mkdirTree(LOCALES);
-  let names = [];
-  try { names = await (await fetch("locales/locales.json")).json(); } catch { }
-  await Promise.all(names.filter(n => /^gmp\.[a-z0-9-]+\.locale$/i.test(n)).map(async n => {
-    try { const r = await fetch("locales/" + n); if (r.ok) FS.writeFile(LOCALES + "/" + n, new Uint8Array(await r.arrayBuffer())); } catch { }
-  }));
+  let list = {};
+  try { list = await (await fetch("locales/locales.json")).json(); } catch { }
+  for (const [n, size] of Object.entries(list ?? {})) {
+    if (!/^gmp\.[a-z0-9-]+\.locale$/i.test(n) || !(size > 0)) continue;
+    lazyFile(LOCALES, n, "locales/" + n, size);
+  }
 }
 
 // A tester's database: the Database folder the site ships (tools/pages/build.sh, its list in Database/files.json), where
@@ -89,9 +92,49 @@ async function database() {
   FS.mkdirTree(SHIPPED + "/pictures");
   files.sort(([a], [b]) => (a === "propellant.xml") - (b === "propellant.xml"));
   for (const [n, bytes] of files) FS.writeFile(SHIPPED + "/" + n, bytes);
+  await keptTables(files);
   for (const [n, size] of Object.entries(list.pictures ?? {})) {
     if (!/^[a-z0-9_-]+\.jpg$/i.test(n) || !(size > 0)) continue;
     lazyFile(SHIPPED + "/pictures", n, "Database/pictures/" + n, size);
+  }
+}
+// The tables GMP made of these files at an earlier start (BrowserDb.OpenFolder): reading the XML takes most of a start
+// here, so the tables are kept in IndexedDB (gmpStore.tables) by the files' SHA-256 and this build's (ApiHost.DbCacheTag),
+// and put at TABLES for GMP to open instead. Other files or another build: none put, GMP reads the files and leaves its
+// tables at TABLES.new, kept after the start (keepTables). Any failure here only means reading the files.
+const TABLES = "/gmpcache/Database.sqlite";
+let tablesKey = null;
+async function keptTables(files) {
+  try {
+    const parts = [new TextEncoder().encode((await api.DbCacheTag()) + "\n")];
+    for (const [n, bytes] of files) parts.push(new TextEncoder().encode(`${n}\n${bytes.length}\n`), bytes);
+    const hash = await crypto.subtle.digest("SHA-256", await new Blob(parts).arrayBuffer());
+    tablesKey = Array.from(new Uint8Array(hash), b => b.toString(16).padStart(2, "0")).join("");
+    const kept = await gmpStore.tables.get();
+    FS.mkdirTree("/gmpcache");
+    if (kept?.key === tablesKey && kept.bytes?.length > 0) FS.writeFile(TABLES, kept.bytes);
+  } catch { }
+}
+async function keepTables() {
+  try {
+    if (!tablesKey || !FS.analyzePath(TABLES + ".new").exists) return;
+    const bytes = FS.readFile(TABLES + ".new");
+    FS.unlink(TABLES + ".new");
+    await gmpStore.tables.put(tablesKey, bytes);
+  } catch { }
+}
+
+// GMP's handbook and report pages (beside the program on the desktop: help/, doku/<lang>/report/, where HelpViewModel
+// and ReportPages look under AppContext.BaseDirectory): the site's copies (tools/pages/build.sh, their list in
+// pages.json with each file's size), each a lazy file. None there: GMP's "Page not found".
+async function pages() {
+  let list = {};
+  try { const r = await fetch("pages.json"); if (!r.ok) return; list = await r.json(); } catch { return; }
+  for (const [p, size] of Object.entries(list ?? {})) {
+    if (!/^(help|doku)(\/[A-Za-z0-9_-][A-Za-z0-9._-]*)+\.txt$/.test(p) || !(size > 0)) continue;
+    const i = p.lastIndexOf("/");
+    FS.mkdirTree("/" + p.slice(0, i));
+    lazyFile("/" + p.slice(0, i), p.slice(i + 1), p, size);
   }
 }
 // A read-only file whose bytes come on the first read (Emscripten's createLazyFile, which refuses here: the runtime
@@ -114,7 +157,7 @@ function lazyFile(dir, name, url, size) {
   ops.mmap = () => { throw new FS.ErrnoError(43); };   // ENODEV: GMP only reads them
   node.stream_ops = ops;
 }
-// a picture's bytes, read while GMP waits for them (a worker may wait on a request); failing, GMP's read fails (EIO:
+// a lazy file's bytes (a picture, a language), read while GMP waits for them (a worker may wait on a request); failing, GMP's read fails (EIO:
 // no picture, as a missing file in GMP)
 function get(url, size) {
   try {
@@ -213,7 +256,7 @@ async function answer({ method, path, query, type, body }, port) {
   try {
     // the stored files are this worker's while it runs: a new page reads them once it has gone (boot.js, gmp-store.js)
     await new Promise(ok => navigator.locks.request(gmpStore.LOCK, () => { ok(); return new Promise(() => { }); }));
-    await Promise.all([restore(), locales(), database()]);
+    await Promise.all([restore(), locales(), database(), pages()]);
     self.addEventListener("message", ({ data, ports }) => {
       if (data.k === "api") answer(data.v, ports[0]);
       else if (data.k === "flush") flush().then(() => ports[0]?.postMessage("flushed"));
@@ -221,6 +264,7 @@ async function answer({ method, path, query, type, body }, port) {
     const info = JSON.parse(await api.Start(LOADS, HOME, DB));
     if (!info.error) await flush();
     post("started", info);
+    keepTables();
   } catch (e) {
     post("failed", String(e?.message ?? e));
   }

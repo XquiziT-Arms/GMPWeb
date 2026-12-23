@@ -19,6 +19,19 @@ self.gmpStore = (() => {
     await new Promise((ok, fail) => { t.oncomplete = ok; t.onerror = t.onabort = () => fail(t.error); });
     return out instanceof IDBRequest ? out.result : out;
   }
+  let cached;
+  const openCache = () => cached ??= new Promise((ok, fail) => {
+    const r = indexedDB.open("gmp-cache", 1);
+    r.onupgradeneeded = () => r.result.createObjectStore("tables");
+    r.onsuccess = () => ok(r.result);
+    r.onerror = () => fail(r.error);
+  });
+  async function cache(mode, fn) {
+    const t = (await openCache()).transaction("tables", mode);
+    const out = fn(t.objectStore("tables"));
+    await new Promise((ok, fail) => { t.oncomplete = ok; t.onerror = t.onabort = () => fail(t.error); });
+    return out instanceof IDBRequest ? out.result : out;
+  }
   return {
     DB_PATH, LOCK,
     get: path => run("readonly", s => s.get(path)),
@@ -26,5 +39,11 @@ self.gmpStore = (() => {
     hasDb: async () => (await run("readonly", s => s.count(DB_PATH))) > 0,
     // puts and deletes in one transaction
     write: (puts, dels = []) => run("readwrite", s => { for (const p of puts) s.put(p); for (const d of dels) s.delete(d); }),
+    // the shipped database's tables an earlier start made (gmp-worker.js, BrowserDb.OpenFolder): one record { key, bytes } in
+    // its own IndexedDB, "gmp-cache", apart from the user's files (never one of them; dropping it only costs a slower start)
+    tables: {
+      get: () => cache("readonly", s => s.get("Database")).catch(() => undefined),
+      put: (key, bytes) => cache("readwrite", s => s.put({ key, bytes }, "Database")),
+    },
   };
 })();

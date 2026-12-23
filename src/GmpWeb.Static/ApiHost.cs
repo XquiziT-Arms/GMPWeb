@@ -22,6 +22,18 @@ public static partial class ApiHost
     static AppState? _st;
     static BrowserRecovery? _recovery;
 
+    /// <summary>Where gmp-worker.js puts the tables an earlier start made of the shipped Database folder's files (kept in
+    /// IndexedDB by the files' SHA-256 and <see cref="DbCacheTag"/>), and finds the ones a start made
+    /// (BrowserDb.OpenFolder, NewCache).</summary>
+    const string DbCache = "/gmpcache/Database.sqlite";
+
+    /// <summary>This build of GMP's database code and GMP Web's (their module ids, which change with their code): kept
+    /// tables made by another build are not used. A Task: the multithreaded runtime refuses synchronous calls from
+    /// JavaScript.</summary>
+    [JSExport]
+    public static Task<string> DbCacheTag() => Task.FromResult(
+        $"{typeof(ReloadingDb).Assembly.ManifestModule.ModuleVersionId}/{typeof(ApiHost).Assembly.ManifestModule.ModuleVersionId}");
+
     /// <summary>GMP Web's start in the worker's file system: <paramref name="home"/> is HOME (GMP's user folder lives
     /// under it), <paramref name="loads"/> the loads folder, <paramref name="db"/> where a GordonsReloadingTool.db picked
     /// or imported (Extras ▸ Import from your DB..) before GMP is kept. The database is a tester's Database folder
@@ -48,7 +60,9 @@ public static partial class ApiHost
                 // as Program.cs: GMP formats for en-US
                 CultureInfo.DefaultThreadCurrentCulture = CultureInfo.DefaultThreadCurrentUICulture = new CultureInfo("en-US");
                 CultureInfo.CurrentCulture = CultureInfo.CurrentUICulture = new CultureInfo("en-US");
-                AppState.OpenDb = path => BrowserDb.Open(path, Decrypt);
+                var shipped = Path.GetFullPath(AppArgs.ShippedDbPath(AppContext.BaseDirectory));
+                AppState.OpenDb = path => Directory.Exists(path) && Path.GetFullPath(path) == shipped
+                    ? BrowserDb.OpenFolder(path, DbCache) : BrowserDb.Open(path, Decrypt);
                 Updates.SiteFetch = SiteVersion;
                 // the last run's unsaved loads (a reload, a closed tab, a killed worker) as recovery copies, before the
                 // start-up's notice lists them (GMP's App_Recovered)

@@ -720,7 +720,7 @@ public sealed class AppState : IDisposable
 
     LoadSession Build(string id, LoadDocument doc, string? loadsFile)
     {
-        var s = new LoadSession(id, doc, Db, User, Settings, MeasurementClipboard, () => DbEdit, DbFilters) { LoadsFile = loadsFile, LoadsName = LoadsName, Bnp1Store = Bnp1, Bnp1Mode = Bnp1Model, VerifyNotice = () => VerifyNotice };
+        var s = new LoadSession(id, doc, Db, User, Settings, MeasurementClipboard, () => DbEdit, DbFilters, Prefs.ShotGroups) { ShotGroupUnitsChanged = Prefs.Save, LoadsFile = loadsFile, LoadsName = LoadsName, Bnp1Store = Bnp1, Bnp1Mode = Bnp1Model, VerifyNotice = () => VerifyNotice };
         // GMP's new tab: the app-wide values (MainWindowViewModel.AddTab → AppShell.Configure); with "Model applies to: This
         // tab only" the load takes the model it remembers, else the shell's
         _shellHost.Register(s.Vm, s.Workspace);
@@ -1107,6 +1107,14 @@ public sealed class WebPrefs
     }
     Dictionary<string, string>? _ballisticUnits;   // read from the file, until Load hands them to Ballistic
     List<string>? _ballisticHidden;
+    /// <summary>GMP 1.1.2's ShotGroupPrefs, shared by Extras ▸ Calculate shot groups and every load's Shot group
+    /// tab as MainWindowViewModel.ShotGroups is. Only its two units are kept (GMP's session ShotGroupDistanceImperial /
+    /// ShotGroupLengthImperial: true yards / inches, false metres / mm, missing = the app's length unit); its Folder and
+    /// PanelWidth are the desktop's and stay out of the file.</summary>
+    [System.Text.Json.Serialization.JsonIgnore]
+    public ShotGroupPrefs ShotGroups { get; } = new();
+    public bool? ShotGroupDistanceImperial { get => ShotGroups.DistanceImperial; set => ShotGroups.DistanceImperial = value; }
+    public bool? ShotGroupLengthImperial { get => ShotGroups.LengthImperial; set => ShotGroups.LengthImperial = value; }
     public PowderSynthesisPrefs Synth { get; set; } = new();
     /// <summary>Powder Calibration's load files, as GMP remembers its list between sessions.</summary>
     public List<string> CalibrationFiles { get; set; } = [];

@@ -91,11 +91,6 @@ public static class SelfTest
                 {
                     var blocks = DokuParser.Parse(new ReportValues(doc, outcome, UnitSet.Metric).Expand(page));
                     output.WriteLine($"report ok: default-full {blocks.Count} blocks");
-                    // The PDF in memory, without pictures (they need a load's drawings), on GMP's headless UI thread.
-                    using var ms = new MemoryStream();
-                    var count = HeadlessUi.RunAsync(() => HeadlessUi.Pump(ReportPdf.WriteAsync(ms, blocks, ReportPageSetup.For(true, DateTime.Now))))
-                        .GetAwaiter().GetResult();
-                    output.WriteLine($"pdf ok: {count} pages");
                 }
                 else output.WriteLine("report: no pages");
             }

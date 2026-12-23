@@ -10,14 +10,14 @@
 //     Don't show this again, on and off in the View menu;
 //   - a save the browser can't store (gmp-worker.js's writes made to fail) shows GMP's notice that it could not be
 //     saved, and is stored at the next change once writes work;
-//   - after a reload the loads are still in the loads list and the database isn't asked for again;
+//   - after a reload the loads are still in the loads list and the database isn't asked for again, and the tables made
+//     of the shipped database's files are kept (IndexedDB "gmp-cache") for the next start;
 //   - Extras ▸ Import from your DB.. is gone (no menu item, no import-db tool); a .db stored before it
 //     (picked or imported) is moved aside once at the next start, kept as the user folder's "Database imported before
 //     0.1.439", with GMP's notice, and the shipped database opens; not again at the start after;
 //   - the Propellant database's Picture tab shows a powder's picture, fetched only then (one of the site's pictures);
 //   - GMP's start-up questions answered (not again); no menu item, sub-menu item or tool offers plugins, and
-//     no datasheet item or button is shown; Save as PDF…
-//     gives a PDF; Help ▸ Check for new version/update… against the site's version.json (served here): the same version
+//     no datasheet item or button is shown; Save as PDF… opens the browser's print window on the report alone; Help ▸ Check for new version/update… against the site's version.json (served here): the same version
 //     says it's up to date, a higher one offers Restart now; a new version deployed (sw.js's stamp changed) leaves the
 //     open page on its own version until then, and Restart now starts the page again on the new one, the load still open;
 //   - the caliber list's Org. / Type / Origin filters (the Caliber database, the load's picker) leave the window and the open
@@ -552,6 +552,9 @@ async function chrome() {
     const repeatMs = Date.now() - t0;
     const states = await tab.eval(`return __gmpBoot.states;`);
     check(!states.includes("pick"), `chrome: after a reload the database isn't asked for again (${repeatMs} ms)`, states.join(" "));
+    // the tables GMP made of the shipped database's files are kept for the next start (gmp-worker.js keptTables)
+    const tables = await tab.eval(`const r = await gmpStore.tables.get(); return r ? { key: r.key, size: r.bytes.length } : null;`);
+    check(/^[0-9a-f]{64}$/.test(tables?.key ?? "") && tables.size > 1e6, `chrome: the shipped database's tables are kept for the next start (${tables?.size ?? 0} bytes)`, JSON.stringify(tables));
     const listed = await tab.eval(`return [...document.getElementById("loads").options].map(o => o.textContent + "|" + o.value);`);
     check(listed.some(o => o.includes(LOAD)) && listed.some(o => o.includes("quota test")), `chrome: after a reload ${LOAD} and quota test are in the loads list`, listed.join(", "));
     // the start-up notices come after the loads list is filled; they name a load by its file name, not its path
@@ -721,16 +724,32 @@ async function chrome() {
       checkItems(enItems, "chrome");
     } catch (e) { bad(`chrome: the menus against GMP's manifest: ${e.message}`); }
 
-    // Load Data ▸ Show simulation report, Save as PDF…: a PDF download
+    // Load Data ▸ Show simulation report, Save as PDF…: the browser's own print window on the shown page (window.print, stubbed
+    // here), titled with GMP's PDF name; in print media only the report's page shows (no app, no bar), and Chrome's PDF of it
+    // has pages; after the print window the page is as it was
     try {
       await tab.eval(MENU("Menu_LoadData", "Show simulation report"));
       await tab.until(`return document.querySelector("#report[open] .rep-title")?.textContent;`, 60, "the report");
-      const had = new Set(readdirSync(downloads));
-      await tab.eval(`[...document.querySelectorAll("#report[open] button")].find(b => b.textContent === "Save as PDF…").click(); return true;`);
-      let pdf = null;
-      for (let i = 0; i < 300 && !pdf; i++) { pdf = readdirSync(downloads).find(f => !had.has(f) && f.endsWith(".pdf")); if (!pdf) await sleep(200); }
-      const head = pdf ? readFileSync(join(downloads, pdf)).subarray(0, 5).toString("latin1") : "";
-      check(head === "%PDF-", `chrome: Save as PDF… downloads a PDF (${pdf ?? "no file"}, ${pdf ? statSync(join(downloads, pdf)).size : 0} bytes)`, JSON.stringify(head));
+      await tab.until(`return document.querySelector("#report[open] .rep-body")?.innerText.length > 200;`, 60, "the report's text");
+      const title = await tab.eval(`return document.title;`);
+      const asked = await tab.eval(`return await new Promise(r => {
+        window.print = () => r({ printing: document.body.classList.contains("rep-printing"), title: document.title, theme: document.documentElement.dataset.theme });
+        [...document.querySelectorAll("#report[open] button")].find(b => b.textContent === "Save as PDF…").click();
+        setTimeout(() => r(null), 5000);
+      });`);
+      check(asked?.printing && asked.theme === "light" && /\d{4}-\d\d-\d\d \d{4}$/.test(asked.title),
+        `chrome: Save as PDF… opens the browser's print window on the report, titled with GMP's PDF name (${asked?.title})`, JSON.stringify(asked));
+      await tab.send("Emulation.setEmulatedMedia", { media: "print" });
+      const paper = await tab.eval(`const r = document.querySelector("#report"), cs = e => e && getComputedStyle(e).display;
+        return { app: document.querySelector("#main").checkVisibility() ? "shown" : "none", bar: cs(r.querySelector(".rep-bar")), text: r.querySelector(".rep-body").innerText.length };`);
+      const pdf = await tab.send("Page.printToPDF", { printBackground: true });
+      const bytes = Buffer.from(pdf.result?.data ?? "", "base64"), pages = (bytes.toString("latin1").match(/\/Type\s*\/Page[^s]/g) || []).length;
+      await tab.send("Emulation.setEmulatedMedia", { media: "" });
+      check(paper.app === "none" && paper.bar === "none" && paper.text > 200 && bytes.subarray(0, 5).toString("latin1") === "%PDF-" && pages >= 1,
+        `chrome: the report prints alone (app ${paper.app}, bar ${paper.bar}, ${paper.text} characters; ${pages} PDF pages, ${bytes.length} bytes)`, JSON.stringify(paper));
+      const after = await tab.eval(`window.dispatchEvent(new Event("afterprint"));
+        return { printing: document.body.classList.contains("rep-printing"), title: document.title };`);
+      check(!after.printing && after.title === title, `chrome: after the print window the page is as it was`, JSON.stringify([after, title]));
       await tab.eval(`document.querySelector("#report[open]")?.close(); return true;`);
     } catch (e) { bad(`chrome: Save as PDF…: ${e.message}`); }
 

@@ -23,7 +23,7 @@ public static class ApiMap
         "Field_Tone_Danger", "Field_Tone_Good", "Field_Tone_Dim", "Field_Tone_Muted", "Field_Tone_Derived",
         "Meas_Expand", "Meas_Collapse", "Cmd_New", "Group_caliber", "Group_projectile", "Group_propellant",
         "Web_ClipboardRefused", "Web_EmptyState", "Web_LoadsList", "Web_Open", "Web_Upload", "Web_SplitterTip", "Web_AllDiameters",
-        "Web_DiameterNow", "Web_UseStoredCaseVolume", "Web_UseStoredProjectileLength", "Web_Units", "Web_ReportDesign", "Web_Sort",
+        "Web_DiameterNow", "Db_NoteTitle", "Db_NoteCaseVolume", "Db_AskCaseVolume", "Db_NoteProjectileLength", "Db_AskProjectileLength", "Db_Yes", "Db_No", "Db_DontShowWarning", "Web_Units", "Web_ReportDesign", "Web_Sort",
         "Web_NotOnWebYet", "Web_AddTab", "Web_TabTitle", "Web_TabItems", "Web_Mine", "Web_UploadLoad", "Web_LoadsFolderMenu",
         "Web_DownloadLoad", "Web_SecCompact", "Web_SecCaliberGun", "Web_SecProjectilePropellant", "Web_Menu", "Web_Toolbar",
         // the toolbar's Model button's words and tip
@@ -44,6 +44,8 @@ public static class ApiMap
         "Arrangement_Results", "Arrangement_Drawing", "Arrangement_Skip", "Arrangement_DontShow",
         // the results' standing caution and the tip of its ✕
         "Results_Caution", "Appendix_Close",
+        // the toolbar drawing button's tip while the drawing pane's Chamber tab is picked (GMP 1.1.10, DrawingTip)
+        "Drawing_Chamber",
     };
 
     // MenuModel.ToJson without texts (the page has them in texts, in the GUI language): parsed once, a JsonElement
@@ -144,7 +146,6 @@ public static class ApiMap
         ImportUserLinesTool.Map(st);   // its Import… of a User lines file: the tick list (GMP's ImportUserLinesWindow)
         Bnp1PowdersTool.Map(st);       // Extras ▸ Kolbe Ba of every powder… and the Model panel's Kolbe powders…
         Reports.Map(api, st);          // reports, help pages, about
-        PrintPreviewTool.Map(api, st); // GMP's print preview, Save as PDF… (Avalonia headless)
         ResultsPane.Map(api, st);      // the propellant mini-chart, trace overlays and the results menu's units
         MeasurementChart.Map(api, st); // the Measurement tab's Chart sub-tab
         TrackDiagram.Map(api, st);     // the Measurement tab's LabRadar tracking diagram row

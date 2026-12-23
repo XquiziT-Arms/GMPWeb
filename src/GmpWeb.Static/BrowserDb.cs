@@ -20,6 +20,57 @@ public static class BrowserDb
         ?? throw new MissingMethodException("ReloadingDb(SqliteConnection, IntPtr, string)");
     static readonly ConstructorInfo NotOpened = typeof(ReloadingDb).GetConstructor(Own, [typeof(string)])
         ?? throw new MissingMethodException("ReloadingDb(string)");
+    static readonly ConstructorInfo FolderOpened = typeof(ReloadingDb).GetConstructor(Own, [typeof(SqliteConnection), typeof(string)])
+        ?? throw new MissingMethodException("ReloadingDb(SqliteConnection, string)");
+    static readonly FieldInfo Connection = typeof(ReloadingDb).GetField("_db", Own)
+        ?? throw new MissingFieldException("ReloadingDb._db");
+
+    /// <summary>The tables the shipped folder's files made, kept (gmp-worker.js): <c>cache</c> holds them when the browser
+    /// has them for these files and this build; a start that reads the files leaves them in <c>cache</c>.new.</summary>
+    public static string NewCache(string cache) => cache + ".new";
+
+    /// <summary>A tester's Database folder (plain files) as GMP's ReloadingDb.Open opens it, from the tables an earlier
+    /// start made of the same files when the browser kept them (<paramref name="cache"/>, put there by gmp-worker.js;
+    /// reading the files' XML takes most of a start in the browser). Without them, or when they don't open, the files
+    /// are read as in GMP and the tables written to <see cref="NewCache"/> for the worker to keep.</summary>
+    public static ReloadingDb OpenFolder(string folder, string cache)
+    {
+        if (File.Exists(cache))
+        {
+            byte[]? image = null;
+            try { image = File.ReadAllBytes(cache); File.Delete(cache); } catch { }
+            if (image != null && FromImage(folder, image) is { } kept) return kept;
+        }
+        var db = ReloadingDb.Open(folder);
+        if (db.Available && Connection.GetValue(db) is SqliteConnection c)
+            try { File.WriteAllBytes(NewCache(cache), SqliteImage.Serialize(c)); } catch { }
+        return db;
+    }
+
+    /// <summary>The folder's tables from a kept image (writable, as OpenFolder's in-memory ones), or null when it isn't one.</summary>
+    static ReloadingDb? FromImage(string folder, byte[] image)
+    {
+        var db = new SqliteConnection("Data Source=:memory:;Pooling=False");
+        try
+        {
+            db.Open();
+            SqliteImage.OpenWritable(db, image);
+            using var check = db.CreateCommand();
+            foreach (var table in new[] { "caliber", "projectile", "propellant" })
+            {
+                check.CommandText = $"SELECT geloescht, mode FROM {table} LIMIT 1";
+                check.ExecuteScalar();
+            }
+            check.CommandText = "SELECT uuid, name FROM image LIMIT 1";
+            check.ExecuteScalar();
+            return (ReloadingDb)FolderOpened.Invoke([db, Path.GetFullPath(folder)]);
+        }
+        catch
+        {
+            db.Dispose();
+            return null;
+        }
+    }
 
     /// <param name="decrypt">decrypts the image's pages (the file's, from page 1) in place</param>
     public static ReloadingDb Open(string path, Action<IntPtr, long> decrypt)

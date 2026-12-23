@@ -22,7 +22,7 @@ public sealed class LoadSession : IDisposable
     TaskCompletionSource _appliedSignal = new(TaskCreationOptions.RunContinuationsAsynchronously);
 
     public LoadSession(string id, LoadDocument doc, ReloadingDb db, UserDb user, Settings settings, MeasurementClipboard? clipboard = null,
-        Func<DbEditMode?>? dbEdit = null, DbFilterPrefs? dbFilters = null)
+        Func<DbEditMode?>? dbEdit = null, DbFilterPrefs? dbFilters = null, ShotGroupPrefs? shotGroups = null)
     {
         Id = id;
         Gate = new object();
@@ -31,7 +31,7 @@ public sealed class LoadSession : IDisposable
         _ws.Add(doc);
         Document = doc;
         // The load's pickers read the app's Edit database switch, as MainWindowViewModel.AddTab sets it
-        Vm = new DocumentViewModel(_ws, doc, db, user, DialogsProxy, a => { lock (Gate) a(); }, clipboard) { DbEditSource = dbEdit, DbFilters = dbFilters, OpenKolbeList = _ => _kolbeList = true,
+        Vm = new DocumentViewModel(_ws, doc, db, user, DialogsProxy, a => { lock (Gate) a(); }, clipboard, shotGroups: shotGroups) { DbEditSource = dbEdit, DbFilters = dbFilters, OpenKolbeList = _ => _kolbeList = true,
             NewLoadPicked = () => { TellNewLoad(); return Task.CompletedTask; } };
         _awaitsPicks = doc.Path == null && !HasComponents;   // as the view model's own: a new load, not a file or a copy
         _ws.Computed += d =>   // after the view model's own handler, so its results are in
@@ -56,6 +56,8 @@ public sealed class LoadSession : IDisposable
     /// for the Kolbe powders list: the next state tells the page, which opens it (once).</summary>
     bool _kolbeList;
     public bool TakeKolbeList() { var was = _kolbeList; _kolbeList = false; return was; }
+    /// <summary>The Shot group tab clicked a distance's unit (GMP 1.1.2): the app writes its prefs.</summary>
+    public Action? ShotGroupUnitsChanged { get; init; }
 
     /// <summary>Whether GMP's "user verified" note is on (the app's VerifyNotice).</summary>
     public Func<bool>? VerifyNotice { get; init; }
@@ -104,6 +106,9 @@ public sealed class LoadSession : IDisposable
     /// <summary>The page's last database list (its table and the entries in the order shown), for a pick by index, and
     /// the search's number: a pick that names an older search is refused (another list is shown by now).</summary>
     public (string Table, List<DbItem> Items, int Token)? LastPick { get; set; }
+    /// <summary>The page's database window's picker (LoadApi's /db: made by the window's first search, searched again by
+    /// its later ones) and what it was made for: its table, diameter filter (-1: none), database and user-entry changes.</summary>
+    public ((string Table, double Diameter, ReloadingDb Db, int UserChanges) Key, DbPickerViewModel Picker)? Picker { get; set; }
     public Workspace Workspace => _ws;
     /// <summary>The load screen's results diagram on the page: its pixel size and View ▸ Diagram text factor, as the page
     /// last asked (GET /s/{id}/chart); the state's chart layout is made at it.</summary>

@@ -71,7 +71,7 @@
     head.replaceChildren(...[["cartridge", GMP.T("Cd_TabCartridge", "Cartridge")], ["chamber", GMP.T("Cd_TabChamber", "Chamber")]]   // GMP's DocumentView tab texts
       .map(([k, label]) =>
       el("button", { class: "atab" + (kind === k ? " on" : ""), "aria-pressed": String(kind === k), "data-key": "drawing-" + k,
-        onclick: () => { kind = k; setPref("drawing.kind", k); lastTag = ""; redraw(); } }, el("span", { class: "t" }, label))));
+        onclick: () => { kind = k; setPref("drawing.kind", k); lastTag = ""; redraw(); GMP.toolbar(); } }, el("span", { class: "t" }, label))));
     if (box.classList.contains("off")) return;
     const [w, h] = size ?? (size = measure());
     const my = ++seq;
@@ -245,7 +245,8 @@
     } catch (e) { if (my === winSeq) notice(e.message, true); }
   }
   const zoom = () => openWin();
-  GMP.drawing = { window: openWin };
+  // GMP 1.1.10's DrawingTip: the toolbar's drawing button opens what the pane shows, so its tip names that
+  GMP.drawing = { window: openWin, tip: () => kind === "chamber" ? GMP.T("Drawing_Chamber", "Chamber drawing") : null };
 
   addEventListener("resize", () => { lastTag = ""; size = null; redraw(); });
 

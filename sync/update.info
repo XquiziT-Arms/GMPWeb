@@ -1,7 +1,4 @@
-GRTMultiPlatform 1.1.18 build 4385
+GRTMultiPlatform 1.1.19 build 4390
 ======
-- The same app as 1.1.17, released again under a new number: the 1.1.17 download was taken down and replaced by this one. If you already have 1.1.17, nothing changes. What 1.1.17 brought:
-- Security: each release now has a SHA256SUMS file next to its zips, and published releases can no longer be changed (GitHub immutable releases), so you can check that a download is the one we released; SECURITY.md says how. Security problems go privately to GitHub's Security tab ▸ Report a vulnerability, or by DM to an admin, never in #bugs.
-- Security: reading an Excel (.xlsx) file now also counts what each part really unpacks to, not only what the file says, so a damaged or crafted file is refused before it can use much memory.
-- Changed: the Linux Docker installer says, before it adds you to the docker group, that being in that group is the same as having admin (root) rights on the computer.
-- Removed: old database-update tools that were in the source but never part of the app (nothing changes in GMP).
+- Added: Help ▸ Questions and answers has "Where does GMP Web keep my loads?": the browser version keeps your loads in that browser on that device only, so another browser, phone or computer starts empty; File ▸ Download .grtload and Upload .grtload… move a load between them.
+- Added: GMP Web says the same once, the first time you save a load in the browser version (26 languages).

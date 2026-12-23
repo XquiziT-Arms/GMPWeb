@@ -13,6 +13,8 @@ public static class ApiMap
     // GMP's texts the page shows outside its menus: the dialogs' ✕, the search boxes, the unit and lock buttons,
     // the report window's bar, the project tab, the database warning, the chart's axis buttons, the propellant chart's
     // alt text, the ladder's order button, the results tab and the measured-input states
+    // texts newer than some GMP versions GMP Web may be pinned to: null (app.js's T falls back) until the pin has them
+    static readonly string[] NewPageTexts = { "Web_OtherDevice" };   // GMP 1.1.19
     static readonly string[] PageTexts =
     {
         "Preview_Close", "Rd_Search", "Field_ChangeUnit", "Field_Unlock_Tip", "Report_Back", "Report_Forward", "Report_Home",
@@ -25,7 +27,7 @@ public static class ApiMap
         "Web_ClipboardRefused", "Web_EmptyState", "Web_LoadsList", "Web_Open", "Web_Upload", "Web_SplitterTip", "Web_AllDiameters",
         "Web_DiameterNow", "Db_NoteTitle", "Db_NoteCaseVolume", "Db_AskCaseVolume", "Db_NoteProjectileLength", "Db_AskProjectileLength", "Db_Yes", "Db_No", "Db_DontShowWarning", "Web_Units", "Web_ReportDesign", "Web_Sort",
         "Web_NotOnWebYet", "Web_AddTab", "Web_TabTitle", "Web_TabItems", "Web_Mine", "Web_UploadLoad", "Web_LoadsFolderMenu",
-        "Web_DownloadLoad", "Web_SecCompact", "Web_SecCaliberGun", "Web_SecProjectilePropellant", "Web_Menu", "Web_Toolbar",
+        "Web_DownloadLoad", "Web_StoredHere", "Web_SecCompact", "Web_SecCaliberGun", "Web_SecProjectilePropellant", "Web_Menu", "Web_Toolbar",
         // the toolbar's Model button's words and tip
         "Model_ButtonGordons", "Model_ButtonKolbe", "Model_TipGordons", "Model_TipKolbe",
         // the Model panel
@@ -123,7 +125,8 @@ public static class ApiMap
             menus = Menus,
             keysOnly = KeysOnly,
             texts = Strings.English().Keys.Where(k => k.StartsWith("Menu_") || k.StartsWith("Cmd_") || k.StartsWith("Units_") || k.StartsWith("Panel_"))
-                .Concat(PageTexts).Distinct().ToDictionary(k => k, Strings.Get),
+                .Concat(PageTexts).Distinct().ToDictionary(k => k, k => (string?)Strings.Get(k))
+                .Concat(NewPageTexts.Select(k => KeyValuePair.Create(k, Strings.Find(k)))).ToDictionary(e => e.Key, e => e.Value),
         });
 
         LoadApi.Map(api, st);          // open, edit, pick, save, download: the load screen

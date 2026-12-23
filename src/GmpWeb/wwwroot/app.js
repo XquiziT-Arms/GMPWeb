@@ -2429,10 +2429,20 @@ async function save(as, id = state?.id) {
     loadRecent();
     if (project?.open) refreshProject();
     notice("Saved.");
+    storedNotice();
     return true;
   });
   queue = done.then(() => {}, () => {});
   return done;
+}
+
+// The static build's first save in this browser says once where the load is kept (GMP's Web_StoredHere and, from GMP
+// 1.1.19, Web_OtherDevice): only in this browser on this device, another one starts empty, clearing the site's data
+// deletes it. Never again in this browser once shown.
+function storedNotice() {
+  if (!window.__gmpBoot || pref("storedNotice")) return;
+  setPref("storedNotice", "1");
+  ask("GMP Web", [T("Web_StoredHere", ""), T("Web_OtherDevice", "")].filter(Boolean).join(" "), [info?.ok || "OK"]);
 }
 
 // File ▸ Refresh (GMP's RefreshAsync): the load as last saved, in the same tab; unsaved changes are asked about first
@@ -3201,7 +3211,7 @@ const tool = {
   },
 };
 
-window.GMP = { $, el, sv, T, closeText, call, change, notice, failed, refresh, restartPage, show, ask, editText, menu, popup, tool, rasterize, num, openWith, openDb, openDbFor, pref, setPref, theme, setTheme, sizes, setSizes, setExpert, setArrangementAtStartup, setView,
+window.GMP = { $, el, sv, T, closeText, call, change, save, notice, failed, refresh, restartPage, show, ask, editText, menu, popup, tool, rasterize, num, openWith, openDb, openDbFor, pref, setPref, theme, setTheme, sizes, setSizes, setExpert, setArrangementAtStartup, setView,
   look: () => look, relook, onLook: fn => lookHooks.push(fn),
   chartSvg: (c, opts) => chart(c, { w: c.layout?.w, h: c.layout?.h }, opts), chartData,
   winRect: applyWinRect, state: () => state, info: () => info, tabs, onRender: fn => renderHooks.push(fn), keepFocus, visibleKey, idle: () => queue, toolbar: updateToolbar };

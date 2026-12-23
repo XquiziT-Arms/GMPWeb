@@ -507,6 +507,17 @@ async function chrome() {
     const named = tab.events.find(m => m.method === "Page.downloadWillBegin")?.params.suggestedFilename;
     check(got && statSync(join(downloads, got)).size > 1000 && named === LOAD + ".grtload", `chrome: Download .grtload gives ${got ?? "no file"} (named ${named})`);
     check(await tab.eval(`return location.pathname.endsWith("/browser/") && !!window.GMP;`), "chrome: the page stays after the download");
+
+    // File ▸ Save's first save in this browser says once where the load is kept (GMP's Web_StoredHere + Web_OtherDevice)
+    const STORED = `return [...document.querySelectorAll("dialog.ask[open]")].find(d => d.querySelector("header strong")?.textContent === "GMP Web")?.querySelector("p")?.textContent || "";`;
+    await tab.eval(`GMP.save(false); return true;`);
+    const said = await tab.until(STORED, 20, "the where-your-loads-are-kept notice");
+    const words = await tab.eval(`return [GMP.T("Web_StoredHere", ""), GMP.T("Web_OtherDevice", "")];`);
+    check(!!words[0] && said.startsWith(words[0]) && (!words[1] || said.includes(words[1])), `chrome: the first save says where the load is kept: ${said.slice(0, 120)}`);
+    await tab.eval(`document.querySelector("dialog.ask[open] .buttons button").click(); return true;`);
+    await tab.eval(`await GMP.save(false); return true;`);
+    await sleep(500);
+    check(!(await tab.eval(STORED)) && (await tab.eval(`return GMP.pref("storedNotice");`)) === "1", "chrome: the second save doesn't say it again");
     const heads = await tab.eval(`const h = (await fetch("index.html")).headers; return ["x-frame-options", "content-security-policy", "x-content-type-options", "cross-origin-embedder-policy"].map(k => h.get(k));`);
     check(heads[0] === "SAMEORIGIN" && /frame-ancestors 'self'/.test(heads[1]) && heads[2] === "nosniff" && heads[3] === "require-corp",
       "chrome: the site's files come with the server's headers (X-Frame-Options, CSP frame-ancestors, nosniff, COEP)", JSON.stringify(heads));

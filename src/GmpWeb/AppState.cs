@@ -711,6 +711,21 @@ public sealed class AppState : IDisposable
         }
     }
 
+    /// <summary>The Open list's Delete (a way to delete the Recovered copies): removes the load
+    /// file at <paramref name="path"/> (already checked to be a load inside the loads folder) unless it is open in a tab,
+    /// and takes it off Last opened. Under the open gate, so the file can't be opened between the check and the delete.
+    /// True when deleted, false when a tab has it open (nothing changes then).</summary>
+    public bool DeleteLoad(string path)
+    {
+        lock (_openGate)
+        {
+            if (FindFile(path) != null) return false;
+            File.Delete(path);
+        }
+        if (Recent.Any(p => string.Equals(p, Path.GetFullPath(path), RecentFiles.PathComparison))) Forget(path);
+        return true;
+    }
+
     /// <summary>GMP's Workspace.FindPath: the open load saved at <paramref name="path"/> (other than <paramref name="except"/>), if any.</summary>
     public LoadSession? FindFile(string path, LoadSession? except = null)
     {

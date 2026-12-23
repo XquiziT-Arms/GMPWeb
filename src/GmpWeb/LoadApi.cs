@@ -41,6 +41,23 @@ public static class LoadApi
             return Api.Show(st.Start(LoadDocument.CreateNew(), null));
         });
 
+        // the Open list's Delete (delete the Recovered copies): only a load file strictly inside the
+        // loads folder (LoadsPath: no rooted names, no "..", no link out of the folder), never one open in a tab (refused
+        // with a message, not closed: its unsaved changes are never thrown away by a delete); it leaves Last opened too
+        api.MapPost("/loads/delete", (OpenRequest r) =>
+        {
+            var name = r.File ?? "";
+            if (!GrtLoadFile.IsLoadPath(name) || st.LoadsPath(name) is not { } path) return Api.Bad("Only a load in the loads folder can be deleted.");
+            if (!File.Exists(path)) return Results.NotFound(new { error = $"No load named {name}." });
+            try
+            {
+                if (!st.DeleteLoad(path))
+                    return Results.Conflict(new { error = string.Format(Strings.Find("Web_DeleteOpen") ?? "{0} is open in a tab. Close its tab first, then delete it.", name) });
+            }
+            catch (Exception e) { return Api.Bad($"Can't delete {name}: {Guard.Scrub(e.Message, path, name)}"); }
+            return Results.Ok(new { deleted = name });
+        });
+
         // File ▸ Last opened.. (GMP's Recent): the newest first, labelled like GMP's SetRecent (the file name, with its
         // folder when another entry has the same name); the tooltip is the loads-folder name, or the path for a file outside it.
         api.MapGet("/recent", () =>

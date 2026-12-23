@@ -583,6 +583,49 @@ async function chrome() {
     check(unsaved && recovered.stored.length === 1 && recovered.notice?.includes(recovered.stored[0].split("/").pop()),
       `chrome: a load with unsaved changes comes back after the reload as its recovery copy, with GMP's notice (${recovered.stored[0]})`, JSON.stringify({ unsaved, ...recovered }));
 
+    // the Open list's Delete (no way to delete the recovered copies): the copy's row has a Delete button
+    // and the list a "Delete all recovered copies" row; Delete asks with the file's name, then the copy leaves the list and
+    // the browser's store. The Delete key on a load open in a tab asks too, and the server refuses it (the file stays); a
+    // name outside the loads folder is refused
+    try {
+      const copy = (recovered.stored[0] ?? "").replace(/^\/gmp\/loads\//, ""), label = copy.replace(/\.grtload$/i, "");
+      const ROWS = `return [...document.querySelectorAll(".popup.list .lrow .lmain .text")].map(t => t.textContent);`;
+      const ROW = name => `[...document.querySelectorAll(".popup.list .lrow")].find(r => r.querySelector(".lmain .text").textContent === ${JSON.stringify(name)})`;
+      await tab.eval(`document.body.click(); openFromFolder(); return true;`);
+      const before = await tab.until(`const r = (() => { ${ROWS} })(); return r.length ? r : null;`, 20, "the Open list");
+      const all = await tab.eval(`return [...document.querySelectorAll(".popup.list > button .text")].map(t => t.textContent).find(t => /^Delete all recovered copies \\(1\\)/.test(t)) ?? null;`);
+      check(before.includes(label) && !!all && await tab.eval(`return !!${ROW(label)}?.querySelector(".rowdel");`),
+        `chrome: the Open list shows ${label} with a Delete button and "${all}"`, JSON.stringify([before, all]));
+      await tab.eval(`${ROW(label)}.querySelector(".rowdel").click(); return true;`);
+      const q1 = await tab.until(ASKED, 10, "the delete question");
+      await tab.eval(PRESS("Delete"));
+      const after = await tab.until(`const r = (() => { ${ROWS} })(); return r.length && !r.includes(${JSON.stringify(label)}) ? r : null;`, 20, "the list without the copy");
+      const stored = await tab.until(`return !(await gmpStore.get(${JSON.stringify(recovered.stored[0])})) ? "gone" : null;`, 10, "the copy gone from the store").catch(() => "still stored");
+      check(q1.text.includes(copy) && q1.buttons.join("|") === "Delete|Cancel" && stored === "gone" && !(await tab.eval(`return [...document.querySelectorAll(".popup.list > button .text")].some(t => /recovered copies/.test(t.textContent));`)),
+        `chrome: Delete asks "${q1.text.trim()}", then ${copy} leaves the list (${after.length} loads) and the browser's store`, JSON.stringify([q1, after, stored]));
+      // the Delete key on a row whose load is open in a tab: asked, refused, kept
+      const open = (await tab.eval(`return (await GMP.call("GET", "/api/sessions")).map(s => s.loadsFile).filter(Boolean);`))[0];
+      const openLabel = open.replace(/\.grtload$/i, "");
+      await tab.eval(`${ROW(openLabel)}.querySelector(".lmain").focus(); return true;`);
+      await tab.send("Input.dispatchKeyEvent", { type: "keyDown", key: "Delete", code: "Delete", windowsVirtualKeyCode: 46 });
+      await tab.send("Input.dispatchKeyEvent", { type: "keyUp", key: "Delete", code: "Delete", windowsVirtualKeyCode: 46 });
+      const q2 = await tab.until(ASKED, 10, "the Delete key's question");
+      await tab.eval(PRESS("Delete"));
+      const refused = await tab.until(`return [...document.querySelectorAll("#notices .notice.err")].map(n => n.textContent).find(t => t.includes("is open in a tab")) ?? null;`, 10, "the refusal");
+      check(q2.text.includes(open) && refused.includes(open) && await tab.eval(`return !!(await gmpStore.get(${JSON.stringify("/gmp/loads/" + open)}));`)
+          && (await tab.until(`const r = (() => { ${ROWS} })(); return r.length ? r : null;`, 10, "the list again")).includes(openLabel),
+        `chrome: the Delete key on ${open}, open in a tab, asks and is refused: "${refused}"`, JSON.stringify([q2, refused]));
+      await tab.eval(`document.body.click(); return true;`);
+      // the server's guard: nothing outside the loads folder, nothing but a load
+      const outside = await tab.eval(`const out = [];
+        for (const file of ["../home/gmp-web-prefs.json", "../" + ${JSON.stringify(open)}, "/gmp/loads/" + ${JSON.stringify(open)}, "sub/../" + ${JSON.stringify(open)}, "gmp-web-session.json"])
+          try { await GMP.call("POST", "/api/loads/delete", { file }); out.push(file + ": deleted"); } catch (e) { out.push(e.status); }
+        return out;`);
+      check(outside.every(x => x === 400) && await tab.eval(`return !!(await gmpStore.get(${JSON.stringify("/gmp/loads/" + open)}));`),
+        "chrome: a delete outside the loads folder or of a file that isn't a load is refused (400)", JSON.stringify(outside));
+    } catch (e) { bad(`chrome: the Open list's Delete: ${e.message}`); }
+    tab.errors = tab.errors.filter(e => !/\/api\/loads\/delete\b/.test(e));   // its refusals (400, 409) are the point
+
     // No Import from your DB.. any more; a .db stored before it (as a pick or an import kept it, the
     // file's bytes don't matter) moves aside once at the next start, kept in the user folder, and GMP's notice says so
     try {

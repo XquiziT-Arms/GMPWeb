@@ -14,10 +14,11 @@ public static class ApiMap
     // the report window's bar, the project tab, the database warning, the chart's axis buttons, the propellant chart's
     // alt text, the ladder's order button, the results tab and the measured-input states
     // texts newer than some GMP versions GMP Web may be pinned to: null (app.js's T falls back) until the pin has them
-    static readonly string[] NewPageTexts = { "Web_OtherDevice" };   // GMP 1.1.19
+    static readonly string[] NewPageTexts = { "Web_OtherDevice",   // GMP 1.1.19
+        "Web_DeleteRecovered", "Web_DeleteRecoveredAsk" };   // the Open list's Delete, not in GMP yet: English until then
     static readonly string[] PageTexts =
     {
-        "Preview_Close", "Rd_Search", "Field_ChangeUnit", "Field_Unlock_Tip", "Report_Back", "Report_Forward", "Report_Home",
+        "Preview_Close", "Rd_Search", "Leak_DeleteYes", "Leak_DeleteConfirm", "Field_ChangeUnit", "Field_Unlock_Tip", "Report_Back", "Report_Forward", "Report_Home",
         "Help_Search", "Help_SearchNone", "Report_SavePdf", "Report_Print", "Help_CopyPage","Assist_Ps_Select", "Title_Project", "Db_Unavailable", "Chart_ByTravel", "Chart_ByTime", "Rd_PropellantChart",
         "PropChart_Model", "PropChart_TempDeviation", "Ladder_OrderToggle", "Tab_Results", "Cd_TabCartridge", "Cd_TabChamber",
         "Field_Measure_Tip", "Field_Measure_TipEntered", "Field_Measure_TipVerified",

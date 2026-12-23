@@ -1972,6 +1972,7 @@
  <constant name="GMP_Web.kNotOnWebYet" value="{0} – 网页上暂不可用" edited="false" />
  <constant name="GMP_Web.kNotRunning" value="GMP Web 未在此浏览器中运行。请打开它的页面，然后重试。" edited="false" />
  <constant name="GMP_Web.kOpen" value="打开" edited="false" />
+ <constant name="GMP_Web.kOtherDevice" value="其他浏览器、手机或计算机从空白开始。要在那里使用某个装药，请将其下载为 .grtload 文件，然后在那里打开该文件。请为每个想保留的装药保存一个文件。" edited="false" />
  <constant name="GMP_Web.kOtherTab" value="GMP Web 已在此浏览器的另一个标签页或窗口中打开。请使用那个，或将其关闭并重新加载此页面。" edited="false" />
  <constant name="GMP_Web.kPopupBlocked" value="浏览器阻止了打开 {0}。请允许此页面的弹出窗口。" edited="false" />
  <constant name="GMP_Web.kReportDesign" value="报告设计" edited="false" />

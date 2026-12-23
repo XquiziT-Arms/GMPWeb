@@ -1972,6 +1972,7 @@
  <constant name="GMP_Web.kNotOnWebYet" value="{0} – aún no está en la página web" edited="false" />
  <constant name="GMP_Web.kNotRunning" value="GMP Web no se está ejecutando en este navegador. Abra su página y vuelva a intentarlo." edited="false" />
  <constant name="GMP_Web.kOpen" value="Abrir" edited="false" />
+ <constant name="GMP_Web.kOtherDevice" value="Otro navegador, teléfono o computadora empieza vacío. Para usar una carga allí, descárguela como archivo .grtload y abra ese archivo allí. Guarde un archivo de cada carga que quiera conservar." edited="false" />
  <constant name="GMP_Web.kOtherTab" value="GMP Web ya está abierto en otra pestaña o ventana de este navegador. Use esa, o ciérrela y vuelva a cargar esta página." edited="false" />
  <constant name="GMP_Web.kPopupBlocked" value="El navegador bloqueó la apertura de {0}. Permita las ventanas emergentes para esta página." edited="false" />
  <constant name="GMP_Web.kReportDesign" value="Diseño del informe" edited="false" />

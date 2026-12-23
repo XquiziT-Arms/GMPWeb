@@ -1,0 +1,23 @@
+====== Where does GMP Web keep my loads? ======
+
+GMP Web, the version of GRTMultiPlatform that runs in a web browser, has no server and no accounts. Everything runs inside your browser, and what you save stays there:
+
+  * Your loads, your settings and a database you imported are kept in **that browser on that device**. Nothing is uploaded anywhere.
+  * **Another browser, phone or computer starts empty.** It does not see the loads you saved somewhere else, and browser sync (Chrome, Edge, Firefox or Safari) does not copy them.
+  * **Clearing the site's data** in the browser (or its "clear browsing data" with site data or cookies ticked) **deletes them.** Some phones also clear the data of a site you have not opened for a long time.
+
+===== Move a load to another device =====
+
+  - On the first device, open the load and choose **Download .grtload** in the File menu.
+  - Move the file to the other device (e-mail, a USB stick, a cloud folder).
+  - On the other device, open GMP Web and choose **Upload .grtload…** in the File menu.
+
+The same ''.grtload'' file opens in GRTMultiPlatform on the desktop too.
+
+===== Keep your loads safe =====
+
+Keep a file of every load you want to keep, as you would with GRTMultiPlatform on the desktop. If you clear the browser's data or move to a new phone or computer, you open the files again and carry on.
+
+The first time you save a load in the browser, GMP Web shows a short notice with these points. It does not show it again.
+
+See also the [[en:faq:faq|questions and answers]].

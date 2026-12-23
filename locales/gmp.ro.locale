@@ -1972,6 +1972,7 @@
  <constant name="GMP_Web.kNotOnWebYet" value="{0} – nu este încă pe pagina web" edited="false" />
  <constant name="GMP_Web.kNotRunning" value="GMP Web nu rulează în acest browser. Deschideți pagina lui, apoi încercați din nou." edited="false" />
  <constant name="GMP_Web.kOpen" value="Deschidere" edited="false" />
+ <constant name="GMP_Web.kOtherDevice" value="Un alt browser, telefon sau computer pornește gol. Pentru a folosi o încărcătură acolo, descărcați-o ca fișier .grtload și deschideți acel fișier acolo. Păstrați un fișier al fiecărei încărcături pe care vreți să o păstrați." edited="false" />
  <constant name="GMP_Web.kOtherTab" value="GMP Web este deja deschis în altă filă sau fereastră a acestui browser. Folosiți-l pe acela sau închideți-l și reîncărcați această pagină." edited="false" />
  <constant name="GMP_Web.kPopupBlocked" value="Browserul a blocat deschiderea {0}. Permiteți ferestrele pop-up pentru această pagină." edited="false" />
  <constant name="GMP_Web.kReportDesign" value="Design raport" edited="false" />

@@ -1972,6 +1972,7 @@
  <constant name="GMP_Web.kNotOnWebYet" value="{0} – δεν υπάρχει ακόμη στην ιστοσελίδα" edited="false" />
  <constant name="GMP_Web.kNotRunning" value="Το GMP Web δεν εκτελείται σε αυτό το πρόγραμμα περιήγησης. Ανοίξτε τη σελίδα του και δοκιμάστε ξανά." edited="false" />
  <constant name="GMP_Web.kOpen" value="Άνοιγμα" edited="false" />
+ <constant name="GMP_Web.kOtherDevice" value="Ένα άλλο πρόγραμμα περιήγησης, τηλέφωνο ή υπολογιστής ξεκινά κενό. Για να χρησιμοποιήσετε μια γόμωση εκεί, κατεβάστε την ως αρχείο .grtload και ανοίξτε εκεί αυτό το αρχείο. Κρατήστε ένα αρχείο από κάθε γόμωση που θέλετε να κρατήσετε." edited="false" />
  <constant name="GMP_Web.kOtherTab" value="Το GMP Web είναι ήδη ανοιχτό σε άλλη καρτέλα ή παράθυρο αυτού του προγράμματος περιήγησης. Χρησιμοποιήστε εκείνο ή κλείστε το και φορτώστε ξανά αυτή τη σελίδα." edited="false" />
  <constant name="GMP_Web.kPopupBlocked" value="Το πρόγραμμα περιήγησης εμπόδισε το άνοιγμα του {0}. Επιτρέψτε τα αναδυόμενα παράθυρα για αυτή τη σελίδα." edited="false" />
  <constant name="GMP_Web.kReportDesign" value="Σχέδιο αναφοράς" edited="false" />

@@ -1972,6 +1972,7 @@
  <constant name="GMP_Web.kNotOnWebYet" value="{0} – nog nie op die webbladsy nie" edited="false" />
  <constant name="GMP_Web.kNotRunning" value="GMP Web loop nie in hierdie blaaier nie. Maak sy bladsy oop en probeer dan weer." edited="false" />
  <constant name="GMP_Web.kOpen" value="Maak oop" edited="false" />
+ <constant name="GMP_Web.kOtherDevice" value="'n Ander blaaier, foon of rekenaar begin leeg. Om 'n lading daar te gebruik, laai dit as 'n .grtload-lêer af en maak daardie lêer daar oop. Hou 'n lêer van elke lading wat jy wil hou." edited="false" />
  <constant name="GMP_Web.kOtherTab" value="GMP Web is reeds oop in 'n ander oortjie of venster van hierdie blaaier. Gebruik daardie een, of maak dit toe en herlaai hierdie bladsy." edited="false" />
  <constant name="GMP_Web.kPopupBlocked" value="Die blaaier het verhoed dat {0} oopgemaak word. Laat opspringvensters vir hierdie bladsy toe." edited="false" />
  <constant name="GMP_Web.kReportDesign" value="Verslagontwerp" edited="false" />

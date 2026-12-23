@@ -12,6 +12,7 @@ Short answers to common questions, and step-by-step guides.
   * [[en:faq:faq-powderavailable|Why is my powder not in the database?]]
   * [[en:faq:faq-qlpowder|Can I use powder data from QuickLOAD?]]
   * [[en:faq:faq-another-os|Which operating systems does GRTMultiPlatform run on?]]
+  * [[en:faq:faq-gmpweb-storage|Where does GMP Web keep my loads?]]
 
 ===== How to =====
 

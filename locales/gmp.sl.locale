@@ -1972,6 +1972,7 @@
  <constant name="GMP_Web.kNotOnWebYet" value="{0} – na spletni strani še ni na voljo" edited="false" />
  <constant name="GMP_Web.kNotRunning" value="GMP Web ne teče v tem brskalniku. Odprite njegovo stran in poskusite znova." edited="false" />
  <constant name="GMP_Web.kOpen" value="Odpri" edited="false" />
+ <constant name="GMP_Web.kOtherDevice" value="Drug brskalnik, telefon ali računalnik začne prazen. Če želite polnitev uporabiti tam, jo prenesite kot datoteko .grtload in tam odprite to datoteko. Shranite datoteko vsake polnitve, ki jo želite obdržati." edited="false" />
  <constant name="GMP_Web.kOtherTab" value="GMP Web je že odprt v drugem zavihku ali oknu tega brskalnika. Uporabite tistega ali ga zaprite in znova naložite to stran." edited="false" />
  <constant name="GMP_Web.kPopupBlocked" value="Brskalnik je preprečil odpiranje {0}. Dovolite pojavna okna za to stran." edited="false" />
  <constant name="GMP_Web.kReportDesign" value="Oblika poročila" edited="false" />

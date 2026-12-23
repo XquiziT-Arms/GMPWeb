@@ -1972,6 +1972,7 @@
  <constant name="GMP_Web.kNotOnWebYet" value="{0} – zatím není na webové stránce" edited="false" />
  <constant name="GMP_Web.kNotRunning" value="GMP Web v tomto prohlížeči neběží. Otevřete jeho stránku a zkuste to znovu." edited="false" />
  <constant name="GMP_Web.kOpen" value="Otevřít" edited="false" />
+ <constant name="GMP_Web.kOtherDevice" value="Jiný prohlížeč, telefon nebo počítač začíná prázdný. Chcete-li náboj použít tam, stáhněte jej jako soubor .grtload a tento soubor tam otevřete. Uchovávejte soubor každého náboje, který si chcete ponechat." edited="false" />
  <constant name="GMP_Web.kOtherTab" value="GMP Web je už otevřený v jiné kartě nebo okně tohoto prohlížeče. Použijte ten, nebo ho zavřete a znovu načtěte tuto stránku." edited="false" />
  <constant name="GMP_Web.kPopupBlocked" value="Prohlížeč zablokoval otevření {0}. Povolte pro tuto stránku vyskakovací okna." edited="false" />
  <constant name="GMP_Web.kReportDesign" value="Návrh souhrnu" edited="false" />

@@ -1972,6 +1972,7 @@
  <constant name="GMP_Web.kNotOnWebYet" value="{0} – поки що немає на вебсторінці" edited="false" />
  <constant name="GMP_Web.kNotRunning" value="GMP Web не запущено в цьому браузері. Відкрийте його сторінку, а тоді спробуйте ще раз." edited="false" />
  <constant name="GMP_Web.kOpen" value="Відкрити" edited="false" />
+ <constant name="GMP_Web.kOtherDevice" value="Інший браузер, телефон чи комп'ютер починає з порожнього списку. Щоб використати навіску там, завантажте її як файл .grtload і відкрийте цей файл там. Зберігайте файл кожної навіски, яку хочете залишити." edited="false" />
  <constant name="GMP_Web.kOtherTab" value="GMP Web уже відкрито в іншій вкладці чи вікні цього браузера. Скористайтеся тим або закрийте його й перезавантажте цю сторінку." edited="false" />
  <constant name="GMP_Web.kPopupBlocked" value="Браузер заблокував відкриття {0}. Дозвольте спливні вікна для цієї сторінки." edited="false" />
  <constant name="GMP_Web.kReportDesign" value="Оформлення звіту" edited="false" />

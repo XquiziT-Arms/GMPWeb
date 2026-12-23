@@ -1972,6 +1972,7 @@
  <constant name="GMP_Web.kNotOnWebYet" value="{0} – ikke på nettsiden ennå" edited="false" />
  <constant name="GMP_Web.kNotRunning" value="GMP Web kjører ikke i denne nettleseren. Åpne siden, og prøv igjen." edited="false" />
  <constant name="GMP_Web.kOpen" value="Åpne" edited="false" />
+ <constant name="GMP_Web.kOtherDevice" value="En annen nettleser, telefon eller datamaskin starter tom. For å bruke en lading der, last den ned som en .grtload-fil og åpne filen der. Ta vare på en fil av hver lading du vil beholde." edited="false" />
  <constant name="GMP_Web.kOtherTab" value="GMP Web er allerede åpen i en annen fane eller et annet vindu i denne nettleseren. Bruk den, eller lukk den og last inn denne siden på nytt." edited="false" />
  <constant name="GMP_Web.kPopupBlocked" value="Nettleseren blokkerte åpning av {0}. Tillat popup-vinduer for denne siden." edited="false" />
  <constant name="GMP_Web.kReportDesign" value="Rapportdesign" edited="false" />

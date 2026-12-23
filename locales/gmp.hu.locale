@@ -1972,6 +1972,7 @@
  <constant name="GMP_Web.kNotOnWebYet" value="{0} – még nincs a weboldalon" edited="false" />
  <constant name="GMP_Web.kNotRunning" value="A GMP Web nem fut ebben a böngészőben. Nyissa meg az oldalát, majd próbálja újra." edited="false" />
  <constant name="GMP_Web.kOpen" value="Megnyitás" edited="false" />
+ <constant name="GMP_Web.kOtherDevice" value="Egy másik böngésző, telefon vagy számítógép üresen indul. Ha ott szeretne használni egy töltetet, töltse le .grtload fájlként, és ott nyissa meg a fájlt. Minden töltetről, amelyet meg akar tartani, őrizzen meg egy fájlt." edited="false" />
  <constant name="GMP_Web.kOtherTab" value="A GMP Web már meg van nyitva ennek a böngészőnek egy másik lapján vagy ablakában. Használja azt, vagy zárja be, és töltse újra ezt az oldalt." edited="false" />
  <constant name="GMP_Web.kPopupBlocked" value="A böngésző letiltotta a(z) {0} megnyitását. Engedélyezze a felugró ablakokat ennél az oldalnál." edited="false" />
  <constant name="GMP_Web.kReportDesign" value="Jelentés kialakítása" edited="false" />

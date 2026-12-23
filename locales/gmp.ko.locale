@@ -1972,6 +1972,7 @@
  <constant name="GMP_Web.kNotOnWebYet" value="{0} – 아직 웹 페이지에 없음" edited="false" />
  <constant name="GMP_Web.kNotRunning" value="GMP Web이 이 브라우저에서 실행되고 있지 않습니다. 해당 페이지를 연 다음 다시 시도하세요." edited="false" />
  <constant name="GMP_Web.kOpen" value="열기" edited="false" />
+ <constant name="GMP_Web.kOtherDevice" value="다른 브라우저, 휴대폰 또는 컴퓨터는 빈 상태로 시작합니다. 그곳에서 로드를 사용하려면 .grtload 파일로 다운로드한 뒤 그 파일을 그곳에서 여세요. 보관하려는 로드는 모두 파일로 남겨 두세요." edited="false" />
  <constant name="GMP_Web.kOtherTab" value="GMP Web이 이 브라우저의 다른 탭이나 창에서 이미 열려 있습니다. 그것을 사용하거나, 닫은 다음 이 페이지를 새로 고치세요." edited="false" />
  <constant name="GMP_Web.kPopupBlocked" value="브라우저가 {0} 열기를 차단했습니다. 이 페이지의 팝업을 허용하세요." edited="false" />
  <constant name="GMP_Web.kReportDesign" value="보고서 디자인" edited="false" />

@@ -1972,6 +1972,7 @@
  <constant name="GMP_Web.kNotOnWebYet" value="{0} – пока нет на веб-странице" edited="false" />
  <constant name="GMP_Web.kNotRunning" value="GMP Web не запущен в этом браузере. Откройте его страницу и повторите попытку." edited="false" />
  <constant name="GMP_Web.kOpen" value="Открыть" edited="false" />
+ <constant name="GMP_Web.kOtherDevice" value="Другой браузер, телефон или компьютер начинает с пустого списка. Чтобы использовать снаряжение там, скачайте его как файл .grtload и откройте этот файл там. Сохраняйте файл каждого снаряжения, которое хотите сохранить." edited="false" />
  <constant name="GMP_Web.kOtherTab" value="GMP Web уже открыт в другой вкладке или окне этого браузера. Используйте его или закройте и перезагрузите эту страницу." edited="false" />
  <constant name="GMP_Web.kPopupBlocked" value="Браузер заблокировал открытие {0}. Разрешите всплывающие окна для этой страницы." edited="false" />
  <constant name="GMP_Web.kReportDesign" value="Оформление отчёта" edited="false" />

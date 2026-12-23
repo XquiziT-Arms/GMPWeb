@@ -22,7 +22,8 @@
 //     open page on its own version until then, and Restart now starts the page again on the new one, the load still open;
 //     with a file of the version before still coming (a slow connection), Restart now starts the page on its own version
 //     (not GMP's start failure "updating"), and the next start, once the file has come, is on the newer one;
-//   - the database picker: Enter in its search with no row active keeps it open (with rows, and with none);
+//   - the database picker: its projectile rows show their weight; Enter in its search with no row active keeps it open
+//     (with rows, and with none);
 //   - the caliber list's Org. / Type / Origin filters (the Caliber database, the load's picker) leave the window and the open
 //     panel in place when the list gets short, and the database's search works as it is typed;
 //   - a restart while the browser can't store what changed (gmp-worker.js's writes made to fail) leaves the page as it
@@ -647,6 +648,8 @@ async function chrome() {
       const seen = {};
       await tab.eval(`openDbFor("projectile", ""); return true;`);
       seen.rows = await tab.until(`const n = document.querySelectorAll("#db-rows tr").length; return document.getElementById("db").open && n ? n : null;`, 60, "the picker's list");
+      // GMP's projectile rows show the weight and ∅
+      seen.weights = await tab.eval(`return [...document.querySelectorAll("#db-rows tr")].filter(r => /^\\d+(\\.\\d)? gr$/.test(r.lastElementChild.textContent)).length;`);
       await tab.eval(`dbActive(-1); document.getElementById("db-q").focus(); return true;`);
       await enter();
       seen.withRows = await tab.eval(`return document.getElementById("db").open;`);
@@ -654,6 +657,7 @@ async function chrome() {
       await enter();
       seen.none = await tab.until(`return document.querySelectorAll("#db-rows tr").length === 0 ? document.getElementById("db").open : null;`, 60, "the empty list");
       check(seen.withRows === true && seen.none === true, `chrome: Enter in the picker's search with no row active keeps the picker open (${seen.rows} rows, and none)`, JSON.stringify(seen));
+      check(seen.weights > 0 && seen.weights === seen.rows, `chrome: the projectile picker's rows show their weight (${seen.weights} of ${seen.rows})`, JSON.stringify(seen));
     } catch (e) { bad(`chrome: Enter in the picker's search: ${e.message}`); }
     await tab.eval(`const d = document.getElementById("db"); if (d.open) d.close(); return true;`).catch(() => { });
 

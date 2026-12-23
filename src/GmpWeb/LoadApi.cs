@@ -418,6 +418,8 @@ public static class LoadApi
                         items = s.LastPick.Value.Items.Select((i, n) => new
                         {
                             n, maker = i.Maker, name = i.Name, lot = i.LotId, caliber = i.Caliber, user = i.User != null,
+                            // GMP's projectile rows (DbWindow): ∅ and weight beside the name
+                            dia = i.Bullet?.DiameterText, grain = i.Bullet?.GrainText,
                         }),
                     });
                 }

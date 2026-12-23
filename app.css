@@ -100,6 +100,11 @@ select, input[type=text], input[type=search] { background: var(--input); border:
 .popup { position: fixed; z-index: 30; background: var(--panel); border: 2px solid var(--menu-line); border-radius: 2px; box-shadow: 0 6px 20px rgb(0 0 0 / .22); padding: .25em 0; min-width: 220px; display: flex; flex-direction: column; }
 .popup { max-height: calc(100vh - 16px); overflow-y: auto; }   /* a long menu scrolls at high zoom */
 .popup.list { max-height: 70vh; overflow: auto; }
+/* the Open list's loads: the row, and its Delete button on the right (the mouse's way; Delete on the row is the keys') */
+.popup .lrow { display: flex; align-items: stretch; }
+.popup .lrow > .lmain { flex: 1; min-width: 0; margin-right: 0; }
+.popup .lrow > .rowdel { flex: none; padding: .45em .7em; margin-left: 0; color: var(--muted); font-size: .9em; }
+.popup .lrow > .rowdel:hover, .popup .lrow > .rowdel:focus-visible { color: inherit; }
 /* GMP 0.1.386's Model panel (#251, Views/ModelPanel.cs + GrtTheme's ToggleButton.segment): a 400 px card, small caps
    headings, rows of joined segment buttons (the one that is on in the accent with the window colour as its text),
    Kolbe's options only while Kolbe's model runs (#275), a faint note under each row.

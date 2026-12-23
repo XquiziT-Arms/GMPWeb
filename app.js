@@ -1598,7 +1598,16 @@ function popup(x, y, items, parent, cls) {
       // a submenu with a key of its own shows it before the chevron, as GMP's menu does
       el("span", { class: "text" }, itemText(it)), key && el("span", { class: "key" }, key), it.sub && el("span", { class: "key sub", "aria-hidden": "true" }, "›"));
     b.addEventListener("mouseenter", () => { if (it.sub && !b.disabled) openSub(b, it); else closeSub(p); });
-    return b;
+    if (!it.del) return b;
+    // a row with its own Delete (the Open list's loads): the row stays the menu item the keys move through (Delete on it
+    // deletes), the Delete button beside it is for the mouse
+    const del = itemText({ label: "Delete", text: "Leak_DeleteYes" });
+    b.classList.add("lmain");
+    b.setAttribute("aria-keyshortcuts", "Delete");
+    b.del = it.del;
+    return el("div", { class: "lrow", role: "none" }, b,
+      el("button", { class: "rowdel", role: "menuitem", tabindex: "-1", title: del + ": " + itemText(it), "aria-label": del + ": " + itemText(it),
+        onclick: e => { e.stopPropagation(); it.del(b); } }, del));
   }));
   // a menu opened from a modal dialog (a database window's list) must live inside it: everything outside the top layer is inert
   // 01 W-3: a menu of the page lives in its main landmark (it is fixed, so where it sits in the page doesn't move it)
@@ -1618,7 +1627,7 @@ function popupOpener(p) {
   const b = p.openerRoot.querySelector(`[role="menubar"] > button[data-menu="${CSS.escape(p.openerMenu)}"]`);
   return b?.isConnected ? b : null;
 }
-const menuItems = p => p ? [...p.querySelectorAll(":scope > button:not(:disabled):not([hidden])")] : [];
+const menuItems = p => p ? [...p.querySelectorAll(":scope > button:not(:disabled):not([hidden]), :scope > .lrow:not([hidden]) > button.lmain:not(:disabled)")] : [];
 // WAI-ARIA menu keys (G-01): Up / Down / Home / End, Right / Enter / Space into a submenu, Left / Escape back out of it,
 // Escape / Tab close the menu with the focus back where it was; Left / Right in a menu of a menu bar go to the next menu
 function menuKeys(e, p) {
@@ -1675,11 +1684,18 @@ function listPopup(rows) {
   const q = el("input", { type: "search", class: "filter", placeholder: T("Rd_Search", "Search"), "aria-label": T("Rd_Search", "Search"), autocomplete: "off",
     oninput: () => {
       const t = q.value.trim().toLowerCase();
-      for (const b of p.querySelectorAll(":scope > button")) b.hidden = !!t && !b.textContent.toLowerCase().includes(t);
+      for (const b of p.querySelectorAll(":scope > button, :scope > .lrow")) b.hidden = !!t && !(b.querySelector(".text") ?? b).textContent.toLowerCase().includes(t);
       for (const h of p.querySelectorAll(":scope > hr")) h.hidden = !!t;
     },
     onkeydown: e => { if (e.key === "Enter") { e.preventDefault(); e.stopPropagation(); menuItems(p)[0]?.click(); } } });
   p.prepend(q);
+  // Delete on a row that can be deleted (the Open list's loads)
+  p.addEventListener("keydown", e => {
+    // a Mac keyboard's delete key is Backspace
+    if (!(e.key === "Delete" || (IS_MAC && e.key === "Backspace")) || e.ctrlKey || e.metaKey || e.altKey || !e.target.del) return;
+    e.preventDefault(); e.stopPropagation();
+    e.target.del(e.target);
+  });
   q.focus();
   return p;
 }
@@ -2305,14 +2321,48 @@ async function listLoads() {
 
 function newLoad() { openWith(call("POST", "api/open", {})); }
 
-async function openFromFolder() {
+// again: after a delete, the list comes back with its search text and the focus on the row where the deleted one was
+async function openFromFolder(again) {
   const names = await listLoads();
   const projects = await call("GET", "api/projects").catch(() => []);
   if (!names.length && !projects.length) return notice("The loads folder is empty. Upload a .grtload file or save one here.");
-  const rows = names.map(n => ({ label: n.replace(/\.(grtload|gmpload)$/i, ""), run: () => openWith(call("POST", "api/open", { file: n })) }));
+  let p = null;
+  // where a delete leaves the list: its search text and the focused row's place
+  const at = row => ({ filter: p?.querySelector(":scope > input.filter")?.value ?? "", row: menuItems(p).indexOf(row) });
+  const rows = names.map(n => ({ label: n.replace(/\.(grtload|gmpload)$/i, ""), run: () => openWith(call("POST", "api/open", { file: n })),
+    del: row => deleteLoads([n], at(row)) }));
+  // GMP's recovery copies ("<name>.recovered.grtload", in Recovered/ for a load never saved): all at once
+  const recovered = names.filter(isRecoveredCopy);
+  if (recovered.length) rows.push("-", { label: T("Web_DeleteRecovered", "Delete all recovered copies ({0})…").replace("{0}", recovered.length),
+    run: () => deleteLoads(recovered, { filter: "", row: -1 }) });
   if (names.length && projects.length) rows.push("-");
   rows.push(...projects.map(n => ({ label: n.replace(/\.grtproject$/i, "") + " (project)", run: () => openProject(n) })));
-  listPopup(rows);
+  p = listPopup(rows);
+  if (again) {
+    const q = p.querySelector(":scope > input.filter");
+    if (again.filter) { q.value = again.filter; q.dispatchEvent(new Event("input")); }
+    const items = menuItems(p);
+    if (again.row >= 0 && items.length) items[Math.min(again.row, items.length - 1)].focus();
+  }
+}
+const isRecoveredCopy = n => /(^|\/)Recovered\//i.test(n) || /\.recovered\.(grtload|gmpload)$/i.test(n);
+
+// The Open list's Delete (Charlie, 2026-12-23: unsaved tabs come back as recovered copies, and there was no way to delete
+// them): asks first, naming the file (one) or listing them (several); the server deletes only loads in the loads folder and
+// refuses one that is open in a tab (its unsaved changes are never lost to a delete). The list comes back after.
+async function deleteLoads(names, again) {
+  const yes = T("Leak_DeleteYes", "Delete"), cancel = info?.cancel || "Cancel", title = prompts().title;
+  const sure = names.length === 1
+    ? await ask(title, T("Leak_DeleteConfirm", "Delete {0}?").replace("{0}", names[0]), [yes, cancel]) === 0
+    : (await askTool({ title, text: T("Web_DeleteRecoveredAsk", "Delete these {0} recovered copies? This can't be undone.").replace("{0}", names.length),
+        list: names.join("\n"), buttons: [{ name: "yes", label: yes }, { name: "no", label: cancel }] })).name === "yes";
+  if (sure) {
+    for (const file of names)
+      try { await call("POST", "api/loads/delete", { file }); } catch (e) { notice(e.message, true); }
+    await loadRecent();   // a deleted file leaves Last opened..
+    render();
+  }
+  await openFromFolder(again);
 }
 
 // File ▸ Loads folder…: the folder's full path in a box (empty = Documents/GMP Web loads); the server remembers it and

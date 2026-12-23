@@ -207,12 +207,15 @@
     // on it. Only here, holding the lock: no other tab runs the old version's files.
     const reg = await navigator.serviceWorker.getRegistration();
     if (reg?.waiting) {
-      await step("updating", new Promise(ok => {
-        navigator.serviceWorker.addEventListener("controllerchange", ok, { once: true });
+      const took = await step("updating", new Promise(ok => {
+        navigator.serviceWorker.addEventListener("controllerchange", () => ok(true), { once: true });
         reg.waiting.postMessage({ gmpSkipWaiting: true });
-      }), "Web_Updating");
-      location.reload();
-      return;
+      }), "Web_Updating").catch(e => { if (e instanceof Stalled) return false; throw e; });
+      if (took) { location.reload(); return; }
+      // the browser holds the new version back while the old one still has a request open (a file still coming for the
+      // page before, on a slow connection): this version starts as it is, and the new one takes over once that has
+      // ended; before the runtime has started, the page starts again on it, after, it is the next start's
+      navigator.serviceWorker.addEventListener("controllerchange", () => { if (!running) location.reload(); }, { once: true });
     }
     // not awaited: Firefox asks the user, and the answer can take a while (or never come)
     try { navigator.storage?.persist?.().then(p => B.persisted = p, () => { }); } catch { }

@@ -20,6 +20,8 @@
 //     no datasheet item or button is shown; Save as PDF… opens the browser's print window on the report alone; Help ▸ Check for new version/update… against the site's version.json (served here): the same version
 //     says it's up to date, a higher one offers Restart now; a new version deployed (sw.js's stamp changed) leaves the
 //     open page on its own version until then, and Restart now starts the page again on the new one, the load still open;
+//     with a file of the version before still coming (a slow connection), Restart now starts the page on its own version
+//     (not GMP's start failure "updating"), and the next start, once the file has come, is on the newer one;
 //   - the caliber list's Org. / Type / Origin filters (the Caliber database, the load's picker) leave the window and the open
 //     panel in place when the list gets short, and the database's search works as it is typed;
 //   - a restart while the browser can't store what changed (gmp-worker.js's writes made to fail) leaves the page as it
@@ -95,6 +97,8 @@ const types = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", "
 const served = [], misses = [];
 // the update check's version.json (the build writes {"version": ..., "build": ...}; null: the site's) and a deploy (sw.js with this stamp)
 let siteVersion = null, deployed = null;
+// a file that takes longer than boot.js's wait for a newer version (LIMIT, 15 s) to come
+const SLOW = "slow-file", SLOW_MS = 25000;
 const server = createServer((req, res) => {
   const url = new URL(req.url, "http://x");
   let path = decodeURIComponent(url.pathname);
@@ -102,6 +106,7 @@ const server = createServer((req, res) => {
   if (!path.startsWith("/browser/")) return fail(404);
   if (/\/api\//.test(path)) return fail(410);   // /api goes to the page's runtime, never to the site
   path = path.slice("/browser/".length) || "index.html";
+  if (path === SLOW) { served.push(path); return void setTimeout(() => res.writeHead(200, { "Content-Type": "text/plain" }).end("slow"), SLOW_MS); }
   if (path.endsWith("/")) path += "index.html";
   if (path === "version.json" && siteVersion != null) {
     served.push(path);
@@ -799,6 +804,34 @@ async function chrome() {
       check(!after.caches.includes("gmp-" + STAMP) && Array.isArray(after.tabs) && !after.states.includes("pick") && after.loads === 2,
         `chrome: Restart now starts the page again on ${NEW} (cache gmp-${NEW_STAMP}, gmp-${STAMP} gone) with ${onTop.slice(1)} still open (${ms} ms)`, JSON.stringify(after));
     } catch (e) { bad(`chrome: the check, a newer version: ${e.message}; state ${await tab.boot()}`); }
+
+    // a file of the version before still coming when the page starts again (a slow connection): the browser holds a
+    // newer version back until it has come, so the page starts on its own version after boot.js's wait, not GMP's start
+    // failure "updating"; the newer one takes over once the file has come, and the next start is on it
+    try {
+      const NEWER = running.replace(/\d+$/, n => String(+n + 2)), NEWER_STAMP = stampOf(running, NEWER);
+      siteVersion = NEWER; deployed = NEWER_STAMP;
+      await tab.eval(`await (await navigator.serviceWorker.getRegistration()).update(); return true;`);
+      await tab.until(`return !!(await navigator.serviceWorker.getRegistration())?.waiting;`, 30, "the newer version waiting");
+      t0 = Date.now();
+      await tab.eval(`window.__before = true; fetch("${SLOW}?" + Date.now()).catch(() => { }); setTimeout(() => GMP.restartPage(), 0); return true;`);
+      await tab.until(`return !window.__before && window.GMP?.info?.()?.dbAvailable === true;`, 120, "GMP while the file is still coming");
+      const ms = Date.now() - t0;
+      const held = await tab.eval(`return { states: __gmpBoot.states, caches: await caches.keys() };`);
+      held.tabs = await sameLoad().catch(async e => e.message + ": " + JSON.stringify(await tab.eval(TABS)));
+      check(held.states.includes("updating") && !held.states.includes("failed") && held.states.includes("started") && Array.isArray(held.tabs),
+        `chrome: a file still coming when Restart now starts the page again: it starts on its own version with ${onTop.slice(1)} still open, not GMP's start failure (${ms} ms)`, JSON.stringify(held));
+      await tab.until(`return !(await caches.keys()).includes("gmp-${NEW_STAMP}");`, 60, "the newer version taking over");
+      const at = tab.events.length;
+      await tab.eval(`window.__before = true; return true;`);
+      await tab.send("Page.reload");
+      await tab.until(`return !window.__before && window.GMP?.info?.()?.dbAvailable === true;`, 120, "GMP at the next start");
+      const next = await tab.eval(`return { states: __gmpBoot.states, caches: await caches.keys() };`);
+      next.tabs = await sameLoad().catch(async e => e.message + ": " + JSON.stringify(await tab.eval(TABS)));
+      next.loads = tab.events.slice(at).filter(m => m.method === "Page.frameNavigated" && !m.params.frame.parentId).length;
+      check(next.caches.includes("gmp-" + NEWER_STAMP) && !next.states.includes("updating") && Array.isArray(next.tabs),
+        `chrome: once the file has come the next start is on ${NEWER} (cache gmp-${NEWER_STAMP}) with ${onTop.slice(1)} still open`, JSON.stringify(next));
+    } catch (e) { bad(`chrome: a file still coming at the update: ${e.message}; state ${await tab.boot()}`); }
 
     // what changed can't be stored: the language's Restart now leaves the page as it is, GMP's could-not-save notice up
     try {

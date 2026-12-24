@@ -94,5 +94,5 @@
   }
   start();
 
-  GMP.update = { check, show, link, caption: () => avail?.caption || "", manual: () => link("api/manual") };
+  GMP.update = { check, show, link, restart, caption: () => avail?.caption || "", manual: () => link("api/manual") };
 })();

@@ -292,10 +292,15 @@
     // GMP's AboutWindow: name, build, copyright, its three lines, then License / Notice show their text in one box
     const shown = el("pre", { class: "rep-pre about-text", hidden: true });
     const show = t => { shown.textContent = t || ""; shown.hidden = !t; };
+    // the static site's build, as the running page's files were built with it (tools/pages/boot-site.py); none on the server
+    const build = document.querySelector('meta[name="gmp-web-build"]')?.content || "";
+    const newer = el("p", { class: "about-newer", hidden: true });
     const d = el("dialog", { class: "about", "aria-label": a.title },
       el("div", { class: "tbody" },
         el("header", {}, el("strong", { class: "about-name" }, a.name), el("button", { onclick: () => d.close(), "aria-label": GMP.closeText() }, "✕")),
         el("p", {}, a.version),
+        build && el("p", { class: "about-build" }, "GMP Web " + build),
+        newer,
         el("p", {}, a.copyright),
         ...(a.lines || []).map(t => el("p", {}, t)),
         el("p", { class: "dim" }, "GMP Web: GMP's load screen, reports, help and tools in a browser. It runs on this computer, or on your home network."),
@@ -307,6 +312,27 @@
     d.addEventListener("close", () => d.remove());
     document.body.append(d);
     d.showModal();
+    if (build) newerBuild(build).then(live => {
+      if (!live || !d.isConnected) return;
+      newer.append((a.newBuild || "New version {0} is available!").replace("{0}", live));
+      // Restart now: the page starts again on it, as from the update window (js/update.js)
+      if (a.restart) newer.append(" ", el("button", { onclick: () => { d.close(); GMP.update.restart(); } }, a.restart));
+      newer.hidden = false;
+    });
+  }
+
+  // the site's build now (its version.json, never a cached copy) when it is newer than the running one, else null:
+  // "<version>-w<GMP Web's build>" compared by the version, then the build (a stale copy of an older one says nothing)
+  async function newerBuild(running) {
+    const parts = s => /^(\d+)\.(\d+)\.(\d+)-w(\d+)/.exec(s || "")?.slice(1).map(Number);
+    try {
+      const r = await fetch("version.json", { cache: "no-store", signal: AbortSignal.timeout(10000) });
+      const live = r.ok ? (await r.json())?.build : null;
+      const [p, q] = [parts(running), parts(live)];
+      if (!p || !q) return null;
+      for (let i = 0; i < 4; i++) if (q[i] !== p[i]) return q[i] > p[i] ? live : null;
+    } catch { }
+    return null;
   }
 
   // ---------- menus and keys ----------

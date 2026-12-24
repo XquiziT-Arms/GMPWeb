@@ -174,8 +174,8 @@
     });
   }
 
-  // Help ▸ Check for new version/update..'s Restart now (update.js), before its reload: the site's new service worker
-  // read and installed, so the page starting again finds it waiting
+  // Help ▸ Check for new version/update..'s Restart now (update.js; Help ▸ About's too), before its reload, and every
+  // start (main): the site's new service worker read and installed, so the page starting finds it waiting
   B.newVersion = async () => {
     const reg = await navigator.serviceWorker.getRegistration();
     await reg?.update().catch(() => { });
@@ -210,6 +210,10 @@
     reloads.set(0);
     if (!navigator.serviceWorker.controller) return lacks(["serviceWorker"]);   // isolated by the site's own headers: no relay
     if (!(await step("checking-lock", lock()))) return show("other-tab", tp("Web_OtherTab"));
+    // a newer version deployed that the browser hasn't looked for yet (a hard reload, Ctrl+F5, passes the service worker
+    // by, so only the reload after it looks, and that look may still be going): looked for now, up to 3 s, so the page
+    // starts on it below rather than at the next start. Offline it fails at once and the page starts as it is.
+    await Promise.race([B.newVersion(), new Promise(ok => setTimeout(ok, 3000))]);
     // a newer version deployed since this one started (its service worker waiting): it takes over, then the page starts
     // on it. Only here, holding the lock: no other tab runs the old version's files.
     const reg = await navigator.serviceWorker.getRegistration();

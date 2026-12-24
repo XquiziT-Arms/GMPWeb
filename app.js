@@ -36,11 +36,27 @@ const renderHooks = [];    // features draw their panels after each render: GMP.
 
 // ---------- talking to the server ----------
 
+// An /api request in the static build, handed to the runtime by boot.js (__gmpBoot.api) instead of through the service
+// worker, answered as the service worker would (sw.js response). null: fetch it (not the static build, not an /api
+// request, GMP not running, or a redirect for the browser to follow).
+async function direct(url, opts) {
+  const api = window.__gmpBoot?.api;
+  if (!api) return null;
+  const q = new Request(url, opts), u = new URL(q.url), root = new URL("./", document.baseURI).pathname;
+  if (u.origin !== location.origin) return null;
+  const path = u.pathname.startsWith(root + "api/") ? u.pathname.slice(root.length - 1) : /^\/api\//.test(u.pathname) ? u.pathname : null;
+  if (!path) return null;
+  const get = q.method === "GET" || q.method === "HEAD";
+  const a = await api({ method: q.method, path, query: u.search, type: q.headers.get("content-type"), body: get ? null : await q.arrayBuffer() });
+  if (!a || a.notHost || (get && a.status >= 300 && a.status < 400)) return null;
+  return new Response(a.status === 204 || a.status === 304 ? null : a.body, { status: a.status, headers: { "content-type": a.type || "application/octet-stream" } });
+}
+
 async function call(method, url, body) {
   const opts = { method, headers: {} };
   if (body instanceof FormData) opts.body = body;
   else if (body !== undefined) { opts.body = JSON.stringify(body); opts.headers["content-type"] = "application/json"; }
-  const r = await fetch(url, opts);
+  const r = await direct(url, opts) ?? await fetch(url, opts);
   const text = await r.text();
   let data = null;
   try { data = text ? JSON.parse(text) : null; } catch { data = { error: text }; }
@@ -51,19 +67,63 @@ async function call(method, url, body) {
 
 // Changes go one at a time, in the order made. A 409 is a question the server asks (GMP's ConfirmAsync): with ask it is
 // handed back as the rejection for the caller to put to the user, otherwise shown as a notice like other errors.
-function change(path, body, { ask = false } = {}) {
+// The page answers at once, before the change's turn comes: a busy cursor and spinner (wait), the results dimmed while they
+// are worked out again (recalc: false for a change that leaves them as they are), and predict, the page's guess drawn
+// straight away (a tab gone, added or picked). The guess is drawn again after every render until the change's own answer
+// is shown; an error drops it, and the render that follows puts the page back as the state says.
+function change(path, body, { ask = false, recalc = true, predict = null } = {}) {
   if (!state) return;
   const id = state.id;
   let question = null;
+  const done = wait(recalc);
+  changing.push(id);
+  if (recalc) setText($("status"), "Calculating…");
+  const guess = predict && { id, draw: predict };
+  if (guess) { predictions.add(guess); drawGuess(guess); }
+  let out = true;
+  const over = () => { if (!out) return; out = false; predictions.delete(guess); changing.splice(changing.indexOf(id), 1); done(); };
   queue = queue.then(async () => {
     setText($("status"), "Calculating…");
-    try { show(await call("POST", `api/s/${id}/${path}`, body ?? {})); }
+    try { const s = await call("POST", `api/s/${id}/${path}`, body ?? {}); over(); show(s); }
     catch (e) {
-      if (ask && e.status === 409) { question = e; setText($("status"), ""); return; }
+      over();
+      if (ask && e.status === 409) { question = e; setText($("status"), ""); if (guess && state) render(); return; }
       failed(e); if (state) render();
     }
   });
   return queue.then(() => { if (question) throw question; });
+}
+
+// The page's busy look: a progress cursor and the spinner by the results' tab strip while any wait is open, the results
+// dimmed while a change that recalculates them is out. wait() opens one and returns the function that closes it (once).
+let waiting = 0, recalcs = 0;
+const changing = [];   // the loads (ids) of the changes out, one entry per change
+const predictions = new Set();
+function wait(recalc = false) {
+  waiting++; if (recalc) recalcs++;
+  paintBusy();
+  const done = () => {
+    if (!done.live) return;
+    done.live = false; waiting--; if (recalc) recalcs--;
+    paintBusy();
+  };
+  done.live = true;
+  return done;
+}
+// .results's working and recalc say so (no style hangs on them); the spinner's and the dimming's classes go on the
+// elements themselves: the results' parts, a measurement tab's cells (a sent one stays clear) and chart
+function paintBusy() {
+  const res = document.querySelector(".results"), working = waiting > 0 || !!state?.results?.computing, dim = recalcs > 0;
+  document.documentElement.classList.toggle("busy", waiting > 0);
+  res?.classList.toggle("working", working);
+  res?.classList.toggle("recalc", dim);
+  res?.querySelector("#appendix > .tabstrip")?.classList.toggle("working", working);
+  for (const k of res?.children ?? []) if (!k.classList.contains("appendix")) k.classList.toggle("awaiting", dim);
+  for (const k of res?.querySelectorAll(".tabpage .measure td, .tabpage .mchart") ?? []) k.classList.toggle("awaiting", dim && !k.classList.contains("sent"));
+}
+function drawGuess(g) {
+  if (state?.id !== g.id) return;
+  try { g.draw(); } catch (e) { console.warn(e); }
 }
 
 // GMP's PromptWindow strings (/api/info prompt) with English fallbacks while the info hasn't loaded.
@@ -477,6 +537,8 @@ function render() {
   results(s.results);
   chart(s.chart);
   for (const h of renderHooks) h(s);
+  for (const g of predictions) drawGuess(g);   // changes still out keep their guess over the state shown
+  paintBusy();
   focus();   // after everything is redrawn: the ladder, the chart and the appendix tabs are keyed too (G-09, G-10, G-25)
 }
 
@@ -3283,7 +3345,8 @@ const tool = {
 window.GMP = { $, el, sv, T, closeText, call, change, save, notice, failed, refresh, restartPage, show, ask, editText, menu, popup, tool, rasterize, num, openWith, openDb, openDbFor, pref, setPref, theme, setTheme, sizes, setSizes, setExpert, setArrangementAtStartup, setView,
   look: () => look, relook, onLook: fn => lookHooks.push(fn),
   chartSvg: (c, opts) => chart(c, { w: c.layout?.w, h: c.layout?.h }, opts), chartData,
-  winRect: applyWinRect, state: () => state, info: () => info, tabs, onRender: fn => renderHooks.push(fn), keepFocus, visibleKey, idle: () => queue, toolbar: updateToolbar };
+  winRect: applyWinRect, state: () => state, info: () => info, tabs, onRender: fn => renderHooks.push(fn), keepFocus, visibleKey, idle: () => queue, toolbar: updateToolbar,
+  wait, changing: id => changing.includes(id) };
 
 // settled once the start below has opened its windows (the arrangement question), so js/update.js asks after them
 let startDone;

@@ -73,6 +73,7 @@
       el("button", { class: "atab" + (kind === k ? " on" : ""), "aria-pressed": String(kind === k), "data-key": "drawing-" + k,   // G-21
         onclick: () => { kind = k; setPref("drawing.kind", k); lastTag = ""; redraw(); GMP.toolbar(); } }, el("span", { class: "t" }, label))));
     if (box.classList.contains("off")) return;
+    if (GMP.changing(s.id)) { ++seq; return; }   // more changes are out: their answer's render reads the picture, not this stale state
     const [w, h] = size ?? (size = measure());
     const my = ++seq;
     try {
@@ -272,7 +273,7 @@
     label: m.label, enabled: () => m.enabled,
     sub: m.items ? () => addMenuItems(m.items) : undefined,
     run: () => {
-      if (m.kind) return tab("add", { kind: m.kind });
+      if (m.kind) return tab("add", { kind: m.kind }, guessAdd(m.kind, m.label));
       if (!m.device) return;
       if (m.gallery != null) return sendImport(m.device, [], null, null, null, [m.gallery, m.label]);
       const k = KINDS.find(x => x[0] === m.device) || [];
@@ -281,7 +282,8 @@
   }));
   async function addMenu(s, x, y) {
     let items;
-    try { items = addMenuItems(await call("GET", `api/s/${s.id}/addmenu`)); } catch { items = kindsMenu(); }
+    const done = GMP.wait();
+    try { items = addMenuItems(await call("GET", `api/s/${s.id}/addmenu`)); } catch { items = kindsMenu(); } finally { done(); }
     popup(x, y, items);
   }
 
@@ -348,17 +350,63 @@
     placeholder: "M6,2 H14 L20,8 V22 H6 Z M14,3.5 V8 H18.5 Z",
   };
   const icon = kind => sv("svg", { viewBox: "0 0 24 24", class: "ticon", "aria-hidden": "true" }, sv("path", { d: ICONS[kind] || ICONS.placeholder, "fill-rule": "evenodd" }));
-  const tab = (action, body) => change("tab", { action, ...body });
+  // actions that leave the results as they are: no dimmed "working" look while they are out
+  const QUIET = new Set(["select", "move", "add", "close", "title", "report", "note", "toggle", "chartmode", "chartfocus"]);
+  const tab = (action, body, predict) => change("tab", { action, ...body }, { recalc: !QUIET.has(action), predict });
+
+  // The strip's guesses (GMP.change's predict), drawn at once and over each render until the answer is shown: they change
+  // the drawn strip only, the server's answer then draws it as GMP has it.
+  const tabEl = id => id == null ? app.querySelector('.atab[data-key="appendix-results"]') : id === "guess" ? app.querySelector(".atab.guess")
+    : app.querySelector(`.atab[data-id="${id}"]`);
+  // the results' parts (not the strip) dimmed as a page being left
+  const leaving = on => { for (const k of results.children) if (!k.classList.contains("appendix")) k.classList.toggle("leaving", on); };
+  // the tab picked: its strip line, Results shown at once (its results are the load's), another tab's page dimmed until it comes
+  const guessPick = id => {
+    const on = tabEl(id);
+    if (!on) return;
+    for (const a of app.querySelectorAll('.atablist [role="tab"]')) { a.classList.toggle("on", a === on); a.setAttribute("aria-selected", String(a === on)); }
+    const page = app.querySelector(".tabpage");
+    if (id == null) { page?.remove(); results.classList.remove("tab-open"); leaving(false); }
+    else if (page?.dataset.tab !== String(id)) page ? page.classList.add("leaving") : leaving(true);
+  };
+  // GMP after a close (SyncTabs): the selection stays on its tab, or goes to the tab before the closed one (Results first)
+  const guessClose = id => {
+    const gone = tabEl(id);
+    if (!gone) return;
+    if (gone.classList.contains("on")) {
+      const before = gone.previousElementSibling;
+      app.querySelector(".tabpage")?.remove();
+      gone.remove();
+      guessPick(before?.dataset.id ?? null);
+    } else gone.remove();
+  };
+  // a new tab goes last and is selected: a stand-in with its icon and the menu's label until the answer draws it
+  const guessAdd = (kind, label) => () => {
+    const list = app.querySelector(".atablist");
+    if (!list || list.querySelector(".atab.guess")) return;
+    list.append(el("div", { class: "atab guess", role: "tab", "aria-selected": "true" }, icon(ADDED[kind] || kind), el("span", { class: "t" }, label)));
+    guessPick("guess");
+  };
+  const ADDED = { report: "note", pictures: "gallery" };
+  // a dragged tab takes the dropped-on tab's place and is selected (GMP's press picked it)
+  const guessMove = (id, to) => () => {
+    const m = tabEl(id), k = tabEl(to);
+    if (!m || !k || m === k) return;
+    const kids = [...m.parentElement.children];
+    if (kids.indexOf(m) < kids.indexOf(k)) k.after(m); else k.before(m);
+    guessPick(id);
+  };
   // GMP's "Close Tab?" (DocumentViewModel.CloseTab → PromptWindow.Confirm with Tab_Close*): Yes closes, Back / ✕ / Escape keep the tab
   const closeTab = async t => {
     const q = GMP.info().tabClose || { title: "Close Tab?", question: 'Do you really want to close the tab "{0}"?', yes: "Yes", back: "Back" };
-    if (await GMP.ask(q.title, q.question.replace("{0}", t.title), [q.yes, q.back]) === 0) tab("close", { tab: t.id });
+    if (await GMP.ask(q.title, q.question.replace("{0}", t.title), [q.yes, q.back]) === 0) tab("close", { tab: t.id }, () => guessClose(t.id));
   };
 
   function appendix(s) {
     const t = s.tabs;
     const open = t.selected > 0 ? t.list[t.selected - 1] : null;
     results.classList.toggle("tab-open", !!open);
+    leaving(false);   // a picked tab's guess (guessPick): drawn again over this render while still out
     // GMP's strip: Results, one tab per appendix entry (icon, shortened title, ✕), the green "+"; the selected tab
     // has the accent line under it
     // G-25: the WAI-ARIA tabs pattern: one tab stop (the selected tab), Left / Right / Home / End move along the strip, Enter /
@@ -376,10 +424,10 @@
       e.preventDefault(); e.stopPropagation();
     } },
       el("button", { class: "atab" + (open ? "" : " on"), role: "tab", "aria-selected": String(!open), tabindex: open ? "-1" : "0", "data-key": "appendix-results",
-        onclick: () => tab("select", { tab: null }) }, GMP.T("Tab_Results", "Results")),   // GMP's Tab_Results (01 W-4)
+        onclick: () => tab("select", { tab: null }, () => guessPick(null)) }, GMP.T("Tab_Results", "Results")),   // GMP's Tab_Results (01 W-4)
       t.list.map(x => el("div", { class: "atab" + (open?.id === x.id ? " on" : ""), title: x.title, role: "tab", "aria-selected": String(open?.id === x.id),
           tabindex: open?.id === x.id ? "0" : "-1", "data-id": String(x.id), "data-key": "appendix-" + x.id,
-          onclick: () => tab("select", { tab: x.id }) },
+          onclick: () => tab("select", { tab: x.id }, () => guessPick(x.id)) },
         icon(x.kind), el("span", { class: "t" }, x.shortTitle || x.title),
         !t.locked && el("span", { class: "x", "aria-hidden": "true", onclick: e => { e.stopPropagation(); closeTab(x); } }, "✕"))));
     const strip = el("div", { class: "tabstrip" }, list,
@@ -390,7 +438,7 @@
       } }, "+"));
     // GMP's TabSlideDrag on the strip (ResultsView): an appendix tab dragged along it takes the dropped-on tab's place as one undo
     // step; Results and "+" stay put, a locked load drags nothing
-    GMP.tabDrag(list, { item: ".atab[data-id]", canDrag: () => !t.locked, move: (m, k) => tab("move", { tab: +m.dataset.id, to: +k.dataset.id }) });
+    GMP.tabDrag(list, { item: ".atab[data-id]", canDrag: () => !t.locked, move: (m, k) => tab("move", { tab: +m.dataset.id, to: +k.dataset.id }, guessMove(m.dataset.id, k.dataset.id)) });
     app.replaceChildren(strip, open ? page(s, open, t.tab) : "");
   }
 
@@ -406,7 +454,7 @@
     if (d?.kind === "note") GMP.notePreview?.follow(t.id, t.title, d.text ?? "", true);   // the saved text (an undo, another browser) into the open preview
     const body = !d ? "" : d.kind === "note" ? note(t, d) : d.kind === "measurement" ? measurement(t, d, s)
       : d.kind === "gallery" ? gallery(s, t, d) : d.kind === "shotgroup" ? shotGroup(s, t, d) : el("p", { class: "dim" }, d.message || "");
-    return el("div", { class: "tabpage k-" + (d?.kind || "") }, bar, body);
+    return el("div", { class: "tabpage k-" + (d?.kind || ""), "data-tab": String(t.id) }, bar, body);
   }
 
   // GMP's NoteNumberColorizer: every number of the note (NoteNumbers.Find = [0-9]+(\.[0-9]+)?) in the number colour, one with a
@@ -477,6 +525,14 @@
   // GMP's measurement table: charges with their shots, statistics, tracks; edits go through the same checks.
   // The Chart sub-tab is GMP's MeasurementChart (js/measurement-chart.js).
   let subTab = "table";
+  const guessCell = (id, row, field, v) => {
+    const inp = app.querySelector(`.tabpage[data-tab="${id}"] input[data-cell="${row}:${field}"]`);
+    if (!inp) return;
+    inp.dataset.sent = v;
+    if (document.activeElement !== inp) inp.value = v;
+    inp.closest("td")?.classList.add("sent");
+    inp.closest("td")?.classList.remove("awaiting");
+  };
   function measurement(t, d, s) {
     const sub = el("div", { class: "subtabs" },
       [["table", "Table"], ["chart", "Chart"]].map(([k, label]) => el("button", { class: "stab" + (subTab === k ? " on" : ""), onclick: () => { subTab = k; GMP.refresh(); } }, label)),
@@ -495,10 +551,11 @@
       const editable = r.editable.includes(field);
       const kids = [...before];
       // shown with its unit as GMP's cell; the bare edit text appears while the cell is being edited
-      if (editable) kids.push(pen(), el("input", { type: "text", value: text ?? "", "data-orig": r.editText[field] ?? "", spellcheck: "false", title: text || null,
+      // a sent edit (data-sent) keeps the typed text shown, not the old cell text, until the answer draws the table again
+      if (editable) kids.push(pen(), el("input", { type: "text", value: text ?? "", "data-orig": r.editText[field] ?? "", "data-cell": `${r.i}:${field}`, spellcheck: "false", title: text || null,
         onfocus: e => { e.target.value = e.target.dataset.orig; e.target.select(); },
-        onblur: e => { e.target.value = text ?? ""; },
-        onchange: e => tab("cell", { tab: t.id, row: r.i, field, text: e.target.value }),
+        onblur: e => { if (e.target.dataset.sent == null) e.target.value = text ?? ""; },
+        onchange: e => { const v = e.target.value; tab("cell", { tab: t.id, row: r.i, field, text: v }, () => guessCell(t.id, r.i, field, v)); },
         onkeydown: e => { if (e.key === "Escape") { e.target.value = e.target.dataset.orig; e.target.blur(); } } }));
       else kids.push(el("span", { class: "txt", title: text || null }, text ?? ""));
       if (r.rulers.includes(field)) kids.push(el("button", { class: "flat ruler", title: "Change the unit", onclick: () => tab("ruler", { tab: t.id, row: r.i, field }) }, "⇄"));
@@ -559,7 +616,8 @@
   // the read fails
   const rowMenu = async (s, t, x, y, row, fallback) => {
     let items = Array.isArray(fallback) ? fallback : null;   // a row's state has no items (menu: true), the table's has
-    try { items = await call("GET", `api/s/${s.id}/tabs/${t.id}/menu` + (row == null ? "" : `?row=${row}`)); } catch { /* the fallback */ }
+    const done = GMP.wait();
+    try { items = await call("GET", `api/s/${s.id}/tabs/${t.id}/menu` + (row == null ? "" : `?row=${row}`)); } catch { /* the fallback */ } finally { done(); }
     if (items) popup(x, y, menuItems(t, items, row));
   };
   // the server's flat list (depth per item) as GMP's nested MenuItems: an item's deeper followers are its submenu

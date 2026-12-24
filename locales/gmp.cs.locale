@@ -160,6 +160,9 @@
  <constant name="GMP_Assist.kTail_Title" value="Asistent - Zadní část projektilu" edited="false" />
  <constant name="GMP_AutoFit.kBack" value="Zp_ět" edited="false" />
  <constant name="GMP_AutoFit.kBetter" value="Lepší, ale ne každá série je v cíli: největší rozdíl je nyní {0} {1} (předtím: {2} {1}, cíl: ±{3} {1}). Můžete ho použít, nebo se vrátit a změnit zaškrtnutí." edited="false" />
+ <constant name="GMP_AutoFit.kCaution" value="Pozor: rychlosti sedí lépe (největší rozdíl je nyní {0} {1}, předtím: {2} {1}), ale tlakům z tohoto fitu nelze věřit. Pokud ho použijete, nespoléhejte při ladění navážky na jeho tlaky." edited="false" />
+ <constant name="GMP_AutoFit.kCautionMoved" value="Hodnoty hoření se posunuly hodně daleko ({0}). Fit možná vyměnil jednu hodnotu za jinou jen proto, aby seděly rychlosti." edited="false" />
+ <constant name="GMP_AutoFit.kCautionPressure" value="Při {0} {1} předpovězená rychlost stoupla ({2} → {3} {4}), ale předpovězený špičkový tlak klesl ({5} → {6} {7}). Náboj, který je rychlejší, než se předpovídalo, má vyšší tlak, ne nižší." edited="false" />
  <constant name="GMP_AutoFit.kChange" value="{0}: {1} → {2} ({3})" edited="false" />
  <constant name="GMP_AutoFit.kChanges" value="Co se změnilo:" edited="false" />
  <constant name="GMP_AutoFit.kChargeHeader" value="Navážka ({0})" edited="false" />
@@ -189,6 +192,9 @@
  <constant name="GMP_AutoFit.kNotSavedGordons" value="Model Gordon's: fit nepomohl, proto se neukládá." edited="false" />
  <constant name="GMP_AutoFit.kNotSavedKolbe" value="Model Kolbe: fit nepomohl, proto se neukládá." edited="false" />
  <constant name="GMP_AutoFit.kNotStraight" value="Rozdíly zaškrtnutých sérií neleží na přímce, takže jeden prach nemusí sedět na všechny. Zkuste odškrtnout série na spodním nebo horním konci." edited="false" />
+ <constant name="GMP_AutoFit.kPeakAfterHeader" value="Špička po fitu ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakHeader" value="Špička ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakTip" value="Předpovězený špičkový tlak při této navážce." edited="false" />
  <constant name="GMP_AutoFit.kProgressModel" value="{0}: běh {1} z nejvýše {2}…" edited="false" />
  <constant name="GMP_AutoFit.kRange" value="Nafitovanému prachu věřte jen pro navážky od {0} do {1} {2}, tedy v rozsahu, který jste fitovali." edited="false" />
  <constant name="GMP_AutoFit.kSaveAs" value="Model Gordon's: Použít tento prach uloží fit do vaší uživatelské databáze jako „{0}“ a vloží ho do této laborace (Zpět ho zase odebere). Databáze Gordon's se nikdy nemění." edited="false" />
@@ -204,6 +210,7 @@
  <constant name="GMP_AutoFit.kSuggested" value="Doporučeno: {0} sérií od {1} do {2} {3}, kde předpovědi sledují tvar vašich dat. Zaškrtnutí můžete změnit." edited="false" />
  <constant name="GMP_AutoFit.kTicked" value="Zaškrtnuto sérií: {0}. Průměrný rozdíl {1} {2}, největší rozdíl {3} {2}. Cílem je mít každý rozdíl do ±{4} {2}." edited="false" />
  <constant name="GMP_AutoFit.kTitle" value="Automatický fit" edited="false" />
+ <constant name="GMP_AutoFit.kTopPressure" value="Nejvyšší zaškrtnutá navážka, {0} {1}: předpovězená rychlost {2} → {3} {4}, předpovězený špičkový tlak {5} → {6} {7}." edited="false" />
  <constant name="GMP_AutoFit.kUse" value="_Použít tento prach" edited="false" />
  <constant name="GMP_AutoFit.kUse_Column" value="Použít" edited="false" />
  <constant name="GMP_AutoFit.kWorse" value="Fit nepomohl: největší rozdíl je {0} {1} (předtím: {2} {1}). Vraťte se a změňte zaškrtnutí, nebo si nechte původní prach." edited="false" />
@@ -1045,6 +1052,7 @@
  <constant name="GMP_Flag.kPressureOverMax" value="POZOR VYSOKÝ TLAK! Tato náplň je nebezpečná! NEPOUŽÍVAT!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Prachová náplň je příliš vysoká pro objem nábojnice." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Prachová náplň je příliš malá." edited="false" />
+ <constant name="GMP_Flag.kSpeedAhead" value="Vaše puška je o {0} {1} ({2} %25) rychlejší než model při {3} {4}, což jsou navážky vašich naměřených sérií, takže skutečný tlak je pravděpodobně vyšší, než je uvedeno. Než tomuto číslu uvěříte, zkalibrujte prach." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="Vstupní data jsou neplatná; žádný výsledek." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="Tlak je mimo rozsah; žádný výsledek." edited="false" />
  <constant name="GMP_Flag.kinvalidPropellant" value="Data prachu jsou neplatná; žádný výsledek." edited="false" />
@@ -1954,6 +1962,9 @@
  <constant name="GMP_Web.kAllDiameters" value="Všechny průměry" edited="false" />
  <constant name="GMP_Web.kChooseDb" value="Vyberte GordonsReloadingTool.db…" edited="false" />
  <constant name="GMP_Web.kClipboardRefused" value="Prohlížeč stránce nepovolil použít schránku. Místo toho stiskněte v poli {0}." edited="false" />
+ <constant name="GMP_Web.kDeleteOpen" value="{0} je otevřen na kartě. Nejprve zavřete jeho kartu, pak jej smažte." edited="false" />
+ <constant name="GMP_Web.kDeleteRecovered" value="Smazat všechny obnovené kopie ({0})…" edited="false" />
+ <constant name="GMP_Web.kDeleteRecoveredAsk" value="Smazat těchto {0} obnovených kopií? Tuto akci nelze vrátit." edited="false" />
  <constant name="GMP_Web.kDiameterNow" value="(nyní: {0})" edited="false" />
  <constant name="GMP_Web.kDownloadLoad" value="Stáhnout .grtload" edited="false" />
  <constant name="GMP_Web.kEmptyState" value="Otevřete náboj ze složky nábojů, nahrajte soubor .grtload nebo začněte nový náboj." edited="false" />

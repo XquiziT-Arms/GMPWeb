@@ -160,6 +160,9 @@
  <constant name="GMP_Assist.kTail_Title" value="Asszisztens - Lövedék farrésze" edited="false" />
  <constant name="GMP_AutoFit.kBack" value="_Vissza" edited="false" />
  <constant name="GMP_AutoFit.kBetter" value="Jobb, de nem minden sorozat van a célon belül: a legnagyobb eltérés most {0} {1} (előtte: {2} {1}, cél: ±{3} {1}). Használhatja, vagy visszaléphet és módosíthatja a jelöléseket." edited="false" />
+ <constant name="GMP_AutoFit.kCaution" value="Vigyázat: a sebességek jobban egyeznek (a legnagyobb eltérés most {0} {1}, előtte: {2} {1}), de ennek az illesztésnek a nyomásaiban nem lehet megbízni. Ha használja, ne hagyatkozzon a nyomásaira, amikor fokozatosan növeli a töltetet." edited="false" />
+ <constant name="GMP_AutoFit.kCautionMoved" value="Az égési értékek nagyot változtak ({0}). Lehet, hogy az illesztés csak a sebességek eltalálása kedvéért cserélte el az egyik értéket a másikra." edited="false" />
+ <constant name="GMP_AutoFit.kCautionPressure" value="{0} {1} adagnál a becsült sebesség nőtt ({2} → {3} {4}), de a becsült csúcsnyomás csökkent ({5} → {6} {7}). A becsültnél gyorsabb töltet nagyobb nyomáson működik, nem kisebben." edited="false" />
  <constant name="GMP_AutoFit.kChange" value="{0}: {1} → {2} ({3})" edited="false" />
  <constant name="GMP_AutoFit.kChanges" value="Mi változott:" edited="false" />
  <constant name="GMP_AutoFit.kChargeHeader" value="Lőporadag ({0})" edited="false" />
@@ -189,6 +192,9 @@
  <constant name="GMP_AutoFit.kNotSavedGordons" value="Gordon's modell: az illesztés nem segített, ezért nem kerül mentésre." edited="false" />
  <constant name="GMP_AutoFit.kNotSavedKolbe" value="Kolbe modell: az illesztés nem segített, ezért nem kerül mentésre." edited="false" />
  <constant name="GMP_AutoFit.kNotStraight" value="A bejelölt sorozatok eltérései nem esnek egy egyenesre, így lehet, hogy egy lőpor nem illik mindegyikhez. Próbálja kivenni a jelölést az alsó vagy felső végen lévő sorozatoknál." edited="false" />
+ <constant name="GMP_AutoFit.kPeakAfterHeader" value="Csúcs utána ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakHeader" value="Csúcs ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakTip" value="Becsült csúcsnyomás ennél a lőporadagnál." edited="false" />
  <constant name="GMP_AutoFit.kProgressModel" value="{0}: {1}. menet legfeljebb {2} közül…" edited="false" />
  <constant name="GMP_AutoFit.kRange" value="Az illesztett lőporban csak {0} és {1} {2} közötti lőporadagoknál bízzon, ez az illesztett tartomány." edited="false" />
  <constant name="GMP_AutoFit.kSaveAs" value="Gordon's modell: a Használja ezt a lőport gomb az illesztést „{0}” néven elmenti a felhasználói adatbázisba, és beteszi ebbe a töltetbe (a Visszavonás ismét kiveszi). A Gordon's adatbázis sosem változik." edited="false" />
@@ -204,6 +210,7 @@
  <constant name="GMP_AutoFit.kSuggested" value="Javaslat: {0} sorozat {1} és {2} {3} között, ahol a becslések követik az adatai alakját. A jelöléseket módosíthatja." edited="false" />
  <constant name="GMP_AutoFit.kTicked" value="{0} sorozat bejelölve. Átlagos eltérés {1} {2}, legnagyobb eltérés {3} {2}. A cél: minden eltérés ±{4} {2} határon belül legyen." edited="false" />
  <constant name="GMP_AutoFit.kTitle" value="Automatikus illesztés" edited="false" />
+ <constant name="GMP_AutoFit.kTopPressure" value="Legnagyobb bejelölt lőporadag, {0} {1}: becsült sebesség {2} → {3} {4}, becsült csúcsnyomás {5} → {6} {7}." edited="false" />
  <constant name="GMP_AutoFit.kUse" value="_Használja ezt a lőport" edited="false" />
  <constant name="GMP_AutoFit.kUse_Column" value="Használat" edited="false" />
  <constant name="GMP_AutoFit.kWorse" value="Az illesztés nem segített: a legnagyobb eltérés {0} {1} (előtte: {2} {1}). Lépjen vissza és módosítsa a jelöléseket, vagy tartsa meg az eredeti lőport." edited="false" />
@@ -1045,6 +1052,7 @@
  <constant name="GMP_Flag.kPressureOverMax" value="FIGYELEM, TÚLNYOMÁS! Ez a lőporadag veszélyes! NE használja!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="A lőporadag túl nagy a hüvelytérfogathoz." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="A lőporadag túl kicsi." edited="false" />
+ <constant name="GMP_Flag.kSpeedAhead" value="Az Ön puskája {0} {1} értékkel ({2}%25) gyorsabb a modellnél {3} {4} adagnál, vagyis a mért sorozatai lőporadagjainál, ezért a valós nyomás valószínűleg nagyobb a kijelzettnél. Kalibrálja a lőport, mielőtt megbízna ebben az értékben." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="A bemeneti adatok érvénytelenek; nincs eredmény." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="A nyomás a tartományon kívül esik; nincs eredmény." edited="false" />
  <constant name="GMP_Flag.kinvalidPropellant" value="A lőpor adatai érvénytelenek; nincs eredmény." edited="false" />
@@ -1954,6 +1962,9 @@
  <constant name="GMP_Web.kAllDiameters" value="Minden átmérő" edited="false" />
  <constant name="GMP_Web.kChooseDb" value="GordonsReloadingTool.db kiválasztása…" edited="false" />
  <constant name="GMP_Web.kClipboardRefused" value="A böngésző nem engedte, hogy az oldal használja a vágólapot. Ehelyett nyomja meg a mezőben ezt: {0}." edited="false" />
+ <constant name="GMP_Web.kDeleteOpen" value="A(z) {0} meg van nyitva egy lapon. Előbb zárja be a lapját, aztán törölje." edited="false" />
+ <constant name="GMP_Web.kDeleteRecovered" value="Az összes helyreállított másolat törlése ({0})…" edited="false" />
+ <constant name="GMP_Web.kDeleteRecoveredAsk" value="Törli ezt a(z) {0} helyreállított másolatot? Ez nem vonható vissza." edited="false" />
  <constant name="GMP_Web.kDiameterNow" value="(most: {0})" edited="false" />
  <constant name="GMP_Web.kDownloadLoad" value=".grtload letöltése" edited="false" />
  <constant name="GMP_Web.kEmptyState" value="Nyisson meg egy töltetet a töltetmappából, töltsön fel egy .grtload fájlt, vagy kezdjen új töltetet." edited="false" />

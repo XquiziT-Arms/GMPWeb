@@ -160,6 +160,9 @@
  <constant name="GMP_Assist.kTail_Title" value="Assistent - Projektilets hale" edited="false" />
  <constant name="GMP_AutoFit.kBack" value="T_ilbage" edited="false" />
  <constant name="GMP_AutoFit.kBetter" value="Bedre, men ikke alle serier når målet: den største afvigelse er nu {0} {1} (før: {2} {1}, mål: ±{3} {1}). Du kan bruge det eller gå tilbage og ændre markeringerne." edited="false" />
+ <constant name="GMP_AutoFit.kCaution" value="Pas på: hastighederne passer bedre (største afvigelse nu {0} {1}, før: {2} {1}), men man kan ikke stole på trykkene fra denne tilpasning. Hvis du bruger den, så stol ikke på dens tryk, når du arbejder en ladning op." edited="false" />
+ <constant name="GMP_AutoFit.kCautionMoved" value="Forbrændingsværdierne har flyttet sig langt ({0}). Tilpasningen kan have byttet én værdi ud mod en anden blot for at ramme hastighederne." edited="false" />
+ <constant name="GMP_AutoFit.kCautionPressure" value="Ved {0} {1} steg den forudsagte hastighed ({2} → {3} {4}), men det forudsagte spidstryk faldt ({5} → {6} {7}). En ladning, der er hurtigere end forudsagt, har et højere tryk, ikke et lavere." edited="false" />
  <constant name="GMP_AutoFit.kChange" value="{0}: {1} → {2} ({3})" edited="false" />
  <constant name="GMP_AutoFit.kChanges" value="Hvad der er ændret:" edited="false" />
  <constant name="GMP_AutoFit.kChargeHeader" value="Ladning ({0})" edited="false" />
@@ -189,6 +192,9 @@
  <constant name="GMP_AutoFit.kNotSavedGordons" value="Gordon's model: tilpasningen hjalp ikke, så den gemmes ikke." edited="false" />
  <constant name="GMP_AutoFit.kNotSavedKolbe" value="Kolbes model: tilpasningen hjalp ikke, så den gemmes ikke." edited="false" />
  <constant name="GMP_AutoFit.kNotStraight" value="Afvigelserne for de markerede serier ligger ikke på en ret linje, så ét krudt passer måske ikke til dem alle. Prøv at fjerne markeringen ved serier i den lave eller høje ende." edited="false" />
+ <constant name="GMP_AutoFit.kPeakAfterHeader" value="Spidstryk efter ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakHeader" value="Spidstryk ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakTip" value="Forudsagt spidstryk ved denne ladning." edited="false" />
  <constant name="GMP_AutoFit.kProgressModel" value="{0}: kørsel {1} af op til {2}…" edited="false" />
  <constant name="GMP_AutoFit.kRange" value="Stol kun på det tilpassede krudt for ladninger fra {0} til {1} {2}, det område du har tilpasset." edited="false" />
  <constant name="GMP_AutoFit.kSaveAs" value="Gordon's model: Brug dette krudt gemmer tilpasningen i din brugerdatabase som &quot;{0}&quot; og sætter det i denne ladning (Fortryd tager det ud igen). Gordon's database ændres aldrig." edited="false" />
@@ -204,6 +210,7 @@
  <constant name="GMP_AutoFit.kSuggested" value="Forslag: de {0} serier fra {1} til {2} {3}, hvor forudsigelserne følger formen på dine data. Du kan ændre markeringerne." edited="false" />
  <constant name="GMP_AutoFit.kTicked" value="{0} serier markeret. Gennemsnitlig afvigelse {1} {2}, største afvigelse {3} {2}. Målet er hver afvigelse inden for ±{4} {2}." edited="false" />
  <constant name="GMP_AutoFit.kTitle" value="Autotilpasning" edited="false" />
+ <constant name="GMP_AutoFit.kTopPressure" value="Højeste markerede ladning, {0} {1}: forudsagt hastighed {2} → {3} {4}, forudsagt spidstryk {5} → {6} {7}." edited="false" />
  <constant name="GMP_AutoFit.kUse" value="Brug _dette krudt" edited="false" />
  <constant name="GMP_AutoFit.kUse_Column" value="Brug" edited="false" />
  <constant name="GMP_AutoFit.kWorse" value="Tilpasningen hjalp ikke: den største afvigelse er {0} {1} (før: {2} {1}). Gå tilbage og ændr markeringerne, eller behold det oprindelige krudt." edited="false" />
@@ -1045,6 +1052,7 @@
  <constant name="GMP_Flag.kPressureOverMax" value="OBS OVERTRYK! Denne ladning er farlig! BRUG DEN IKKE!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Krudtladningen er for stor til hylstervolumenet." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Krudtladningen er for lille." edited="false" />
+ <constant name="GMP_Flag.kSpeedAhead" value="Din riffel er {0} {1} ({2} %25) hurtigere end modellen ved {3} {4}, ladningerne i dine målte serier, så det virkelige tryk er sandsynligvis højere end vist. Kalibrer krudtet, før du stoler på dette tal." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="Inputdataene er ugyldige; intet resultat." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="Trykket er uden for området; intet resultat." edited="false" />
  <constant name="GMP_Flag.kinvalidPropellant" value="Krudtdataene er ugyldige; intet resultat." edited="false" />
@@ -1954,6 +1962,9 @@
  <constant name="GMP_Web.kAllDiameters" value="Alle diametre" edited="false" />
  <constant name="GMP_Web.kChooseDb" value="Vælg GordonsReloadingTool.db…" edited="false" />
  <constant name="GMP_Web.kClipboardRefused" value="Browseren lod ikke siden bruge udklipsholderen. Tryk i stedet på {0} i feltet." edited="false" />
+ <constant name="GMP_Web.kDeleteOpen" value="{0} er åben i en fane. Luk fanen først, og slet den derefter." edited="false" />
+ <constant name="GMP_Web.kDeleteRecovered" value="Slet alle gendannede kopier ({0})…" edited="false" />
+ <constant name="GMP_Web.kDeleteRecoveredAsk" value="Slet disse {0} gendannede kopier? Det kan ikke fortrydes." edited="false" />
  <constant name="GMP_Web.kDiameterNow" value="(nu: {0})" edited="false" />
  <constant name="GMP_Web.kDownloadLoad" value="Download .grtload" edited="false" />
  <constant name="GMP_Web.kEmptyState" value="Åbn en ladning fra ladningsmappen, upload en .grtload-fil, eller start en ny ladning." edited="false" />

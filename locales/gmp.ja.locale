@@ -160,6 +160,9 @@
  <constant name="GMP_Assist.kTail_Title" value="アシスト - 弾頭後部" edited="false" />
  <constant name="GMP_AutoFit.kBack" value="戻る(_B)" edited="false" />
  <constant name="GMP_AutoFit.kBetter" value="改善しましたが、すべてのシリーズが目標内ではありません: 最大の差は現在 {0} {1} です (フィット前: {2} {1}、目標: ±{3} {1})。このまま使うことも、戻ってチェックを変えることもできます。" edited="false" />
+ <constant name="GMP_AutoFit.kCaution" value="注意: 速度はより合うようになりました (最大の差は現在 {0} {1}、フィット前: {2} {1})。ただし、このフィットの圧力は信頼できません。使う場合は、装薬を少しずつ増やしていくときにその圧力を当てにしないでください。" edited="false" />
+ <constant name="GMP_AutoFit.kCautionMoved" value="燃焼値が大きく動きました ({0})。速度を合わせるためだけに、ある値を別の値と引き換えにした可能性があります。" edited="false" />
+ <constant name="GMP_AutoFit.kCautionPressure" value="{0} {1} で予測速度は上がりました ({2} → {3} {4}) が、予測ピーク圧力は下がりました ({5} → {6} {7})。予測より速い弾薬は、圧力が低いのではなく高くなっています。" edited="false" />
  <constant name="GMP_AutoFit.kChange" value="{0}: {1} → {2} ({3})" edited="false" />
  <constant name="GMP_AutoFit.kChanges" value="変更点:" edited="false" />
  <constant name="GMP_AutoFit.kChargeHeader" value="装薬量 ({0})" edited="false" />
@@ -189,6 +192,9 @@
  <constant name="GMP_AutoFit.kNotSavedGordons" value="Gordon's モデル: フィットで改善しなかったため、保存されません。" edited="false" />
  <constant name="GMP_AutoFit.kNotSavedKolbe" value="Kolbe モデル: フィットで改善しなかったため、保存されません。" edited="false" />
  <constant name="GMP_AutoFit.kNotStraight" value="チェックしたシリーズの差が直線上に並ばないため、1 つの火薬ですべてに合わない可能性があります。下端または上端のシリーズのチェックを外してみてください。" edited="false" />
+ <constant name="GMP_AutoFit.kPeakAfterHeader" value="フィット後ピーク ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakHeader" value="ピーク ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakTip" value="この装薬量での予測ピーク圧力です。" edited="false" />
  <constant name="GMP_AutoFit.kProgressModel" value="{0}: {1} 回目 (最大 {2} 回)…" edited="false" />
  <constant name="GMP_AutoFit.kRange" value="フィットした火薬は、フィットした範囲である {0}～{1} {2} の装薬量でのみ信頼してください。" edited="false" />
  <constant name="GMP_AutoFit.kSaveAs" value="Gordon's モデル: 「この火薬を使う」を押すと、フィット結果がユーザーデータベースに「{0}」として保存され、このロードに入ります (元に戻すで取り消せます)。Gordon's のデータベースは変更されません。" edited="false" />
@@ -204,6 +210,7 @@
  <constant name="GMP_AutoFit.kSuggested" value="おすすめ: {1}～{2} {3} の {0} 個のシリーズ。この範囲では予測がデータの形に沿っています。チェックは変更できます。" edited="false" />
  <constant name="GMP_AutoFit.kTicked" value="{0} 個のシリーズにチェック。平均の差 {1} {2}、最大の差 {3} {2}。目標はすべての差が ±{4} {2} 以内です。" edited="false" />
  <constant name="GMP_AutoFit.kTitle" value="自動フィット" edited="false" />
+ <constant name="GMP_AutoFit.kTopPressure" value="チェックした中で最大の装薬量 {0} {1}: 予測速度 {2} → {3} {4}、予測ピーク圧力 {5} → {6} {7}。" edited="false" />
  <constant name="GMP_AutoFit.kUse" value="この火薬を使う(_U)" edited="false" />
  <constant name="GMP_AutoFit.kUse_Column" value="使用" edited="false" />
  <constant name="GMP_AutoFit.kWorse" value="フィットは効果がありませんでした: 最大の差は {0} {1} です (フィット前: {2} {1})。戻ってチェックを変えるか、元の火薬をそのまま使ってください。" edited="false" />
@@ -1045,6 +1052,7 @@
  <constant name="GMP_Flag.kPressureOverMax" value="過圧に注意! この装薬量は危険です。使用しないでください!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="ケース容量に対して装薬量が多すぎます。" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="装薬量が少なすぎます。" edited="false" />
+ <constant name="GMP_Flag.kSpeedAhead" value="お使いのライフルは、測定したシリーズの装薬量である {3} {4} で、モデルより {0} {1} ({2}%25) 速いため、実際の圧力は表示より高い可能性があります。この数値を信頼する前に、火薬を校正してください。" edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="入力データが無効です; 結果がありません。" edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="圧力が範囲外です; 結果がありません。" edited="false" />
  <constant name="GMP_Flag.kinvalidPropellant" value="火薬データが無効です; 結果がありません。" edited="false" />
@@ -1954,6 +1962,9 @@
  <constant name="GMP_Web.kAllDiameters" value="すべての直径" edited="false" />
  <constant name="GMP_Web.kChooseDb" value="GordonsReloadingTool.db を選択…" edited="false" />
  <constant name="GMP_Web.kClipboardRefused" value="ブラウザーがこのページによるクリップボードの使用を許可しませんでした。代わりにフィールド内で {0} を押してください。" edited="false" />
+ <constant name="GMP_Web.kDeleteOpen" value="{0} はタブで開いています。先にそのタブを閉じてから削除してください。" edited="false" />
+ <constant name="GMP_Web.kDeleteRecovered" value="復元されたコピーをすべて削除 ({0})…" edited="false" />
+ <constant name="GMP_Web.kDeleteRecoveredAsk" value="復元されたコピー {0} 件を削除しますか? 元に戻せません。" edited="false" />
  <constant name="GMP_Web.kDiameterNow" value="(現在: {0})" edited="false" />
  <constant name="GMP_Web.kDownloadLoad" value=".grtload をダウンロード" edited="false" />
  <constant name="GMP_Web.kEmptyState" value="ロードフォルダーからロードを開くか、.grtload ファイルをアップロードするか、新しいロードを開始してください。" edited="false" />

@@ -160,6 +160,9 @@
  <constant name="GMP_Assist.kTail_Title" value="Asistent - Partea posterioară a proiectilului" edited="false" />
  <constant name="GMP_AutoFit.kBack" value="_Înapoi" edited="false" />
  <constant name="GMP_AutoFit.kBetter" value="Mai bine, dar nu toate seriile sunt în țintă: cea mai mare diferență este acum {0} {1} (înainte: {2} {1}, țintă: ±{3} {1}). O puteți folosi sau puteți reveni și schimba bifele." edited="false" />
+ <constant name="GMP_AutoFit.kCaution" value="Atenție: vitezele se potrivesc mai bine (cea mai mare diferență acum {0} {1}, înainte: {2} {1}), dar presiunile acestei ajustări nu sunt de încredere. Dacă o folosiți, nu vă bazați pe presiunile ei când dezvoltați treptat o încărcătură." edited="false" />
+ <constant name="GMP_AutoFit.kCautionMoved" value="Valorile de ardere s-au mutat mult ({0}). Este posibil ca ajustarea să fi schimbat o valoare în contul alteia doar ca să potrivească vitezele." edited="false" />
+ <constant name="GMP_AutoFit.kCautionPressure" value="La {0} {1} viteza prezisă a crescut ({2} → {3} {4}), dar presiunea maximă prezisă a scăzut ({5} → {6} {7}). O încărcătură mai rapidă decât s-a prezis are o presiune mai mare, nu mai mică." edited="false" />
  <constant name="GMP_AutoFit.kChange" value="{0}: {1} → {2} ({3})" edited="false" />
  <constant name="GMP_AutoFit.kChanges" value="Ce s-a schimbat:" edited="false" />
  <constant name="GMP_AutoFit.kChargeHeader" value="Încărcătură ({0})" edited="false" />
@@ -189,6 +192,9 @@
  <constant name="GMP_AutoFit.kNotSavedGordons" value="Modelul lui Gordon's: ajustarea nu a ajutat, deci nu se salvează." edited="false" />
  <constant name="GMP_AutoFit.kNotSavedKolbe" value="Modelul lui Kolbe: ajustarea nu a ajutat, deci nu se salvează." edited="false" />
  <constant name="GMP_AutoFit.kNotStraight" value="Diferențele seriilor bifate nu se află pe o linie dreaptă, așa că o singură pulbere s-ar putea să nu le potrivească pe toate. Încercați să debifați serii de la capătul de jos sau de sus." edited="false" />
+ <constant name="GMP_AutoFit.kPeakAfterHeader" value="Vârf după ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakHeader" value="Vârf ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakTip" value="Presiunea maximă prezisă la această încărcătură." edited="false" />
  <constant name="GMP_AutoFit.kProgressModel" value="{0}: rularea {1} din cel mult {2}…" edited="false" />
  <constant name="GMP_AutoFit.kRange" value="Aveți încredere în pulberea ajustată doar pentru încărcături de la {0} la {1} {2}, intervalul pe care l-ați ajustat." edited="false" />
  <constant name="GMP_AutoFit.kSaveAs" value="Modelul lui Gordon's: Folosește această pulbere salvează ajustarea în baza de date a utilizatorului ca „{0}” și o pune în această încărcătură (Anulare o scoate din nou). Baza de date Gordon's nu se schimbă niciodată." edited="false" />
@@ -204,6 +210,7 @@
  <constant name="GMP_AutoFit.kSuggested" value="Sugestie: cele {0} serii de la {1} la {2} {3}, unde predicțiile urmează forma datelor dumneavoastră. Puteți schimba bifele." edited="false" />
  <constant name="GMP_AutoFit.kTicked" value="{0} serii bifate. Diferență medie {1} {2}, cea mai mare diferență {3} {2}. Ținta este ca fiecare diferență să fie în ±{4} {2}." edited="false" />
  <constant name="GMP_AutoFit.kTitle" value="Ajustare automată" edited="false" />
+ <constant name="GMP_AutoFit.kTopPressure" value="Cea mai mare încărcătură bifată, {0} {1}: viteza prezisă {2} → {3} {4}, presiunea maximă prezisă {5} → {6} {7}." edited="false" />
  <constant name="GMP_AutoFit.kUse" value="_Folosește această pulbere" edited="false" />
  <constant name="GMP_AutoFit.kUse_Column" value="Folosește" edited="false" />
  <constant name="GMP_AutoFit.kWorse" value="Ajustarea nu a ajutat: cea mai mare diferență este {0} {1} (înainte: {2} {1}). Reveniți și schimbați bifele sau păstrați pulberea originală." edited="false" />
@@ -1045,6 +1052,7 @@
  <constant name="GMP_Flag.kPressureOverMax" value="ATENȚIE, SUPRAPRESIUNE! Această încărcătură este periculoasă! NU o utilizați!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Încărcătura de pulbere este prea mare pentru volumul tubului." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Încărcătura de pulbere este prea mică." edited="false" />
+ <constant name="GMP_Flag.kSpeedAhead" value="Arma dumneavoastră este cu {0} {1} ({2}%25) mai rapidă decât modelul la {3} {4}, încărcăturile seriilor dumneavoastră măsurate, așa că presiunea reală este probabil mai mare decât cea afișată. Calibrați pulberea înainte de a avea încredere în această valoare." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="Datele de intrare sunt nevalide; niciun rezultat." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="Presiunea este în afara intervalului; niciun rezultat." edited="false" />
  <constant name="GMP_Flag.kinvalidPropellant" value="Datele pulberii sunt nevalide; niciun rezultat." edited="false" />
@@ -1954,6 +1962,9 @@
  <constant name="GMP_Web.kAllDiameters" value="Toate diametrele" edited="false" />
  <constant name="GMP_Web.kChooseDb" value="Alegeți GordonsReloadingTool.db…" edited="false" />
  <constant name="GMP_Web.kClipboardRefused" value="Browserul nu a permis paginii să folosească clipboardul. Apăsați în schimb {0} în câmp." edited="false" />
+ <constant name="GMP_Web.kDeleteOpen" value="{0} este deschis într-o filă. Închideți mai întâi fila, apoi ștergeți-l." edited="false" />
+ <constant name="GMP_Web.kDeleteRecovered" value="Șterge toate copiile recuperate ({0})…" edited="false" />
+ <constant name="GMP_Web.kDeleteRecoveredAsk" value="Ștergeți aceste {0} copii recuperate? Acțiunea nu poate fi anulată." edited="false" />
  <constant name="GMP_Web.kDiameterNow" value="(acum: {0})" edited="false" />
  <constant name="GMP_Web.kDownloadLoad" value="Descărcare .grtload" edited="false" />
  <constant name="GMP_Web.kEmptyState" value="Deschideți o încărcătură din folderul de încărcături, încărcați un fișier .grtload sau începeți o încărcătură nouă." edited="false" />

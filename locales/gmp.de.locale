@@ -160,6 +160,9 @@
  <constant name="GMP_Assist.kTail_Title" value="Assist - Geschossheck" edited="false" />
  <constant name="GMP_AutoFit.kBack" value="_Zurück" edited="false" />
  <constant name="GMP_AutoFit.kBetter" value="Besser, aber nicht jede Serie liegt im Ziel: Die größte Abweichung ist jetzt {0} {1} (vorher: {2} {1}, Ziel: ±{3} {1}). Sie können es verwenden oder zurückgehen und die Haken ändern." edited="false" />
+ <constant name="GMP_AutoFit.kCaution" value="Vorsicht: Die Geschwindigkeiten passen besser (größte Abweichung jetzt {0} {1}, vorher: {2} {1}), aber den Drücken dieser Anpassung kann man nicht trauen. Wenn Sie sie verwenden, verlassen Sie sich beim Herantasten an eine Ladung nicht auf ihre Drücke." edited="false" />
+ <constant name="GMP_AutoFit.kCautionMoved" value="Die Abbrandwerte haben sich weit verschoben ({0}). Die Anpassung hat vielleicht einen Wert gegen einen anderen getauscht, nur um die Geschwindigkeiten zu treffen." edited="false" />
+ <constant name="GMP_AutoFit.kCautionPressure" value="Bei {0} {1} ist die vorhergesagte Geschwindigkeit gestiegen ({2} → {3} {4}), der vorhergesagte Spitzendruck aber gesunken ({5} → {6} {7}). Eine Ladung, die schneller ist als vorhergesagt, hat einen höheren Druck, keinen niedrigeren." edited="false" />
  <constant name="GMP_AutoFit.kChange" value="{0}: {1} → {2} ({3})" edited="false" />
  <constant name="GMP_AutoFit.kChanges" value="Was sich geändert hat:" edited="false" />
  <constant name="GMP_AutoFit.kChargeHeader" value="Ladung ({0})" edited="false" />
@@ -189,6 +192,9 @@
  <constant name="GMP_AutoFit.kNotSavedGordons" value="Modell von Gordon's: Die Anpassung hat nicht geholfen, daher wird sie nicht gespeichert." edited="false" />
  <constant name="GMP_AutoFit.kNotSavedKolbe" value="Modell von Kolbe: Die Anpassung hat nicht geholfen, daher wird sie nicht gespeichert." edited="false" />
  <constant name="GMP_AutoFit.kNotStraight" value="Die Abweichungen der angehakten Serien liegen nicht auf einer Geraden, daher passt ein Pulver vielleicht nicht zu allen. Entfernen Sie probeweise Haken am unteren oder oberen Ende." edited="false" />
+ <constant name="GMP_AutoFit.kPeakAfterHeader" value="Spitze danach ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakHeader" value="Spitze ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakTip" value="Vorhergesagter Spitzendruck bei dieser Ladung." edited="false" />
  <constant name="GMP_AutoFit.kProgressModel" value="{0}: Durchlauf {1} von bis zu {2}…" edited="false" />
  <constant name="GMP_AutoFit.kRange" value="Vertrauen Sie dem angepassten Pulver nur für Ladungen von {0} bis {1} {2}, dem Bereich, den Sie angepasst haben." edited="false" />
  <constant name="GMP_AutoFit.kSaveAs" value="Modell von Gordon's: Dieses Pulver verwenden speichert die Anpassung in Ihrer Benutzerdatenbank als „{0}“ und setzt sie in diese Ladung ein (Rückgängig nimmt sie wieder heraus). Die Datenbank von Gordon's wird nie geändert." edited="false" />
@@ -204,6 +210,7 @@
  <constant name="GMP_AutoFit.kSuggested" value="Vorschlag: die {0} Serien von {1} bis {2} {3}, bei denen die Vorhersagen dem Verlauf Ihrer Daten folgen. Sie können die Haken ändern." edited="false" />
  <constant name="GMP_AutoFit.kTicked" value="{0} Serien angehakt. Mittlere Abweichung {1} {2}, größte Abweichung {3} {2}. Ziel ist jede Abweichung innerhalb ±{4} {2}." edited="false" />
  <constant name="GMP_AutoFit.kTitle" value="Auto-Anpassung" edited="false" />
+ <constant name="GMP_AutoFit.kTopPressure" value="Höchste angehakte Ladung, {0} {1}: vorhergesagte Geschwindigkeit {2} → {3} {4}, vorhergesagter Spitzendruck {5} → {6} {7}." edited="false" />
  <constant name="GMP_AutoFit.kUse" value="_Dieses Pulver verwenden" edited="false" />
  <constant name="GMP_AutoFit.kUse_Column" value="Nutzen" edited="false" />
  <constant name="GMP_AutoFit.kWorse" value="Die Anpassung hat nicht geholfen: Die größte Abweichung ist {0} {1} (vorher: {2} {1}). Gehen Sie zurück und ändern Sie die Haken, oder behalten Sie das Originalpulver." edited="false" />
@@ -1045,6 +1052,7 @@
  <constant name="GMP_Flag.kPressureOverMax" value="ACHTUNG ÜBERDRUCK! Diese Ladung ist gefährlich! NICHT verwenden!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Treibladungsmasse zu groß für das Hülsenvolumen." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Treibladungsmasse zu klein." edited="false" />
+ <constant name="GMP_Flag.kSpeedAhead" value="Ihr Gewehr ist bei {3} {4}, den Ladungen Ihrer gemessenen Serien, um {0} {1} ({2} %25) schneller als das Modell, daher ist der tatsächliche Druck wahrscheinlich höher als angezeigt. Kalibrieren Sie das Pulver, bevor Sie diesem Wert trauen." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="Die Eingabedaten sind ungültig; kein Ergebnis." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="Der Druck liegt außerhalb des Bereichs; kein Ergebnis." edited="false" />
  <constant name="GMP_Flag.kinvalidPropellant" value="Die Treibladungsdaten sind ungültig; kein Ergebnis." edited="false" />
@@ -1954,6 +1962,9 @@
  <constant name="GMP_Web.kAllDiameters" value="Alle Durchmesser" edited="false" />
  <constant name="GMP_Web.kChooseDb" value="GordonsReloadingTool.db wählen…" edited="false" />
  <constant name="GMP_Web.kClipboardRefused" value="Der Browser hat der Seite den Zugriff auf die Zwischenablage nicht erlaubt. Drücken Sie stattdessen {0} im Feld." edited="false" />
+ <constant name="GMP_Web.kDeleteOpen" value="{0} ist in einem Tab geöffnet. Schließen Sie zuerst diesen Tab und löschen Sie die Datei dann." edited="false" />
+ <constant name="GMP_Web.kDeleteRecovered" value="Alle wiederhergestellten Kopien löschen ({0})…" edited="false" />
+ <constant name="GMP_Web.kDeleteRecoveredAsk" value="Diese {0} wiederhergestellten Kopien löschen? Das lässt sich nicht rückgängig machen." edited="false" />
  <constant name="GMP_Web.kDiameterNow" value="(jetzt: {0})" edited="false" />
  <constant name="GMP_Web.kDownloadLoad" value=".grtload herunterladen" edited="false" />
  <constant name="GMP_Web.kEmptyState" value="Öffnen Sie eine Ladung aus dem Ladungsordner, laden Sie eine .grtload-Datei hoch oder beginnen Sie eine neue Ladung." edited="false" />

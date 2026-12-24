@@ -160,6 +160,9 @@
  <constant name="GMP_Assist.kTail_Title" value="Помічник - Хвостова частина кулі" edited="false" />
  <constant name="GMP_AutoFit.kBack" value="_Назад" edited="false" />
  <constant name="GMP_AutoFit.kBetter" value="Краще, але не всі серії в межах мети: найбільше відхилення тепер {0} {1} (до: {2} {1}, мета: ±{3} {1}). Можна використати результат або повернутися й змінити позначки." edited="false" />
+ <constant name="GMP_AutoFit.kCaution" value="Обережно: швидкості збігаються краще (найбільше відхилення тепер {0} {1}, до: {2} {1}), але тискам цієї підгонки довіряти не можна. Якщо будете її використовувати, не покладайтеся на її тиски, коли поступово збільшуєте навіску." edited="false" />
+ <constant name="GMP_AutoFit.kCautionMoved" value="Параметри горіння сильно змінилися ({0}). Можливо, підгонка замінила одне значення іншим лише заради збігу швидкостей." edited="false" />
+ <constant name="GMP_AutoFit.kCautionPressure" value="При {0} {1} передбачена швидкість зросла ({2} → {3} {4}), а передбачений піковий тиск упав ({5} → {6} {7}). Заряд, швидший за передбачений, має вищий тиск, а не нижчий." edited="false" />
  <constant name="GMP_AutoFit.kChange" value="{0}: {1} → {2} ({3})" edited="false" />
  <constant name="GMP_AutoFit.kChanges" value="Що змінилося:" edited="false" />
  <constant name="GMP_AutoFit.kChargeHeader" value="Заряд ({0})" edited="false" />
@@ -189,6 +192,9 @@
  <constant name="GMP_AutoFit.kNotSavedGordons" value="Модель Gordon's: підгонка не допомогла, тому її не збережено." edited="false" />
  <constant name="GMP_AutoFit.kNotSavedKolbe" value="Модель Кольбе: підгонка не допомогла, тому її не збережено." edited="false" />
  <constant name="GMP_AutoFit.kNotStraight" value="Відхилення позначених серій не лягають на пряму лінію, тож один порох може не підійти до всіх. Спробуйте зняти позначку з серій на нижньому або верхньому краю." edited="false" />
+ <constant name="GMP_AutoFit.kPeakAfterHeader" value="Пік після ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakHeader" value="Пік ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakTip" value="Передбачений піковий тиск при цій навісці." edited="false" />
  <constant name="GMP_AutoFit.kProgressModel" value="{0}: прогін {1} із щонайбільше {2}…" edited="false" />
  <constant name="GMP_AutoFit.kRange" value="Довіряйте підігнаному пороху лише для навісок від {0} до {1} {2} — у діапазоні, який ви підганяли." edited="false" />
  <constant name="GMP_AutoFit.kSaveAs" value="Модель Gordon's: «Використати цей порох» зберігає підгонку в базу користувача як «{0}» і ставить у цей заряд («Скасувати» знову її прибирає). База даних Gordon's ніколи не змінюється." edited="false" />
@@ -204,6 +210,7 @@
  <constant name="GMP_AutoFit.kSuggested" value="Запропоновано серій: {0}, від {1} до {2} {3} — там передбачення повторюють форму ваших даних. Позначки можна змінити." edited="false" />
  <constant name="GMP_AutoFit.kTicked" value="Позначено серій: {0}. Середнє відхилення {1} {2}, найбільше {3} {2}. Мета — кожне відхилення в межах ±{4} {2}." edited="false" />
  <constant name="GMP_AutoFit.kTitle" value="Автопідгонка" edited="false" />
+ <constant name="GMP_AutoFit.kTopPressure" value="Найбільша позначена навіска, {0} {1}: передбачена швидкість {2} → {3} {4}, передбачений піковий тиск {5} → {6} {7}." edited="false" />
  <constant name="GMP_AutoFit.kUse" value="_Використати цей порох" edited="false" />
  <constant name="GMP_AutoFit.kUse_Column" value="Врахувати" edited="false" />
  <constant name="GMP_AutoFit.kWorse" value="Підгонка не допомогла: найбільше відхилення {0} {1} (до: {2} {1}). Поверніться й змініть позначки або залиште вихідний порох." edited="false" />
@@ -1045,6 +1052,7 @@
  <constant name="GMP_Flag.kPressureOverMax" value="УВАГА, ПЕРЕВИЩЕННЯ ТИСКУ! Цей заряд небезпечний! НЕ використовуйте!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Заряд пороху завеликий для об'єму гільзи." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Заряд пороху замалий." edited="false" />
+ <constant name="GMP_Flag.kSpeedAhead" value="Ваша гвинтівка на {0} {1} ({2} %25) швидша за модель при {3} {4} — навісках ваших виміряних серій, тому реальний тиск, імовірно, вищий за показаний. Відкалібруйте порох, перш ніж довіряти цьому значенню." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="Вхідні дані невірні; результату немає." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="Тиск поза допустимим діапазоном; результату немає." edited="false" />
  <constant name="GMP_Flag.kinvalidPropellant" value="Дані пороху невірні; результату немає." edited="false" />
@@ -1954,6 +1962,9 @@
  <constant name="GMP_Web.kAllDiameters" value="Усі діаметри" edited="false" />
  <constant name="GMP_Web.kChooseDb" value="Вибрати GordonsReloadingTool.db…" edited="false" />
  <constant name="GMP_Web.kClipboardRefused" value="Браузер не дозволив сторінці використати буфер обміну. Натомість натисніть {0} у полі." edited="false" />
+ <constant name="GMP_Web.kDeleteOpen" value="{0} відкрито у вкладці. Спершу закрийте вкладку, потім видаліть його." edited="false" />
+ <constant name="GMP_Web.kDeleteRecovered" value="Видалити всі відновлені копії ({0})…" edited="false" />
+ <constant name="GMP_Web.kDeleteRecoveredAsk" value="Видалити ці відновлені копії ({0})? Цю дію не можна скасувати." edited="false" />
  <constant name="GMP_Web.kDiameterNow" value="(зараз: {0})" edited="false" />
  <constant name="GMP_Web.kDownloadLoad" value="Завантажити .grtload" edited="false" />
  <constant name="GMP_Web.kEmptyState" value="Відкрийте навіску з папки навісок, вивантажте файл .grtload або почніть нову навіску." edited="false" />

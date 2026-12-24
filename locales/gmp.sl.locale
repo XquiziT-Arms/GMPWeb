@@ -160,6 +160,9 @@
  <constant name="GMP_Assist.kTail_Title" value="Pomočnik - Dno izstrelka" edited="false" />
  <constant name="GMP_AutoFit.kBack" value="_Nazaj" edited="false" />
  <constant name="GMP_AutoFit.kBetter" value="Bolje, a vse serije niso znotraj cilja: največja razlika je zdaj {0} {1} (prej: {2} {1}, cilj: ±{3} {1}). Lahko ga uporabite ali se vrnete in spremenite oznake." edited="false" />
+ <constant name="GMP_AutoFit.kCaution" value="Previdno: hitrosti se bolje ujemajo (največja razlika je zdaj {0} {1}, prej: {2} {1}), vendar tlakom tega prileganja ni mogoče zaupati. Če ga uporabite, se pri postopnem povečevanju polnitve ne zanašajte na njegove tlake." edited="false" />
+ <constant name="GMP_AutoFit.kCautionMoved" value="Vrednosti zgorevanja so se močno premaknile ({0}). Prileganje je morda zamenjalo eno vrednost za drugo samo zato, da se ujemajo hitrosti." edited="false" />
+ <constant name="GMP_AutoFit.kCautionPressure" value="Pri {0} {1} se je napovedana hitrost zvišala ({2} → {3} {4}), napovedani vršni tlak pa znižal ({5} → {6} {7}). Polnitev, ki je hitrejša od napovedi, ima višji tlak, ne nižjega." edited="false" />
  <constant name="GMP_AutoFit.kChange" value="{0}: {1} → {2} ({3})" edited="false" />
  <constant name="GMP_AutoFit.kChanges" value="Kaj se je spremenilo:" edited="false" />
  <constant name="GMP_AutoFit.kChargeHeader" value="Polnitev ({0})" edited="false" />
@@ -189,6 +192,9 @@
  <constant name="GMP_AutoFit.kNotSavedGordons" value="Gordon's model: prileganje ni pomagalo, zato se ne shrani." edited="false" />
  <constant name="GMP_AutoFit.kNotSavedKolbe" value="Kolbejev model: prileganje ni pomagalo, zato se ne shrani." edited="false" />
  <constant name="GMP_AutoFit.kNotStraight" value="Razlike označenih serij ne ležijo na premici, zato en smodnik morda ne bo ustrezal vsem. Poskusite odznačiti serije na spodnjem ali zgornjem koncu." edited="false" />
+ <constant name="GMP_AutoFit.kPeakAfterHeader" value="Vršni tlak po ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakHeader" value="Vršni tlak ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakTip" value="Napovedani vršni tlak pri tej polnitvi." edited="false" />
  <constant name="GMP_AutoFit.kProgressModel" value="{0}: zagon {1} od največ {2}…" edited="false" />
  <constant name="GMP_AutoFit.kRange" value="Prilagojenemu smodniku zaupajte le za polnitve od {0} do {1} {2}, torej v razponu, ki ste ga prilegali." edited="false" />
  <constant name="GMP_AutoFit.kSaveAs" value="Gordon's model: Uporabi ta smodnik shrani prileganje v vašo uporabnikovo zbirko podatkov kot »{0}« in ga vstavi v to polnitev (Razveljavi ga spet odstrani). Gordon's zbirka podatkov se nikoli ne spremeni." edited="false" />
@@ -204,6 +210,7 @@
  <constant name="GMP_AutoFit.kSuggested" value="Predlagano: {0} serij od {1} do {2} {3}, kjer napovedi sledijo obliki vaših podatkov. Oznake lahko spremenite." edited="false" />
  <constant name="GMP_AutoFit.kTicked" value="Označenih serij: {0}. Povprečna razlika {1} {2}, največja razlika {3} {2}. Cilj je vsaka razlika znotraj ±{4} {2}." edited="false" />
  <constant name="GMP_AutoFit.kTitle" value="Samodejno prileganje" edited="false" />
+ <constant name="GMP_AutoFit.kTopPressure" value="Najvišja označena polnitev, {0} {1}: napovedana hitrost {2} → {3} {4}, napovedani vršni tlak {5} → {6} {7}." edited="false" />
  <constant name="GMP_AutoFit.kUse" value="_Uporabi ta smodnik" edited="false" />
  <constant name="GMP_AutoFit.kUse_Column" value="Uporabi" edited="false" />
  <constant name="GMP_AutoFit.kWorse" value="Prileganje ni pomagalo: največja razlika je {0} {1} (prej: {2} {1}). Vrnite se in spremenite oznake ali obdržite prvotni smodnik." edited="false" />
@@ -1045,6 +1052,7 @@
  <constant name="GMP_Flag.kPressureOverMax" value="POZOR, PREVISOK TLAK! Ta polnitev je nevarna! NE UPORABLJAJTE je!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Količina smodnika je prevelika za prostornino tulca." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Količina smodnika je premajhna." edited="false" />
+ <constant name="GMP_Flag.kSpeedAhead" value="Vaša puška je pri {3} {4}, polnitvah vaših izmerjenih serij, za {0} {1} ({2} %25) hitrejša od modela, zato je dejanski tlak verjetno višji od prikazanega. Preden zaupate tej vrednosti, umerite smodnik." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="Vhodni podatki so neveljavni; ni rezultata." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="Tlak je izven obsega; ni rezultata." edited="false" />
  <constant name="GMP_Flag.kinvalidPropellant" value="Podatki o smodniku so neveljavni; ni rezultata." edited="false" />
@@ -1954,6 +1962,9 @@
  <constant name="GMP_Web.kAllDiameters" value="Vsi premeri" edited="false" />
  <constant name="GMP_Web.kChooseDb" value="Izberite GordonsReloadingTool.db…" edited="false" />
  <constant name="GMP_Web.kClipboardRefused" value="Brskalnik strani ni dovolil uporabe odložišča. Namesto tega v polju pritisnite {0}." edited="false" />
+ <constant name="GMP_Web.kDeleteOpen" value="{0} je odprt v zavihku. Najprej zaprite njegov zavihek, nato ga izbrišite." edited="false" />
+ <constant name="GMP_Web.kDeleteRecovered" value="Izbriši vse obnovljene kopije ({0})…" edited="false" />
+ <constant name="GMP_Web.kDeleteRecoveredAsk" value="Želite izbrisati te obnovljene kopije ({0})? Tega ni mogoče razveljaviti." edited="false" />
  <constant name="GMP_Web.kDiameterNow" value="(zdaj: {0})" edited="false" />
  <constant name="GMP_Web.kDownloadLoad" value="Prenesi .grtload" edited="false" />
  <constant name="GMP_Web.kEmptyState" value="Odprite polnitev iz mape polnitev, naložite datoteko .grtload ali začnite novo polnitev." edited="false" />

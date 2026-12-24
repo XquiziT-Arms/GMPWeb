@@ -160,6 +160,9 @@
  <constant name="GMP_Assist.kTail_Title" value="도우미 - 탄두 후미" edited="false" />
  <constant name="GMP_AutoFit.kBack" value="뒤로(_B)" edited="false" />
  <constant name="GMP_AutoFit.kBetter" value="나아졌지만 모든 시리즈가 목표 안에 있지는 않습니다: 최대 차이가 이제 {0} {1}입니다(이전: {2} {1}, 목표: ±{3} {1}). 그대로 사용하거나, 뒤로 가서 체크를 바꿀 수 있습니다." edited="false" />
+ <constant name="GMP_AutoFit.kCaution" value="주의: 속도는 더 잘 맞습니다(최대 차이 이제 {0} {1}, 이전: {2} {1}). 하지만 이 피팅의 압력은 믿을 수 없습니다. 사용하더라도 장약을 조금씩 올려 갈 때 이 압력에 의존하지 마세요." edited="false" />
+ <constant name="GMP_AutoFit.kCautionMoved" value="연소 값이 크게 바뀌었습니다({0}). 속도를 맞추기 위해서만 한 값을 다른 값과 맞바꿨을 수 있습니다." edited="false" />
+ <constant name="GMP_AutoFit.kCautionPressure" value="{0} {1}에서 예측 속도는 올라갔지만({2} → {3} {4}) 예측 최대 압력은 내려갔습니다({5} → {6} {7}). 예측보다 빠른 탄은 압력이 더 낮은 것이 아니라 더 높습니다." edited="false" />
  <constant name="GMP_AutoFit.kChange" value="{0}: {1} → {2} ({3})" edited="false" />
  <constant name="GMP_AutoFit.kChanges" value="변경된 내용:" edited="false" />
  <constant name="GMP_AutoFit.kChargeHeader" value="장약 ({0})" edited="false" />
@@ -189,6 +192,9 @@
  <constant name="GMP_AutoFit.kNotSavedGordons" value="Gordon's 모델: 피팅이 도움이 되지 않아 저장하지 않습니다." edited="false" />
  <constant name="GMP_AutoFit.kNotSavedKolbe" value="Kolbe 모델: 피팅이 도움이 되지 않아 저장하지 않습니다." edited="false" />
  <constant name="GMP_AutoFit.kNotStraight" value="체크한 시리즈의 차이가 직선 위에 있지 않아 화약 하나로 모두 맞추기 어려울 수 있습니다. 낮은 쪽이나 높은 쪽 끝의 시리즈 체크를 해제해 보세요." edited="false" />
+ <constant name="GMP_AutoFit.kPeakAfterHeader" value="피팅 후 최고 ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakHeader" value="최고 ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakTip" value="이 장약에서의 예측 최대 압력입니다." edited="false" />
  <constant name="GMP_AutoFit.kProgressModel" value="{0}: {1}번째 실행 (최대 {2}번)…" edited="false" />
  <constant name="GMP_AutoFit.kRange" value="피팅한 화약은 피팅한 범위인 {0}~{1} {2} 장약에서만 신뢰하세요." edited="false" />
  <constant name="GMP_AutoFit.kSaveAs" value="Gordon's 모델: 이 화약 사용을 누르면 피팅 결과가 사용자 데이터베이스에 &quot;{0}&quot;(으)로 저장되고 이 로드에 들어갑니다(실행 취소로 다시 뺄 수 있습니다). Gordon's 데이터베이스는 절대 바뀌지 않습니다." edited="false" />
@@ -204,6 +210,7 @@
  <constant name="GMP_AutoFit.kSuggested" value="추천: {1}~{2} {3}의 시리즈 {0}개. 이 범위에서는 예측이 데이터의 모양을 따릅니다. 체크는 바꿀 수 있습니다." edited="false" />
  <constant name="GMP_AutoFit.kTicked" value="시리즈 {0}개 체크됨. 평균 차이 {1} {2}, 최대 차이 {3} {2}. 목표는 모든 차이가 ±{4} {2} 이내입니다." edited="false" />
  <constant name="GMP_AutoFit.kTitle" value="자동 피팅" edited="false" />
+ <constant name="GMP_AutoFit.kTopPressure" value="체크한 가장 높은 장약 {0} {1}: 예측 속도 {2} → {3} {4}, 예측 최대 압력 {5} → {6} {7}." edited="false" />
  <constant name="GMP_AutoFit.kUse" value="이 화약 사용(_U)" edited="false" />
  <constant name="GMP_AutoFit.kUse_Column" value="사용" edited="false" />
  <constant name="GMP_AutoFit.kWorse" value="피팅이 도움이 되지 않았습니다: 최대 차이는 {0} {1}입니다(이전: {2} {1}). 뒤로 가서 체크를 바꾸거나 원래 화약을 유지하세요." edited="false" />
@@ -1045,6 +1052,7 @@
  <constant name="GMP_Flag.kPressureOverMax" value="주의 과압! 이 장약은 위험합니다! 사용하지 마십시오!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="탄피 용적에 비해 장약이 너무 많습니다." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="장약이 너무 적습니다." edited="false" />
+ <constant name="GMP_Flag.kSpeedAhead" value="측정한 시리즈의 장약인 {3} {4}에서 소총이 모델보다 {0} {1}({2}%25) 빠르므로, 실제 압력은 표시된 값보다 높을 가능성이 큽니다. 이 수치를 믿기 전에 화약을 보정하세요." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="입력 데이터가 올바르지 않습니다; 결과가 없습니다." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="압력이 범위를 벗어났습니다; 결과가 없습니다." edited="false" />
  <constant name="GMP_Flag.kinvalidPropellant" value="화약 데이터가 올바르지 않습니다; 결과가 없습니다." edited="false" />
@@ -1954,6 +1962,9 @@
  <constant name="GMP_Web.kAllDiameters" value="모든 지름" edited="false" />
  <constant name="GMP_Web.kChooseDb" value="GordonsReloadingTool.db 선택…" edited="false" />
  <constant name="GMP_Web.kClipboardRefused" value="브라우저가 이 페이지의 클립보드 사용을 허용하지 않았습니다. 대신 필드에서 {0}을(를) 누르세요." edited="false" />
+ <constant name="GMP_Web.kDeleteOpen" value="{0}이(가) 탭에서 열려 있습니다. 먼저 해당 탭을 닫은 다음 삭제하세요." edited="false" />
+ <constant name="GMP_Web.kDeleteRecovered" value="복구된 사본 모두 삭제 ({0})…" edited="false" />
+ <constant name="GMP_Web.kDeleteRecoveredAsk" value="복구된 사본 {0}개를 삭제할까요? 되돌릴 수 없습니다." edited="false" />
  <constant name="GMP_Web.kDiameterNow" value="(현재: {0})" edited="false" />
  <constant name="GMP_Web.kDownloadLoad" value=".grtload 다운로드" edited="false" />
  <constant name="GMP_Web.kEmptyState" value="로드 폴더에서 로드를 열거나, .grtload 파일을 업로드하거나, 새 로드를 시작하세요." edited="false" />

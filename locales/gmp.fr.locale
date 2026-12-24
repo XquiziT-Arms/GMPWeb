@@ -160,6 +160,9 @@
  <constant name="GMP_Assist.kTail_Title" value="Assistant - Queue du projectile" edited="false" />
  <constant name="GMP_AutoFit.kBack" value="R_etour" edited="false" />
  <constant name="GMP_AutoFit.kBetter" value="Mieux, mais toutes les séries ne sont pas dans l'objectif : le plus grand écart est maintenant de {0} {1} (avant : {2} {1}, objectif : ±{3} {1}). Vous pouvez l'utiliser, ou revenir en arrière et modifier les coches." edited="false" />
+ <constant name="GMP_AutoFit.kCaution" value="Attention : les vitesses concordent mieux (plus grand écart maintenant {0} {1}, avant : {2} {1}), mais on ne peut pas se fier aux pressions de cet ajustement. Si vous l'utilisez, ne vous fiez pas à ses pressions quand vous montez une charge." edited="false" />
+ <constant name="GMP_AutoFit.kCautionMoved" value="Les valeurs de combustion ont beaucoup bougé ({0}). L'ajustement a peut-être échangé une valeur contre une autre juste pour coller aux vitesses." edited="false" />
+ <constant name="GMP_AutoFit.kCautionPressure" value="À {0} {1}, la vitesse prédite a augmenté ({2} → {3} {4}), mais la pression de pointe prédite a baissé ({5} → {6} {7}). Une charge plus rapide que prévu est à une pression plus élevée, pas plus basse." edited="false" />
  <constant name="GMP_AutoFit.kChange" value="{0} : {1} → {2} ({3})" edited="false" />
  <constant name="GMP_AutoFit.kChanges" value="Ce qui a changé :" edited="false" />
  <constant name="GMP_AutoFit.kChargeHeader" value="Charge ({0})" edited="false" />
@@ -189,6 +192,9 @@
  <constant name="GMP_AutoFit.kNotSavedGordons" value="Modèle de Gordon's : l'ajustement n'a pas aidé, il n'est donc pas enregistré." edited="false" />
  <constant name="GMP_AutoFit.kNotSavedKolbe" value="Modèle de Kolbe : l'ajustement n'a pas aidé, il n'est donc pas enregistré." edited="false" />
  <constant name="GMP_AutoFit.kNotStraight" value="Les écarts des séries cochées ne sont pas alignés sur une droite, une seule poudre risque donc de ne pas toutes les ajuster. Essayez de décocher des séries en bas ou en haut." edited="false" />
+ <constant name="GMP_AutoFit.kPeakAfterHeader" value="Pic après ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakHeader" value="Pic ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakTip" value="Pression de pointe prédite à cette charge." edited="false" />
  <constant name="GMP_AutoFit.kProgressModel" value="{0} : essai {1} sur {2} au plus…" edited="false" />
  <constant name="GMP_AutoFit.kRange" value="Ne vous fiez à la poudre ajustée que pour des charges de {0} à {1} {2}, la plage que vous avez ajustée." edited="false" />
  <constant name="GMP_AutoFit.kSaveAs" value="Modèle de Gordon's : Utiliser cette poudre enregistre l'ajustement dans votre base de données utilisateur sous « {0} » et le met dans cette charge (Annuler le retire). La base de données de Gordon's n'est jamais modifiée." edited="false" />
@@ -204,6 +210,7 @@
  <constant name="GMP_AutoFit.kSuggested" value="Suggestion : les {0} séries de {1} à {2} {3}, où les prédictions suivent la forme de vos données. Vous pouvez modifier les coches." edited="false" />
  <constant name="GMP_AutoFit.kTicked" value="{0} séries cochées. Écart moyen {1} {2}, plus grand écart {3} {2}. L'objectif est que chaque écart reste dans ±{4} {2}." edited="false" />
  <constant name="GMP_AutoFit.kTitle" value="Ajustement auto" edited="false" />
+ <constant name="GMP_AutoFit.kTopPressure" value="Charge cochée la plus forte, {0} {1} : vitesse prédite {2} → {3} {4}, pression de pointe prédite {5} → {6} {7}." edited="false" />
  <constant name="GMP_AutoFit.kUse" value="_Utiliser cette poudre" edited="false" />
  <constant name="GMP_AutoFit.kUse_Column" value="Utiliser" edited="false" />
  <constant name="GMP_AutoFit.kWorse" value="L'ajustement n'a pas aidé : le plus grand écart est de {0} {1} (avant : {2} {1}). Revenez en arrière et modifiez les coches, ou gardez la poudre d'origine." edited="false" />
@@ -1045,6 +1052,7 @@
  <constant name="GMP_Flag.kPressureOverMax" value="ATTENTION SURPRESSION ! Cette charge est dangereuse ! NE PAS l'utiliser !" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Charge de poudre trop élevée pour le volume de l'étui." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Charge de poudre trop faible." edited="false" />
+ <constant name="GMP_Flag.kSpeedAhead" value="Votre fusil est plus rapide que le modèle de {0} {1} ({2} %25) à {3} {4}, les charges de vos séries mesurées : la pression réelle est donc probablement plus élevée que celle affichée. Étalonnez la poudre avant de vous fier à ce chiffre." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="Les données saisies sont invalides ; pas de résultat." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="La pression est hors plage ; pas de résultat." edited="false" />
  <constant name="GMP_Flag.kinvalidPropellant" value="Les données de la poudre sont invalides ; pas de résultat." edited="false" />
@@ -1954,6 +1962,9 @@
  <constant name="GMP_Web.kAllDiameters" value="Tous les diamètres" edited="false" />
  <constant name="GMP_Web.kChooseDb" value="Choisir GordonsReloadingTool.db…" edited="false" />
  <constant name="GMP_Web.kClipboardRefused" value="Le navigateur n'a pas autorisé la page à utiliser le presse-papiers. Appuyez plutôt sur {0} dans le champ." edited="false" />
+ <constant name="GMP_Web.kDeleteOpen" value="{0} est ouvert dans un onglet. Fermez d'abord son onglet, puis supprimez-le." edited="false" />
+ <constant name="GMP_Web.kDeleteRecovered" value="Supprimer toutes les copies récupérées ({0})…" edited="false" />
+ <constant name="GMP_Web.kDeleteRecoveredAsk" value="Supprimer ces {0} copies récupérées ? Cette action est irréversible." edited="false" />
  <constant name="GMP_Web.kDiameterNow" value="(actuel : {0})" edited="false" />
  <constant name="GMP_Web.kDownloadLoad" value="Télécharger .grtload" edited="false" />
  <constant name="GMP_Web.kEmptyState" value="Ouvrez une charge depuis le dossier des charges, téléversez un fichier .grtload ou commencez une nouvelle charge." edited="false" />

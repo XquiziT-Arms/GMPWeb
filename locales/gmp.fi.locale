@@ -160,6 +160,9 @@
  <constant name="GMP_Assist.kTail_Title" value="Avustaja - Luodin takaosa" edited="false" />
  <constant name="GMP_AutoFit.kBack" value="_Takaisin" edited="false" />
  <constant name="GMP_AutoFit.kBetter" value="Parempi, mutta kaikki sarjat eivät ole tavoitteen sisällä: suurin ero on nyt {0} {1} (ennen: {2} {1}, tavoite: ±{3} {1}). Voit käyttää sitä tai palata ja muuttaa valintoja." edited="false" />
+ <constant name="GMP_AutoFit.kCaution" value="Varo: nopeudet vastaavat paremmin (suurin ero nyt {0} {1}, ennen: {2} {1}), mutta tämän sovituksen paineisiin ei voi luottaa. Jos käytät sitä, älä luota sen paineisiin, kun nostat latausta vähitellen." edited="false" />
+ <constant name="GMP_AutoFit.kCautionMoved" value="Paloarvot siirtyivät kauas ({0}). Sovitus on voinut vaihtaa yhden arvon toiseen vain saadakseen nopeudet täsmäämään." edited="false" />
+ <constant name="GMP_AutoFit.kCautionPressure" value="Panoksella {0} {1} ennustettu nopeus nousi ({2} → {3} {4}), mutta ennustettu huippupaine laski ({5} → {6} {7}). Ennustettua nopeampi lataus on korkeammassa paineessa, ei matalammassa." edited="false" />
  <constant name="GMP_AutoFit.kChange" value="{0}: {1} → {2} ({3})" edited="false" />
  <constant name="GMP_AutoFit.kChanges" value="Mikä muuttui:" edited="false" />
  <constant name="GMP_AutoFit.kChargeHeader" value="Panos ({0})" edited="false" />
@@ -189,6 +192,9 @@
  <constant name="GMP_AutoFit.kNotSavedGordons" value="Gordon's-malli: sovituksesta ei ollut apua, joten sitä ei tallenneta." edited="false" />
  <constant name="GMP_AutoFit.kNotSavedKolbe" value="Kolben malli: sovituksesta ei ollut apua, joten sitä ei tallenneta." edited="false" />
  <constant name="GMP_AutoFit.kNotStraight" value="Valittujen sarjojen erot eivät osu suoralle viivalle, joten yksi ruuti ei ehkä sovi niihin kaikkiin. Kokeile poistaa valinta ala- tai yläpään sarjoilta." edited="false" />
+ <constant name="GMP_AutoFit.kPeakAfterHeader" value="Huippu jälkeen ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakHeader" value="Huippu ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakTip" value="Ennustettu huippupaine tällä panoksella." edited="false" />
  <constant name="GMP_AutoFit.kProgressModel" value="{0}: ajo {1}, enintään {2}…" edited="false" />
  <constant name="GMP_AutoFit.kRange" value="Luota sovitettuun ruutiin vain panoksilla {0}–{1} {2}, eli sovittamallasi alueella." edited="false" />
  <constant name="GMP_AutoFit.kSaveAs" value="Gordon's-malli: Käytä tätä ruutia tallentaa sovituksen käyttäjän tietokantaan nimellä ”{0}” ja lisää sen tähän lataukseen (Kumoa poistaa sen taas). Gordon's-tietokantaa ei koskaan muuteta." edited="false" />
@@ -204,6 +210,7 @@
  <constant name="GMP_AutoFit.kSuggested" value="Ehdotus: {0} sarjaa välillä {1}–{2} {3}, jossa ennusteet seuraavat datasi muotoa. Voit muuttaa valintoja." edited="false" />
  <constant name="GMP_AutoFit.kTicked" value="{0} sarjaa valittu. Keskimääräinen ero {1} {2}, suurin ero {3} {2}. Tavoite on, että jokainen ero on ±{4} {2} sisällä." edited="false" />
  <constant name="GMP_AutoFit.kTitle" value="Automaattinen sovitus" edited="false" />
+ <constant name="GMP_AutoFit.kTopPressure" value="Suurin valittu panos, {0} {1}: ennustettu nopeus {2} → {3} {4}, ennustettu huippupaine {5} → {6} {7}." edited="false" />
  <constant name="GMP_AutoFit.kUse" value="_Käytä tätä ruutia" edited="false" />
  <constant name="GMP_AutoFit.kUse_Column" value="Käytä" edited="false" />
  <constant name="GMP_AutoFit.kWorse" value="Sovitus ei auttanut: suurin ero on {0} {1} (ennen: {2} {1}). Palaa ja muuta valintoja tai pidä alkuperäinen ruuti." edited="false" />
@@ -1045,6 +1052,7 @@
  <constant name="GMP_Flag.kPressureOverMax" value="HUOMIO YLIPAINE! Tämä panos on vaarallinen! ÄLÄ käytä!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Ruutipanos on liian suuri hylsyn tilavuuteen nähden." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Ruutipanos on liian pieni." edited="false" />
+ <constant name="GMP_Flag.kSpeedAhead" value="Kiväärisi on {0} {1} ({2} %25) mallia nopeampi panoksilla {3} {4}, eli mitattujen sarjojesi panoksilla, joten todellinen paine on todennäköisesti näytettyä korkeampi. Kalibroi ruuti, ennen kuin luotat tähän lukuun." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="Syöttötiedot ovat virheelliset; ei tulosta." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="Paine on alueen ulkopuolella; ei tulosta." edited="false" />
  <constant name="GMP_Flag.kinvalidPropellant" value="Ruudin tiedot ovat virheelliset; ei tulosta." edited="false" />
@@ -1954,6 +1962,9 @@
  <constant name="GMP_Web.kAllDiameters" value="Kaikki halkaisijat" edited="false" />
  <constant name="GMP_Web.kChooseDb" value="Valitse GordonsReloadingTool.db…" edited="false" />
  <constant name="GMP_Web.kClipboardRefused" value="Selain ei antanut sivun käyttää leikepöytää. Paina sen sijaan {0} kentässä." edited="false" />
+ <constant name="GMP_Web.kDeleteOpen" value="{0} on auki välilehdellä. Sulje sen välilehti ensin ja poista se sitten." edited="false" />
+ <constant name="GMP_Web.kDeleteRecovered" value="Poista kaikki palautetut kopiot ({0})…" edited="false" />
+ <constant name="GMP_Web.kDeleteRecoveredAsk" value="Poistetaanko nämä {0} palautettua kopiota? Tätä ei voi kumota." edited="false" />
  <constant name="GMP_Web.kDiameterNow" value="(nyt: {0})" edited="false" />
  <constant name="GMP_Web.kDownloadLoad" value="Lataa .grtload" edited="false" />
  <constant name="GMP_Web.kEmptyState" value="Avaa lataus latauskansiosta, lähetä .grtload-tiedosto tai aloita uusi lataus." edited="false" />

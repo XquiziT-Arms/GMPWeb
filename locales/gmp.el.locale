@@ -160,6 +160,9 @@
  <constant name="GMP_Assist.kTail_Title" value="Βοηθός - Ουρά βλήματος" edited="false" />
  <constant name="GMP_AutoFit.kBack" value="Π_ίσω" edited="false" />
  <constant name="GMP_AutoFit.kBetter" value="Καλύτερα, αλλά δεν είναι όλες οι σειρές εντός στόχου: η μέγιστη απόκλιση είναι τώρα {0} {1} (πριν: {2} {1}, στόχος: ±{3} {1}). Μπορείτε να τη χρησιμοποιήσετε ή να επιστρέψετε και να αλλάξετε τις επιλογές." edited="false" />
+ <constant name="GMP_AutoFit.kCaution" value="Προσοχή: οι ταχύτητες ταιριάζουν καλύτερα (μέγιστη απόκλιση τώρα {0} {1}, πριν: {2} {1}), αλλά οι πιέσεις αυτής της προσαρμογής δεν είναι αξιόπιστες. Αν τη χρησιμοποιήσετε, μη βασιστείτε στις πιέσεις της όταν ανεβάζετε σταδιακά μια γόμωση." edited="false" />
+ <constant name="GMP_AutoFit.kCautionMoved" value="Οι τιμές καύσης μετακινήθηκαν πολύ ({0}). Η προσαρμογή μπορεί να αντάλλαξε τη μία τιμή με την άλλη μόνο για να ταιριάξει τις ταχύτητες." edited="false" />
+ <constant name="GMP_AutoFit.kCautionPressure" value="Στα {0} {1} η προβλεπόμενη ταχύτητα ανέβηκε ({2} → {3} {4}), αλλά η προβλεπόμενη μέγιστη πίεση έπεσε ({5} → {6} {7}). Μια γόμωση που είναι ταχύτερη από την πρόβλεψη έχει υψηλότερη πίεση, όχι χαμηλότερη." edited="false" />
  <constant name="GMP_AutoFit.kChange" value="{0}: {1} → {2} ({3})" edited="false" />
  <constant name="GMP_AutoFit.kChanges" value="Τι άλλαξε:" edited="false" />
  <constant name="GMP_AutoFit.kChargeHeader" value="Γόμωση ({0})" edited="false" />
@@ -189,6 +192,9 @@
  <constant name="GMP_AutoFit.kNotSavedGordons" value="Μοντέλο του Gordon's: η προσαρμογή δεν βοήθησε, γι' αυτό δεν αποθηκεύεται." edited="false" />
  <constant name="GMP_AutoFit.kNotSavedKolbe" value="Μοντέλο του Kolbe: η προσαρμογή δεν βοήθησε, γι' αυτό δεν αποθηκεύεται." edited="false" />
  <constant name="GMP_AutoFit.kNotStraight" value="Οι αποκλίσεις των επιλεγμένων σειρών δεν βρίσκονται σε ευθεία γραμμή, οπότε μία πυρίτιδα ίσως δεν ταιριάζει σε όλες. Δοκιμάστε να αποεπιλέξετε σειρές στο χαμηλό ή στο υψηλό άκρο." edited="false" />
+ <constant name="GMP_AutoFit.kPeakAfterHeader" value="Μέγιστη μετά ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakHeader" value="Μέγιστη ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakTip" value="Προβλεπόμενη μέγιστη πίεση σε αυτή τη γόμωση." edited="false" />
  <constant name="GMP_AutoFit.kProgressModel" value="{0}: εκτέλεση {1} από το πολύ {2}…" edited="false" />
  <constant name="GMP_AutoFit.kRange" value="Εμπιστευτείτε την προσαρμοσμένη πυρίτιδα μόνο για γομώσεις από {0} έως {1} {2}, το εύρος που προσαρμόσατε." edited="false" />
  <constant name="GMP_AutoFit.kSaveAs" value="Μοντέλο του Gordon's: το Χρήση αυτής της πυρίτιδας αποθηκεύει την προσαρμογή στη βάση δεδομένων χρήστη ως «{0}» και τη βάζει σε αυτή τη γόμωση (η Αναίρεση την αφαιρεί ξανά). Η βάση δεδομένων του Gordon's δεν αλλάζει ποτέ." edited="false" />
@@ -204,6 +210,7 @@
  <constant name="GMP_AutoFit.kSuggested" value="Πρόταση: οι {0} σειρές από {1} έως {2} {3}, όπου οι προβλέψεις ακολουθούν τη μορφή των δεδομένων σας. Μπορείτε να αλλάξετε τις επιλογές." edited="false" />
  <constant name="GMP_AutoFit.kTicked" value="Επιλεγμένες σειρές: {0}. Μέση απόκλιση {1} {2}, μέγιστη απόκλιση {3} {2}. Στόχος: κάθε απόκλιση εντός ±{4} {2}." edited="false" />
  <constant name="GMP_AutoFit.kTitle" value="Αυτόματη προσαρμογή" edited="false" />
+ <constant name="GMP_AutoFit.kTopPressure" value="Μεγαλύτερη επιλεγμένη γόμωση, {0} {1}: προβλεπόμενη ταχύτητα {2} → {3} {4}, προβλεπόμενη μέγιστη πίεση {5} → {6} {7}." edited="false" />
  <constant name="GMP_AutoFit.kUse" value="_Χρήση αυτής της πυρίτιδας" edited="false" />
  <constant name="GMP_AutoFit.kUse_Column" value="Χρήση" edited="false" />
  <constant name="GMP_AutoFit.kWorse" value="Η προσαρμογή δεν βοήθησε: η μέγιστη απόκλιση είναι {0} {1} (πριν: {2} {1}). Επιστρέψτε και αλλάξτε τις επιλογές ή κρατήστε την αρχική πυρίτιδα." edited="false" />
@@ -1045,6 +1052,7 @@
  <constant name="GMP_Flag.kPressureOverMax" value="ΠΡΟΣΟΧΗ ΥΠΕΡΠΙΕΣΗ! Αυτή η γόμωση είναι επικίνδυνη! ΜΗΝ τη χρησιμοποιήσετε!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Η γόμωση προωθητικού είναι πολύ υψηλή για τον όγκο του κάλυκα." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Η γόμωση προωθητικού είναι πολύ μικρή." edited="false" />
+ <constant name="GMP_Flag.kSpeedAhead" value="Το τυφέκιό σας είναι {0} {1} ({2}%25) ταχύτερο από το μοντέλο στα {3} {4}, τις γομώσεις των μετρημένων σειρών σας, επομένως η πραγματική πίεση είναι πιθανότατα υψηλότερη από την εμφανιζόμενη. Βαθμονομήστε την πυρίτιδα πριν εμπιστευτείτε αυτή την τιμή." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="Τα δεδομένα εισαγωγής δεν είναι έγκυρα; κανένα αποτέλεσμα." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="Η πίεση είναι εκτός εύρους; κανένα αποτέλεσμα." edited="false" />
  <constant name="GMP_Flag.kinvalidPropellant" value="Τα δεδομένα του προωθητικού δεν είναι έγκυρα; κανένα αποτέλεσμα." edited="false" />
@@ -1954,6 +1962,9 @@
  <constant name="GMP_Web.kAllDiameters" value="Όλες οι διάμετροι" edited="false" />
  <constant name="GMP_Web.kChooseDb" value="Επιλέξτε GordonsReloadingTool.db…" edited="false" />
  <constant name="GMP_Web.kClipboardRefused" value="Το πρόγραμμα περιήγησης δεν επέτρεψε στη σελίδα να χρησιμοποιήσει το πρόχειρο. Πατήστε αντί γι' αυτό {0} στο πεδίο." edited="false" />
+ <constant name="GMP_Web.kDeleteOpen" value="Το {0} είναι ανοιχτό σε μια καρτέλα. Κλείστε πρώτα την καρτέλα του και μετά διαγράψτε το." edited="false" />
+ <constant name="GMP_Web.kDeleteRecovered" value="Διαγραφή όλων των ανακτημένων αντιγράφων ({0})…" edited="false" />
+ <constant name="GMP_Web.kDeleteRecoveredAsk" value="Διαγραφή αυτών των {0} ανακτημένων αντιγράφων? Δεν μπορεί να αναιρεθεί." edited="false" />
  <constant name="GMP_Web.kDiameterNow" value="(τώρα: {0})" edited="false" />
  <constant name="GMP_Web.kDownloadLoad" value="Λήψη .grtload" edited="false" />
  <constant name="GMP_Web.kEmptyState" value="Ανοίξτε μια γόμωση από τον φάκελο γομώσεων, μεταφορτώστε ένα αρχείο .grtload ή ξεκινήστε μια νέα γόμωση." edited="false" />

@@ -160,6 +160,9 @@
  <constant name="GMP_Assist.kTail_Title" value="Asistente - Cola del proyectil" edited="false" />
  <constant name="GMP_AutoFit.kBack" value="A_trás" edited="false" />
  <constant name="GMP_AutoFit.kBetter" value="Mejor, pero no todas las series están dentro del objetivo: la mayor diferencia es ahora {0} {1} (antes: {2} {1}, objetivo: ±{3} {1}). Puede usarla, o volver atrás y cambiar las marcas." edited="false" />
+ <constant name="GMP_AutoFit.kCaution" value="Cuidado: las velocidades coinciden mejor (mayor diferencia ahora {0} {1}, antes: {2} {1}), pero no se puede confiar en las presiones de este ajuste. Si lo usa, no se fíe de sus presiones cuando desarrolle una carga." edited="false" />
+ <constant name="GMP_AutoFit.kCautionMoved" value="Los valores de combustión se movieron mucho ({0}). Puede que el ajuste haya cambiado un valor a costa de otro solo para igualar las velocidades." edited="false" />
+ <constant name="GMP_AutoFit.kCautionPressure" value="Con {0} {1} la velocidad predicha subió ({2} → {3} {4}), pero la presión máxima predicha bajó ({5} → {6} {7}). Una carga más rápida de lo predicho tiene una presión más alta, no más baja." edited="false" />
  <constant name="GMP_AutoFit.kChange" value="{0}: {1} → {2} ({3})" edited="false" />
  <constant name="GMP_AutoFit.kChanges" value="Qué cambió:" edited="false" />
  <constant name="GMP_AutoFit.kChargeHeader" value="Carga ({0})" edited="false" />
@@ -189,6 +192,9 @@
  <constant name="GMP_AutoFit.kNotSavedGordons" value="Modelo de Gordon's: el ajuste no ayudó, así que no se guarda." edited="false" />
  <constant name="GMP_AutoFit.kNotSavedKolbe" value="Modelo de Kolbe: el ajuste no ayudó, así que no se guarda." edited="false" />
  <constant name="GMP_AutoFit.kNotStraight" value="Las diferencias de las series marcadas no forman una línea recta, así que puede que una sola pólvora no se ajuste a todas. Pruebe a desmarcar series del extremo bajo o alto." edited="false" />
+ <constant name="GMP_AutoFit.kPeakAfterHeader" value="Pico después ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakHeader" value="Pico ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakTip" value="Presión máxima predicha con esta carga." edited="false" />
  <constant name="GMP_AutoFit.kProgressModel" value="{0}: pasada {1} de hasta {2}…" edited="false" />
  <constant name="GMP_AutoFit.kRange" value="Fíese de la pólvora ajustada solo para cargas de {0} a {1} {2}, el rango que ajustó." edited="false" />
  <constant name="GMP_AutoFit.kSaveAs" value="Modelo de Gordon's: Usar esta pólvora guarda el ajuste en su base de datos del usuario como &quot;{0}&quot; y lo pone en esta carga (Deshacer lo quita de nuevo). La base de datos de Gordon's nunca se modifica." edited="false" />
@@ -204,6 +210,7 @@
  <constant name="GMP_AutoFit.kSuggested" value="Sugerencia: las {0} series de {1} a {2} {3}, donde las predicciones siguen la forma de sus datos. Puede cambiar las marcas." edited="false" />
  <constant name="GMP_AutoFit.kTicked" value="{0} series marcadas. Diferencia media {1} {2}, mayor diferencia {3} {2}. El objetivo es que cada diferencia quede dentro de ±{4} {2}." edited="false" />
  <constant name="GMP_AutoFit.kTitle" value="Ajuste automático" edited="false" />
+ <constant name="GMP_AutoFit.kTopPressure" value="Carga marcada más alta, {0} {1}: velocidad predicha {2} → {3} {4}, presión máxima predicha {5} → {6} {7}." edited="false" />
  <constant name="GMP_AutoFit.kUse" value="_Usar esta pólvora" edited="false" />
  <constant name="GMP_AutoFit.kUse_Column" value="Usar" edited="false" />
  <constant name="GMP_AutoFit.kWorse" value="El ajuste no ayudó: la mayor diferencia es {0} {1} (antes: {2} {1}). Vuelva atrás y cambie las marcas, o conserve la pólvora original." edited="false" />
@@ -1045,6 +1052,7 @@
  <constant name="GMP_Flag.kPressureOverMax" value="¡ATENCIÓN, SOBREPRESIÓN! ¡Esta carga es peligrosa! ¡NO la use!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Carga de pólvora demasiado alta para el volumen de la vaina." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Carga de pólvora demasiado pequeña." edited="false" />
+ <constant name="GMP_Flag.kSpeedAhead" value="Su rifle es {0} {1} ({2} %25) más rápido que el modelo con {3} {4}, las cargas de sus series medidas, así que la presión real probablemente sea más alta que la mostrada. Calibre la pólvora antes de fiarse de esta cifra." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="Los datos de entrada no son válidos; sin resultado." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="La presión está fuera de rango; sin resultado." edited="false" />
  <constant name="GMP_Flag.kinvalidPropellant" value="Los datos de la pólvora no son válidos; sin resultado." edited="false" />
@@ -1954,6 +1962,9 @@
  <constant name="GMP_Web.kAllDiameters" value="Todos los diámetros" edited="false" />
  <constant name="GMP_Web.kChooseDb" value="Elegir GordonsReloadingTool.db…" edited="false" />
  <constant name="GMP_Web.kClipboardRefused" value="El navegador no permitió que la página usara el portapapeles. Pulse {0} en el campo en su lugar." edited="false" />
+ <constant name="GMP_Web.kDeleteOpen" value="{0} está abierto en una pestaña. Cierra primero su pestaña y luego elimínalo." edited="false" />
+ <constant name="GMP_Web.kDeleteRecovered" value="Eliminar todas las copias recuperadas ({0})…" edited="false" />
+ <constant name="GMP_Web.kDeleteRecoveredAsk" value="¿Eliminar estas {0} copias recuperadas? No se puede deshacer." edited="false" />
  <constant name="GMP_Web.kDiameterNow" value="(actual: {0})" edited="false" />
  <constant name="GMP_Web.kDownloadLoad" value="Descargar .grtload" edited="false" />
  <constant name="GMP_Web.kEmptyState" value="Abra una carga de la carpeta de cargas, suba un archivo .grtload o empiece una carga nueva." edited="false" />

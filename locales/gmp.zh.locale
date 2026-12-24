@@ -160,6 +160,9 @@
  <constant name="GMP_Assist.kTail_Title" value="向导 - 弹头尾部" edited="false" />
  <constant name="GMP_AutoFit.kBack" value="返回(_B)" edited="false" />
  <constant name="GMP_AutoFit.kBetter" value="有所改善，但并非每组都达到目标: 最大差值现在为 {0} {1} (之前: {2} {1}，目标: ±{3} {1})。您可以使用它，或返回更改勾选。" edited="false" />
+ <constant name="GMP_AutoFit.kCaution" value="注意: 速度吻合得更好了 (最大差值现在为 {0} {1}，之前: {2} {1})，但本次拟合的压力不可信。如果使用它，逐步增加装药时不要依赖它给出的压力。" edited="false" />
+ <constant name="GMP_AutoFit.kCautionMoved" value="燃烧参数变化很大 ({0})。拟合可能只是为了对上速度，而用一个值换了另一个值。" edited="false" />
+ <constant name="GMP_AutoFit.kCautionPressure" value="在 {0} {1} 时，预测速度升高了 ({2} → {3} {4})，但预测峰值压力降低了 ({5} → {6} {7})。实际比预测快的弹药，压力更高，而不是更低。" edited="false" />
  <constant name="GMP_AutoFit.kChange" value="{0}: {1} → {2} ({3})" edited="false" />
  <constant name="GMP_AutoFit.kChanges" value="更改内容:" edited="false" />
  <constant name="GMP_AutoFit.kChargeHeader" value="装药量 ({0})" edited="false" />
@@ -189,6 +192,9 @@
  <constant name="GMP_AutoFit.kNotSavedGordons" value="Gordon's 模型：拟合没有改善，因此不保存。" edited="false" />
  <constant name="GMP_AutoFit.kNotSavedKolbe" value="Kolbe 模型：拟合没有改善，因此不保存。" edited="false" />
  <constant name="GMP_AutoFit.kNotStraight" value="已勾选组的差值不在一条直线上，因此一种火药可能无法拟合所有组。请尝试取消勾选低端或高端的组。" edited="false" />
+ <constant name="GMP_AutoFit.kPeakAfterHeader" value="拟合后峰值 ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakHeader" value="峰值 ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakTip" value="该装药量下的预测峰值压力。" edited="false" />
  <constant name="GMP_AutoFit.kProgressModel" value="{0}：第 {1} 轮，最多 {2} 轮…" edited="false" />
  <constant name="GMP_AutoFit.kRange" value="拟合后的火药仅在 {0} 到 {1} {2} 的装药量范围内可信，即您拟合的范围。" edited="false" />
  <constant name="GMP_AutoFit.kSaveAs" value="Gordon's 模型：“使用此火药”会将拟合结果以“{0}”保存到您的用户数据库，并放入此装药 (撤消可再次移除)。Gordon's 数据库永远不会被更改。" edited="false" />
@@ -204,6 +210,7 @@
  <constant name="GMP_AutoFit.kSuggested" value="建议: 从 {1} 到 {2} {3} 的 {0} 组，在此范围内预测符合您数据的走势。您可以更改勾选。" edited="false" />
  <constant name="GMP_AutoFit.kTicked" value="已勾选 {0} 组。平均差值 {1} {2}，最大差值 {3} {2}。目标是每个差值都在 ±{4} {2} 以内。" edited="false" />
  <constant name="GMP_AutoFit.kTitle" value="自动拟合" edited="false" />
+ <constant name="GMP_AutoFit.kTopPressure" value="已勾选的最高装药量 {0} {1}: 预测速度 {2} → {3} {4}，预测峰值压力 {5} → {6} {7}。" edited="false" />
  <constant name="GMP_AutoFit.kUse" value="使用此火药(_U)" edited="false" />
  <constant name="GMP_AutoFit.kUse_Column" value="使用" edited="false" />
  <constant name="GMP_AutoFit.kWorse" value="拟合没有帮助: 最大差值为 {0} {1} (之前: {2} {1})。请返回更改勾选，或保留原始火药。" edited="false" />
@@ -1045,6 +1052,7 @@
  <constant name="GMP_Flag.kPressureOverMax" value="注意，超压！此装药量很危险！请勿使用！" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="发射药装药量对于弹壳容积而言过高。" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="发射药装药量过小。" edited="false" />
+ <constant name="GMP_Flag.kSpeedAhead" value="在 {3} {4} (即您已测量各组的装药量) 下，您的步枪比模型快 {0} {1} ({2}%25)，因此实际压力很可能高于显示值。请先校准火药，再相信这个数值。" edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="输入数据无效; 无结果。" edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="压力超出范围; 无结果。" edited="false" />
  <constant name="GMP_Flag.kinvalidPropellant" value="发射药数据无效; 无结果。" edited="false" />
@@ -1954,6 +1962,9 @@
  <constant name="GMP_Web.kAllDiameters" value="所有直径" edited="false" />
  <constant name="GMP_Web.kChooseDb" value="选择 GordonsReloadingTool.db…" edited="false" />
  <constant name="GMP_Web.kClipboardRefused" value="浏览器不允许此页面使用剪贴板。请改为在字段中按 {0}。" edited="false" />
+ <constant name="GMP_Web.kDeleteOpen" value="{0} 已在标签页中打开。请先关闭其标签页,再删除它。" edited="false" />
+ <constant name="GMP_Web.kDeleteRecovered" value="删除所有恢复的副本 ({0})…" edited="false" />
+ <constant name="GMP_Web.kDeleteRecoveredAsk" value="删除这 {0} 个恢复的副本?此操作无法撤销。" edited="false" />
  <constant name="GMP_Web.kDiameterNow" value="(当前: {0})" edited="false" />
  <constant name="GMP_Web.kDownloadLoad" value="下载 .grtload" edited="false" />
  <constant name="GMP_Web.kEmptyState" value="从装药文件夹打开装药、上传 .grtload 文件，或新建装药。" edited="false" />

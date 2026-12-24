@@ -160,6 +160,9 @@
  <constant name="GMP_Assist.kTail_Title" value="Pomoćnik - Donji dio zrna" edited="false" />
  <constant name="GMP_AutoFit.kBack" value="_Natrag" edited="false" />
  <constant name="GMP_AutoFit.kBetter" value="Bolje, ali nije svaka serija unutar cilja: najveća razlika sada je {0} {1} (prije: {2} {1}, cilj: ±{3} {1}). Možete ga koristiti ili se vratiti i promijeniti oznake." edited="false" />
+ <constant name="GMP_AutoFit.kCaution" value="Oprez: brzine se bolje slažu (najveća razlika sada {0} {1}, prije: {2} {1}), ali tlakovima iz ove prilagodbe ne može se vjerovati. Ako je koristite, ne oslanjajte se na njezine tlakove kad postupno povećavate punjenje." edited="false" />
+ <constant name="GMP_AutoFit.kCautionMoved" value="Vrijednosti izgaranja jako su se pomaknule ({0}). Prilagodba je možda zamijenila jednu vrijednost za drugu samo da bi pogodila brzine." edited="false" />
+ <constant name="GMP_AutoFit.kCautionPressure" value="Pri {0} {1} predviđena brzina je porasla ({2} → {3} {4}), ali je predviđeni vršni tlak pao ({5} → {6} {7}). Punjenje koje je brže od predviđenog ima viši tlak, a ne niži." edited="false" />
  <constant name="GMP_AutoFit.kChange" value="{0}: {1} → {2} ({3})" edited="false" />
  <constant name="GMP_AutoFit.kChanges" value="Što se promijenilo:" edited="false" />
  <constant name="GMP_AutoFit.kChargeHeader" value="Punjenje ({0})" edited="false" />
@@ -189,6 +192,9 @@
  <constant name="GMP_AutoFit.kNotSavedGordons" value="Gordon's model: prilagodba nije pomogla, pa se ne sprema." edited="false" />
  <constant name="GMP_AutoFit.kNotSavedKolbe" value="Kolbeov model: prilagodba nije pomogla, pa se ne sprema." edited="false" />
  <constant name="GMP_AutoFit.kNotStraight" value="Razlike označenih serija ne leže na pravcu, pa jedan barut možda neće odgovarati svima. Pokušajte odznačiti serije na donjem ili gornjem kraju." edited="false" />
+ <constant name="GMP_AutoFit.kPeakAfterHeader" value="Vršni tlak poslije ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakHeader" value="Vršni tlak ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakTip" value="Predviđeni vršni tlak pri ovom punjenju." edited="false" />
  <constant name="GMP_AutoFit.kProgressModel" value="{0}: prolaz {1} od najviše {2}…" edited="false" />
  <constant name="GMP_AutoFit.kRange" value="Prilagođenom barutu vjerujte samo za punjenja od {0} do {1} {2}, raspon koji ste prilagodili." edited="false" />
  <constant name="GMP_AutoFit.kSaveAs" value="Gordon's model: Koristi ovaj barut sprema prilagodbu u vašu korisničku bazu podataka kao „{0}” i stavlja je u ovo punjenje (Poništi je ponovno uklanja). Gordon's baza podataka nikad se ne mijenja." edited="false" />
@@ -204,6 +210,7 @@
  <constant name="GMP_AutoFit.kSuggested" value="Prijedlog: {0} serija od {1} do {2} {3}, gdje predviđanja prate oblik vaših podataka. Oznake možete promijeniti." edited="false" />
  <constant name="GMP_AutoFit.kTicked" value="Označenih serija: {0}. Prosječna razlika {1} {2}, najveća razlika {3} {2}. Cilj je svaka razlika unutar ±{4} {2}." edited="false" />
  <constant name="GMP_AutoFit.kTitle" value="Automatska prilagodba" edited="false" />
+ <constant name="GMP_AutoFit.kTopPressure" value="Najveće označeno punjenje, {0} {1}: predviđena brzina {2} → {3} {4}, predviđeni vršni tlak {5} → {6} {7}." edited="false" />
  <constant name="GMP_AutoFit.kUse" value="_Koristi ovaj barut" edited="false" />
  <constant name="GMP_AutoFit.kUse_Column" value="Koristi" edited="false" />
  <constant name="GMP_AutoFit.kWorse" value="Prilagodba nije pomogla: najveća razlika je {0} {1} (prije: {2} {1}). Vratite se i promijenite oznake ili zadržite izvorni barut." edited="false" />
@@ -1045,6 +1052,7 @@
  <constant name="GMP_Flag.kPressureOverMax" value="PAŽNJA, PREKOMJERNI TLAK! Ovo je punjenje opasno! NE KORISTITE ga!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Količina baruta je prevelika za volumen čahure." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Količina baruta je premala." edited="false" />
+ <constant name="GMP_Flag.kSpeedAhead" value="Vaša je puška {0} {1} ({2} %25) brža od modela pri {3} {4}, punjenjima vaših izmjerenih serija, pa je stvarni tlak vjerojatno viši od prikazanog. Kalibrirajte barut prije nego što povjerujete ovoj vrijednosti." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="Ulazni podaci nisu valjani; nema rezultata." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="Tlak je izvan raspona; nema rezultata." edited="false" />
  <constant name="GMP_Flag.kinvalidPropellant" value="Podaci o barutu nisu valjani; nema rezultata." edited="false" />
@@ -1954,6 +1962,9 @@
  <constant name="GMP_Web.kAllDiameters" value="Svi promjeri" edited="false" />
  <constant name="GMP_Web.kChooseDb" value="Odaberite GordonsReloadingTool.db…" edited="false" />
  <constant name="GMP_Web.kClipboardRefused" value="Preglednik nije dopustio stranici korištenje međuspremnika. Umjesto toga pritisnite {0} u polju." edited="false" />
+ <constant name="GMP_Web.kDeleteOpen" value="{0} je otvoren na kartici. Najprije zatvorite njegovu karticu, a zatim ga izbrišite." edited="false" />
+ <constant name="GMP_Web.kDeleteRecovered" value="Izbriši sve oporavljene kopije ({0})…" edited="false" />
+ <constant name="GMP_Web.kDeleteRecoveredAsk" value="Izbrisati ovih {0} oporavljenih kopija? To se ne može poništiti." edited="false" />
  <constant name="GMP_Web.kDiameterNow" value="(sada: {0})" edited="false" />
  <constant name="GMP_Web.kDownloadLoad" value="Preuzmi .grtload" edited="false" />
  <constant name="GMP_Web.kEmptyState" value="Otvorite punjenje iz mape punjenja, prenesite datoteku .grtload ili započnite novo punjenje." edited="false" />

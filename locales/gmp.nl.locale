@@ -160,6 +160,9 @@
  <constant name="GMP_Assist.kTail_Title" value="Assist - Kogelstaart" edited="false" />
  <constant name="GMP_AutoFit.kBack" value="_Terug" edited="false" />
  <constant name="GMP_AutoFit.kBetter" value="Beter, maar niet elke serie haalt het doel: het grootste verschil is nu {0} {1} (eerst: {2} {1}, doel: ±{3} {1}). U kunt het gebruiken, of teruggaan en de vinkjes wijzigen." edited="false" />
+ <constant name="GMP_AutoFit.kCaution" value="Let op: de snelheden kloppen beter (grootste verschil nu {0} {1}, eerst: {2} {1}), maar de drukken van deze fit zijn niet te vertrouwen. Als u hem gebruikt, vertrouw dan niet op de drukken wanneer u een lading opbouwt." edited="false" />
+ <constant name="GMP_AutoFit.kCautionMoved" value="De verbrandingswaarden zijn ver verschoven ({0}). De fit heeft misschien de ene waarde tegen de andere uitgeruild, alleen om de snelheden te laten kloppen." edited="false" />
+ <constant name="GMP_AutoFit.kCautionPressure" value="Bij {0} {1} ging de voorspelde snelheid omhoog ({2} → {3} {4}), maar de voorspelde piekdruk omlaag ({5} → {6} {7}). Een lading die sneller is dan voorspeld heeft een hogere druk, geen lagere." edited="false" />
  <constant name="GMP_AutoFit.kChange" value="{0}: {1} → {2} ({3})" edited="false" />
  <constant name="GMP_AutoFit.kChanges" value="Wat er veranderd is:" edited="false" />
  <constant name="GMP_AutoFit.kChargeHeader" value="Lading ({0})" edited="false" />
@@ -189,6 +192,9 @@
  <constant name="GMP_AutoFit.kNotSavedGordons" value="Model van Gordon's: de fit hielp niet, dus hij wordt niet opgeslagen." edited="false" />
  <constant name="GMP_AutoFit.kNotSavedKolbe" value="Model van Kolbe: de fit hielp niet, dus hij wordt niet opgeslagen." edited="false" />
  <constant name="GMP_AutoFit.kNotStraight" value="De verschillen van de aangevinkte series liggen niet op een rechte lijn, dus één kruit past misschien niet bij allemaal. Probeer series aan de lage of hoge kant uit te vinken." edited="false" />
+ <constant name="GMP_AutoFit.kPeakAfterHeader" value="Piek na fit ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakHeader" value="Piek ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakTip" value="Voorspelde piekdruk bij deze lading." edited="false" />
  <constant name="GMP_AutoFit.kProgressModel" value="{0}: ronde {1} van maximaal {2}…" edited="false" />
  <constant name="GMP_AutoFit.kRange" value="Vertrouw het gefitte kruit alleen voor ladingen van {0} tot {1} {2}, het bereik dat u hebt gefit." edited="false" />
  <constant name="GMP_AutoFit.kSaveAs" value="Model van Gordon's: Dit kruit gebruiken slaat de fit op in uw gebruikersdatabase als &quot;{0}&quot; en zet het in deze lading (Ongedaan maken haalt het er weer uit). De database van Gordon's wordt nooit gewijzigd." edited="false" />
@@ -204,6 +210,7 @@
  <constant name="GMP_AutoFit.kSuggested" value="Voorstel: de {0} series van {1} tot {2} {3}, waar de voorspellingen de vorm van uw gegevens volgen. U kunt de vinkjes wijzigen." edited="false" />
  <constant name="GMP_AutoFit.kTicked" value="{0} series aangevinkt. Gemiddeld verschil {1} {2}, grootste verschil {3} {2}. Het doel is elk verschil binnen ±{4} {2}." edited="false" />
  <constant name="GMP_AutoFit.kTitle" value="Auto Fit" edited="false" />
+ <constant name="GMP_AutoFit.kTopPressure" value="Hoogste aangevinkte lading, {0} {1}: voorspelde snelheid {2} → {3} {4}, voorspelde piekdruk {5} → {6} {7}." edited="false" />
  <constant name="GMP_AutoFit.kUse" value="Dit kruit _gebruiken" edited="false" />
  <constant name="GMP_AutoFit.kUse_Column" value="Gebruik" edited="false" />
  <constant name="GMP_AutoFit.kWorse" value="De fit hielp niet: het grootste verschil is {0} {1} (eerst: {2} {1}). Ga terug en wijzig de vinkjes, of houd het oorspronkelijke kruit." edited="false" />
@@ -1045,6 +1052,7 @@
  <constant name="GMP_Flag.kPressureOverMax" value="OPGEPAST OVERDRUK! Deze lading is gevaarlijk! NIET gebruiken!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Kruitlading te hoog voor het hulsvolume." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Kruitlading te klein." edited="false" />
+ <constant name="GMP_Flag.kSpeedAhead" value="Uw geweer is {0} {1} ({2}%25) sneller dan het model bij {3} {4}, de ladingen van uw gemeten series, dus de werkelijke druk is waarschijnlijk hoger dan getoond. Kalibreer het kruit voordat u op dit getal vertrouwt." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="De invoergegevens zijn ongeldig; geen resultaat." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="De druk valt buiten het bereik; geen resultaat." edited="false" />
  <constant name="GMP_Flag.kinvalidPropellant" value="De kruitgegevens zijn ongeldig; geen resultaat." edited="false" />
@@ -1954,6 +1962,9 @@
  <constant name="GMP_Web.kAllDiameters" value="Alle diameters" edited="false" />
  <constant name="GMP_Web.kChooseDb" value="GordonsReloadingTool.db kiezen…" edited="false" />
  <constant name="GMP_Web.kClipboardRefused" value="De browser heeft de pagina geen toegang tot het klembord gegeven. Druk in plaats daarvan op {0} in het veld." edited="false" />
+ <constant name="GMP_Web.kDeleteOpen" value="{0} is geopend in een tabblad. Sluit eerst het tabblad en verwijder het daarna." edited="false" />
+ <constant name="GMP_Web.kDeleteRecovered" value="Alle herstelde kopieën verwijderen ({0})…" edited="false" />
+ <constant name="GMP_Web.kDeleteRecoveredAsk" value="Deze {0} herstelde kopieën verwijderen? Dit kan niet ongedaan worden gemaakt." edited="false" />
  <constant name="GMP_Web.kDiameterNow" value="(nu: {0})" edited="false" />
  <constant name="GMP_Web.kDownloadLoad" value=".grtload downloaden" edited="false" />
  <constant name="GMP_Web.kEmptyState" value="Open een lading uit de ladingenmap, upload een .grtload-bestand of begin een nieuwe lading." edited="false" />

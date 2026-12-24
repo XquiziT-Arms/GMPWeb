@@ -160,6 +160,9 @@
  <constant name="GMP_Assist.kTail_Title" value="Asystent - Tylna część pocisku" edited="false" />
  <constant name="GMP_AutoFit.kBack" value="_Wstecz" edited="false" />
  <constant name="GMP_AutoFit.kBetter" value="Lepiej, ale nie każda seria mieści się w celu: największa różnica wynosi teraz {0} {1} (przedtem: {2} {1}, cel: ±{3} {1}). Możesz go użyć albo wrócić i zmienić zaznaczenia." edited="false" />
+ <constant name="GMP_AutoFit.kCaution" value="Ostrożnie: prędkości zgadzają się lepiej (największa różnica teraz {0} {1}, przedtem: {2} {1}), ale ciśnieniom z tego dopasowania nie można ufać. Jeśli go użyjesz, nie polegaj na jego ciśnieniach przy stopniowym zwiększaniu naważki." edited="false" />
+ <constant name="GMP_AutoFit.kCautionMoved" value="Wartości spalania przesunęły się daleko ({0}). Dopasowanie mogło zamienić jedną wartość na inną tylko po to, by zgadzały się prędkości." edited="false" />
+ <constant name="GMP_AutoFit.kCautionPressure" value="Przy {0} {1} przewidywana prędkość wzrosła ({2} → {3} {4}), ale przewidywane ciśnienie szczytowe spadło ({5} → {6} {7}). Ładunek szybszy niż przewidywano ma wyższe ciśnienie, a nie niższe." edited="false" />
  <constant name="GMP_AutoFit.kChange" value="{0}: {1} → {2} ({3})" edited="false" />
  <constant name="GMP_AutoFit.kChanges" value="Co się zmieniło:" edited="false" />
  <constant name="GMP_AutoFit.kChargeHeader" value="Naważka ({0})" edited="false" />
@@ -189,6 +192,9 @@
  <constant name="GMP_AutoFit.kNotSavedGordons" value="Model Gordon's: dopasowanie nie pomogło, więc nie jest zapisywane." edited="false" />
  <constant name="GMP_AutoFit.kNotSavedKolbe" value="Model Kolbego: dopasowanie nie pomogło, więc nie jest zapisywane." edited="false" />
  <constant name="GMP_AutoFit.kNotStraight" value="Różnice zaznaczonych serii nie leżą na prostej, więc jeden proch może nie pasować do wszystkich. Spróbuj odznaczyć serie na dolnym lub górnym końcu." edited="false" />
+ <constant name="GMP_AutoFit.kPeakAfterHeader" value="Szczyt po ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakHeader" value="Szczyt ({0})" edited="false" />
+ <constant name="GMP_AutoFit.kPeakTip" value="Przewidywane ciśnienie szczytowe przy tej naważce." edited="false" />
  <constant name="GMP_AutoFit.kProgressModel" value="{0}: przebieg {1} z maksymalnie {2}…" edited="false" />
  <constant name="GMP_AutoFit.kRange" value="Ufaj dopasowanemu prochowi tylko dla naważek od {0} do {1} {2}, czyli w dopasowanym zakresie." edited="false" />
  <constant name="GMP_AutoFit.kSaveAs" value="Model Gordon's: Użyj tego prochu zapisuje dopasowanie w Twojej bazie użytkownika jako „{0}” i wstawia je do tego ładunku (Cofnij znów je usuwa). Baza Gordon's nigdy się nie zmienia." edited="false" />
@@ -204,6 +210,7 @@
  <constant name="GMP_AutoFit.kSuggested" value="Propozycja: {0} serii od {1} do {2} {3}, gdzie przewidywania podążają za kształtem Twoich danych. Możesz zmienić zaznaczenia." edited="false" />
  <constant name="GMP_AutoFit.kTicked" value="Zaznaczone serie: {0}. Średnia różnica {1} {2}, największa różnica {3} {2}. Celem jest każda różnica w granicach ±{4} {2}." edited="false" />
  <constant name="GMP_AutoFit.kTitle" value="Automatyczne dopasowanie" edited="false" />
+ <constant name="GMP_AutoFit.kTopPressure" value="Najwyższa zaznaczona naważka, {0} {1}: przewidywana prędkość {2} → {3} {4}, przewidywane ciśnienie szczytowe {5} → {6} {7}." edited="false" />
  <constant name="GMP_AutoFit.kUse" value="_Użyj tego prochu" edited="false" />
  <constant name="GMP_AutoFit.kUse_Column" value="Użyj" edited="false" />
  <constant name="GMP_AutoFit.kWorse" value="Dopasowanie nie pomogło: największa różnica wynosi {0} {1} (przedtem: {2} {1}). Wróć i zmień zaznaczenia albo zachowaj oryginalny proch." edited="false" />
@@ -1045,6 +1052,7 @@
  <constant name="GMP_Flag.kPressureOverMax" value="UWAGA NADMIERNE CIŚNIENIE! Ta naważka jest niebezpieczna! NIE stosować!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Naważka prochu za duża w stosunku do objętości łuski." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Naważka prochu za mała." edited="false" />
+ <constant name="GMP_Flag.kSpeedAhead" value="Twój karabin jest o {0} {1} ({2}%25) szybszy niż model przy {3} {4}, czyli naważkach z Twoich zmierzonych serii, więc rzeczywiste ciśnienie jest prawdopodobnie wyższe niż pokazane. Skalibruj proch, zanim zaufasz tej wartości." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="Dane wejściowe są nieprawidłowe; brak wyniku." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="Ciśnienie jest poza zakresem; brak wyniku." edited="false" />
  <constant name="GMP_Flag.kinvalidPropellant" value="Dane prochu są nieprawidłowe; brak wyniku." edited="false" />
@@ -1954,6 +1962,9 @@
  <constant name="GMP_Web.kAllDiameters" value="Wszystkie średnice" edited="false" />
  <constant name="GMP_Web.kChooseDb" value="Wybierz GordonsReloadingTool.db…" edited="false" />
  <constant name="GMP_Web.kClipboardRefused" value="Przeglądarka nie pozwoliła stronie użyć schowka. Zamiast tego naciśnij {0} w polu." edited="false" />
+ <constant name="GMP_Web.kDeleteOpen" value="{0} jest otwarty na karcie. Najpierw zamknij jego kartę, a potem go usuń." edited="false" />
+ <constant name="GMP_Web.kDeleteRecovered" value="Usuń wszystkie odzyskane kopie ({0})…" edited="false" />
+ <constant name="GMP_Web.kDeleteRecoveredAsk" value="Usunąć te odzyskane kopie ({0})? Tej operacji nie można cofnąć." edited="false" />
  <constant name="GMP_Web.kDiameterNow" value="(teraz: {0})" edited="false" />
  <constant name="GMP_Web.kDownloadLoad" value="Pobierz .grtload" edited="false" />
  <constant name="GMP_Web.kEmptyState" value="Otwórz elaborację z folderu elaboracji, prześlij plik .grtload lub zacznij nową elaborację." edited="false" />

@@ -1,3 +1,7 @@
-GRTMultiPlatform 1.1.24 build 4419
+GRTMultiPlatform 1.1.25 build 4423
 ======
-- Changed: 18 of the powders fitted for Kolbe's model have a vivacity 0.01 lower or higher (for example H4831 41.56 → 41.55, RL 16 44.78 → 44.79), refitted for the 0.1 µs time step from 1.1.21. Each fit matches its book loads as closely as before (within 0.005 %), and model speeds move by 0.7 fps at most.
+- Fixed: OBT Auto Fit's table showed each string's values under the wrong headings since 1.1.20 ("Peak after" under "Gap after"), and the gap after the fit was cut off at the right edge, however wide the window. Every value now sits under its own heading.
+- Fixed: File ▸ Export results-diagram as picture in the dark style drew some text in black, unreadable on the dark background: the projectile and propellant in the result line, the second result line and rows such as spin, load ratio and burnt share. All text now has the picture's text colour, in the light style too.
+- Fixed: the cartridge and chamber drawing-letter pages lost the end of a few rows on screen (δ, H2 and P2, for example "at distance" without L3). The printed pages were already whole.
+- Changed: the OBT help no longer calls half-nodes the points halfway between nodes. A half-node is node N + ½ in Long's formula, as in Gordon's Reloading Tool, so its time is not exactly the midpoint. The calculation is unchanged.
+- Changed: the Parametric powder search help and its message now say that a pressure, velocity, BT or BLT target counts only with both a min and a max; a target typed without them is ignored, as in Gordon's Reloading Tool.

@@ -1,7 +1,3 @@
-GRTMultiPlatform 1.1.25 build 4423
+GRTMultiPlatform 1.1.26 build 4428
 ======
-- Fixed: OBT Auto Fit's table showed each string's values under the wrong headings since 1.1.20 ("Peak after" under "Gap after"), and the gap after the fit was cut off at the right edge, however wide the window. Every value now sits under its own heading.
-- Fixed: File ▸ Export results-diagram as picture in the dark style drew some text in black, unreadable on the dark background: the projectile and propellant in the result line, the second result line and rows such as spin, load ratio and burnt share. All text now has the picture's text colour, in the light style too.
-- Fixed: the cartridge and chamber drawing-letter pages lost the end of a few rows on screen (δ, H2 and P2, for example "at distance" without L3). The printed pages were already whole.
-- Changed: the OBT help no longer calls half-nodes the points halfway between nodes. A half-node is node N + ½ in Long's formula, as in Gordon's Reloading Tool, so its time is not exactly the midpoint. The calculation is unchanged.
-- Changed: the Parametric powder search help and its message now say that a pressure, velocity, BT or BLT target counts only with both a min and a max; a target typed without them is ignored, as in Gordon's Reloading Tool.
+- Changed: a value you measure yourself shows red (unverified), orange (entered by you) or green (verified by you) in the colour of its text, in place of the thick coloured frame round its box. The box looks like any other value's, with the same line under it that shows when the mouse is over it. A wrong value keeps its red frame. Suggested by Scotty-B.

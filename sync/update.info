@@ -1,7 +1,3 @@
-GRTMultiPlatform 1.1.22 build 4410
+GRTMultiPlatform 1.1.23 build 4416
 ======
-- Fixed: the Initial pressure row is now the load's own initial pressure, the value the calculation uses, as in Gordon's Reloading Tool. Before, the row showed the bullet's initial pressure, so a load could run at 0 while the row said 250 bar, and typing the shown value back saved nothing. A gun picked from the Gun Database no longer changes it (#11, reported by Gunpowder Badger, found by Charlie).
-- Note: a load saved with an initial pressure of 0 now shows 0 in the row, as Gordon's Reloading Tool does; type the value you want there (Gordon's default is 250 bar, 3626 psi). The row follows the general pressure unit setting.
-- New: click anywhere on a result value above the diagram (the number or its unit) to change its unit, as in Gordon's Reloading Tool; the mouse over it shows a hand and a highlight.
-- New: the line between names and values in the property lists can be dragged, as in Gordon's Reloading Tool. Each list keeps its width, and View ▸ Reset Window Positions puts it back.
-- Changed: the unit ruler stands upright, as in Gordon's Reloading Tool.
+- Changed: Cancel in the "No exact match" question (asked when you click a caliber, projectile or powder name that is in neither database exactly) now opens the whole list, as in Gordon's Reloading Tool, so you can pick another entry without saving this one first. Before, Cancel closed the question and nothing opened.

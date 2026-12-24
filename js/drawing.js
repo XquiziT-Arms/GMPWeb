@@ -555,9 +555,10 @@
         el("thead", {}, el("tr", {}, ["Property", "Value", "Pressure", "Note", ""].map(h => el("th", {}, h)))), el("tbody", {}, rows)));
   }
 
-  // GMP builds the menu as it opens (OnMenuOpening): the server's current items, the state's as the fallback when the read fails
+  // GMP builds the menu as it opens (OnMenuOpening): the server's current items, the state's table menu as the fallback when
+  // the read fails
   const rowMenu = async (s, t, x, y, row, fallback) => {
-    let items = fallback;
+    let items = Array.isArray(fallback) ? fallback : null;   // a row's state has no items (menu: true), the table's has
     try { items = await call("GET", `api/s/${s.id}/tabs/${t.id}/menu` + (row == null ? "" : `?row=${row}`)); } catch { /* the fallback */ }
     if (items) popup(x, y, menuItems(t, items, row));
   };

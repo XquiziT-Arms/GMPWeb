@@ -1,3 +1,3 @@
-GRTMultiPlatform 1.1.23 build 4416
+GRTMultiPlatform 1.1.24 build 4419
 ======
-- Changed: Cancel in the "No exact match" question (asked when you click a caliber, projectile or powder name that is in neither database exactly) now opens the whole list, as in Gordon's Reloading Tool, so you can pick another entry without saving this one first. Before, Cancel closed the question and nothing opened.
+- Changed: 18 of the powders fitted for Kolbe's model have a vivacity 0.01 lower or higher (for example H4831 41.56 → 41.55, RL 16 44.78 → 44.79), refitted for the 0.1 µs time step from 1.1.21. Each fit matches its book loads as closely as before (within 0.005 %), and model speeds move by 0.7 fps at most.

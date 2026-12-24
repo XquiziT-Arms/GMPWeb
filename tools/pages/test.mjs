@@ -21,7 +21,10 @@
 //     says it's up to date, a higher one offers Restart now; a new version deployed (sw.js's stamp changed) leaves the
 //     open page on its own version until then, and Restart now starts the page again on the new one, the load still open;
 //     with a file of the version before still coming (a slow connection), Restart now starts the page on its own version
-//     (not GMP's start failure "updating"), and the next start, once the file has come, is on the newer one;
+//     (not GMP's start failure "updating"), and the next start, once the file has come, is on the newer one; a hard
+//     reload (Ctrl+F5) with a newer build deployed starts on that build;
+//   - Help ▸ About shows "GMP Web <stamp>" (the running files' build) under GMP's build line; with a newer build in the
+//     site's version.json, GMP's "New version … is available!" and Restart now;
 //   - the database picker: its projectile rows show their weight; Enter in its search with no row active keeps it open
 //     (with rows, and with none);
 //   - the caliber list's Org. / Type / Origin filters (the Caliber database, the load's picker) leave the window and the open
@@ -68,13 +71,15 @@ const ok = msg => console.log("ok    " + msg);
 const bad = msg => { failed++; console.log("FAIL  " + msg); };
 const check = (cond, msg, why = "") => cond ? ok(msg) : bad(msg + (why ? ": " + why : ""));
 
-// the site's build stamp (build.sh): version.json's "build", sw.js's VERSION (its cache, "gmp-<stamp>") and index.html's ?v=
+// the site's build stamp (build.sh): version.json's "build", sw.js's VERSION (its cache, "gmp-<stamp>"), index.html's ?v=
+// and its <meta name="gmp-web-build"> (Help ▸ About)
 const STAMP = (() => { try { return JSON.parse(readFileSync(join(SITE, "version.json"), "utf8")).build; } catch { return undefined; } })();
 {
   const sw = readFileSync(join(SITE, "sw.js"), "utf8").match(/^const VERSION = "([^"]*)";/m)?.[1];
-  const v = [...new Set([...readFileSync(join(SITE, "index.html"), "utf8").matchAll(/\?v=([^"'&]*)/g)].map(m => m[1]))];
-  if (!STAMP || sw !== STAMP || v.length !== 1 || v[0] !== STAMP) { console.log(`FAIL  the site's stamp: version.json ${STAMP}, sw.js ${sw}, index.html ?v= ${v.join(" ")}`); process.exit(1); }
-  ok(`the site's stamp ${STAMP}: version.json, sw.js and index.html's ?v=`);
+  const html = readFileSync(join(SITE, "index.html"), "utf8");
+  const v = [...new Set([...html.matchAll(/\?v=([^"'&]*)/g)].map(m => m[1]))], meta = html.match(/<meta name="gmp-web-build" content="([^"]*)">/)?.[1];
+  if (!STAMP || sw !== STAMP || v.length !== 1 || v[0] !== STAMP || meta !== STAMP) { console.log(`FAIL  the site's stamp: version.json ${STAMP}, sw.js ${sw}, index.html ?v= ${v.join(" ")}, meta ${meta}`); process.exit(1); }
+  ok(`the site's stamp ${STAMP}: version.json, sw.js, index.html's ?v= and its gmp-web-build meta`);
 }
 // the stamp of a newer version's build (its own version first, as build.sh writes it)
 const stampOf = (running, version) => STAMP.startsWith(running + "-") ? version + STAMP.slice(running.length) : null;
@@ -97,8 +102,9 @@ const types = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", "
   ".wasm": "application/wasm", ".png": "image/png", ".ico": "image/x-icon", ".svg": "image/svg+xml", ".dat": "application/octet-stream", ".dll": "application/octet-stream", ".pdb": "application/octet-stream",
   ".xml": "application/xml", ".jpg": "image/jpeg" };
 const served = [], misses = [];
-// the update check's version.json (the build writes {"version": ..., "build": ...}; null: the site's) and a deploy (sw.js with this stamp)
-let siteVersion = null, deployed = null;
+// the update check's version.json (the build writes {"version": ..., "build": ...}; null: the site's; siteBuild: its "build",
+// none when null) and a deploy (sw.js with this stamp)
+let siteVersion = null, siteBuild = null, deployed = null;
 // a file that takes longer than boot.js's wait for a newer version (LIMIT, 15 s) to come
 const SLOW = "slow-file", SLOW_MS = 25000;
 const server = createServer((req, res) => {
@@ -113,7 +119,7 @@ const server = createServer((req, res) => {
   if (path === "version.json" && siteVersion != null) {
     served.push(path);
     res.writeHead(200, { "Content-Type": types[".json"], "Cache-Control": "no-cache" });
-    return res.end(JSON.stringify({ version: siteVersion }));
+    return res.end(JSON.stringify(siteBuild != null ? { version: siteVersion, build: siteBuild } : { version: siteVersion }));
   }
   const file = normalize(join(SITE, path));
   if (!file.startsWith(normalize(SITE)) || !existsSync(file) || !statSync(file).isFile()) return fail(404);
@@ -880,8 +886,33 @@ async function chrome() {
       await tab.eval(`document.querySelector("#report[open]")?.close(); return true;`);
     } catch (e) { bad(`chrome: Save as PDF…: ${e.message}`); }
 
-    // Help ▸ Check for new version/update… against the site's version.json: the running version is up to date
     const running = await tab.eval(`return GMP.info().version;`);
+    // Help ▸ About: GMP's build line, then the site's own build (the stamp the running files carry); a newer build in the
+    // site's version.json adds GMP's "New version … is available!" with Restart now (not pressed here)
+    try {
+      const ABOUT = `const d = document.querySelector("dialog.about[open]"); return d ? { build: d.querySelector(".about-build")?.textContent ?? null,
+        newer: d.querySelector(".about-newer:not([hidden])")?.textContent ?? null, restart: d.querySelector(".about-newer button")?.textContent ?? null } : null;`;
+      const about = async newer => {
+        await tab.eval(MENU("Menu_Help", "About GRTMultiPlatform…"));
+        await tab.until(ABOUT, 30, "the About box");
+        // its look at version.json: the newer build's line once it is there, else a moment for one that shouldn't come
+        if (newer) await tab.until(`const a = (() => { ${ABOUT} })(); return a?.newer ? a : null;`, 15, "the newer build's line");
+        else await sleep(1500);
+        const a = await tab.eval(ABOUT);
+        await tab.eval(`document.querySelector("dialog.about[open]")?.close(); return true;`);
+        return a;
+      };
+      const same = await about(false);
+      check(same.build === "GMP Web " + STAMP && same.newer === null, `chrome: Help ▸ About shows "GMP Web ${STAMP}", no newer build`, JSON.stringify(same));
+      const NEXT = STAMP.replace(/-w(\d+)/, (m, n) => "-w" + (+n + 1));
+      siteVersion = running; siteBuild = NEXT;
+      const next = await about(true);
+      check(next.build === "GMP Web " + STAMP && next.newer?.startsWith(`New version ${NEXT} is available!`) && next.restart === "Restart now",
+        `chrome: with ${NEXT} on the site Help ▸ About still shows "GMP Web ${STAMP}" and offers Restart now`, JSON.stringify(next));
+    } catch (e) { bad(`chrome: Help ▸ About: ${e.message}`); }
+    siteVersion = null; siteBuild = null;
+
+    // Help ▸ Check for new version/update… against the site's version.json: the running version is up to date
     try {
       siteVersion = running;
       await tab.eval(MENU("Menu_Help", "Check for new version/update…"));
@@ -943,6 +974,22 @@ async function chrome() {
       check(next.caches.includes("gmp-" + NEWER_STAMP) && !next.states.includes("updating") && Array.isArray(next.tabs),
         `chrome: once the file has come the next start is on ${NEWER} (cache gmp-${NEWER_STAMP}) with ${onTop.slice(1)} still open`, JSON.stringify(next));
     } catch (e) { bad(`chrome: a file still coming at the update: ${e.message}; state ${await tab.boot()}`); }
+
+    // a hard reload (Ctrl+F5: past the service worker and the browser's cache) with a newer build deployed that the
+    // browser hasn't looked for: the page starts on that build, not on the one before
+    try {
+      const NEWEST = running.replace(/\d+$/, n => String(+n + 3)), NEWEST_STAMP = stampOf(running, NEWEST);
+      siteVersion = NEWEST; deployed = NEWEST_STAMP;
+      t0 = Date.now();
+      await tab.eval(`window.__before = true; return true;`);
+      await tab.send("Page.reload", { ignoreCache: true });
+      await tab.until(`return !window.__before && window.GMP?.info?.()?.dbAvailable === true && (await caches.keys()).includes("gmp-${NEWEST_STAMP}");`, 120, "GMP on the newest build");
+      // (boot.js's "updating" was the page load before this one, which the new build's service worker took over)
+      const hard = await tab.eval(`return { states: __gmpBoot.states, caches: await caches.keys() };`);
+      hard.tabs = await sameLoad().catch(async e => e.message + ": " + JSON.stringify(await tab.eval(TABS)));
+      check(!hard.caches.includes("gmp-" + stampOf(running, running.replace(/\d+$/, n => String(+n + 2)))) && !hard.states.includes("failed") && Array.isArray(hard.tabs),
+        `chrome: a hard reload (Ctrl+F5) with ${NEWEST} deployed starts the page on it (cache gmp-${NEWEST_STAMP}) with ${onTop.slice(1)} still open (${Date.now() - t0} ms)`, JSON.stringify(hard));
+    } catch (e) { bad(`chrome: a hard reload onto a newer build: ${e.message}; state ${await tab.boot()}`); }
 
     // what changed can't be stored: the language's Restart now leaves the page as it is, GMP's could-not-save notice up
     try {

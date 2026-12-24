@@ -34,6 +34,10 @@ public static class Reports
             showLicense = Strings.Plain("About_ShowLicense"),
             showNotice = Strings.Plain("About_ShowNotice"),
             ok = Strings.Plain("Ok"),
+            // the static site's build (its stamp, js/reports.js): a newer one on the site is GMP's "New version {0} is
+            // available!" with the update window's Restart now
+            newBuild = Strings.Plain("Update_Available"),
+            restart = OperatingSystem.IsBrowser() ? Strings.Plain("Cmd_RestartNow") : null,
             license = Safe(() => AboutInfo.LicenseText),
             // GMP Web's NOTICE, then GMP's (GMP Web runs GMP's code; the licence, GPL v3, is the same text)
             notice = Safe(() => WebNotice + "\n\n" + AboutInfo.NoticeText),

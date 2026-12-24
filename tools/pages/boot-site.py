@@ -4,7 +4,8 @@
 #   - boot-strings.json: the GMP strings boot.js and sw.js show, in English and in each of GMP's languages where the
 #     translation fits the English (GMP's own rule, GuiTranslation.Fits) and doesn't say "GRT";
 #   - index.html: gmp-store.js and boot.js before app.js; app.js and the other scripts left unrun
-#     (type="text/plain" data-gmp-src), boot.js runs them once GMP has started; "?v=0" becomes "?v=STAMP";
+#     (type="text/plain" data-gmp-src), boot.js runs them once GMP has started; "?v=0" becomes "?v=STAMP"; the STAMP
+#     in <meta name="gmp-web-build"> too (Help ▸ About shows it);
 #   - app.js and js/*.js: "/api/..." URLs become "api/...", so they stay inside the service worker's scope in a site in a
 #     subfolder (navigations and new tabs too; fetches would reach it anyway);
 #   - locales/: GMP's GUI languages (gmp.<code>.locale, beside the program on the desktop) and their list, locales.json;
@@ -81,6 +82,10 @@ def main():
                         '<script type="text/plain" data-gmp-src="app.js?v=0">', 1)
     if "?v=0" not in html:
         fail(f"{index}: no ?v=0 to stamp")
+    # the stamp the page's files were built with, for Help ▸ About ("GMP Web <stamp>", js/reports.js)
+    if html.count("</title>") != 1:
+        fail(f"{index}: expected one </title>")
+    html = html.replace("</title>", f'</title>\n<meta name="gmp-web-build" content="{stamp}">', 1)
     index.write_text(html.replace("?v=0", "?v=" + stamp), encoding="utf-8")
 
     n = 0

@@ -15,7 +15,7 @@ public static class ApiMap
     // alt text, the ladder's order button, the results tab and the measured-input states
     // texts newer than some GMP versions GMP Web may be pinned to: null (app.js's T falls back) until the pin has them
     static readonly string[] NewPageTexts = { "Web_OtherDevice",   // GMP 1.1.19
-        "Web_DeleteRecovered", "Web_DeleteRecoveredAsk" };   // the Open list's Delete, not in GMP yet: English until then
+        "Web_DeleteRecovered", "Web_DeleteRecoveredAsk" };   // the Open list's Delete, GMP 1.1.20
     static readonly string[] PageTexts =
     {
         "Preview_Close", "Rd_Search", "Leak_DeleteYes", "Leak_DeleteConfirm", "Field_ChangeUnit", "Field_Unlock_Tip", "Report_Back", "Report_Forward", "Report_Home",

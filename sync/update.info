@@ -1,4 +1,6 @@
-GRTMultiPlatform 1.1.19 build 4390
+GRTMultiPlatform 1.1.20 build 4398
 ======
-- Added: Help ▸ Questions and answers has "Where does GMP Web keep my loads?": the browser version keeps your loads in that browser on that device only, so another browser, phone or computer starts empty; File ▸ Download .grtload and Upload .grtload… move a load between them.
-- Added: GMP Web says the same once, the first time you save a load in the browser version (26 languages).
+- New: OBT Auto Fit shows the predicted peak pressure before and after the fit, in each row and for the highest ticked charge. When the fit moves Ba, a0 or k a long way (Ba over 25 %, 1+a0 over 50 %, k over 3 %), or when the predicted speed goes up while the predicted pressure goes down, it no longer says "Good fit": it says the speeds match better but the fit's pressures can't be trusted, and why. Use this powder still works.
+- New: when your measured strings near the current charge run more than 2 % faster than the model, the main window's warnings say so: the real pressure is likely higher than shown, so calibrate the powder first. The results themselves don't change.
+- Added: the texts for GMP Web's new Delete in File ▸ Open from loads folder…, which removes a load or all recovered copies (26 languages).
+- Changed: the Mac install steps in the README say in bold not to press Return before you drag the folder in.

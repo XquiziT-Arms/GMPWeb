@@ -10,7 +10,8 @@ namespace GmpWeb.Features;
 /// and the command waits until it closes. GMP's three steps: 1 = the strings with the Use ticks over GMP's check of the
 /// original powder (the chart as the Chrono vs Sim window paints it, the suggestion, the stats, the warning; Cancel / Fit),
 /// 2 = the fit's progress (Stop), 3 = the verdict, the charge range, what changed and the name it saves under (Back /
-/// Don't use / Use). GMP's check and fit run on the pool and post their results under the load's gate; the page re-reads
+/// Don't use / Use); since GMP 1.1.20 the table has the predicted peak pressure before / after and step 3 the top ticked
+/// charge's speed and pressure, with a cautioned verdict when the fit's pressures can't be trusted. GMP's check and fit run on the pool and post their results under the load's gate; the page re-reads
 /// the dialog while they run (Busy).</summary>
 sealed class ObtAutoFitTool : ITool
 {
@@ -74,14 +75,15 @@ sealed class ObtAutoFitTool : ITool
         if (_vm.KolbeNote.Length > 0) rows.Add(ToolRow.Note(_vm.KolbeNote, "dim"));
         rows.Add(ToolRow.Svg(_chart.Get((_vm.Points, _vm.ChargeUnit, _vm.VelocityUnit, _chartW),
             () => new ChronoVsSimPainter(_k, _text, _vm.ChargeUnit, _vm.VelocityUnit).Chart(_vm.Points, _chartW, 0, 0, MinChartW)), fit: "chartsize"));
-        List<string> cols = [Strings.Plain("ChronoVsSim_Name"), _vm.ChargeHeader, _vm.MuzzleHeader, _vm.SimHeader, Strings.Plain("AutoFit_Gap")];
-        if (_vm.IsResult) cols.AddRange([_vm.SimAfterHeader, Strings.Plain("AutoFit_GapAfter")]);
+        // GMP 1.1.20: the predicted peak pressure before the fit (every step) and after it (step 3)
+        List<string> cols = [Strings.Plain("ChronoVsSim_Name"), _vm.ChargeHeader, _vm.MuzzleHeader, _vm.SimHeader, Strings.Plain("AutoFit_Gap"), _vm.PeakHeader];
+        if (_vm.IsResult) cols.AddRange([_vm.SimAfterHeader, Strings.Plain("AutoFit_GapAfter"), _vm.PeakAfterHeader]);
         rows.Add(new ToolRow
         {
             Kind = "table", Key = "rows", Label = Strings.Plain("AutoFit_Use_Column"), Cols = cols,
             Cells = _vm.Rows.Select(r => (IReadOnlyList<string>)(_vm.IsResult
-                ? [r.Name, r.Charge, r.Muzzle, r.Sim, r.Gap, r.SimAfter, r.GapAfter]
-                : [r.Name, r.Charge, r.Muzzle, r.Sim, r.Gap])).ToList(),
+                ? [r.Name, r.Charge, r.Muzzle, r.Sim, r.Gap, r.Peak, r.SimAfter, r.GapAfter, r.PeakAfter]
+                : [r.Name, r.Charge, r.Muzzle, r.Sim, r.Gap, r.Peak])).ToList(),
             Checks = _vm.Rows.Select(r => (bool?)r.IsTicked).ToList(),
             Dim = _vm.IsPick ? null : _vm.Rows.Select((r, i) => (r, i)).Where(x => !x.r.IsTicked).Select(x => x.i).ToList(),
         });
@@ -99,7 +101,9 @@ sealed class ObtAutoFitTool : ITool
         }
         else
         {
-            rows.Add(ToolRow.Note(_vm.Verdict, _vm.VerdictGood ? "good verdict" : "err verdict"));
+            // GMP 1.1.20: a cautioned fit's verdict has a line per reason; then speed and peak pressure at the top ticked charge
+            foreach (var line in _vm.Verdict.Split('\n')) rows.Add(ToolRow.Note(line, _vm.VerdictGood ? "good verdict" : "err verdict"));
+            if (_vm.PressureText.Length > 0) rows.Add(ToolRow.Note(_vm.PressureText));
             rows.Add(ToolRow.Note(_vm.RangeText));
             rows.Add(ToolRow.Note(Strings.Plain("AutoFit_Changes")));
             foreach (var change in _vm.Changes) rows.Add(ToolRow.Note(change));

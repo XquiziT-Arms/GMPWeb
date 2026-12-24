@@ -1796,7 +1796,7 @@
  <constant name="GMP_Synth.kMax" value="maks." edited="false" />
  <constant name="GMP_Synth.kMin" value="min" edited="false" />
  <constant name="GMP_Synth.kNoCaseVolume" value="Pesän tilavuus on virheellinen (lasketaan automaattisesti); tarkista hylsyn tilavuus ja pituus, luodin pituus ja takaosa, luotisyvyys sekä kokonaispituus" edited="false" />
- <constant name="GMP_Synth.kNoTarget" value="Aseta vähintään yksi tavoite: paine, nopeus, BT tai BLT." edited="false" />
+ <constant name="GMP_Synth.kNoTarget" value="Aseta vähintään yksi tavoite: paine, nopeus, BT tai BLT, sekä min että max." edited="false" />
  <constant name="GMP_Synth.kOpenConfig" value="_Avaa kokoonpano…" edited="false" />
  <constant name="GMP_Synth.kPowders" value="Kehitettävät ruudit" edited="false" />
  <constant name="GMP_Synth.kPressure" value="Paine (Pmax)" edited="false" />

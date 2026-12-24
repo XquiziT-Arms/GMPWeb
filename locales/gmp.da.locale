@@ -1796,7 +1796,7 @@
  <constant name="GMP_Synth.kMax" value="maks" edited="false" />
  <constant name="GMP_Synth.kMin" value="min" edited="false" />
  <constant name="GMP_Synth.kNoCaseVolume" value="Kammervolumenet er ugyldigt (beregnes automatisk); kontrollér hylstervolumen og hylsterlængde, kuglelængde og hale, isætningsdybde og patronlængde" edited="false" />
- <constant name="GMP_Synth.kNoTarget" value="Angiv mindst ét mål: tryk, hastighed, BT eller BLT." edited="false" />
+ <constant name="GMP_Synth.kNoTarget" value="Angiv mindst ét mål: tryk, hastighed, BT eller BLT, med både min og max." edited="false" />
  <constant name="GMP_Synth.kOpenConfig" value="Åbn _konfiguration…" edited="false" />
  <constant name="GMP_Synth.kPowders" value="Krudtsorter, der skal udvikles" edited="false" />
  <constant name="GMP_Synth.kPressure" value="Tryk (Pmax)" edited="false" />

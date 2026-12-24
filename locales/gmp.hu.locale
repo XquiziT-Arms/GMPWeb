@@ -1796,7 +1796,7 @@
  <constant name="GMP_Synth.kMax" value="max" edited="false" />
  <constant name="GMP_Synth.kMin" value="min" edited="false" />
  <constant name="GMP_Synth.kNoCaseVolume" value="A kamratérfogat érvénytelen (automatikusan számított); ellenőrizze a hüvelytérfogatot és -hosszt, a lövedékhosszt és a farrészt, a beültetési mélységet és a teljes hosszt" edited="false" />
- <constant name="GMP_Synth.kNoTarget" value="Adjon meg legalább egy célt: nyomás, sebesség, BT vagy BLT." edited="false" />
+ <constant name="GMP_Synth.kNoTarget" value="Adjon meg legalább egy célt: nyomás, sebesség, BT vagy BLT, min és max értékkel is." edited="false" />
  <constant name="GMP_Synth.kOpenConfig" value="_Konfiguráció megnyitása…" edited="false" />
  <constant name="GMP_Synth.kPowders" value="Fejlesztendő lőporok" edited="false" />
  <constant name="GMP_Synth.kPressure" value="Nyomás (Pmax)" edited="false" />

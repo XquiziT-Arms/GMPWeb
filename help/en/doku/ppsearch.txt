@@ -25,7 +25,7 @@ This works like the [[en:doku:burnratechart|burn rate chart]], but you can set h
 A "similar" powder can still behave quite differently in your load. Each of them needs its own charge, and the second tab is made for that.
 
 ===== Tab 2: Via shot development (synthesis) =====
-Here you set the targets. For each row you can give a minimum and a maximum; leave a value empty to leave that limit open.
+Here you set the targets. Each row has a minimum, a target and a maximum.
 
 ^ Target ^ Meaning ^
 | Pressure (Pmax) | Maximum pressure |
@@ -35,7 +35,7 @@ Here you set the targets. For each row you can give a minimum and a maximum; lea
 | Load ratio (%) | How full the case is |
 | Burnt at muzzle, min (%) | Least share of the powder that has burnt when the bullet leaves |
 
-At least one of pressure, velocity, BT or BLT must be set. A field with an input error is framed in red.
+For pressure, velocity, BT and BLT, fill in both a minimum and a maximum. The target box is optional: left empty, the middle of the two is used. A target without both limits is ignored. At least one of these four rows must be filled in this way. For the load ratio, either limit can be left empty. A field with an input error is framed in red.
 
 **Set a minimum load ratio.** Without one, the synthesis has to search through a large range of charges for each powder, which makes it much slower, especially with rifle calibers.
 

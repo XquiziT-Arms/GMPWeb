@@ -1796,7 +1796,7 @@
  <constant name="GMP_Synth.kMax" value="최대" edited="false" />
  <constant name="GMP_Synth.kMin" value="최소" edited="false" />
  <constant name="GMP_Synth.kNoCaseVolume" value="약실 용적이 유효하지 않습니다(자동 계산); 탄피 용적과 길이, 탄두 길이와 후미, 장전 깊이, 전체 길이를 확인하십시오" edited="false" />
- <constant name="GMP_Synth.kNoTarget" value="압력, 속도, BT 또는 BLT 중 하나 이상의 목표를 설정하십시오." edited="false" />
+ <constant name="GMP_Synth.kNoTarget" value="압력, 속도, BT 또는 BLT 중 하나 이상의 목표를 min과 max 모두 넣어 설정하십시오." edited="false" />
  <constant name="GMP_Synth.kOpenConfig" value="구성 열기(_O)…" edited="false" />
  <constant name="GMP_Synth.kPowders" value="개발할 화약" edited="false" />
  <constant name="GMP_Synth.kPressure" value="압력 (Pmax)" edited="false" />

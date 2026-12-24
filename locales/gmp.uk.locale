@@ -1796,7 +1796,7 @@
  <constant name="GMP_Synth.kMax" value="макс." edited="false" />
  <constant name="GMP_Synth.kMin" value="мін." edited="false" />
  <constant name="GMP_Synth.kNoCaseVolume" value="Об'єм камери згоряння недійсний (обчислюється автоматично); перевірте об'єм і довжину гільзи, довжину й хвостову частину кулі, глибину посадки та довжину набою" edited="false" />
- <constant name="GMP_Synth.kNoTarget" value="Задайте принаймні одну ціль: тиск, швидкість, BT або BLT." edited="false" />
+ <constant name="GMP_Synth.kNoTarget" value="Задайте принаймні одну ціль: тиск, швидкість, BT або BLT, вказавши і min, і max." edited="false" />
  <constant name="GMP_Synth.kOpenConfig" value="_Відкрити конфігурацію…" edited="false" />
  <constant name="GMP_Synth.kPowders" value="Порохи для розробки" edited="false" />
  <constant name="GMP_Synth.kPressure" value="Тиск (Pmax)" edited="false" />

@@ -1796,7 +1796,7 @@
  <constant name="GMP_Synth.kMax" value="max" edited="false" />
  <constant name="GMP_Synth.kMin" value="min" edited="false" />
  <constant name="GMP_Synth.kNoCaseVolume" value="Volumen des Verbrennungsraums ungültig (automatisch berechnet); Hülsenvolumen und -länge, Geschosslänge und -heck, Setztiefe und Gesamtlänge prüfen" edited="false" />
- <constant name="GMP_Synth.kNoTarget" value="Mindestens ein Ziel setzen: Druck, Geschwindigkeit, BT oder BLT." edited="false" />
+ <constant name="GMP_Synth.kNoTarget" value="Mindestens ein Ziel setzen: Druck, Geschwindigkeit, BT oder BLT, jeweils mit min und max." edited="false" />
  <constant name="GMP_Synth.kOpenConfig" value="_Konfiguration öffnen…" edited="false" />
  <constant name="GMP_Synth.kPowders" value="Zu entwickelnde Pulver" edited="false" />
  <constant name="GMP_Synth.kPressure" value="Druck (Pmax)" edited="false" />

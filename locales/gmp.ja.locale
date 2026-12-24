@@ -1796,7 +1796,7 @@
  <constant name="GMP_Synth.kMax" value="最大" edited="false" />
  <constant name="GMP_Synth.kMin" value="最小" edited="false" />
  <constant name="GMP_Synth.kNoCaseVolume" value="薬室容積が無効です (自動計算); ケース容積と長さ、弾頭長と後部、シーティング深さ、全長を確認してください" edited="false" />
- <constant name="GMP_Synth.kNoTarget" value="目標を少なくとも 1 つ設定してください: 圧力、速度、BT、または BLT。" edited="false" />
+ <constant name="GMP_Synth.kNoTarget" value="目標を少なくとも 1 つ設定してください: 圧力、速度、BT、または BLT。min と max の両方が必要です。" edited="false" />
  <constant name="GMP_Synth.kOpenConfig" value="構成を開く(_O)…" edited="false" />
  <constant name="GMP_Synth.kPowders" value="開発する火薬" edited="false" />
  <constant name="GMP_Synth.kPressure" value="圧力 (Pmax)" edited="false" />

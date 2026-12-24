@@ -1796,7 +1796,7 @@
  <constant name="GMP_Synth.kMax" value="max" edited="false" />
  <constant name="GMP_Synth.kMin" value="min" edited="false" />
  <constant name="GMP_Synth.kNoCaseVolume" value="Kammarvolymen är ogiltig (beräknas automatiskt); kontrollera hylsvolym och hylslängd, kullängd och bakdel, kulsättningsdjup och patronlängd" edited="false" />
- <constant name="GMP_Synth.kNoTarget" value="Ange minst ett mål: tryck, hastighet, BT eller BLT." edited="false" />
+ <constant name="GMP_Synth.kNoTarget" value="Ange minst ett mål: tryck, hastighet, BT eller BLT, med både min och max." edited="false" />
  <constant name="GMP_Synth.kOpenConfig" value="_Öppna konfiguration…" edited="false" />
  <constant name="GMP_Synth.kPowders" value="Krutsorter att utveckla" edited="false" />
  <constant name="GMP_Synth.kPressure" value="Tryck (Pmax)" edited="false" />

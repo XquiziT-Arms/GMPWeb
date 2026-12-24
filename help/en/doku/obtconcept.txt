@@ -36,7 +36,7 @@ Choose **Extras ▸ Optimal Barrel Time (OBT)** or use the toolbar button of the
 ==== Page 2: results ====
   - The window shows the calibrated result: powder mass, maximum pressure, BLT, load ratio, burnt share, the powder values k and Ba and how much they had to move (deviation). Notes tell you if the calibration worked. A large deviation of k or Ba is flagged as an error: the measured velocity then does not agree well with the model, so check the load data and the measurement.
   - Open the node list. It shows the nodes nearest to your BLT, each with its time and how far your load is from it, and whether you would need more or less powder.
-  - Check **include half-nodes** if you also want the points halfway between nodes. These are an extension of the original idea; some shooters report good groups there, and this may depend on the rifle.
+  - Check **include half-nodes** if you also want the half-nodes. A half-node is node number N + ½ in Long's formula, as Gordon's Reloading Tool works it out (odd and even nodes have their own constants), so its time is not exactly halfway between the two nodes beside it. Half-nodes are an extension of the original idea; some shooters report good groups there, and this may depend on the rifle.
   - Select the node you want and press **Adjust the charge to the node**.
   - The **Charge** that results is the powder mass that puts your BLT on that node. You can choose another node at any time and calculate again.
   - **Save a copy of the .grtload file with the calibrated values** writes a new load with the calibrated powder model, so you can work with it. **Back** returns to page 1.

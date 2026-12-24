@@ -1796,7 +1796,7 @@
  <constant name="GMP_Synth.kMax" value="max" edited="false" />
  <constant name="GMP_Synth.kMin" value="min" edited="false" />
  <constant name="GMP_Synth.kNoCaseVolume" value="Objem spalovacího prostoru je neplatný (počítá se automaticky); zkontrolujte objem a délku nábojnice, délku a dno střely, hloubku zapuštění a celkovou délku" edited="false" />
- <constant name="GMP_Synth.kNoTarget" value="Nastavte alespoň jeden cíl: tlak, rychlost, BT nebo BLT." edited="false" />
+ <constant name="GMP_Synth.kNoTarget" value="Nastavte alespoň jeden cíl: tlak, rychlost, BT nebo BLT, vždy s min i max." edited="false" />
  <constant name="GMP_Synth.kOpenConfig" value="_Otevřít konfiguraci…" edited="false" />
  <constant name="GMP_Synth.kPowders" value="Prachy k vývoji" edited="false" />
  <constant name="GMP_Synth.kPressure" value="Tlak (Pmax)" edited="false" />

@@ -1796,7 +1796,7 @@
  <constant name="GMP_Synth.kMax" value="max" edited="false" />
  <constant name="GMP_Synth.kMin" value="min" edited="false" />
  <constant name="GMP_Synth.kNoCaseVolume" value="Volume van de verbrandingskamer is ongeldig (automatisch berekend); controleer hulsvolume en -lengte, kogellengte en -staart, zetdiepte en totale lengte" edited="false" />
- <constant name="GMP_Synth.kNoTarget" value="Stel ten minste één doel in: druk, snelheid, LT of KDT." edited="false" />
+ <constant name="GMP_Synth.kNoTarget" value="Stel ten minste één doel in: druk, snelheid, LT of KDT, met zowel een min als een max." edited="false" />
  <constant name="GMP_Synth.kOpenConfig" value="_Configuratie openen…" edited="false" />
  <constant name="GMP_Synth.kPowders" value="Te ontwikkelen kruitsoorten" edited="false" />
  <constant name="GMP_Synth.kPressure" value="Druk (Pmax)" edited="false" />

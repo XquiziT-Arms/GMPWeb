@@ -1796,7 +1796,7 @@
  <constant name="GMP_Synth.kMax" value="najv" edited="false" />
  <constant name="GMP_Synth.kMin" value="najm" edited="false" />
  <constant name="GMP_Synth.kNoCaseVolume" value="Prostornina nabojnika je neveljavna (izračuna se samodejno); preverite prostornino in dolžino tulca, dolžino in dno izstrelka, globino vstavitve in skupno dolžino" edited="false" />
- <constant name="GMP_Synth.kNoTarget" value="Nastavite vsaj en cilj: tlak, hitrost, BT ali BLT." edited="false" />
+ <constant name="GMP_Synth.kNoTarget" value="Nastavite vsaj en cilj: tlak, hitrost, BT ali BLT, z min in max." edited="false" />
  <constant name="GMP_Synth.kOpenConfig" value="_Odpri konfiguracijo…" edited="false" />
  <constant name="GMP_Synth.kPowders" value="Smodniki za razvoj" edited="false" />
  <constant name="GMP_Synth.kPressure" value="Tlak (Pmax)" edited="false" />

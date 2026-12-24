@@ -1796,7 +1796,7 @@
  <constant name="GMP_Synth.kMax" value="最大" edited="false" />
  <constant name="GMP_Synth.kMin" value="最小" edited="false" />
  <constant name="GMP_Synth.kNoCaseVolume" value="药室容积无效（自动计算）; 请检查弹壳容积和长度、弹头长度和尾部、压入深度以及全长" edited="false" />
- <constant name="GMP_Synth.kNoTarget" value="请至少设置一个目标: 压力、速度、BT 或 BLT。" edited="false" />
+ <constant name="GMP_Synth.kNoTarget" value="请至少设置一个目标: 压力、速度、BT 或 BLT，并同时填写 min 和 max。" edited="false" />
  <constant name="GMP_Synth.kOpenConfig" value="打开配置(_O)…" edited="false" />
  <constant name="GMP_Synth.kPowders" value="待开发的火药" edited="false" />
  <constant name="GMP_Synth.kPressure" value="压力 (Pmax)" edited="false" />

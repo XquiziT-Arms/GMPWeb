@@ -1796,7 +1796,7 @@
  <constant name="GMP_Synth.kMax" value="máx" edited="false" />
  <constant name="GMP_Synth.kMin" value="mín" edited="false" />
  <constant name="GMP_Synth.kNoCaseVolume" value="O volume da câmara é inválido (calculado automaticamente); verifique o volume e o comprimento do estojo, o comprimento e a base do projétil, a profundidade de assentamento e o comprimento total" edited="false" />
- <constant name="GMP_Synth.kNoTarget" value="Defina pelo menos um objetivo: pressão, velocidade, BT ou BLT." edited="false" />
+ <constant name="GMP_Synth.kNoTarget" value="Defina pelo menos um objetivo: pressão, velocidade, BT ou BLT, com min e max." edited="false" />
  <constant name="GMP_Synth.kOpenConfig" value="_Abrir configuração…" edited="false" />
  <constant name="GMP_Synth.kPowders" value="Pólvoras a desenvolver" edited="false" />
  <constant name="GMP_Synth.kPressure" value="Pressão (Pmax)" edited="false" />

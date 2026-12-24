@@ -26,7 +26,7 @@ public sealed class LoadSession : IDisposable
     {
         Id = id;
         Gate = new object();
-        // WebCompute.Run is Workspace.Default with the speed caution's chrono runs kept per charge (perf-lag)
+        // WebCompute.Run is Workspace.Default with the engine's answers kept per engine key: the load and its ladder (outcome-cache) and the speed caution's runs per charge (perf-lag)
         _ws = new Workspace(settings, TimeSpan.FromMilliseconds(30), WebCompute.Run);
         (DialogsProxy, Dialogs) = WebDialogs.New();
         _ws.Add(doc);

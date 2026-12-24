@@ -77,7 +77,8 @@ public static class StateJson
                 }),
                 // GMP's big line above the lists: peak pressure and muzzle velocity of the shown run
                 headline = vm.Headline.Select(r => new { label = r.Label, value = r.Value, kind = r.Kind.ToString() }),
-                summary = vm.Summary.Select(r => new { label = r.Label, value = r.Value, kind = r.Kind.ToString(), column = r.Column }),
+                // unit: the result quantity a click on the value or its ruler cycles (GMP's SummaryList ChangeUnit)
+                summary = vm.Summary.Select(r => new { label = r.Label, value = r.Value, kind = r.Kind.ToString(), column = r.Column, unit = r.Unit?.ToString() }),
                 messages = vm.Messages,
                 // the warning block's icon: the hazard diamond over the maximum, the orange triangle near it, else a plain warning
                 pressureLevel = vm.PressureLevel.ToString(),

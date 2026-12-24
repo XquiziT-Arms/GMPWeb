@@ -331,6 +331,11 @@ dialog header button, dialog header input, dialog header select, dialog header a
 .summary .item { display: flex; justify-content: space-between; gap: 8px; padding: 2px 0; border-bottom: 1px solid var(--line); }
 .summary .item span:first-child { color: var(--ink2); flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .summary .item span:last-child { flex: none; font-variant-numeric: tabular-nums; white-space: nowrap; }
+/* GMP 1.1.22: the value and its ruler are one click target (hand, accent tint); the ruler shows while the mouse is over the row */
+.summary .uval { font: inherit; color: inherit; background: none; border: none; margin: 0 -2px; padding: 0 2px; border-radius: 2px; cursor: pointer; white-space: nowrap; }
+.summary .uval .ruler { font-style: normal; margin-left: 4px; color: var(--muted); visibility: hidden; }
+.summary .item:hover .uval .ruler, .summary .uval:focus-visible .ruler { visibility: visible; }
+.summary .uval:hover, .summary .uval:focus-visible { background: color-mix(in srgb, var(--accent) 14%, transparent); }
 /* GMP: label and value both in the quantity's color */
 .k-Pressure, .summary .item.k-Pressure span { color: var(--pressure); }
 .k-Velocity, .summary .item.k-Velocity span { color: var(--velocity); }

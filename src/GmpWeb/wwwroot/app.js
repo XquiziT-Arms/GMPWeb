@@ -810,9 +810,15 @@ function results(r) {
     r.headline?.length ? el("div", { class: "big" }, r.headline.map(x =>
       el("span", { class: "k-" + x.kind }, `${x.label}: `, el("b", {}, x.value)))) : null].filter(Boolean));
 
+  // GMP 1.1.22's SummaryList: a row with a changeable unit is one target, the value and its ruler (shown while the
+  // mouse is over the row): a hand, a tint, and a click cycles that result quantity's unit (ChangeResultUnit, as the
+  // results menu's Change units ▸ does)
   const cols = [0, 1].map(c => r.summary.filter(x => (x.column ?? 0) === c));
   $("summary").replaceChildren(...cols.map(items => el("div", {}, items.map(x =>
-    el("div", { class: "item k-" + x.kind }, el("span", {}, x.label + ":"), el("span", {}, x.value))))));
+    el("div", { class: "item k-" + x.kind }, el("span", {}, x.label + ":"), el("span", {}, x.unit
+      ? el("button", { type: "button", class: "uval", title: T("Field_ChangeUnit", "Change unit"), "data-key": "sum:" + x.label,
+          onclick: () => change("units", { key: "cycle:" + x.unit }) }, x.value, el("i", { class: "ruler", "aria-hidden": "true" }, "⇄"))
+      : x.value))))));
 
   // GMP's warning block: a danger bar on the left, the pressure mark (hazard diamond over the maximum, the orange
   // triangle near it, the plain warning icon otherwise; app.css sizes it at twice the text), the messages in red

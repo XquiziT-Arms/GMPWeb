@@ -107,9 +107,11 @@ public static class StateJson
     /// of the tool dialogs (the powder search's results diagram) draw from the same shape. <paramref name="size"/> is the
     /// diagram's pixel size and text factor on the page: the layout is GMP's ResultsChartLayout there,
     /// with the frame ScottPlot's render gives it (data area, ticks), so the page paints what ChartPainter draws.</summary>
-    public static object Chart(IChartSource vm, ChartSize size)
+    // the JSON is kept while the chart is the same: ChartPainter.Measure's render is ~300 ms in the browser (perf-lag)
+    public static object Chart(IChartSource vm, ChartSize size) => ChartCache.Of(vm, size, l => Chart(vm, l));
+
+    internal static object Chart(IChartSource vm, Grt.App.Views.ResultsChartLayout l)
     {
-        var l = Grt.App.Views.ChartPainter.Measure(vm, size.W, size.H, size.Text) ?? Grt.App.Views.ResultsChartLayout.Of(vm, size.W, size.H, size.Text);
         var curves = vm.Curves;
         // the samples each curve sends (ChartThinning: what the drawn lines and the readout need, not all ~2000)
         var keep = new int[curves.Count][];

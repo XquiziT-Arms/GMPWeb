@@ -322,7 +322,9 @@ public static class Drawing
             rulers = fields.Where(f => m.HasRuler(r, f)).Select(f => f.ToString()),
             noteButton = r.HasNoteButton && m.CanEditCell(r, MeasurementField.Note),   // GMP's "…" (EditNote): the page's editor sends the Note cell
             selectable = m.CanSelect(r), selected = m.IsInSelection(r),   // GMP's selected lines (several by Ctrl/Cmd+click)
-            menu = r.IsHeader ? null : Menu(m.MenuFor(r), m),
+            // true: the row has GMP's menu, which the page reads as it opens (GET …/menu, MenuFor at that moment). Not sent
+            // here: MenuFor reads the whole appendix for its Import ▸ (~1.4 ms a row, 115 rows ~160 ms of each state, perf-lag)
+            menu = r.IsHeader ? null : (bool?)true,
         };
     }
 

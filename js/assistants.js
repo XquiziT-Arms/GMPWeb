@@ -6,7 +6,7 @@
 (function () {
   const assist = {
     "propellant.mc": "powder-mass",
-    "projectile.gpressure": "initial-pressure",
+    "caliber.ps": "initial-pressure",   // GMP 1.1.22 (#11): the Initial pressure row is the load's own caliber ps, as in GRT
     "projectile.gTailType": "tail",
     "propellant.laddermc": "ladder-steps",
     "caliber.Aeff": "aeff",

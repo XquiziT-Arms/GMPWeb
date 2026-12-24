@@ -35,7 +35,7 @@ Rules:
 | gmass | Bullet mass, in grains. |
 | gmaterial | Material of the bullet. |
 | gUBCS | Construction code of the bullet. |
-| gpressure | Initial pressure that starts the bullet moving. |
+| gpressure | Initial pressure that starts the bullet moving. When a load is opened, Gordon's Reloading Tool takes it from the caliber's ps; the simulation reads ps. |
 | gBC0 to gBC4 | Ballistic coefficient values. |
 | gV0 to gV4 | Velocities that belong to those coefficient values. |
 | gtailType, gtailDiaA, gtailDiaB, gtailh | Shape and size of a tapered tail (boat tail). See [[en:doku:assist-projectile-tail|Projectile tail]]. |

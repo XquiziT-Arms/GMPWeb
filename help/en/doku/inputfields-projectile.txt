@@ -13,7 +13,7 @@ The projectile group holds the bullet's size, mass and shape and the resistance 
 | Guided seating depth | Calculated, not editable. The straight (cylindrical) part of the bullet that sits inside the case. | A warning appears when it becomes too small. |
 | Tail type | flatbase, hollowbase or boattail. | The star opens the [[en:doku:assist-projectile-tail|tail assistant]]. |
 | Tail length/depth, Tail diameter A, Tail diameter B | Size of the tail. | Grayed out for a flatbase bullet. |
-| Initial pressure | Pressure at which the bullet starts to move: it covers the force needed to push the bullet into the rifling and the primer start. | The star opens the [[en:doku:assist-initialpressure|Initial pressure assistant]]. |
+| Initial pressure | Pressure at which the bullet starts to move: it covers the force needed to push the bullet into the rifling and the primer start. This is the load's ps, the value the simulation uses. Choosing a projectile from the database sets it to the projectile's initial pressure (80 or 250 bar when the entry has none). | The star opens the [[en:doku:assist-initialpressure|Initial pressure assistant]]. |
 | Bullet resistance | The frictional pressure that acts on the bullet while it passes through the barrel. | Enter a value that fits your bullet, or take it from the projectile database. |
 
 ===== Typical values =====

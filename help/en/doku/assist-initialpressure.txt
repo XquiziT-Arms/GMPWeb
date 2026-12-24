@@ -7,7 +7,7 @@ This assistant gives you a sensible estimate. It adds two parts together: a part
 ===== Opening it =====
 Click the star next to **Initial pressure** in the projectile input list.
 
-At the top you will see the "base value from the projectile specification". It is only shown for your information. It is the initial pressure of the projectile entry in the load. If that is empty, GMP shows 80 bar for caliber types 4 and 7 of the standard, 250 bar for other types, and 0 when the caliber has no type.
+At the top you will see the "base value from the projectile specification". It is only shown for your information. It is the initial pressure of the load (ps), the value of the **Initial pressure** row. If that is 0, GMP shows 80 bar for caliber types 4 and 7 of the standard, 250 bar for other types, and 0 when the caliber has no type.
 
 ===== How to use it =====
   - Choose the **Caliber type**: Pistol/Revolver, Rifle or Shotgun.
@@ -38,7 +38,7 @@ Both boxes can be edited by hand. If you type your own number for the projectile
 All numbers are in the pressure unit you have selected for the program.
 
 ===== What Apply does =====
-Apply writes the result into the initial pressure of the load (both stored places that hold it). You can undo this like any other change.
+Apply writes the result into the initial pressure of the load (ps, and the projectile's own copy of it). You can undo this like any other change.
 
 ===== Good to know =====
   * The estimate is a starting point. Where you have chronograph measurements, tune the simulation to them instead, for example with the [[en:doku:obtconcept|OBT tool]]. Such a tuning is only valid for the barrel and load you measured.

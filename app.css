@@ -267,15 +267,12 @@ dialog header button, dialog header input, dialog header select, dialog header a
 .tone-Good .label { color: var(--good); }
 .tone-Dim .label, .tone-Dim input { color: var(--muted); }
 .muted .label, .muted input, .muted select { opacity: .5; }
-/* GMP's PropertyGrid measure states (#194): a 2 px outline all round, red unverified (the value red too), GrtMeasure typed in by
-   the user, green verified; drawn as the 1 px border plus a 1 px inset shadow so the box keeps a plain box's room (GMP's #125)
-   and the focus outline stays; the ✓ / ✕ beside it and the tip (G-18) tell the states apart beyond colour; a bad value's red wins */
-.m-Unverified input[type=text] { border-color: var(--danger); box-shadow: inset 0 0 0 1px var(--danger); color: var(--danger); }
-/* 01 B-1: a second cue besides the colour: unverified is dashed (Gordon's red kept), user entered and verified solid; the
-   ✓ / ✕ beside the row tells those two apart */
-.m-Unverified input[type=text] { border-style: dashed; border-width: 2px; padding: 1px 4px; box-shadow: none; }   /* 2px dashed in place of 1px + the 1px inset: the same size */
-.m-Entered input[type=text] { border-color: var(--measure-line); box-shadow: inset 0 0 0 1px var(--measure-line); }
-.m-Verified input[type=text] { border-color: var(--good); box-shadow: inset 0 0 0 1px var(--good); }
+/* GMP's PropertyGrid measure states (#194): red unverified, GrtMeasure typed in by the user, green verified. Feature request
+   (2026-12-24): the value's text takes the colour and the box keeps a plain value's look (no frame); the ✓ / ✕ beside it
+   and the tip (G-18) tell the states apart beyond colour; a bad value's red outline stays */
+.m-Unverified input[type=text] { color: var(--danger); }
+.m-Entered input[type=text] { color: var(--measure-line); }
+.m-Verified input[type=text] { color: var(--good); }
 .flagged input[type=text] { border-color: var(--danger); box-shadow: inset 0 0 0 1px var(--danger); background: color-mix(in srgb, var(--danger) 10%, var(--input)); }
 .row .mark button.tick { color: var(--good); font-weight: 700; }   /* GMP's tick: ✓ bold in GrtGood */
 .row .mark button.untick { color: var(--derived); font-weight: 700; }   /* GMP's untick: ✕ bold in GrtDerived */

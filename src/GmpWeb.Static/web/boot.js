@@ -158,6 +158,13 @@
     };
     worker.postMessage({ k: "api", v: req }, req.body ? [ch.port2, req.body] : [ch.port2]);
   }
+  // app.js's own requests (its call), straight to the runtime: the same request and answer as through the service worker,
+  // without the two extra trips through this page's thread, which wait behind a frame being drawn
+  B.api = req => new Promise(ok => {
+    const ch = new MessageChannel();
+    ch.port1.onmessage = ({ data }) => { ch.port1.close(); ok(data); };
+    relay({ ports: [ch.port2], data: { gmpApi: req } });
+  });
 
   // one runtime per browser: a second tab would write the same stored files
   function lock() {

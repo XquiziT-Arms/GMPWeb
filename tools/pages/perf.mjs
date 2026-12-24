@@ -10,7 +10,11 @@
 // worker timing lines added by hand; never committed).
 // Env: SITE_DIR (required), PERF_LOAD (a .grtload; default GMP's validation 035, two Measurement tabs, 20 strings, a
 // 10-step ladder), GMP_VALIDATION (GMP's validation/ folder), RUNS (default 5), PERF_OUT (a JSON file for every sample), CHROME, CDP_PORT (default 9353),
-// TEST_PORTS (default 5181-5189), PERF_ACTIONS (comma-separated subset).
+// TEST_PORTS (default 5181-5189), PERF_ACTIONS (comma-separated subset), PERF_CPU (Chrome's CPU throttling rate, e.g. 4),
+// PERF_SHOTS (a folder: a screenshot of each gesture PERF_SHOT_MS (default 30) ms after it, to see the page before the answer).
+// The g-* actions are the user's own gestures (a click on the tab strip, "Yes" in "Close Tab?", a typed value and its
+// change event): "first" is the frame that paints the first visible change after the gesture (a shown element changed,
+// outside the dialog or menu the gesture closes; the busy cursor alone doesn't count), "done" the answer shown.
 import { spawn } from "node:child_process";
 import { createServer } from "node:http";
 import { existsSync, mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
@@ -29,6 +33,8 @@ const RUNS = +(process.env.RUNS || 5);
 const CHROME = process.env.CHROME || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 const CDP_PORT = +(process.env.CDP_PORT || 9353);
 const PORTS = (process.env.TEST_PORTS || "5181,5182,5183,5184,5185,5186,5187,5188,5189").split(",").map(Number);
+const CPU = +(process.env.PERF_CPU || 1);
+const SHOTS = process.env.PERF_SHOTS || "", SHOT_MS = +(process.env.PERF_SHOT_MS || 30);   // Chrome's CPU throttling (DevTools' "4x slowdown" = 4): a slower PC
 const ACTIONS = process.env.PERF_ACTIONS ? new Set(process.env.PERF_ACTIONS.split(",")) : null;
 const TMP = mkdtempSync(join(tmpdir(), "gmpweb-perf-"));
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -62,7 +68,9 @@ class Tab {
       const p = m.params;
       if (m.method === "Target.attachedToTarget") {
         this.workers.set(p.sessionId, p.targetInfo.url);
-        for (const [method, params] of [["Runtime.enable"], ["Target.setAutoAttach", { autoAttach: true, waitForDebuggerOnStart: false, flatten: true }], ["Runtime.runIfWaitingForDebugger"]])
+        const steps = [["Runtime.enable"], ["Target.setAutoAttach", { autoAttach: true, waitForDebuggerOnStart: false, flatten: true }], ["Runtime.runIfWaitingForDebugger"]];
+        if (CPU > 1) steps.unshift(["Emulation.setCPUThrottlingRate", { rate: CPU }]);   // workers too, where Chrome takes it
+        for (const [method, params] of steps)
           this.ws.send(JSON.stringify({ id: ++this.id, sessionId: p.sessionId, method, params }));
         return;
       }
@@ -81,6 +89,7 @@ class Tab {
     const tab = new Tab(ws);
     for (const d of ["Page", "Runtime", "DOM"]) await tab.send(d + ".enable");
     await tab.send("Target.setAutoAttach", { autoAttach: true, waitForDebuggerOnStart: false, flatten: true });
+    if (CPU > 1) await tab.send("Emulation.setCPUThrottlingRate", { rate: CPU });
     return tab;
   }
   send(method, params = {}, sessionId) { return new Promise(r => { const i = ++this.id; this.pending.set(i, r); this.ws.send(JSON.stringify({ id: i, sessionId, method, params })); }); }
@@ -112,7 +121,32 @@ const INSTRUMENT = `if (!window.__perf) {
     try { const r = await f(u, o); const b = await r.clone().arrayBuffer(); rec.bytes = b.byteLength; rec.status = r.status; return r; }
     finally { rec.t1 = performance.now(); __perf.inflight--; }
   };
+  // app.js's requests straight to the runtime (boot.js __gmpBoot.api), timed the same way
+  const a = window.__gmpBoot?.api;
+  if (a) window.__gmpBoot.api = async q => {
+    const rec = { u: (q.path + (q.query || "")).replace(/[0-9a-f]{32}/, "{id}"), m: q.method, t0: performance.now() };
+    __perf.reqs.push(rec); __perf.inflight++;
+    try { const r = await a(q); rec.bytes = r?.body?.byteLength; rec.status = r?.status; return r; }
+    finally { rec.t1 = performance.now(); __perf.inflight--; }
+  };
   GMP.onRender(() => __perf.renders.push(performance.now()));
+  // the first visible change after an action (armed by timedGesture): a DOM change on a shown element outside the
+  // dialogs and menus the gesture itself closes, stamped at the next animation frame (the frame that paints it)
+  const shown = n => n && n.isConnected && n.getClientRects().length > 0;
+  const own = n => n?.nodeType === 1 && (n.matches("dialog, .popup") || n.closest?.("dialog, .popup"));
+  new MutationObserver(list => {
+    if (!__perf.armed || __perf.firstAt != null) return;
+    for (const m of list) {
+      const n = m.target.nodeType === 1 ? m.target : m.target.parentElement;
+      if (!n || own(n)) continue;
+      if (m.type === "attributes" && (n === document.documentElement || n === document.body)) continue;
+      if (m.type === "childList" && [...m.addedNodes, ...m.removedNodes].every(own)) continue;
+      if (!shown(n)) continue;
+      __perf.firstAt = performance.now(); __perf.firstWhat = (n.id || n.className || n.tagName) + " " + m.type;
+      requestAnimationFrame(() => { __perf.firstFrame = performance.now(); });
+      return;
+    }
+  }).observe(document.documentElement, { subtree: true, childList: true, attributes: true, characterData: true });
   new PerformanceObserver(l => { for (const e of l.getEntries()) __perf.longs.push([e.startTime, e.duration]); }).observe({ type: "longtask", buffered: false });
 } return true;`;
 
@@ -141,6 +175,39 @@ function timedPage(tab, action) {
     return { done: tDone - t0, settled: end - t0,
       reqs: P.reqs.map(r => ({ u: r.u, m: r.m, s: +(r.t0 - t0).toFixed(1), ms: +(r.t1 - r.t0).toFixed(1), bytes: r.bytes, status: r.status })),
       renders: P.renders.map(t => +(t - t0).toFixed(1)), longs: P.longs.filter(l => l[0] >= t0).map(l => [+(l[0] - t0).toFixed(0), +l[1].toFixed(0)]) };`);
+}
+
+// a user's gesture (clicks, typing) in the page: PREP (page JS, awaited, untimed: opening a dialog, focusing a box),
+// then GO (timed from its start; it does the click or the change event), then the next render and the queue's end.
+// first = the frame that paints the first visible change (null: none before the answer); done = the answer shown.
+async function timedGesture(tab, prep, go, name) {
+  if (prep) await tab.eval(prep);
+  const from = perfLines.length;
+  const shot = SHOTS && name ? sleep(SHOT_MS).then(() => tab.send("Page.captureScreenshot", { format: "png" })) : null;
+  const r = await tab.eval(`const P = __perf; P.reqs = []; P.renders = []; P.longs = []; P.firstAt = null; P.firstFrame = null; P.firstWhat = null;
+    const rendersBefore = P.renders.length;
+    const t0 = performance.now(); P.armed = true;
+    await (async () => { ${go} })();
+    while (P.renders.length === rendersBefore) await new Promise(r => setTimeout(r, 1));
+    await GMP.idle();
+    const tDone = performance.now();
+    P.armed = false;
+    let quietFrom = performance.now();
+    while (true) {
+      await new Promise(r => setTimeout(r, 25));
+      if (P.inflight > 0 || P.reqs.some(r => r.t1 == null)) { quietFrom = performance.now(); continue; }
+      const lastEnd = Math.max(tDone, ...P.reqs.map(r => r.t1));
+      if (performance.now() - Math.max(quietFrom, lastEnd) >= ${QUIET}) break;
+    }
+    const end = Math.max(tDone, ...P.reqs.map(r => r.t1), ...P.renders);
+    const first = P.firstFrame != null && P.firstAt < tDone ? P.firstFrame - t0 : null;
+    return { done: tDone - t0, settled: end - t0, first, firstWhat: P.firstWhat,
+      reqs: P.reqs.map(r => ({ u: r.u, m: r.m, s: +(r.t0 - t0).toFixed(1), ms: +(r.t1 - r.t0).toFixed(1), bytes: r.bytes, status: r.status })),
+      renders: P.renders.map(t => +(t - t0).toFixed(1)), longs: P.longs.filter(l => l[0] >= t0).map(l => [+(l[0] - t0).toFixed(0), +l[1].toFixed(0)]) };`);
+  if (shot) writeFileSync(join(SHOTS, name.replace(/[^\w]+/g, "-").replace(/^-|-$/g, "") + ".png"), Buffer.from((await shot).result.data, "base64"));
+  await sleep(50);
+  r.worker = perfLines.slice(from).map(({ at, ...l }) => l);
+  return r;
 }
 
 const median = a => { const s = [...a].sort((x, y) => x - y); return s.length ? s[Math.floor((s.length - 1) / 2)] : NaN; };
@@ -256,16 +323,71 @@ try {
       for (const v of [n + 0.01, n]) record("edit a load field (OAL)", await timed(tab, CHANGE("field", `{ key: "${key}", text: ${JSON.stringify(String(v))} }`)));
   }
 
+  // the user's gestures, timed from the click / the change event to the first visible change and to the answer shown
+  const G = (name, prep, go) => timedGesture(tab, prep, go, name).then(r => record(name, r));
+  const appx = `document.querySelector("#appendix")`;
+  if (want("g-select")) for (let i = 0; i < RUNS; i++) {
+    const [m] = await measTabs();
+    await G("g: click a Measurement tab", null, `${appx}.querySelector('.atab[data-id="${m}"]').click();`);
+    await G("g: click Results", null, `${appx}.querySelector('[data-key="appendix-results"]').click();`);
+  }
+  // the user on the tab they close (its ✕), as after looking at it
+  const closeLast = name => measTabs().then(m => G(name,
+    `const t = ${appx}.querySelector('.atab[data-id="${m.at(-1)}"]');
+     if (!t.classList.contains("on")) { t.click(); await GMP.idle(); await new Promise(r => setTimeout(r, 400)); }
+     ${appx}.querySelector('.atab[data-id="${m.at(-1)}"] .x').click();
+     while (!document.querySelector("dialog.ask[open]")) await new Promise(r => setTimeout(r, 5));
+     await new Promise(r => setTimeout(r, 50)); return true;`,
+    `document.querySelector("dialog.ask[open] .buttons button.primary").click();`));
+  if (want("g-close")) for (let i = 0; i < RUNS; i++) {
+    await closeLast("g: Yes in Close Tab? (10 strings)");
+    await G("g: click Undo", null, `document.getElementById("undo").click();`);
+  }
+  if (want("g-add")) for (let i = 0; i < RUNS; i++) {
+    const menu = await tab.eval(`await GMP.idle(); const t0 = performance.now(); ${appx}.querySelector(".atab.add").click();
+      while (!document.querySelector(".popup [role=menuitem]")) await new Promise(r => setTimeout(r, 1));
+      const ms = performance.now() - t0; await new Promise(r => setTimeout(r, 50)); return ms;`);
+    record("g: click + (the menu shown)", { done: menu, settled: menu, first: menu, reqs: [], renders: [], longs: [] });
+    await G("g: pick Measurement in the + menu", null,
+      `const items = [...document.querySelectorAll(".popup [role=menuitem]")], b = items.find(b => /Measurement/i.test(b.textContent));
+       if (!b) throw new Error("no Measurement item in the + menu: " + items.map(b => b.textContent).join(" | ")); b.click();`);
+    await closeLast("g: Yes in Close Tab? (empty tab)");
+  }
+  if (want("g-chrono")) {
+    const [m] = await measTabs();
+    await tab.eval(CHANGE("tab", `{ action: "select", tab: ${m} }`) + " return true;");
+    const at = await tab.eval(`const ins = [...document.querySelectorAll("#appendix td input[type=text]")];
+      const r = GMP.state().tabs.tab.rows.find(r => r.editText && "Pressure" in r.editText && /\\d/.test(r.editText.Value ?? ""));
+      return r ? ins.findIndex(i => i.dataset.orig === r.editText.Value) : -1;`);
+    if (at < 0) throw new Error("no velocity box on the page: " + await tab.eval(`return [...document.querySelectorAll("#appendix td input")].slice(0, 12).map(i => i.type + "=" + i.dataset.orig).join(" | ");`));
+    const box = `[...document.querySelectorAll("#appendix td input[type=text]")][${at}]`;
+    const n = parseFloat((await tab.eval(`return ${box}.dataset.orig;`)).replace(/,/g, ""));
+    for (let i = 0; i < RUNS; i++) for (const v of [n + 3, n])
+      await G("g: type a chrono value + Tab", `${box}.focus(); return true;`,
+        `const b = ${box}; b.value = ${JSON.stringify(String(v))}; b.dispatchEvent(new Event("change", { bubbles: true })); b.blur();`);
+    await tab.eval(CHANGE("tab", `{ action: "select", tab: null }`) + " return true;");
+  }
+  if (want("g-field")) {
+    const box = `GMP.visibleKey(document, "caliber.oal")`;
+    const n = parseFloat((await tab.eval(`return ${box}.value;`)).replace(/,/g, ""));
+    for (let i = 0; i < RUNS; i++) for (const v of [n + 0.01, n])
+      await G("g: type OAL + Enter", `${box}.focus(); return true;`,
+        `const b = ${box}; b.value = ${JSON.stringify(String(v))}; b.dispatchEvent(new Event("change", { bubbles: true })); b.blur();`);
+  }
+
   // the table
   const rows = [];
   for (const [name, list] of Object.entries(results)) {
     const req = list.map(s => s.reqs.find(r => r.m === "POST" || /\/api\/(open|upload|s\/\{id\}$)/.test(r.u))?.ms ?? NaN);
+    const firsts = list.map(s => s.first ?? s.done);
     rows.push({ action: name, n: list.length, done: median(list.map(s => s.done)), settled: median(list.map(s => s.settled)),
+      first: list.some(s => "first" in s) ? median(firsts) : null, firstWhat: list.at(-1).firstWhat,
       main: median(req.filter(Number.isFinite)), min: Math.min(...list.map(s => s.done)), max: Math.max(...list.map(s => s.done)),
       follow: list.at(-1).reqs.filter(r => !(r.m === "POST")).map(r => `${r.m} ${r.u.split("?")[0]} ${r.ms}`).slice(0, 6).join("; ") });
   }
-  console.log("action".padEnd(40) + "done ms".padStart(9) + "  min–max".padEnd(14) + "settled".padStart(9) + "  answer".padStart(9) + "  follow-ups (last run)");
-  for (const r of rows) console.log(r.action.padEnd(40) + r.done.toFixed(0).padStart(9) + `  ${r.min.toFixed(0)}–${r.max.toFixed(0)}`.padEnd(14) + r.settled.toFixed(0).padStart(9) + (Number.isFinite(r.main) ? r.main.toFixed(0) : "-").padStart(9) + "  " + r.follow);
+  console.log(`CPU throttling ${CPU}x`);
+  console.log("action".padEnd(40) + "first".padStart(7) + "done ms".padStart(9) + "  min–max".padEnd(14) + "settled".padStart(9) + "  answer".padStart(9) + "  follow-ups (last run)");
+  for (const r of rows) console.log(r.action.padEnd(40) + (r.first == null ? "-" : r.first.toFixed(0)).padStart(7) + r.done.toFixed(0).padStart(9) + `  ${r.min.toFixed(0)}–${r.max.toFixed(0)}`.padEnd(14) + r.settled.toFixed(0).padStart(9) + (Number.isFinite(r.main) ? r.main.toFixed(0) : "-").padStart(9) + "  " + r.follow + (r.firstWhat ? `  [first: ${r.firstWhat}]` : ""));
   // the worker's own timings (GMP_PERF builds): the median per action of each line's total
   if (perfLines.length) {
     console.log("\nworker timings (median ms per action, summed per kind)");

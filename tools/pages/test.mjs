@@ -506,6 +506,48 @@ async function chrome() {
     await tab.eval(`GMP.setSizes({ gui: 1 }); return true;`);
     check(at2.cols < at1.cols && at2.cut === 0 && !at2.wide, `chrome: GUI 200 % reflows the grids (${at1.cols} columns at 100 %, ${at2.cols} at 200 %, ${at2.cut} labels cut short)`, JSON.stringify([at1, at2]));
 
+    // instant feedback (GMP.change): the page answers an action at once, before the worker's answer: a tab added through "+"
+    // shows in the strip selected, the ✕'s Yes takes it out, an edited field dims the results under the spinner with the busy
+    // cursor; an answer that is an error drops the guess and the strip is drawn as the state says again
+    try {
+      const STRIP = `[...document.querySelectorAll("#appendix .atablist [role=tab]")].map(a => (a.classList.contains("on") ? "*" : "") + (a.dataset.id ?? (a.classList.contains("guess") ? "new" : "R")))`;
+      const BUSY = `({ busy: document.documentElement.classList.contains("busy"), working: document.querySelector(".results").classList.contains("working"),
+        recalc: document.querySelector(".results").classList.contains("recalc"), spin: !!document.querySelector("#appendix > .tabstrip.working"),
+        dim: !!document.querySelector(".results > .awaiting") })`;
+      const before = await tab.eval(`return ${STRIP};`);
+      await tab.eval(`document.querySelector("#appendix .atab.add").click(); return true;`);
+      await tab.until(`return !!document.querySelector(".popup [role=menuitem]");`, 10, "the + menu");
+      const add = await tab.eval(`const b = [...document.querySelectorAll(".popup [role=menuitem]")].find(b => /note/i.test(b.textContent));
+        b.click(); const now = { strip: ${STRIP}, ...${BUSY} }; await GMP.idle(); return { now, after: ${STRIP}, idle: ${BUSY} };`);
+      check(add.now.strip.at(-1) === "*new" && add.now.busy && add.now.working && add.now.spin && !add.now.recalc && !add.now.dim && /^\*\d+$/.test(add.after.at(-1)) && add.after.length === before.length + 1
+        && !add.idle.busy && !add.idle.working && !add.idle.spin, "chrome: a tab added through + shows in the strip at once, selected, with the busy look until the answer", JSON.stringify([before, add]));
+      const id = add.after.at(-1).slice(1);
+      await tab.eval(`document.querySelector('#appendix .atab[data-id="${id}"] .x').click(); return true;`);
+      await tab.until(`return !!document.querySelector("dialog.ask[open]");`, 10, "Close Tab?");
+      // the dialog's close event (GMP.ask's answer) comes a task after the click: the strip is read once the dialog is gone
+      const close = await tab.eval(`document.querySelector("dialog.ask[open] .buttons button.primary").click();
+        while (document.querySelector("dialog.ask")) await new Promise(r => setTimeout(r, 0));
+        const now = ${STRIP}; await GMP.idle(); return { now, after: ${STRIP} };`);
+      // GMP's selection after the close (SyncTabs): the tab before the closed one, as the guess has it
+      const ids = a => a.map(x => x.replace("*", "")).join();
+      check(close.now.join() === close.after.join() && ids(close.after) === ids(before), "chrome: the ✕'s Yes takes the tab out of the strip at once, the tab before it selected", JSON.stringify([before, close]));
+      const oal = `GMP.visibleKey(document, "caliber.oal")`;
+      const field = await tab.eval(`const b = ${oal}, was = b.value; b.value = String(parseFloat(was) + 0.01); b.dispatchEvent(new Event("change", { bubbles: true }));
+        const now = { ...${BUSY}, value: ${oal}.value }; await GMP.idle();
+        b.value = was; b.dispatchEvent(new Event("change", { bubbles: true })); await GMP.idle(); return { now, idle: ${BUSY} };`);
+      check(field.now.busy && field.now.spin && field.now.recalc && field.now.dim && !field.idle.busy && !field.idle.spin && !field.idle.dim,
+        "chrome: an edited field dims the results with the spinner at once, cleared by the answer", JSON.stringify(field));
+      const n0 = tab.errors.length;
+      const wrong = await tab.eval(`await GMP.idle(); const was = ${STRIP};
+        const p = GMP.change("tab", { action: "close", tab: 987654 }, { recalc: false, predict: () => document.querySelector("#appendix .atab[data-id]")?.remove() });
+        const now = ${STRIP}; await p; return { was, now, after: ${STRIP} };`);
+      check((wrong.now.length === wrong.was.length - 1 || wrong.was.length === 1) && wrong.after.join() === wrong.was.join(),
+        "chrome: a guess whose answer is an error is dropped, the strip drawn as the state says", JSON.stringify(wrong));
+      await sleep(300);
+      tab.errors = [...tab.errors.slice(0, n0), ...tab.errors.slice(n0).filter(e => !/\/api\/s\/[^/ ]+\/tab\b/.test(e))];   // the refused close is the point
+      await tab.eval(`document.querySelectorAll("#notices .notice").forEach(n => n.remove()); return true;`);
+    } catch (e) { bad(`chrome: instant feedback: ${e.message}`); }
+
     // saved into the loads folder; File ▸ Download .grtload keeps a copy on the computer
     await tab.eval(`await GMP.change("save", { name: ${JSON.stringify(LOAD + ".grtload")} }); return true;`);
     await tab.eval(`location.href = "api/s/" + GMP.state().id + "/download"; return true;`);

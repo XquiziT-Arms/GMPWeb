@@ -15,7 +15,7 @@
   // the tab page: GMP's WrapPanel of mode buttons, then one button per charge, and the chart filling the rest
   function build(t, d, s) {
     const v = of(t.id);
-    const tog = (b, action) => el("button", { class: "mctog" + (b.selected ? " on" : ""), onclick: () => change("tab", { action, tab: t.id, item: b.value }) }, b.label);
+    const tog = (b, action) => el("button", { class: "mctog" + (b.selected ? " on" : ""), onclick: () => change("tab", { action, tab: t.id, item: b.value }, { recalc: false }) }, b.label);
     const row = el("div", { class: "mcrow" },
       el("span", { class: "modes" }, (d.modes || []).map(b => tog(b, "chartmode"))),
       el("span", { class: "charges" }, (d.charges || []).map(b => tog(b, "chartfocus"))));

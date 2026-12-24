@@ -779,6 +779,16 @@ dialog.dw-zoom:not([open]) { display: none; }
 .atab .ticon { width: 12px; height: 12px; fill: currentColor; flex: none; }
 .atab .x { display: inline-flex; align-items: center; justify-content: center; padding: 0; margin: -4px -3px -4px 1px; min-width: 24px; min-height: 24px; color: var(--muted); font-size: calc(12px * var(--gui)); cursor: pointer; flex: none; }
 .atab .x:hover { color: var(--danger); }
+/* the page's answer before the server's (GMP.change): a progress cursor and a spinner at the end of the strip while a change
+   is out; the results it works out again, and a page being left, dimmed as GMP dims stale results; a sent measurement cell
+   stays clear. The classes sit on the elements they change (app.js paintBusy, drawing.js guessPick), never on an ancestor
+   over a whole table: a frame drawn while the answer is on its way stays short */
+html.busy { cursor: progress; }
+#appendix > .tabstrip::after { content: ""; flex: none; align-self: center; box-sizing: border-box; width: 12px; height: 12px; margin: 0 4px 0 auto; border-radius: 50%; border: 2px solid transparent; }
+#appendix > .tabstrip.working::after { border-color: var(--line); border-top-color: var(--accent); animation: busy-spin .8s linear infinite; }
+@keyframes busy-spin { to { transform: rotate(360deg); } }
+.awaiting, .leaving { opacity: .5; }
+.atab.guess { color: var(--ink); }
 .tabbar { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; background: var(--head); padding: 3px 6px; margin: 8px 0; }
 .tabbar .title { min-width: 160px; font-weight: 700; }
 .tabbar .count { border: 1px solid var(--line); border-radius: 3px; min-width: 32px; padding: 0 8px; text-align: center; font-weight: 700; align-self: stretch; display: inline-flex; align-items: center; justify-content: center; }

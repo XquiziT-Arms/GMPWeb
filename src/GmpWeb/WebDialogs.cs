@@ -99,6 +99,9 @@ public class WebDialogs : DispatchProxy
     /// <summary>GMP's ImportUserLinesWindow over the Kolbe powders list: the list opens the "import-user-lines" dialog
     /// (true = Import); null = cancelled.</summary>
     public Func<ImportUserLinesViewModel, Task<bool>>? ImportUserLines { get; set; }
+    /// <summary>GMP 1.1.27's ImportBulletListWindow over the Projectile Database (Import… of a QuickLOAD .bul list): the database
+    /// window opens the "import-bullet-list" dialog (true = Import); null = cancelled.</summary>
+    public Func<ImportBulletListViewModel, Task<bool>>? ImportBulletList { get; set; }
 
     /// <summary>The database windows' questions (Features/UserDb.cs): the entry editor GMP opens (the answer's task completes
     /// when the entry-editor dialog closes: true = saved), a yes/no question the page answers (null: Yes decides), the
@@ -330,6 +333,8 @@ public class WebDialogs : DispatchProxy
                 return ObtAutoFit?.Invoke((ObtAutoFitViewModel)args![0]!) ?? Task.CompletedTask;
             case nameof(IDialogs.ShowImportUserLinesAsync):
                 return ImportUserLines?.Invoke((ImportUserLinesViewModel)args![0]!) ?? Task.FromResult(false);
+            case nameof(IDialogs.ShowImportBulletListAsync):
+                return ImportBulletList?.Invoke((ImportBulletListViewModel)args![0]!) ?? Task.FromResult(false);
             case nameof(IDialogs.OpenColorThemeAsync):
                 var theme = NextThemePath;
                 NextThemePath = null;

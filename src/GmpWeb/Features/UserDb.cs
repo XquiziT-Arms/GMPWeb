@@ -26,6 +26,7 @@ public static class UserDbWindow
         st.Tools.Register("user-db", c => new UserDbTool(c.App, c.Session, c.Arg("table") ?? "caliber", c.Arg("theme"), c.TextScale,
             c.App.Tools.Find(c.Arg("tool") ?? "") as IPickHost));
         st.Tools.Register("entry-editor", c => new EntryEditorTool(Parent<IEntryEditorHost>(c)));
+        st.Tools.Register("import-bullet-list", c => ImportBulletListTool.Open(c.App.Tools.Find(c.Arg("tool") ?? "") as UserDbTool));   // GMP 1.1.27
         st.Tools.Register("entry-tail", c => Parent<EntryEditorTool>(c).TakeTail());
         st.Tools.Register("entry-ubcs", c => Parent<EntryEditorTool>(c).TakeUbcs());
         st.Tools.Register("entry-picture", c => Parent<EntryEditorTool>(c).TakePictureSelect());
@@ -94,7 +95,11 @@ sealed class UserDbTool : ITool, IEntryEditorHost, IDesignHost
     readonly Func<string, string, Task<bool>>? _prevConfirm, _myConfirm;
     readonly Func<string, string, string?>? _prevSavePath, _mySavePath;
     readonly Func<string, string, Task<string?>>? _prevText, _myText;
+    readonly Func<ImportBulletListViewModel, Task<bool>>? _prevBullets, _myBullets;
     bool _closed;
+    // GMP 1.1.27's tick list of a QuickLOAD bullet list (Import… on the projectiles) and the answer its command waits on
+    ImportBulletListViewModel? _bulletList;
+    TaskCompletionSource<bool>? _bulletAnswer;
     // Where a Shift selection starts, and the row the last click or key was on (GMP's ListBox keeps both
     // itself); a row of a list since rebuilt counts as none, then the selected row stands for it
     PickerRow? _anchor, _lead;
@@ -128,6 +133,7 @@ sealed class UserDbTool : ITool, IEntryEditorHost, IDesignHost
         _prevConfirm = d.Confirm;
         _prevSavePath = d.UserFileSavePath;
         _prevText = d.Text;
+        _prevBullets = d.ImportBulletList;
         lock (app.DbGate)
             // Every picker and database window keeps its filters in the app's DbFilterPrefs (per table)
             _vm = new DbPickerViewModel(app.Db, app.User, table, proxy, s is { } su ? () => su.Workspace.Units : () => UnitSet.Metric,
@@ -168,6 +174,16 @@ sealed class UserDbTool : ITool, IEntryEditorHost, IDesignHost
             _typed = new TaskCompletionSource<string?>();
             _asked.TrySetResult();
             return _typed.Task;
+        };
+        // GMP 1.1.27: a .bul file among Import…'s files shows its bullets in the "import-bullet-list" dialog over
+        // this window; GMP's command waits on its Import / Cancel
+        d.ImportBulletList = _myBullets = vm =>
+        {
+            if (_closed) return _prevBullets?.Invoke(vm) ?? Task.FromResult(false);
+            _bulletList = vm;
+            _bulletAnswer = new TaskCompletionSource<bool>();
+            _asked.TrySetResult();
+            return _bulletAnswer.Task;
         };
         d.UserFileSavePath = _mySavePath = (t, name) =>
         {
@@ -420,7 +436,9 @@ sealed class UserDbTool : ITool, IEntryEditorHost, IDesignHost
             // In DbWindow's File menu (this footer) while Edit database is on, not in its button row
             .. (_vm.IsEditing ? [MoveListedAction()] : Array.Empty<ToolAction>()),
             .. (_vm.IsCaliber ? ListedActions() : []),   // before Import in GMP's File menu
-            new("import", S("Picker_Import"), Enabled: _vm.ImportCommand.CanExecute(null), Upload: ".xml,." + _table, Key: "Ctrl+I", Multiple: true),
+            // GMP 1.1.27: the projectiles' Import… also takes QuickLOAD bullet lists (Dialogs.UserFilesOrBulletLists)
+            new("import", S("Picker_Import"), Enabled: _vm.ImportCommand.CanExecute(null), Upload: ".xml,." + _table + (_vm.IsProjectile ? ",.bul" : ""),
+                Key: "Ctrl+I", Multiple: true),
             new("exportall", S("Picker_ExportAll"), Enabled: _vm.ExportAllCommand.CanExecute(null)),
             new("exportsel", S("Picker_ExportSelected"), Enabled: _vm.ExportSelectedCommand.CanExecute(null), Key: "Ctrl+E"),
             // Export all of Gordon's side… after Export selected in DbWindow's File menu, shown while Edit database is on
@@ -565,6 +583,8 @@ sealed class UserDbTool : ITool, IEntryEditorHost, IDesignHost
     {
         await Task.WhenAny(_run!, _asked.Task);
         if (_editor != null) return new ToolResult(Open: "entry-editor");
+        // GMP 1.1.27's tick list of a .bul file; the other files' summary stays in the notices until the command ends
+        if (_bulletList != null) return new ToolResult(Open: "import-bullet-list");
         if (_confirm != null) return ToolResult.Stay with { Ask = ToolAsk.Confirm(_question!, _questionYes, "q-yes", "q-no") };   // GMP's PromptWindow
         if (_typed != null)   // GMP's AskTextAsync, as the Kolbe list's (Bnp1Powders)
             return ToolResult.Stay with { Ask = new ToolAsk(_textAsk.Title, "", [new("text-yes", Strings.Plain("Ok")), new("text-no", Strings.Plain("Cancel"))], Input: _textAsk.Suggested) };
@@ -604,6 +624,29 @@ sealed class UserDbTool : ITool, IEntryEditorHost, IDesignHost
         _asked = new TaskCompletionSource();
         lock (_app.DbGate) typed.TrySetResult(text);
         return await WaitAsync();
+    }
+
+    /// <summary>The bullet list GMP asked to show, taken by the import-bullet-list dialog as it opens.</summary>
+    public bool HasBulletList => _bulletList != null;
+    public ImportBulletListViewModel TakeBulletList() => _bulletList ?? throw new ToolError("GMP asked for no bullet list.");
+
+    /// <summary>The import-bullet-list dialog's answer (true = Import): GMP's command adds the ticked bullets and goes on with
+    /// the next .bul file, whose list comes back, or finishes (null, with its messages). Cancel ends the import.</summary>
+    public async Task<(ImportBulletListViewModel? Next, string? Message)> AnswerBulletListAsync(bool import)
+    {
+        if (_bulletAnswer is not { } answer) return (null, null);
+        _bulletList = null;
+        _bulletAnswer = null;
+        _asked = new TaskCompletionSource();
+        var run = _run!;
+        lock (_app.DbGate) answer.TrySetResult(import);
+        await Task.WhenAny(run, _asked.Task);
+        if (_bulletList != null)
+        {
+            var taken = _d.TakeNotices();
+            return (_bulletList, taken.Count > 0 ? string.Join("\n", taken) : null);
+        }
+        return (null, Finished().Message);
     }
 
     /// <summary>The editor GMP asked for, taken by the entry-editor dialog as it opens.</summary>
@@ -650,8 +693,10 @@ sealed class UserDbTool : ITool, IEntryEditorHost, IDesignHost
             if (_answer is { } a) { _editor = null; _answer = null; a.TrySetResult(false); }
             if (_confirm is { } c) { _confirm = null; _question = null; c.TrySetResult(false); }
             if (_typed is { } x) { _typed = null; x.TrySetResult(null); }
+            if (_bulletAnswer is { } b) { _bulletList = null; _bulletAnswer = null; b.TrySetResult(false); }
         }
         _closed = true;
+        if (ReferenceEquals(_d.ImportBulletList, _myBullets)) _d.ImportBulletList = _prevBullets;
         if (ReferenceEquals(_d.EntryEditor, _myEditor)) _d.EntryEditor = _prevEditor;
         if (ReferenceEquals(_d.Confirm, _myConfirm)) _d.Confirm = _prevConfirm;
         if (ReferenceEquals(_d.UserFileSavePath, _mySavePath)) _d.UserFileSavePath = _prevSavePath;

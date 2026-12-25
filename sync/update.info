@@ -1,5 +1,3 @@
-GRTMultiPlatform 1.1.31 build 4456
+GRTMultiPlatform 1.1.32 build 4459
 ======
-- New: Measurements: Paste works on the blank part of a tab that already has charges (or its header row), not only on a charge's name line. The copied charges are added after the last one.
-- New: Measurements: with charges copied, right-click a charge of the same mass and choose "Paste and merge shots into …": the copied shots join that charge, no new charge, and its summary counts them all.
-- New: Measurements: select two or more charges of the same mass and choose Merge charges: their shots go into the first one and the others are removed. One Undo puts them back. No more zero-velocity placeholder shot (asked for by Charlie)
+- Fixed: a load's Shot group tab now takes a picture pasted with Ctrl+V (Cmd+V on macOS), straight after the tab is added, or a picture file dropped on its empty area. Before, only the separate Shot group window did; on the tab both did nothing (#13, reported by Scotty-B)

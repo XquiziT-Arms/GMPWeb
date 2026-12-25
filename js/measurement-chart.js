@@ -3,13 +3,15 @@
 "use strict";
 // The Measurement tab's Chart sub-tab as GMP's MeasurementChart: the server lays out and paints the picture
 // (Features/MeasurementChart.cs); this file places it under GMP's mode / charge toggle row and does the pointer work:
-// the info box of the charge under the pointer (a click pins it), the readout in a charge's own view, wheel zoom
+// the info box of the charge under the pointer at the plot's top left (a click pins it; the hovered shot's value framed,
+// with a dotted line to its marker), the readout in a charge's own view, wheel zoom
 // (Shift: y only, Ctrl: x only), drag pan and the scroll arrows when zoomed, and the chart menu's two exports.
 (() => {
   const { el, call, change, notice, popup } = GMP;
   const theme = () => document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
   const view = new Map();   // per tab id: zoom, pinned charge, last picture (view state, as GMP's; never saved)
   const of = id => { let v = view.get(id); if (!v) view.set(id, v = { zoom: { x: 1, y: 1, cx: .5, cy: .5 }, pinned: -1, data: null, key: "" }); return v; };
+  const svgEl = (tag, attrs) => { const e = document.createElementNS("http://www.w3.org/2000/svg", tag); for (const [k, a] of Object.entries(attrs)) e.setAttribute(k, a); return e; };
   const f1 = x => x.toLocaleString(undefined, { minimumFractionDigits: 1, maximumFractionDigits: 1, useGrouping: false });
 
   // the tab page: GMP's WrapPanel of mode buttons, then one button per charge, and the chart filling the rest
@@ -22,7 +24,11 @@
     const box = el("div", { class: "mcbox", tabindex: "0" });
     const pic = el("div", { class: "pic" });
     const hl = el("div", { class: "info", hidden: true }), ro = el("div", { class: "readout", hidden: true });
-    box.append(pic, hl, ro);
+    // GMP draws the pinned charge's box and then the hovered one's beside it; the dotted leaders go over both boxes
+    hl.mate = el("div", { class: "info", hidden: true });
+    hl.lead = svgEl("svg", { "aria-hidden": "true", style: "position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:3;overflow:visible" });
+    v.pt = null;
+    box.append(pic, hl, hl.mate, hl.lead, ro);
     const wrap = el("div", { class: "mchart" }, row, box);
     wire(s, t, v, box, pic, hl, ro);   // the resize observer fires once the box is laid out: that is the first load
     return wrap;
@@ -54,43 +60,80 @@
     box._mc = d;   // the picture's geometry, for a look from the console
     box.classList.toggle("zoomed", d.zoom.zoomed);
     if (v.pinned >= 0 && !d.clusters.some(c => c.charge === v.pinned)) v.pinned = -1;
-    showInfo(v, box, pic, hl, v.pinned, v.pinned);
+    showInfo(v, box, pic, hl);
   }
 
-  // GMP's info box: the charge's markers outlined larger, the box right of the cluster (left when it does not fit)
-  function showInfo(v, box, pic, hl, charge, pinned) {
+  // GMP's info boxes (MeasurementChart.Render / InfoBox): the pinned charge's, then the hovered one's (the charge of the
+  // marker under the pointer first) right of it; v.pt is the pointer on the picture, null when it is off the chart
+  function showInfo(v, box, pic, hl) {
     const d = v.data, svg = pic.querySelector("svg");
     svg?.querySelector("g.mc-hl")?.remove();
-    hl.hidden = true;
-    const cl = d?.clusters.find(c => c.charge === charge), info = d?.info.find(i => i.charge === charge);
-    if (!svg || !cl || !info || !info.rows) return;
-    const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
-    g.setAttribute("class", "mc-hl");
-    const s = 10;
-    for (const m of d.markers.filter(m => m.charge === charge)) {
-      const r = document.createElementNS("http://www.w3.org/2000/svg", "rect");
-      r.setAttribute("x", m.x - s / 2); r.setAttribute("y", m.y - s / 2); r.setAttribute("width", s); r.setAttribute("height", s);
-      r.setAttribute("fill", "none"); r.setAttribute("stroke", m.pressure ? d.colours.pressure : d.colours.velocity); r.setAttribute("stroke-width", "1.5");
-      g.append(r);
-    }
+    hl.lead.replaceChildren();
+    hl.hidden = hl.mate.hidden = true;
+    if (!svg || !d) return;
+    const g = svgEl("g", { class: "mc-hl" });
     svg.append(g);
-    const [ink, vel, red] = [d.colours.ink, d.colours.velocity, d.colours.pressure];
-    hl.replaceChildren(el("div", { class: "title", style: `color:${ink}` }, info.title),
-      el("table", {}, info.rows.map(r => el("tr", {}, r.map((c, i) => el("td", { style: `color:${i === 2 ? red : i === 1 ? vel : ink}` }, c))))));
-    hl.style.background = d.colours.boxBack; hl.style.borderColor = d.colours.boxBorder;
-    hl.classList.toggle("pinned", pinned >= 0 && pinned === charge);
-    hl.hidden = false;
-    const w = hl.offsetWidth, h = hl.offsetHeight, W = box.clientWidth, H = box.clientHeight;
-    let x = cl.box.x + cl.box.w + 8;
-    if (x + w > W) x = Math.max(0, cl.box.x - 8 - w);
-    const y = Math.min(Math.max(cl.box.y, 0), Math.max(0, H - h));
-    hl.style.left = x + "px"; hl.style.top = y + "px";
+    const [px, py] = v.pt || [NaN, NaN];
+    const over = v.pt ? markerAt(d, px, py) : null, hover = v.pt ? chargeAt(d, px, py) : -1;
+    const pinned = v.pinned >= 0 ? infoBox(d, box, pic, g, hl.lead, hl, v.pinned, over, null, true) : null;
+    if (hover >= 0 && hover !== v.pinned) infoBox(d, box, pic, g, hl.lead, hl.mate, hover, over, pinned, false);
   }
+
+  // One charge's box: its markers outlined larger, the box at the plot's top left (right of `beside`, kept on the plot;
+  // GMP's InfoBoxAt), the hovered marker's value framed with a dotted line to the marker, else (the box off the charge's
+  // cluster) a dotted line from the box to the cluster, clipped to the plot. Returns the box, or null when none is drawn.
+  // g: the marker outlines (in the picture, under the boxes); lead: the svg over the boxes for the leaders
+  function infoBox(d, box, pic, g, lead, div, charge, over, beside, isPinned) {
+    const cl = d.clusters.find(c => c.charge === charge), info = d.info.find(i => i.charge === charge);
+    if (!cl || !info || !info.rows) return null;
+    const s = 10;
+    for (const m of d.markers.filter(m => m.charge === charge))
+      g.append(svgEl("rect", { x: m.x - s / 2, y: m.y - s / 2, width: s, height: s, fill: "none", stroke: m.pressure ? d.colours.pressure : d.colours.velocity, "stroke-width": "1.5" }));
+    const [ink, vel, red] = [d.colours.ink, d.colours.velocity, d.colours.pressure];
+    let framed = null;
+    // row 0 is the header; column 1 velocity, 2 pressure
+    const cell = (c, r, i) => {
+      if (!over || over.charge !== charge || r !== over.shot + 1 || i !== (over.pressure ? 2 : 1)) return c;
+      return framed = el("span", { style: `outline:1px solid ${ink};outline-offset:1px` }, c);
+    };
+    div.replaceChildren(el("div", { class: "title", style: `color:${ink}` }, info.title),
+      el("table", {}, info.rows.map((row, r) => el("tr", {}, row.map((c, i) => el("td", { style: `color:${i === 2 ? red : i === 1 ? vel : ink}` }, cell(c, r, i)))))));
+    div.style.background = d.colours.boxBack; div.style.borderColor = d.colours.boxBorder;
+    div.classList.toggle("pinned", isPinned);
+    div.hidden = false;
+    const w = div.offsetWidth, h = div.offsetHeight, W = box.clientWidth, H = box.clientHeight, p = d.plot;
+    const x0 = beside ? Math.min(beside.x + beside.w + 8, p.x + p.w - w) : p.x + 8;
+    const x = Math.min(Math.max(x0, 0), Math.max(0, W - w)), y = Math.min(Math.max(p.y + 8, 0), Math.max(0, H - h));
+    div.style.left = x + "px"; div.style.top = y + "px";
+    const at = { x, y, w, h };
+    const line = (parent, a, b) => parent.append(svgEl("line", { x1: a.x, y1: a.y, x2: b.x, y2: b.y, stroke: ink, "stroke-width": "1", "stroke-dasharray": "1 2" }));
+    if (framed) {
+      const pr = pic.getBoundingClientRect(), fr = framed.getBoundingClientRect();
+      const f = { x: fr.left - pr.left - 2, y: fr.top - pr.top - 2, w: fr.width + 4, h: fr.height + 4 };   // the outline, offset 1 px
+      line(lead, nearest(f, over), over);
+    } else if (!meets(at, cl.box)) {
+      const to = nearest(cl.box, nearest(at, { x: cl.box.x + cl.box.w / 2, y: cl.box.y + cl.box.h / 2 }));
+      // a nested svg over the plot clips the line to it, as GMP's PushClip(l.Plot)
+      const clip = svgEl("svg", { x: p.x, y: p.y, width: p.w, height: p.h, viewBox: `${p.x} ${p.y} ${p.w} ${p.h}`, overflow: "hidden" });
+      line(clip, nearest(at, to), to);
+      lead.append(clip);
+    }
+    return at;
+  }
+
+  const nearest = (r, q) => ({ x: Math.min(Math.max(q.x, r.x), r.x + r.w), y: Math.min(Math.max(q.y, r.y), r.y + r.h) });
+  const meets = (a, b) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
 
   // the charge whose cluster is under the pointer, the one centred nearest when they overlap (GMP's ClusterAt)
   const inside = (b, x, y) => x >= b.x && x < b.x + b.w && y >= b.y && y < b.y + b.h;
   const clusterAt = (d, x, y) => !inside(d.plot, x, y) ? -1 :
     (d.clusters.filter(c => inside(c.box, x, y)).sort((a, b) => Math.abs(a.box.x + a.box.w / 2 - x) - Math.abs(b.box.x + b.box.w / 2 - x))[0]?.charge ?? -1);
+  // GMP's MarkerAt: the nearest marker on the plot within reach of the pointer, across and down; null when none
+  const markerAt = (d, x, y) => !inside(d.plot, x, y) ? null :
+    (d.markers.filter(m => inside(d.plot, m.x, m.y) && Math.abs(m.x - x) <= d.reach && Math.abs(m.y - y) <= d.reach)
+      .sort((a, b) => (a.x - x) ** 2 + (a.y - y) ** 2 - ((b.x - x) ** 2 + (b.y - y) ** 2))[0] ?? null);
+  // GMP's ChargeAt: the marker's charge first, where charges crowd the nearest cluster may be another's
+  const chargeAt = (d, x, y) => markerAt(d, x, y)?.charge ?? clusterAt(d, x, y);
   const arrowAt = (d, x, y) => d.arrows.find(a => inside(a.box, x, y))?.side ?? null;
 
   // GMP's pointer readout in a charge's view: 24 px right of and 12 px below the pointer, flipped to stay on the plot
@@ -113,7 +156,7 @@
 
   function wire(s, t, v, box, pic, hl, ro) {
     const at = e => { const r = pic.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
-    let hover = -1, drag = null, moved = false;
+    let hover = -1, marker = null, drag = null, moved = false;
     box.addEventListener("pointermove", e => {
       if (!v.data) return;
       const [x, y] = at(e);
@@ -122,12 +165,14 @@
         if (Math.abs(dx) + Math.abs(dy) >= 2) { moved = true; drag = { x, y }; load(s, t, v, box, pic, hl, `&op=pan&dx=${dx}&dy=${dy}`); }
         return;
       }
-      const c = clusterAt(v.data, x, y);
+      const c = chargeAt(v.data, x, y), m = markerAt(v.data, x, y);
       box.style.cursor = arrowAt(v.data, x, y) ? "pointer" : c >= 0 ? "pointer" : v.data.zoom.zoomed ? "grab" : "";
-      if (c !== hover) { hover = c; showInfo(v, box, pic, hl, hover >= 0 ? hover : v.pinned, v.pinned); }
+      v.pt = [x, y];
+      // redraw the boxes only for a new hovered charge or marker (GMP repaints the same way)
+      if (c !== hover || m !== marker) { hover = c; marker = m; showInfo(v, box, pic, hl); }
       readout(v, box, ro, x, y);
     });
-    box.addEventListener("pointerleave", () => { hover = -1; ro.hidden = true; showInfo(v, box, pic, hl, v.pinned, v.pinned); });
+    box.addEventListener("pointerleave", () => { hover = -1; marker = null; v.pt = null; ro.hidden = true; showInfo(v, box, pic, hl); });
     // GMP's held arrow (MeasurementChart.OnPointerPressed): one step at once, a repeat after 333 ms, then every 83 ms until the
     // pointer is released or the capture is lost; one request in flight, a tick while it runs is skipped
     let repeat = null, scrolling = false;
@@ -161,9 +206,10 @@
       const [x, y] = at(e);
       if (held || arrowAt(v.data, x, y)) return;   // the press already stepped
       // a click pins the charge's info box; a click elsewhere (or on it again) unpins
-      const c = clusterAt(v.data, x, y);
+      const c = chargeAt(v.data, x, y);
       v.pinned = c >= 0 && c !== v.pinned ? c : -1;
-      showInfo(v, box, pic, hl, c >= 0 ? c : v.pinned, v.pinned);
+      v.pt = [x, y];
+      showInfo(v, box, pic, hl);
     });
     box.addEventListener("wheel", e => {
       if (!v.data || v.data.isEmpty) return;

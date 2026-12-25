@@ -1,3 +1,4 @@
-GRTMultiPlatform 1.1.36 build 4480
+GRTMultiPlatform 1.1.37 build 4486
 ======
-- Fixed: Results: the charges on the loading ladder's tabs, and the charge in the results heading, now use the unit chosen for Powder mass (grains or grams) and change with it. Before, they stayed in the other unit (#14, reported by Charlie)
+- Changed: Measurements: "Fold" and "Unfold" are now "Collapse" and "Expand", the words Gordon's Reloading Tool uses, and the two buttons next to "Show in report" are now one: it collapses every charge while any is open, and expands them all when all are collapsed (Charlie).
+- Changed: Measurements: the arrows now point the way the lines will go: down to expand a charge (or a shot's tracking points), up to collapse it. Gordon's Reloading Tool showed a right arrow to expand (Charlie).

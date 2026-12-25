@@ -206,11 +206,14 @@ public static class Drawing
             case "addcharge":
                 m.AddChargeCommand.Execute(null);
                 return null;
-            case "foldall":   // GMP 1.1.30: the buttons next to "Show in report" (FoldAllCommand / UnfoldAllCommand)
-                m.FoldAllCommand.Execute(null);
+            case "toggleall":   // GMP 1.1.37: the one button next to "Show in report" (ToggleAllCommand: collapse all while any is open)
+                m.ToggleAllCommand.Execute(null);
                 return null;
-            case "unfoldall":
-                m.UnfoldAllCommand.Execute(null);
+            case "collapseall":   // GMP 1.1.37's CollapseAllCommand / ExpandAllCommand (1.1.30's two buttons, now behind the one)
+                m.CollapseAllCommand.Execute(null);
+                return null;
+            case "expandall":
+                m.ExpandAllCommand.Execute(null);
                 return null;
             case "chartmode":   // the Chart sub-tab's mode buttons (v:p, v~p, v, p) and charge buttons: view state, as GMP's
                 if (m.ModeButtons.FirstOrDefault(b => b.Value == r.Item) is not { } mode) return Api.Bad("No such mode.");
@@ -309,6 +312,7 @@ public static class Drawing
         {
             kind = "measurement",
             canEdit = m.CanEdit,
+            allCollapsed = m.AllCollapsed, toggleAllTip = m.ToggleAllTip,   // GMP 1.1.37's ToggleAllButton
             rows = m.Rows.Select((r, i) => Row(m, r, i)),
             menu = Menu(m.MenuFor(null), m),
             modes = m.ModeButtons.Select(b => new { value = b.Value, label = b.Label, selected = b.IsSelected }),

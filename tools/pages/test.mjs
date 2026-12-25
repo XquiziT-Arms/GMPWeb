@@ -3,8 +3,8 @@
 // isolation headers: the service worker adds them) and drives headless Chrome over CDP (as tools/sync/smoke.mjs does):
 //   - the first visit opens with the database the site ships (a tester's Database folder; persistent storage asked
 //     first), never asking for one: its .xml files come, none of its pictures;
-//   - the first validation load, uploaded the way File ▸ Upload does, shows its pressure within 1 % of validation/ref;
-//     saved into the loads folder, and File ▸ Download .grtload gives a copy; the site's files have the server's headers,
+//   - the first validation load, picked the way File ▸ Open from this device does, shows its pressure within 1 % of validation/ref;
+//     saved into the loads folder, and File ▸ Save a copy to this device gives a copy (and Share…, a wrong file's notice); the site's files have the server's headers,
 //     and come with the cache full too (a quota of 1 MB);
 //   - the "User verified values" note on that load and on a new load once its three components are picked, off with its
 //     Don't show this again, on and off in the View menu;
@@ -446,7 +446,7 @@ async function chrome() {
         `chrome: the shipped database's .xml files came (${xml.length}), none of its ${PICTURES.length} pictures`, JSON.stringify([xml, pictureRequests().slice(0, 5)]));
     }
 
-    // the load, uploaded as File ▸ Upload does
+    // the load, picked as File ▸ Open from this device does
     await tab.setFile("#upload", loadFile);
     const st = await tab.until(STATE, 60, "the uploaded load's results");
     const off = Math.abs(bar(st.p) - bar(ref.MaxPressure)) / bar(ref.MaxPressure);
@@ -554,13 +554,83 @@ async function chrome() {
       await tab.eval(`document.querySelectorAll("#notices .notice").forEach(n => n.remove()); return true;`);
     } catch (e) { bad(`chrome: instant feedback: ${e.message}`); }
 
-    // saved into the loads folder; File ▸ Download .grtload keeps a copy on the computer
+    // a load file to and from the device: File's items, the picker's name check, Share where the browser takes a file
+    const FILE_ITEMS = `document.body.click(); document.querySelector('#menus > button[data-menu="Menu_File"]').click();
+      const t = [...document.querySelectorAll(".popup:not(.sub) > button .text")].map(e => e.textContent); document.body.click(); return t;`;
+    const STUB = can => `window.__shared = []; window.__shareError = null;
+      Object.defineProperty(navigator, "canShare", { configurable: true, value: () => ${can} });
+      Object.defineProperty(navigator, "share", { configurable: true, value: async d => {
+        window.__shared.push(d.files.map(f => ({ name: f.name, size: f.size })));
+        if (window.__shareError) throw new DOMException("test", window.__shareError); } }); return true;`;
+    const NOTICES = `return [...document.querySelectorAll("#notices .notice")].map(n => n.innerText);`;
+    const NO_NOTICES = `document.querySelectorAll("#notices .notice").forEach(n => n.remove()); return true;`;
+    try {
+      await tab.eval(STUB(true));
+      const items = await tab.eval(FILE_ITEMS);
+      const at = t => items.indexOf(t);
+      check(at("Open from this device…") >= 0 && items[at("Open from this device…") - 1]?.startsWith("Open")
+        && at("Save a copy to this device") >= 0 && items[at("Share…") - 1] === "Save a copy to this device"
+        && !items.some(t => /^(Upload|Download) \.grtload/.test(t)), "chrome: File has Open from this device under Open, Save a copy and Share", items.join(" | "));
+      check(await tab.eval(`return !document.getElementById("upload").hasAttribute("accept");`), "chrome: the file picker greys out no file (no accept filter)");
+
+      const wrongFile = join(TMP, "not a load.txt");
+      writeFileSync(wrongFile, "not a load");
+      const before = await tab.eval(`return GMP.state().id;`);
+      await tab.eval(NO_NOTICES);
+      await tab.setFile("#upload", wrongFile);
+      await tab.until(`return !!document.querySelector("#notices .notice");`, 10, "the wrong file's notice");
+      const said = await tab.eval(NOTICES);
+      await sleep(500);
+      check(said.length === 1 && said[0].includes("not a load.txt") && await tab.eval(`return GMP.state().id;`) === before,
+        "chrome: a picked file that isn't a load gets a notice and no upload", JSON.stringify(said));
+
+      await tab.eval(NO_NOTICES);
+      const share = () => tab.eval(MENU("Menu_File", "Share…"));
+      await share();
+      await tab.until(`return window.__shared.length === 1;`, 30, "the share");
+      const shared = (await tab.eval(`return window.__shared;`))[0];
+      check(shared.length === 1 && shared[0].name === LOAD + ".grtload" && shared[0].size > 1000, "chrome: Share… hands the load file to the share sheet", JSON.stringify(shared));
+      await tab.eval(`window.__shareError = "AbortError"; return true;`);
+      await share();
+      await tab.until(`return window.__shared.length === 2;`, 30, "the cancelled share");
+      await sleep(300);
+      check((await tab.eval(NOTICES)).length === 0, "chrome: a cancelled share says nothing");
+      const downloaded = () => tab.events.filter(m => m.method === "Page.downloadWillBegin").map(m => m.params.suggestedFilename);
+      check(downloaded().length === 0, "chrome: a shared or cancelled file isn't downloaded", downloaded().join(", "));
+      // refused (Chromium on Android): the file is saved instead, with a notice; after a fresh tap at once, and when the
+      // tap is gone after asking for one more
+      for (const [error, tapped] of [["NotAllowedError", true], ["TypeError", true], ["DataError", true], ["NotAllowedError", false]]) {
+        await tab.eval(`window.__shareError = "${error}"; Object.defineProperty(navigator, "userActivation", { configurable: true, value: { isActive: ${tapped} } }); return true;`);
+        await tab.eval(NO_NOTICES);
+        const n = downloaded().length;
+        await share();
+        if (!tapped) {
+          await tab.until(`return !!document.querySelector("dialog.ask[open]");`, 30, "the second tap asked for");
+          await tab.eval(`document.querySelector("dialog.ask[open] .buttons button").click(); return true;`);
+        }
+        await tab.until(`return !!document.querySelector("#notices .notice");`, 30, "the refused share's notice");
+        for (let i = 0; i < 100 && downloaded().length === n; i++) await sleep(100);
+        await sleep(300);
+        const note = await tab.eval(NOTICES), got = downloaded().slice(n);
+        check(got.length === 1 && got[0] === LOAD + ".grtload" && note.length === 1 && note[0].includes("Saved to Downloads"),
+          `chrome: a share refused with ${error}${tapped ? "" : " after the tap is gone"} saves the file and says so`, JSON.stringify([got, note]));
+      }
+      await tab.eval(`delete navigator.userActivation; return true;`);
+      await tab.eval(NO_NOTICES);
+      // the files saved so far out of the way of Save a copy's check below
+      for (const f of readdirSync(downloads)) rmSync(join(downloads, f), { force: true });
+      await tab.eval(STUB(false));
+      check(!(await tab.eval(FILE_ITEMS)).includes("Share…"), "chrome: no Share… where the browser can't share a file");
+    } catch (e) { bad(`chrome: files to and from the device: ${e.message}`); }
+
+    // saved into the loads folder; File ▸ Save a copy to this device keeps a copy on the computer
     await tab.eval(`await GMP.change("save", { name: ${JSON.stringify(LOAD + ".grtload")} }); return true;`);
-    await tab.eval(`location.href = "api/s/" + GMP.state().id + "/download"; return true;`);
+    const earlier = tab.events.length;
+    await tab.eval(MENU("Menu_File", "Save a copy to this device"));
     let got = null;
     for (let i = 0; i < 100 && !got; i++) { got = readdirSync(downloads).find(f => f.endsWith(".grtload")); if (!got) await sleep(200); }
-    const named = tab.events.find(m => m.method === "Page.downloadWillBegin")?.params.suggestedFilename;
-    check(got && statSync(join(downloads, got)).size > 1000 && named === LOAD + ".grtload", `chrome: Download .grtload gives ${got ?? "no file"} (named ${named})`);
+    const named = tab.events.slice(earlier).find(m => m.method === "Page.downloadWillBegin")?.params.suggestedFilename;
+    check(got && statSync(join(downloads, got)).size > 1000 && named === LOAD + ".grtload", `chrome: Save a copy to this device gives ${got ?? "no file"} (named ${named})`);
     check(await tab.eval(`return location.pathname.endsWith("/browser/") && !!window.GMP;`), "chrome: the page stays after the download");
 
     // File ▸ Save's first save in this browser says once where the load is kept (GMP's Web_StoredHere + Web_OtherDevice)

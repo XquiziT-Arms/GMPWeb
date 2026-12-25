@@ -27,8 +27,10 @@ public static class ApiMap
         "Meas_Expand", "Meas_Collapse", "Cmd_New", "Group_caliber", "Group_projectile", "Group_propellant",
         "Web_ClipboardRefused", "Web_EmptyState", "Web_LoadsList", "Web_Open", "Web_Upload", "Web_SplitterTip", "Web_AllDiameters",
         "Web_DiameterNow", "Db_NoteTitle", "Db_NoteCaseVolume", "Db_AskCaseVolume", "Db_NoteProjectileLength", "Db_AskProjectileLength", "Db_Yes", "Db_No", "Db_DontShowWarning", "Web_Units", "Web_ReportDesign", "Web_Sort",
-        "Web_NotOnWebYet", "Web_AddTab", "Web_TabTitle", "Web_TabItems", "Web_Mine", "Web_UploadLoad", "Web_LoadsFolderMenu",
-        "Web_DownloadLoad", "Web_StoredHere", "Web_SecCompact", "Web_SecCaliberGun", "Web_SecProjectilePropellant", "Web_Menu", "Web_Toolbar",
+        "Web_NotOnWebYet", "Web_AddTab", "Web_TabTitle", "Web_TabItems", "Web_Mine", "Web_LoadsFolderMenu",
+        "Web_StoredHere",
+        // Open from this device's answer to a file that isn't a load
+        "Error_NotALoad", "Web_SecCompact", "Web_SecCaliberGun", "Web_SecProjectilePropellant", "Web_Menu", "Web_Toolbar",
         // the toolbar's Model button's words and tip
         "Model_ButtonGordons", "Model_ButtonKolbe", "Model_TipGordons", "Model_TipKolbe",
         // the Model panel
@@ -49,8 +51,8 @@ public static class ApiMap
         "Results_Caution", "Appendix_Close",
         // the toolbar drawing button's tip while the drawing pane's Chamber tab is picked (GMP 1.1.10, DrawingTip)
         "Drawing_Chamber",
-        // the Measurement tab's fold / unfold all buttons (GMP 1.1.30)
-        "Meas_FoldAll", "Meas_UnfoldAll",
+        // the Measurement tab's collapse / expand all button (GMP 1.1.30, one button since 1.1.37)
+        "Meas_CollapseAll", "Meas_ExpandAll",
     };
 
     // MenuModel.ToJson without texts (the page has them in texts, in the GUI language): parsed once, a JsonElement
@@ -129,7 +131,9 @@ public static class ApiMap
             keysOnly = KeysOnly,
             texts = Strings.English().Keys.Where(k => k.StartsWith("Menu_") || k.StartsWith("Cmd_") || k.StartsWith("Units_") || k.StartsWith("Panel_"))
                 .Concat(PageTexts).Distinct().ToDictionary(k => k, k => (string?)Strings.Get(k))
-                .Concat(NewPageTexts.Select(k => KeyValuePair.Create(k, Strings.Find(k)))).ToDictionary(e => e.Key, e => e.Value),
+                .Concat(NewPageTexts.Select(k => KeyValuePair.Create(k, Strings.Find(k))))
+                .Concat(WebStrings.Keys.Select(k => KeyValuePair.Create(k, (string?)WebStrings.Get(k, st.Languages.Running))))
+                .ToDictionary(e => e.Key, e => e.Value),
         });
 
         LoadApi.Map(api, st);          // open, edit, pick, save, download: the load screen

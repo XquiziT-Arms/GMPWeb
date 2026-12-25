@@ -443,10 +443,13 @@
   }
 
   // GMP's tab header band: the bold title box, the gallery's item count, "Show in report"
+  // The title box is GMP's AppendixTitleBox (every appendix tab, the Shot group tab's too since GMP 1.1.28): Enter or
+  // leaving the box writes the title (change), Esc puts the stored one back
   function page(s, t, d) {
     const bar = el("div", { class: "tabbar" },
-      el("input", { type: "text", value: t.title, class: "title", "aria-label": GMP.T("Web_TabTitle", "Tab title"), disabled: !!s.tabs.locked || d?.kind === "shotgroup",
-        onchange: e => tab("title", { tab: t.id, text: e.target.value }) }),
+      el("input", { type: "text", value: t.title, class: "title", "aria-label": GMP.T("Web_TabTitle", "Tab title"), disabled: !!s.tabs.locked,
+        onchange: e => tab("title", { tab: t.id, text: e.target.value }),
+        onkeydown: e => { if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); e.target.value = t.title; e.target.blur(); } } }),
       d?.kind === "gallery" ? el("span", { class: "count", title: GMP.T("Web_TabItems", "Items in this tab") }, String(d.cards.length)) : null,
       el("label", {}, el("input", { type: "checkbox", checked: t.showInReport, onchange: e => tab("report", { tab: t.id, on: e.target.checked }) }), " Show in report"),
       // GMP's NoteTabView button (Appendix_ShowAsDoku): the note as a doku page in the preview window (js/dokuwin.js)

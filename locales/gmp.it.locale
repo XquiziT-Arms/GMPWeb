@@ -1062,12 +1062,17 @@
  <constant name="GMP_Find.kTitle" value="Trova/Sostituisci" edited="false" />
  <constant name="GMP_Flag.kBnp1FastPowder" value="Modello Kolbe: questa polvere è più veloce della vivacità 125. Il modello Kolbe non è considerato adatto alle polveri veloci da carabina o da pistola, quindi usate questi risultati con cautela." edited="false" />
  <constant name="GMP_Flag.kBnp1TimedOut" value="Il proiettile non ha lasciato la canna (limite di tempo Kolbe)" edited="false" />
+ <constant name="GMP_Flag.kCompressedCharge" value="Carica compressa: il rapporto di riempimento supera il 103 %25." edited="false" />
+ <constant name="GMP_Flag.kFrictionTooLow" value="L'energia di attrito risulta inferiore a zero, quindi questi dati non sono coerenti tra loro. Controlla i dati di palla, canna e polvere." edited="false" />
  <constant name="GMP_Flag.kGuidedSeatingDepthTooSmall" value="Il proiettile è inserito troppo poco nel bossolo per essere guidato!" edited="false" />
+ <constant name="GMP_Flag.kImpossibleFill" value="Un rapporto di riempimento del 115 %25 o più difficilmente entra nel bossolo." edited="false" />
  <constant name="GMP_Flag.kNoBurnoutInBarrel" value="Il propellente non brucia completamente nella canna." edited="false" />
+ <constant name="GMP_Flag.kPoorBurn" value="Meno dell'85 %25 della polvere brucia prima che la palla lasci la canna." edited="false" />
  <constant name="GMP_Flag.kPressureNearMax" value="Pressione di esercizio vicina alla pressione massima consentita dei gas! Attenzione, rischio di sovrappressione a causa delle tolleranze!" edited="false" />
  <constant name="GMP_Flag.kPressureOverMax" value="ATTENZIONE SOVRAPPRESSIONE! Questa carica è pericolosa! NON usare!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Carica di propellente troppo alta per il volume del bossolo." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Carica di propellente troppo piccola." edited="false" />
+ <constant name="GMP_Flag.kShotShell" value="Le cartucce a pallini sono sperimentali in questo modello. Usa questi risultati con cautela." edited="false" />
  <constant name="GMP_Flag.kSpeedAhead" value="Il tuo fucile è più veloce del modello di {0} {1} ({2}%25) a {3} {4}, le cariche delle tue serie misurate, quindi la pressione reale è probabilmente più alta di quella indicata. Calibra la polvere prima di fidarti di questo valore." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="I dati di input non sono validi; nessun risultato." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="La pressione è fuori intervallo; nessun risultato." edited="false" />

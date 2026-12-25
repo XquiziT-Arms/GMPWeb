@@ -1062,12 +1062,17 @@
  <constant name="GMP_Find.kTitle" value="Hľadať/Nahradiť" edited="false" />
  <constant name="GMP_Flag.kBnp1FastPowder" value="Model Kolbe: tento prach je rýchlejší ako živosť 125. Model Kolbe sa nepovažuje za vhodný pre rýchle puškové ani pištoľové prachy, s týmito výsledkami preto zaobchádzajte opatrne." edited="false" />
  <constant name="GMP_Flag.kBnp1TimedOut" value="Strela neopustila hlaveň (časový limit Kolbe)" edited="false" />
+ <constant name="GMP_Flag.kCompressedCharge" value="Stlačená náplň: plnenie je nad 103 %25." edited="false" />
+ <constant name="GMP_Flag.kFrictionTooLow" value="Trecia energia vychádza pod nulou, tieto vstupy k sebe teda nesedia. Skontrolujte údaje o strele, hlavni a pušnom prachu." edited="false" />
  <constant name="GMP_Flag.kGuidedSeatingDepthTooSmall" value="Strela je v nábojnici osadená príliš plytko na to, aby bola vedená!" edited="false" />
+ <constant name="GMP_Flag.kImpossibleFill" value="Plnenie 115 %25 alebo viac sa do nábojnice sotva zmestí." edited="false" />
  <constant name="GMP_Flag.kNoBurnoutInBarrel" value="Pušný prach v hlavni úplne nezhorí." edited="false" />
+ <constant name="GMP_Flag.kPoorBurn" value="Menej než 85 %25 pušného prachu zhorí skôr, ako strela opustí hlaveň." edited="false" />
  <constant name="GMP_Flag.kPressureNearMax" value="Pracovný tlak je blízko maximálneho prípustného tlaku plynov! Pozor, kvôli toleranciám hrozí riziko pretlaku!" edited="false" />
  <constant name="GMP_Flag.kPressureOverMax" value="POZOR PRETLAK! Táto nálož je nebezpečná! NEPOUŽÍVAJTE ju!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Náplň pušného prachu je príliš veľká pre objem nábojnice." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Náplň pušného prachu je príliš malá." edited="false" />
+ <constant name="GMP_Flag.kShotShell" value="Brokové náboje sú v tomto modeli experimentálne. Používajte tieto výsledky opatrne." edited="false" />
  <constant name="GMP_Flag.kSpeedAhead" value="Vaša puška je o {0} {1} ({2} %25) rýchlejšia než model pri {3} {4}, čo sú nálože vašich nameraných sérií, takže skutočný tlak je pravdepodobne vyšší, než je zobrazený. Skôr než tomuto údaju uveríte, nakalibrujte prach." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="Vstupné údaje sú neplatné; žiadny výsledok." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="Tlak je mimo rozsahu; žiadny výsledok." edited="false" />

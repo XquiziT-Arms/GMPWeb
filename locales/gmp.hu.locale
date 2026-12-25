@@ -1062,12 +1062,17 @@
  <constant name="GMP_Find.kTitle" value="Keresés/csere" edited="false" />
  <constant name="GMP_Flag.kBnp1FastPowder" value="Kolbe modell: ez a lőpor gyorsabb a 125-ös élénkségnél. A Kolbe modell nem tekinthető alkalmasnak gyors puska- vagy pisztolylőporokhoz, ezért ezeket az eredményeket óvatosan használja." edited="false" />
  <constant name="GMP_Flag.kBnp1TimedOut" value="A lövedék nem hagyta el a csövet (Kolbe időkorlát)" edited="false" />
+ <constant name="GMP_Flag.kCompressedCharge" value="Tömörített töltet: a töltési arány 103 %25 fölött van." edited="false" />
+ <constant name="GMP_Flag.kFrictionTooLow" value="A súrlódási energia nulla alá esik, így ezek a bemenetek nem illenek össze. Ellenőrizze a lövedék, a cső és a lőpor adatait." edited="false" />
  <constant name="GMP_Flag.kGuidedSeatingDepthTooSmall" value="A lövedék túl sekélyen ül a hüvelyben ahhoz, hogy vezetve legyen!" edited="false" />
+ <constant name="GMP_Flag.kImpossibleFill" value="A 115 %25-os vagy nagyobb töltési arány aligha fér el a hüvelyben." edited="false" />
  <constant name="GMP_Flag.kNoBurnoutInBarrel" value="A lőpor nem ég el teljesen a csőben." edited="false" />
+ <constant name="GMP_Flag.kPoorBurn" value="A lőpor kevesebb mint 85 %25-a ég el, mielőtt a lövedék elhagyja a csövet." edited="false" />
  <constant name="GMP_Flag.kPressureNearMax" value="A munkanyomás közel van a megengedett maximális gáznyomáshoz! Vigyázat, a tűrések miatt túlnyomás veszélye áll fenn!" edited="false" />
  <constant name="GMP_Flag.kPressureOverMax" value="FIGYELEM, TÚLNYOMÁS! Ez a lőporadag veszélyes! NE használja!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="A lőporadag túl nagy a hüvelytérfogathoz." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="A lőporadag túl kicsi." edited="false" />
+ <constant name="GMP_Flag.kShotShell" value="A sörétes töltények ebben a modellben kísérletiek. Óvatosan használja ezeket az eredményeket." edited="false" />
  <constant name="GMP_Flag.kSpeedAhead" value="Az Ön puskája {0} {1} értékkel ({2}%25) gyorsabb a modellnél {3} {4} adagnál, vagyis a mért sorozatai lőporadagjainál, ezért a valós nyomás valószínűleg nagyobb a kijelzettnél. Kalibrálja a lőport, mielőtt megbízna ebben az értékben." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="A bemeneti adatok érvénytelenek; nincs eredmény." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="A nyomás a tartományon kívül esik; nincs eredmény." edited="false" />

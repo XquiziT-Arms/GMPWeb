@@ -1062,12 +1062,17 @@
  <constant name="GMP_Find.kTitle" value="Finn/erstatt" edited="false" />
  <constant name="GMP_Flag.kBnp1FastPowder" value="Kolbe-modell: dette kruttet er raskere enn livlighet 125. Kolbe-modellen anses ikke som egnet for raskt rifle- eller pistolkrutt, så bruk disse resultatene med forsiktighet." edited="false" />
  <constant name="GMP_Flag.kBnp1TimedOut" value="Kulen forlot ikke løpet (tidsgrense i Kolbe)" edited="false" />
+ <constant name="GMP_Flag.kCompressedCharge" value="Komprimert ladning: fyllingsgraden er over 103 %25." edited="false" />
+ <constant name="GMP_Flag.kFrictionTooLow" value="Friksjonsenergien blir mindre enn null, så disse inndataene passer ikke sammen. Kontroller data for prosjektil, løp og krutt." edited="false" />
  <constant name="GMP_Flag.kGuidedSeatingDepthTooSmall" value="Kulen sitter for grunt i hylsen til å bli styrt!" edited="false" />
+ <constant name="GMP_Flag.kImpossibleFill" value="En fyllingsgrad på 115 %25 eller mer får neppe plass i hylsen." edited="false" />
  <constant name="GMP_Flag.kNoBurnoutInBarrel" value="Kruttet brenner ikke ut i løpet." edited="false" />
+ <constant name="GMP_Flag.kPoorBurn" value="Mindre enn 85 %25 av kruttet brenner før prosjektilet forlater løpet." edited="false" />
  <constant name="GMP_Flag.kPressureNearMax" value="Arbeidstrykket er nær det høyeste tillatte gasstrykket! Forsiktig, det er fare for overtrykk på grunn av toleranser!" edited="false" />
  <constant name="GMP_Flag.kPressureOverMax" value="OBS OVERTRYKK! Denne ladningen er farlig! IKKE bruk den!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Kruttladningen er for høy for hylsevolumet." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Kruttladningen er for liten." edited="false" />
+ <constant name="GMP_Flag.kShotShell" value="Haglpatroner er eksperimentelle i denne modellen. Bruk disse resultatene med forsiktighet." edited="false" />
  <constant name="GMP_Flag.kSpeedAhead" value="Riflen din er {0} {1} ({2} %25) raskere enn modellen ved {3} {4}, ladningene i de målte seriene dine, så det virkelige trykket er sannsynligvis høyere enn vist. Kalibrer kruttet før du stoler på dette tallet." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="Inndataene er ugyldige; ikke noe resultat." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="Trykket er utenfor området; ikke noe resultat." edited="false" />

@@ -1062,12 +1062,17 @@
  <constant name="GMP_Find.kTitle" value="Etsi/korvaa" edited="false" />
  <constant name="GMP_Flag.kBnp1FastPowder" value="Kolbe-malli: tämä ruuti on nopeampi kuin palamisvilkkaus 125. Kolbe-mallia ei pidetä sopivana nopeille kivääri- tai pistooliruuteille, joten käytä näitä tuloksia varoen." edited="false" />
  <constant name="GMP_Flag.kBnp1TimedOut" value="Luoti ei poistunut piipusta (Kolbe:n aikaraja)" edited="false" />
+ <constant name="GMP_Flag.kCompressedCharge" value="Puristettu panos: täyttöaste on yli 103 %25." edited="false" />
+ <constant name="GMP_Flag.kFrictionTooLow" value="Kitkaenergia jää alle nollan, joten nämä syötteet eivät sovi yhteen. Tarkista luodin, piipun ja ruudin tiedot." edited="false" />
  <constant name="GMP_Flag.kGuidedSeatingDepthTooSmall" value="Luoti on hylsyssä liian matalalla ollakseen ohjattu!" edited="false" />
+ <constant name="GMP_Flag.kImpossibleFill" value="Vähintään 115 %25:n täyttöaste tuskin mahtuu hylsyyn." edited="false" />
  <constant name="GMP_Flag.kNoBurnoutInBarrel" value="Ruuti ei pala loppuun piipussa." edited="false" />
+ <constant name="GMP_Flag.kPoorBurn" value="Alle 85 %25 ruudista palaa ennen kuin luoti poistuu piipusta." edited="false" />
  <constant name="GMP_Flag.kPressureNearMax" value="Työpaine lähellä suurinta sallittua kaasunpainetta! Varo, toleranssien vuoksi on ylipaineen vaara!" edited="false" />
  <constant name="GMP_Flag.kPressureOverMax" value="HUOMIO YLIPAINE! Tämä panos on vaarallinen! ÄLÄ käytä!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Ruutipanos on liian suuri hylsyn tilavuuteen nähden." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Ruutipanos on liian pieni." edited="false" />
+ <constant name="GMP_Flag.kShotShell" value="Haulikon patruunat ovat tässä mallissa kokeellisia. Käytä näitä tuloksia varoen." edited="false" />
  <constant name="GMP_Flag.kSpeedAhead" value="Kiväärisi on {0} {1} ({2} %25) mallia nopeampi panoksilla {3} {4}, eli mitattujen sarjojesi panoksilla, joten todellinen paine on todennäköisesti näytettyä korkeampi. Kalibroi ruuti, ennen kuin luotat tähän lukuun." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="Syöttötiedot ovat virheelliset; ei tulosta." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="Paine on alueen ulkopuolella; ei tulosta." edited="false" />

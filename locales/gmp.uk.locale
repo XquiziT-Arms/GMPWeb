@@ -1062,12 +1062,17 @@
  <constant name="GMP_Find.kTitle" value="Знайти/Замінити" edited="false" />
  <constant name="GMP_Flag.kBnp1FastPowder" value="Модель Кольбе: цей порох швидший за живість 125. Модель Кольбе не вважається придатною для швидких гвинтівкових і пістолетних порохів, тому використовуйте ці результати обережно." edited="false" />
  <constant name="GMP_Flag.kBnp1TimedOut" value="Куля не залишила ствол (ліміт часу Кольбе)" edited="false" />
+ <constant name="GMP_Flag.kCompressedCharge" value="Пресований заряд: щільність заряджання понад 103 %25." edited="false" />
+ <constant name="GMP_Flag.kFrictionTooLow" value="Енергія тертя виходить меншою за нуль, отже ці дані не узгоджуються між собою. Перевірте дані кулі, ствола та пороху." edited="false" />
  <constant name="GMP_Flag.kGuidedSeatingDepthTooSmall" value="Куля посаджена в гільзу надто неглибоко, щоб гільза її спрямовувала!" edited="false" />
+ <constant name="GMP_Flag.kImpossibleFill" value="Щільність заряджання 115 %25 і більше навряд чи поміститься в гільзу." edited="false" />
  <constant name="GMP_Flag.kNoBurnoutInBarrel" value="Порох не вигоряє у стволі." edited="false" />
+ <constant name="GMP_Flag.kPoorBurn" value="Менше 85 %25 пороху згорає до того, як куля покине ствол." edited="false" />
  <constant name="GMP_Flag.kPressureNearMax" value="Робочий тиск близький до максимально допустимого тиску газів! Обережно, через допуски існує ризик перевищення тиску!" edited="false" />
  <constant name="GMP_Flag.kPressureOverMax" value="УВАГА, ПЕРЕВИЩЕННЯ ТИСКУ! Цей заряд небезпечний! НЕ використовуйте!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Заряд пороху завеликий для об'єму гільзи." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Заряд пороху замалий." edited="false" />
+ <constant name="GMP_Flag.kShotShell" value="Дробові набої в цій моделі експериментальні. Використовуйте ці результати обережно." edited="false" />
  <constant name="GMP_Flag.kSpeedAhead" value="Ваша гвинтівка на {0} {1} ({2} %25) швидша за модель при {3} {4} — навісках ваших виміряних серій, тому реальний тиск, імовірно, вищий за показаний. Відкалібруйте порох, перш ніж довіряти цьому значенню." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="Вхідні дані невірні; результату немає." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="Тиск поза допустимим діапазоном; результату немає." edited="false" />

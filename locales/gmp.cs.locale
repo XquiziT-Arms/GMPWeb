@@ -1062,12 +1062,17 @@
  <constant name="GMP_Find.kTitle" value="Najít/Nahradit" edited="false" />
  <constant name="GMP_Flag.kBnp1FastPowder" value="Model Kolbe: tento prach je rychlejší než vivacita 125. Model Kolbe se nepovažuje za vhodný pro rychlé puškové ani pistolové prachy, s těmito výsledky proto zacházejte opatrně." edited="false" />
  <constant name="GMP_Flag.kBnp1TimedOut" value="Střela neopustila hlaveň (časový limit Kolbe)" edited="false" />
+ <constant name="GMP_Flag.kCompressedCharge" value="Stlačená náplň: plnění je přes 103 %25." edited="false" />
+ <constant name="GMP_Flag.kFrictionTooLow" value="Třecí energie vychází pod nulou, tyto vstupy k sobě tedy nesedí. Zkontrolujte údaje o střele, hlavni a prachu." edited="false" />
  <constant name="GMP_Flag.kGuidedSeatingDepthTooSmall" value="Střela je v nábojnici usazena příliš mělce, aby byla vedena!" edited="false" />
+ <constant name="GMP_Flag.kImpossibleFill" value="Plnění 115 %25 nebo více se do nábojnice stěží vejde." edited="false" />
  <constant name="GMP_Flag.kNoBurnoutInBarrel" value="Prach v hlavni nevyhoří." edited="false" />
+ <constant name="GMP_Flag.kPoorBurn" value="Méně než 85 %25 prachu shoří dříve, než střela opustí hlaveň." edited="false" />
  <constant name="GMP_Flag.kPressureNearMax" value="Pracovní tlak je blízko maximálního přípustného tlaku plynů! Opatrně, hrozí riziko vysokého tlaku v důsledku tolerancí!" edited="false" />
  <constant name="GMP_Flag.kPressureOverMax" value="POZOR VYSOKÝ TLAK! Tato náplň je nebezpečná! NEPOUŽÍVAT!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Prachová náplň je příliš vysoká pro objem nábojnice." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Prachová náplň je příliš malá." edited="false" />
+ <constant name="GMP_Flag.kShotShell" value="Brokové náboje jsou v tomto modelu experimentální. Používejte tyto výsledky opatrně." edited="false" />
  <constant name="GMP_Flag.kSpeedAhead" value="Vaše puška je o {0} {1} ({2} %25) rychlejší než model při {3} {4}, což jsou navážky vašich naměřených sérií, takže skutečný tlak je pravděpodobně vyšší, než je uvedeno. Než tomuto číslu uvěříte, zkalibrujte prach." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="Vstupní data jsou neplatná; žádný výsledek." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="Tlak je mimo rozsah; žádný výsledek." edited="false" />

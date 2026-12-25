@@ -1062,12 +1062,17 @@
  <constant name="GMP_Find.kTitle" value="찾기/바꾸기" edited="false" />
  <constant name="GMP_Flag.kBnp1FastPowder" value="Kolbe 모델: 이 화약은 활성도 125보다 빠릅니다. Kolbe 모델은 빠른 소총용 또는 권총용 화약에는 적합하지 않은 것으로 간주되므로 이 결과는 신중하게 사용하십시오." edited="false" />
  <constant name="GMP_Flag.kBnp1TimedOut" value="탄두가 총열을 벗어나지 못했습니다(Kolbe 시간 제한)" edited="false" />
+ <constant name="GMP_Flag.kCompressedCharge" value="압축 장약: 장전율이 103 %25를 넘습니다." edited="false" />
+ <constant name="GMP_Flag.kFrictionTooLow" value="마찰 에너지가 0보다 작게 나오므로 이 입력값들이 서로 맞지 않습니다. 탄두, 총열, 화약 데이터를 확인하세요." edited="false" />
  <constant name="GMP_Flag.kGuidedSeatingDepthTooSmall" value="탄두가 탄피에 너무 얕게 들어가 있어 지지되지 않습니다!" edited="false" />
+ <constant name="GMP_Flag.kImpossibleFill" value="장전율 115 %25 이상은 탄피에 거의 들어가지 않습니다." edited="false" />
  <constant name="GMP_Flag.kNoBurnoutInBarrel" value="화약이 총열 안에서 완전히 연소되지 않습니다." edited="false" />
+ <constant name="GMP_Flag.kPoorBurn" value="탄두가 총열을 떠나기 전에 화약의 85 %25 미만만 연소합니다." edited="false" />
  <constant name="GMP_Flag.kPressureNearMax" value="작동 압력이 허용 최대 가스 압력에 가깝습니다! 주의: 공차로 인해 과압의 위험이 있습니다!" edited="false" />
  <constant name="GMP_Flag.kPressureOverMax" value="주의 과압! 이 장약은 위험합니다! 사용하지 마십시오!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="탄피 용적에 비해 장약이 너무 많습니다." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="장약이 너무 적습니다." edited="false" />
+ <constant name="GMP_Flag.kShotShell" value="이 모델에서 산탄 실탄은 실험적입니다. 결과를 주의해서 사용하세요." edited="false" />
  <constant name="GMP_Flag.kSpeedAhead" value="측정한 시리즈의 장약인 {3} {4}에서 소총이 모델보다 {0} {1}({2}%25) 빠르므로, 실제 압력은 표시된 값보다 높을 가능성이 큽니다. 이 수치를 믿기 전에 화약을 보정하세요." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="입력 데이터가 올바르지 않습니다; 결과가 없습니다." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="압력이 범위를 벗어났습니다; 결과가 없습니다." edited="false" />

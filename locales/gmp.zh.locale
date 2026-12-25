@@ -1062,12 +1062,17 @@
  <constant name="GMP_Find.kTitle" value="查找/替换" edited="false" />
  <constant name="GMP_Flag.kBnp1FastPowder" value="Kolbe 模型：此火药的活度高于 125。Kolbe 模型被认为不适用于快速的步枪或手枪火药，因此请谨慎使用这些结果。" edited="false" />
  <constant name="GMP_Flag.kBnp1TimedOut" value="弹头未离开枪管（Kolbe 时间限制）" edited="false" />
+ <constant name="GMP_Flag.kCompressedCharge" value="压缩装药:装填率超过 103 %25。" edited="false" />
+ <constant name="GMP_Flag.kFrictionTooLow" value="摩擦能量小于零,说明这些输入数据互不匹配。请检查弹头、枪管和发射药数据。" edited="false" />
  <constant name="GMP_Flag.kGuidedSeatingDepthTooSmall" value="弹头在弹壳中压入过浅，无法得到导引！" edited="false" />
+ <constant name="GMP_Flag.kImpossibleFill" value="装填率达到 115 %25 或以上,弹壳几乎装不下。" edited="false" />
  <constant name="GMP_Flag.kNoBurnoutInBarrel" value="发射药未在枪管内燃尽。" edited="false" />
+ <constant name="GMP_Flag.kPoorBurn" value="弹头离开枪管前燃烧的发射药不到 85 %25。" edited="false" />
  <constant name="GMP_Flag.kPressureNearMax" value="工作压力接近允许的最大气体压力！请注意，由于公差，存在超压风险！" edited="false" />
  <constant name="GMP_Flag.kPressureOverMax" value="注意，超压！此装药量很危险！请勿使用！" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="发射药装药量对于弹壳容积而言过高。" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="发射药装药量过小。" edited="false" />
+ <constant name="GMP_Flag.kShotShell" value="霰弹在此模型中属于试验性功能。请谨慎使用这些结果。" edited="false" />
  <constant name="GMP_Flag.kSpeedAhead" value="在 {3} {4} (即您已测量各组的装药量) 下，您的步枪比模型快 {0} {1} ({2}%25)，因此实际压力很可能高于显示值。请先校准火药，再相信这个数值。" edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="输入数据无效; 无结果。" edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="压力超出范围; 无结果。" edited="false" />

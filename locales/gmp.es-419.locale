@@ -1062,12 +1062,17 @@
  <constant name="GMP_Find.kTitle" value="Buscar/Reemplazar" edited="false" />
  <constant name="GMP_Flag.kBnp1FastPowder" value="Modelo Kolbe: esta pólvora es más rápida que la vivacidad 125. El modelo Kolbe no se considera adecuado para pólvoras rápidas de rifle o de pistola, así que use estos resultados con cautela." edited="false" />
  <constant name="GMP_Flag.kBnp1TimedOut" value="El proyectil no salió del cañón (límite de tiempo de Kolbe)" edited="false" />
+ <constant name="GMP_Flag.kCompressedCharge" value="Carga comprimida: la relación de llenado supera el 103 %25." edited="false" />
+ <constant name="GMP_Flag.kFrictionTooLow" value="La energía de fricción resulta menor que cero, así que estos datos no encajan entre sí. Revise los datos del proyectil, el cañón y la pólvora." edited="false" />
  <constant name="GMP_Flag.kGuidedSeatingDepthTooSmall" value="¡El proyectil entra demasiado poco en la vaina para quedar guiado!" edited="false" />
+ <constant name="GMP_Flag.kImpossibleFill" value="Una relación de llenado del 115 %25 o más difícilmente cabe en la vaina." edited="false" />
  <constant name="GMP_Flag.kNoBurnoutInBarrel" value="La pólvora no se quema por completo dentro del cañón." edited="false" />
+ <constant name="GMP_Flag.kPoorBurn" value="Menos del 85 %25 de la pólvora se quema antes de que el proyectil salga del cañón." edited="false" />
  <constant name="GMP_Flag.kPressureNearMax" value="¡La presión de trabajo está cerca de la presión máxima de gas permitida! ¡Precaución, existe riesgo de sobrepresión debido a las tolerancias!" edited="false" />
  <constant name="GMP_Flag.kPressureOverMax" value="¡ATENCIÓN, SOBREPRESIÓN! ¡Esta carga es peligrosa! ¡NO la use!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Carga de pólvora demasiado alta para el volumen de la vaina." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Carga de pólvora demasiado pequeña." edited="false" />
+ <constant name="GMP_Flag.kShotShell" value="Los cartuchos de perdigones son experimentales en este modelo. Use estos resultados con precaución." edited="false" />
  <constant name="GMP_Flag.kSpeedAhead" value="Su rifle es {0} {1} ({2} %25) más rápido que el modelo con {3} {4}, las cargas de sus series medidas, así que la presión real probablemente sea más alta que la mostrada. Calibre la pólvora antes de confiar en esta cifra." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="Los datos de entrada no son válidos; sin resultado." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="La presión está fuera de rango; sin resultado." edited="false" />

@@ -1062,12 +1062,17 @@
  <constant name="GMP_Find.kTitle" value="Найти/Заменить" edited="false" />
  <constant name="GMP_Flag.kBnp1FastPowder" value="Модель Колбе: этот порох быстрее живости 125. Модель Колбе не считается подходящей для быстрых винтовочных и пистолетных порохов, поэтому используйте эти результаты с осторожностью." edited="false" />
  <constant name="GMP_Flag.kBnp1TimedOut" value="Пуля не покинула ствол (лимит времени Колбе)" edited="false" />
+ <constant name="GMP_Flag.kCompressedCharge" value="Прессованный заряд: плотность заряжания выше 103 %25." edited="false" />
+ <constant name="GMP_Flag.kFrictionTooLow" value="Энергия трения получается меньше нуля, значит, эти данные не согласуются между собой. Проверьте данные пули, ствола и пороха." edited="false" />
  <constant name="GMP_Flag.kGuidedSeatingDepthTooSmall" value="Пуля посажена в гильзу слишком неглубоко, чтобы гильза её направляла!" edited="false" />
+ <constant name="GMP_Flag.kImpossibleFill" value="Плотность заряжания 115 %25 и более вряд ли поместится в гильзу." edited="false" />
  <constant name="GMP_Flag.kNoBurnoutInBarrel" value="Порох не сгорает полностью в стволе." edited="false" />
+ <constant name="GMP_Flag.kPoorBurn" value="Менее 85 %25 пороха сгорает до того, как пуля покинет ствол." edited="false" />
  <constant name="GMP_Flag.kPressureNearMax" value="Рабочее давление близко к максимально допустимому давлению газов! Осторожно, из-за допусков есть риск превышения давления!" edited="false" />
  <constant name="GMP_Flag.kPressureOverMax" value="ВНИМАНИЕ, ПРЕВЫШЕНИЕ ДАВЛЕНИЯ! Эта навеска опасна! НЕ ИСПОЛЬЗОВАТЬ!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Навеска пороха слишком велика для объёма гильзы." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Навеска пороха слишком мала." edited="false" />
+ <constant name="GMP_Flag.kShotShell" value="Дробовые патроны в этой модели экспериментальны. Используйте эти результаты с осторожностью." edited="false" />
  <constant name="GMP_Flag.kSpeedAhead" value="Ваша винтовка на {0} {1} ({2} %25) быстрее модели при {3} {4} — навесках ваших измеренных серий, поэтому реальное давление, вероятно, выше показанного. Откалибруйте порох, прежде чем доверять этому значению." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="Входные данные недопустимы; результата нет." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="Давление вне допустимого диапазона; результата нет." edited="false" />

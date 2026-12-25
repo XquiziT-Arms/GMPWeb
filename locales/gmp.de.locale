@@ -1062,12 +1062,17 @@
  <constant name="GMP_Find.kTitle" value="Suchen/Ersetzen" edited="false" />
  <constant name="GMP_Flag.kBnp1FastPowder" value="Kolbe-Modell: Dieses Pulver ist schneller als Vivazität 125. Das Kolbe-Modell gilt als nicht geeignet für schnelle Büchsen- oder Pistolenpulver, verwenden Sie diese Ergebnisse daher mit Vorsicht." edited="false" />
  <constant name="GMP_Flag.kBnp1TimedOut" value="Das Geschoss hat den Lauf nicht verlassen (Kolbe-Zeitlimit)" edited="false" />
+ <constant name="GMP_Flag.kCompressedCharge" value="Komprimierte Ladung: Die Füllung liegt über 103 %25." edited="false" />
+ <constant name="GMP_Flag.kFrictionTooLow" value="Die Reibungsenergie ist kleiner als null, die Eingaben passen also nicht zusammen. Prüfen Sie die Geschoss-, Lauf- und Pulverdaten." edited="false" />
  <constant name="GMP_Flag.kGuidedSeatingDepthTooSmall" value="Das Geschoss sitzt nicht tief genug in der Hülse, um geführt zu werden!" edited="false" />
+ <constant name="GMP_Flag.kImpossibleFill" value="Eine Füllung von 115 %25 oder mehr passt kaum in die Hülse." edited="false" />
  <constant name="GMP_Flag.kNoBurnoutInBarrel" value="Die Treibladung brennt im Lauf nicht vollständig ab." edited="false" />
+ <constant name="GMP_Flag.kPoorBurn" value="Weniger als 85 %25 des Pulvers verbrennen, bevor das Geschoss den Lauf verlässt." edited="false" />
  <constant name="GMP_Flag.kPressureNearMax" value="Arbeitsdruck nahe am maximal zulässigen Gasdruck! Vorsicht, durch Toleranzen besteht die Gefahr eines Überdrucks!" edited="false" />
  <constant name="GMP_Flag.kPressureOverMax" value="ACHTUNG ÜBERDRUCK! Diese Ladung ist gefährlich! NICHT verwenden!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Treibladungsmasse zu groß für das Hülsenvolumen." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Treibladungsmasse zu klein." edited="false" />
+ <constant name="GMP_Flag.kShotShell" value="Schrotpatronen sind in diesem Modell experimentell. Verwenden Sie diese Ergebnisse mit Vorsicht." edited="false" />
  <constant name="GMP_Flag.kSpeedAhead" value="Ihr Gewehr ist bei {3} {4}, den Ladungen Ihrer gemessenen Serien, um {0} {1} ({2} %25) schneller als das Modell, daher ist der tatsächliche Druck wahrscheinlich höher als angezeigt. Kalibrieren Sie das Pulver, bevor Sie diesem Wert trauen." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="Die Eingabedaten sind ungültig; kein Ergebnis." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="Der Druck liegt außerhalb des Bereichs; kein Ergebnis." edited="false" />

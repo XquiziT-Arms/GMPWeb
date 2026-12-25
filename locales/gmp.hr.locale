@@ -1062,12 +1062,17 @@
  <constant name="GMP_Find.kTitle" value="Pronađi/zamijeni" edited="false" />
  <constant name="GMP_Flag.kBnp1FastPowder" value="Kolbe model: ovaj barut je brži od živosti 125. Kolbe model ne smatra se prikladnim za brze puščane ili pištoljske barute, pa ove rezultate koristite oprezno." edited="false" />
  <constant name="GMP_Flag.kBnp1TimedOut" value="Zrno nije napustilo cijev (Kolbe vremensko ograničenje)" edited="false" />
+ <constant name="GMP_Flag.kCompressedCharge" value="Komprimirano punjenje: omjer punjenja je iznad 103 %25." edited="false" />
+ <constant name="GMP_Flag.kFrictionTooLow" value="Energija trenja ispada manja od nule, pa ovi ulazni podaci ne odgovaraju jedni drugima. Provjerite podatke o zrnu, cijevi i barutu." edited="false" />
  <constant name="GMP_Flag.kGuidedSeatingDepthTooSmall" value="Zrno je u čahuri usađeno preplitko da bi bilo vođeno!" edited="false" />
+ <constant name="GMP_Flag.kImpossibleFill" value="Omjer punjenja od 115 %25 ili više teško će stati u čahuru." edited="false" />
  <constant name="GMP_Flag.kNoBurnoutInBarrel" value="Barut ne izgara do kraja u cijevi." edited="false" />
+ <constant name="GMP_Flag.kPoorBurn" value="Manje od 85 %25 baruta izgori prije nego što zrno napusti cijev." edited="false" />
  <constant name="GMP_Flag.kPressureNearMax" value="Radni tlak blizu najvećeg dopuštenog tlaka plina! Oprez, zbog tolerancija postoji opasnost od prekomjernog tlaka!" edited="false" />
  <constant name="GMP_Flag.kPressureOverMax" value="PAŽNJA, PREKOMJERNI TLAK! Ovo je punjenje opasno! NE KORISTITE ga!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Količina baruta je prevelika za volumen čahure." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Količina baruta je premala." edited="false" />
+ <constant name="GMP_Flag.kShotShell" value="Sačmeni naboji su u ovom modelu eksperimentalni. Koristite ove rezultate oprezno." edited="false" />
  <constant name="GMP_Flag.kSpeedAhead" value="Vaša je puška {0} {1} ({2} %25) brža od modela pri {3} {4}, punjenjima vaših izmjerenih serija, pa je stvarni tlak vjerojatno viši od prikazanog. Kalibrirajte barut prije nego što povjerujete ovoj vrijednosti." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="Ulazni podaci nisu valjani; nema rezultata." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="Tlak je izvan raspona; nema rezultata." edited="false" />

@@ -1062,12 +1062,17 @@
  <constant name="GMP_Find.kTitle" value="Căutare/înlocuire" edited="false" />
  <constant name="GMP_Flag.kBnp1FastPowder" value="Model Kolbe: această pulbere este mai rapidă decât vivacitatea 125. Modelul Kolbe nu este considerat potrivit pentru pulberile rapide de pușcă sau de pistol, așa că folosiți aceste rezultate cu prudență." edited="false" />
  <constant name="GMP_Flag.kBnp1TimedOut" value="Proiectilul nu a părăsit țeava (limită de timp Kolbe)" edited="false" />
+ <constant name="GMP_Flag.kCompressedCharge" value="Încărcătură comprimată: gradul de umplere depășește 103 %25." edited="false" />
+ <constant name="GMP_Flag.kFrictionTooLow" value="Energia de frecare iese sub zero, deci aceste date nu se potrivesc între ele. Verificați datele glonțului, țevii și pulberii." edited="false" />
  <constant name="GMP_Flag.kGuidedSeatingDepthTooSmall" value="Proiectilul este așezat prea puțin adânc în tub pentru a fi ghidat!" edited="false" />
+ <constant name="GMP_Flag.kImpossibleFill" value="Un grad de umplere de 115 %25 sau mai mult cu greu încape în tub." edited="false" />
  <constant name="GMP_Flag.kNoBurnoutInBarrel" value="Pulberea nu arde complet în țeavă." edited="false" />
+ <constant name="GMP_Flag.kPoorBurn" value="Mai puțin de 85 %25 din pulbere arde înainte ca glonțul să părăsească țeava." edited="false" />
  <constant name="GMP_Flag.kPressureNearMax" value="Presiunea de lucru este apropiată de presiunea maximă admisă a gazelor! Atenție, există risc de suprapresiune din cauza toleranțelor!" edited="false" />
  <constant name="GMP_Flag.kPressureOverMax" value="ATENȚIE, SUPRAPRESIUNE! Această încărcătură este periculoasă! NU o utilizați!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Încărcătura de pulbere este prea mare pentru volumul tubului." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Încărcătura de pulbere este prea mică." edited="false" />
+ <constant name="GMP_Flag.kShotShell" value="Cartușele cu alice sunt experimentale în acest model. Folosiți aceste rezultate cu grijă." edited="false" />
  <constant name="GMP_Flag.kSpeedAhead" value="Arma dumneavoastră este cu {0} {1} ({2}%25) mai rapidă decât modelul la {3} {4}, încărcăturile seriilor dumneavoastră măsurate, așa că presiunea reală este probabil mai mare decât cea afișată. Calibrați pulberea înainte de a avea încredere în această valoare." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="Datele de intrare sunt nevalide; niciun rezultat." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="Presiunea este în afara intervalului; niciun rezultat." edited="false" />

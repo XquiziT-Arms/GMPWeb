@@ -1062,12 +1062,17 @@
  <constant name="GMP_Find.kTitle" value="Soek/vervang" edited="false" />
  <constant name="GMP_Flag.kBnp1FastPowder" value="Kolbe model: hierdie kruit is vinniger as vivasiteit 125. Die Kolbe model word nie as geskik beskou vir vinnige geweer- of pistoolkruit nie, gebruik hierdie resultate dus met omsigtigheid." edited="false" />
  <constant name="GMP_Flag.kBnp1TimedOut" value="Projektiel het nie die loop verlaat nie (Kolbe tydlimiet)" edited="false" />
+ <constant name="GMP_Flag.kCompressedCharge" value="Saamgeperste lading: die vullingsverhouding is meer as 103 %25." edited="false" />
+ <constant name="GMP_Flag.kFrictionTooLow" value="Die wrywingsenergie is kleiner as nul, dus pas hierdie insette nie bymekaar nie. Kontroleer die koeël-, loop- en kruitdata." edited="false" />
  <constant name="GMP_Flag.kGuidedSeatingDepthTooSmall" value="Die koeël sit te vlak in die dop om gelei te word!" edited="false" />
+ <constant name="GMP_Flag.kImpossibleFill" value="'n Vullingsverhouding van 115 %25 of meer sal skaars in die dop pas." edited="false" />
  <constant name="GMP_Flag.kNoBurnoutInBarrel" value="Die dryfmiddel brand nie in die loop uit nie." edited="false" />
+ <constant name="GMP_Flag.kPoorBurn" value="Minder as 85 %25 van die kruit brand voordat die koeël die loop verlaat." edited="false" />
  <constant name="GMP_Flag.kPressureNearMax" value="Werksdruk naby aan die maksimum toelaatbare gasdruk! Wees versigtig, daar is 'n risiko van oordruk weens toleransies!" edited="false" />
  <constant name="GMP_Flag.kPressureOverMax" value="AANDAG OORDRUK! Hierdie lading is gevaarlik! MOENIE gebruik NIE!" edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooHigh" value="Dryfmiddellading te hoog vir die dopvolume." edited="false" />
  <constant name="GMP_Flag.kPropellantChargeTooSmall" value="Dryfmiddellading te klein." edited="false" />
+ <constant name="GMP_Flag.kShotShell" value="Haelpatrone is eksperimenteel in hierdie model. Gebruik hierdie resultate versigtig." edited="false" />
  <constant name="GMP_Flag.kSpeedAhead" value="Jou geweer is {0} {1} ({2}%25) vinniger as die model by {3} {4}, die ladings van jou gemete reekse, dus is die werklike druk waarskynlik hoër as wat gewys word. Kalibreer die kruit voordat jy hierdie syfer vertrou." edited="false" />
  <constant name="GMP_Flag.kinvalidData" value="Die invoerdata is ongeldig; geen resultaat." edited="false" />
  <constant name="GMP_Flag.kinvalidPressure" value="Die druk is buite bereik; geen resultaat." edited="false" />

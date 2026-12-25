@@ -351,7 +351,7 @@
   };
   const icon = kind => sv("svg", { viewBox: "0 0 24 24", class: "ticon", "aria-hidden": "true" }, sv("path", { d: ICONS[kind] || ICONS.placeholder, "fill-rule": "evenodd" }));
   // actions that leave the results as they are: no dimmed "working" look while they are out
-  const QUIET = new Set(["select", "move", "add", "close", "title", "report", "note", "toggle", "toggleall", "collapseall", "expandall", "chartmode", "chartfocus"]);
+  const QUIET = new Set(["select", "move", "add", "close", "title", "report", "note", "toggle", "showshots", "showsummary", "toggleall", "collapseall", "expandall", "chartmode", "chartfocus"]);
   const tab = (action, body, predict) => change("tab", { action, ...body }, { recalc: !QUIET.has(action), predict });
 
   // The strip's guesses (GMP.change's predict), drawn at once and over each render until the answer is shown: they change
@@ -614,6 +614,11 @@
           el("td", {}, el("div", { class: "cell" }, add("Charge", "Add a charge", () => tab("addcharge", { tab: t.id }), d.canEdit))), el("td"), el("td"), menuBtn);
       if (r.kind === "Diagram")   // GMP's tracking diagram across the table, 300 px tall (js/track-diagram.js)
         return tr(el("td", { colspan: 4, class: "diag" }, GMP.trackRow(s, t, r)), menuBtn);
+      // the row menu's "Show shots" and "Show summary" as two chips under the charge's name (the menu alone is easily missed)
+      const chip = (what, on, label, tip) => el("button", { class: "chip", "data-key": `chip:${t.id}:${r.i}:${what}`, "data-chip": what, "aria-pressed": String(on), title: tip,
+        onclick: () => tab(what, { tab: t.id, row: r.i }) }, label);
+      const c = r.chips;
+      const chips = c && el("div", { class: "chips" }, chip("showshots", c.shots, GMP.T("Sg_Shots", "Shots"), c.shotsTip), chip("showsummary", c.summary, GMP.T("Web_Summary", "Summary"), c.summaryTip));
       const name = el("td", { class: "prop" }, el("div", { class: "cell" },
         r.toggle ? el("button", { class: "flat tog", title: r.toggleTip || null, "aria-label": r.toggleTip || null, onclick: () => tab("toggle", { tab: t.id, row: r.i }) }, r.expanded ? "▴" : "▾")   /* GMP 1.1.37: the way the lines will go */ : el("span", { class: "tog" }),
         kind === "shot" && el("i", { class: "shotmark", title: r.excluded ? "Excluded shot" : "Shot" }),
@@ -621,7 +626,7 @@
             r.menuItems.map(m => el("option", { value: m, selected: m === r.menuValue }, m)))
           : r.editable.includes("Name") ? [pen(), el("input", { type: "text", value: r.editText.Name ?? r.property, spellcheck: "false", title: r.property || null,
               onchange: e => tab("cell", { tab: t.id, row: r.i, field: "Name", text: e.target.value }) })]
-          : el("span", { class: "txt", title: r.property || null }, r.property)));
+          : el("span", { class: "txt", title: r.property || null }, r.property)), chips);
       // GMP: "+ Shot" sits at the left of the charge row's pressure column
       const shot = r.canAddShot ? add("Shot", "Add a shot", () => tab("addshot", { tab: t.id, row: r.i }), d.canEdit) : null;
       return tr(name, cell(r, "Value", r.value, "num"), cell(r, "Pressure", r.pressure, "num", shot), cell(r, "Note", r.note, "note"), menuBtn);

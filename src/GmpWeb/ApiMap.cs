@@ -20,7 +20,7 @@ public static class ApiMap
     {
         "Preview_Close", "Rd_Search", "Leak_DeleteYes", "Leak_DeleteConfirm", "Field_ChangeUnit", "Field_Unlock_Tip", "Report_Back", "Report_Forward", "Report_Home",
         "Help_Search", "Help_SearchNone", "Report_SavePdf", "Report_Print", "Help_CopyPage","Assist_Ps_Select", "Title_Project", "Db_Unavailable", "Chart_ByTravel", "Chart_ByTime", "Rd_PropellantChart",
-        "PropChart_Model", "PropChart_TempDeviation", "Ladder_OrderToggle", "Tab_Results", "Cd_TabCartridge", "Cd_TabChamber",
+        "PropChart_Model", "PropChart_TempDeviation", "Ladder_OrderToggle", "Tab_Results", "Cd_TabCartridge", "Cd_TabChamber", "Sg_Shots",
         "Field_Measure_Tip", "Field_Measure_TipEntered", "Field_Measure_TipVerified",
         // The grid colours' meanings (screen readers only); the page's own words in the GUI language
         "Field_Tone_Danger", "Field_Tone_Good", "Field_Tone_Dim", "Field_Tone_Muted", "Field_Tone_Derived",

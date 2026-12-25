@@ -144,10 +144,12 @@
     document.addEventListener("keydown", onKey);
     document.addEventListener("paste", onPaste);
 
-    // GMP's drop on the window's picture field (ShotGroupWindow.OnDrop; the Shot group tab has none): a .shotgroup file is
-    // opened through the Open action (GMP's unsaved question first), any other file is read as the target's picture; files only
-    // (the rows are built before the dialog mounts them, so the window test waits for the event)
-    const files = e => d.closest("dialog") && [...(e.dataTransfer?.types ?? [])].includes("Files");
+    // GMP's drop on the picture field (ShotGroupPanel.OnDrop, the window's and since GMP 1.1.32 the Shot group tab's): any
+    // other file is read as the target's picture; a .shotgroup file is opened through the Open action in the window (GMP's
+    // unsaved question first) and left alone on the tab (GMP's OpenDroppedSheet is the window's only); either way the page's own
+    // drop (a .grtload opens as a load) stays out of it, as GMP's handled drop; files only
+    const files = e => [...(e.dataTransfer?.types ?? [])].includes("Files");
+    const inWindow = () => !!d.closest("dialog");
     d.addEventListener("dragover", e => { if (!files(e)) return; e.preventDefault(); e.stopPropagation(); e.dataTransfer.dropEffect = "copy"; d.classList.add("drop"); });
     d.addEventListener("dragleave", () => d.classList.remove("drop"));
     d.addEventListener("drop", e => {
@@ -155,7 +157,9 @@
       if (!files(e)) return;
       e.preventDefault(); e.stopPropagation();
       const f = e.dataTransfer.files[0];
-      if (f) onDo(/\.shotgroup$/i.test(f.name) ? "open" : "loadpic", f);
+      if (!f) return;
+      if (!/\.shotgroup$/i.test(f.name)) onDo("loadpic", f);
+      else if (inWindow()) onDo("open", f);
     });
   };
 })();

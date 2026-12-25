@@ -1,5 +1,5 @@
-GRTMultiPlatform 1.1.29 build 4447
+GRTMultiPlatform 1.1.30 build 4452
 ======
-- New: File ▸ Open (or dropping a file on the window) also opens load files (.dat) as a new load. GMP looks up the caliber, bullet and powder by name and tells you what it found; a caliber it can't find can be saved as your own. Powder data is never brought in.
-- New: Caliber Database ▸ Import… also opens caliber lists (.vol), with the same tick list as bullet lists. Calibers you already have, or that the GMP Database holds by that name, start unticked.
-- New: before any of these imports, a note asks you to check the values: units are converted, so small rounding differences can appear.
+- New: Measurements: the arrow next to a charge now folds it down to its name line, as in Gordon's Reloading Tool; unfold it and the shots and summary show as Show shots / Show summary say. The fold is saved with the load.
+- New: Measurements: two buttons next to "Show in report" fold or unfold every charge at once.
+- New: Measurements: Shift+click selects every charge, or every shot, from the last one you clicked to this one, as in other programs. Ctrl/Cmd+click still adds or removes one (all three asked for by titi, approved by Charlie)

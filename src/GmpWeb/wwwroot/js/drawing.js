@@ -351,7 +351,7 @@
   };
   const icon = kind => sv("svg", { viewBox: "0 0 24 24", class: "ticon", "aria-hidden": "true" }, sv("path", { d: ICONS[kind] || ICONS.placeholder, "fill-rule": "evenodd" }));
   // actions that leave the results as they are: no dimmed "working" look while they are out
-  const QUIET = new Set(["select", "move", "add", "close", "title", "report", "note", "toggle", "chartmode", "chartfocus"]);
+  const QUIET = new Set(["select", "move", "add", "close", "title", "report", "note", "toggle", "foldall", "unfoldall", "chartmode", "chartfocus"]);
   const tab = (action, body, predict) => change("tab", { action, ...body }, { recalc: !QUIET.has(action), predict });
 
   // The strip's guesses (GMP.change's predict), drawn at once and over each render until the answer is shown: they change
@@ -452,6 +452,11 @@
         onkeydown: e => { if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); e.target.value = t.title; e.target.blur(); } } }),
       d?.kind === "gallery" ? el("span", { class: "count", title: GMP.T("Web_TabItems", "Items in this tab") }, String(d.cards.length)) : null,
       el("label", {}, el("input", { type: "checkbox", checked: t.showInReport, onchange: e => tab("report", { tab: t.id, on: e.target.checked }) }), " Show in report"),
+      // GMP 1.1.30's MeasurementTabView buttons: every charge folded down to its name line (▸) or unfolded (▾), one undo step
+      d?.kind === "measurement" ? el("span", { class: "folds" },
+        [["foldall", "Meas_FoldAll", "Fold all charges", "▸"], ["unfoldall", "Meas_UnfoldAll", "Unfold all charges", "▾"]].map(([action, key, word, mark]) =>
+          el("button", { class: "flat fold", title: GMP.T(key, word), "aria-label": GMP.T(key, word), onclick: () => tab(action, { tab: t.id }) },
+            el("span", { "aria-hidden": "true" }, mark)))) : null,
       // GMP's NoteTabView button (Appendix_ShowAsDoku): the note as a doku page in the preview window (js/dokuwin.js)
       d?.kind === "note" ? el("button", { class: "doku", onclick: e => GMP.notePreview?.open(t.id, t.title, e.target.closest(".tabpage").querySelector("textarea.note")?.value ?? d.text ?? "") }, "Open as a help page") : null);
     if (d?.kind === "note") GMP.notePreview?.follow(t.id, t.title, d.text ?? "", true);   // the saved text (an undo, another browser) into the open preview
@@ -528,6 +533,7 @@
   // GMP's measurement table: charges with their shots, statistics, tracks; edits go through the same checks.
   // The Chart sub-tab is GMP's MeasurementChart (js/measurement-chart.js).
   let subTab = "table";
+  let rangeFrom = null;   // { tab, row }: the line a plain click opened without telling the server (Shift+click's start)
   const guessCell = (id, row, field, v) => {
     const inp = app.querySelector(`.tabpage[data-tab="${id}"] input[data-cell="${row}:${field}"]`);
     if (!inp) return;
@@ -574,17 +580,27 @@
     // GMP (CellEditor.OnPointerPressed): Ctrl/Cmd+click puts a charge or a shot into the selection or takes it
     // out (one kind; nothing opens); the right-click menu's Cut / Copy / Paste / Delete / Leave out of the summary then act on
     // all of them. A plain click while lines are selected selects that line alone, as GMP's first click does (no cell opens).
+    // GMP 1.1.30: Shift+click selects every charge, or every shot, from the line last clicked to this one (SelectRange); the
+    // line a plain click opened unsent (nothing was selected) goes along as the range's start (to), the server knows the others
     const picked = d.rows.filter(r => r.selected);
     const press = r => e => {
       if (e.button !== 0 || e.target.closest("button, select")) return;
-      if (e.ctrlKey || e.metaKey) {
+      if (e.shiftKey && !e.ctrlKey && !e.metaKey && !e.altKey) {
         if (!r.selectable) return;
         e.preventDefault(); document.activeElement?.blur?.();
+        const from = rangeFrom?.tab === t.id ? rangeFrom.row : null;
+        rangeFrom = null;
+        tab("pick", { tab: t.id, row: r.i, kind: "range", to: from });
+      } else if (e.ctrlKey || e.metaKey) {
+        if (!r.selectable) return;
+        e.preventDefault(); document.activeElement?.blur?.();
+        rangeFrom = null;
         tab("pick", { tab: t.id, row: r.i, on: true });
       } else if (picked.length > 1 || (picked.length === 1 && !r.selected)) {
         e.preventDefault(); document.activeElement?.blur?.();
+        rangeFrom = null;
         tab("pick", { tab: t.id, row: r.i });
-      }
+      } else if (r.selectable && !picked.length) rangeFrom = { tab: t.id, row: r.i };
     };
     const add = (label, title, onclick, enabled) => el("button", { class: "add", title, disabled: !enabled, onclick }, "+ " + label);
     const rows = d.rows.map(r => {

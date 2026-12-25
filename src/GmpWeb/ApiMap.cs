@@ -49,6 +49,8 @@ public static class ApiMap
         "Results_Caution", "Appendix_Close",
         // the toolbar drawing button's tip while the drawing pane's Chamber tab is picked (GMP 1.1.10, DrawingTip)
         "Drawing_Chamber",
+        // the Measurement tab's fold / unfold all buttons (GMP 1.1.30)
+        "Meas_FoldAll", "Meas_UnfoldAll",
     };
 
     // MenuModel.ToJson without texts (the page has them in texts, in the GUI language): parsed once, a JsonElement

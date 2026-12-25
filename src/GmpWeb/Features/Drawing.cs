@@ -184,6 +184,14 @@ public static class Drawing
                 return null;
             case "pick":   // Ctrl/Cmd+click = CellEditor's ToggleInSelection (On true); a plain click = SelectOnly
                 if (row == null) { m.SelectOnly(null); return null; }
+                // GMP 1.1.30: Shift+click (Kind "range") = SelectRange; without a line of its kind clicked before, a plain click
+                // To: the line a plain click opened without telling the server (nothing was selected), GMP's anchor then
+                if (r.Kind == "range")
+                {
+                    if (r.To is { } a && a >= 0 && a < m.Rows.Count && m.Rows[(int)a] is { } from && from.Kind == row.Kind && m.CanSelect(from))
+                        m.SelectOnly(MeasurementTabViewModel.Key(from));
+                    if (m.SelectRange(row)) return null;
+                }
                 if (r.On == true) m.ToggleInSelection(row);
                 else m.SelectOnly(m.CanSelect(row) ? MeasurementTabViewModel.Key(row) : null);
                 return null;
@@ -197,6 +205,12 @@ public static class Drawing
                 return null;
             case "addcharge":
                 m.AddChargeCommand.Execute(null);
+                return null;
+            case "foldall":   // GMP 1.1.30: the buttons next to "Show in report" (FoldAllCommand / UnfoldAllCommand)
+                m.FoldAllCommand.Execute(null);
+                return null;
+            case "unfoldall":
+                m.UnfoldAllCommand.Execute(null);
                 return null;
             case "chartmode":   // the Chart sub-tab's mode buttons (v:p, v~p, v, p) and charge buttons: view state, as GMP's
                 if (m.ModeButtons.FirstOrDefault(b => b.Value == r.Item) is not { } mode) return Api.Bad("No such mode.");

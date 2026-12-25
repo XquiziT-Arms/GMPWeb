@@ -155,11 +155,11 @@ public static class MeasurementChart
         foreach (var a in l.AverageLabels)
         {
             const double pad = 4;
-            var w = ShotGroupsTool.TextWidth(a.Text, 12 * textScale) + 2 * pad;
+            var w = ShotGroupsTool.TextWidth(a.Text, 12 * textScale) * 1.08 + 2 * pad;   // the estimate runs a little short of the browser's width
             var x = Math.Clamp(a.At.X - w / 2, plot.Left + 1, Math.Max(plot.Left + 1, plot.Right - w - 1));
             var y = a.At.Y - lineH * textScale / 2 - 2;
             b.Append(Inv, $"<rect x=\"{N(x + 0.5)}\" y=\"{N(y + 0.5)}\" width=\"{N(w - 1)}\" height=\"{N(lineH * textScale + 3)}\" fill=\"{k.Hex("color_diagram_mousetip_bg")}\" stroke=\"{k.Hex("color_diagram_mousetip_border")}\"/>");
-            Text(a.Text, x + pad, y + 2, ink);
+            Text(a.Text, x + w / 2, y + 2, ink, "middle");   // centred, so a width estimate that is off stays inside the box
         }
         var tick = p.Mode == ChartMode.VP && !l.IsShotView;
         const double sq = MeasurementChartLayout.Square;

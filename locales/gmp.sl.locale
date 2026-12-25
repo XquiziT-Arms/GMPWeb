@@ -486,6 +486,12 @@
  <constant name="GMP_Cad.kScale" value="Merilo" edited="false" />
  <constant name="GMP_Cad.kStandard" value="Standardno" edited="false" />
  <constant name="GMP_Cad.kType" value="Vrsta" edited="false" />
+ <constant name="GMP_CaliberList.kDescr" value="Označeni kalibri pridejo med vaše vnose s prikazanimi vrednostmi. Kalibar, ki ga že imate, ali ki ga zbirka podatkov GMP že vsebuje pod tem imenom, ni označen. Risba tulca se ne uvozi." edited="false" />
+ <constant name="GMP_CaliberList.kEmpty" value="{0} ne vsebuje kalibrov s prostornino tulca, dolžino tulca in premerom." edited="false" />
+ <constant name="GMP_CaliberList.kLeftOut" value="Izpuščeno, brez prostornine tulca, dolžine tulca ali premera: {0}" edited="false" />
+ <constant name="GMP_CaliberList.kStandard" value="Standardno" edited="false" />
+ <constant name="GMP_CaliberList.kTitle" value="Uvoz kalibrov iz QuickLOAD" edited="false" />
+ <constant name="GMP_CaliberList.kValues" value="Prostornina tulca, dolžina tulca, ∅, dolžina naboja, največji tlak" edited="false" />
  <constant name="GMP_Calibration.kAbort" value="Prekini" edited="false" />
  <constant name="GMP_Calibration.kAborted" value="Prileganje prekinjeno (število zagonov: {0}): prikazan je dotlej najboljši model." edited="false" />
  <constant name="GMP_Calibration.kAddFiles" value="Dodaj datoteke polnitev" edited="false" />
@@ -1033,12 +1039,14 @@
  <constant name="GMP_FileType.kLocale" value="Datoteka lokalizacije GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Slike" edited="false" />
  <constant name="GMP_FileType.kPtc" value="Datoteka PressureTrace II" edited="false" />
+ <constant name="GMP_FileType.kQuickLoadLoad" value="Polnitev QuickLOAD" edited="false" />
  <constant name="GMP_FileType.kSearchConfig" value="Konfiguracija iskanja smodnika" edited="false" />
  <constant name="GMP_FileType.kShotGroup" value="Datoteka skupine zadetkov GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kText" value="Navadno besedilo" edited="false" />
  <constant name="GMP_FileType.kTrace" value="Datoteka GRTrace/PressureTrace II" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Uporabnikova zbirka podatkov Gordon's Reloading Tool" edited="false" />
  <constant name="GMP_FileType.kUserDbOrBulletList" value="Uporabniška zbirka podatkov Gordon's Reloading Tool ali seznam krogel QuickLOAD" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrCaliberList" value="Uporabniška zbirka podatkov Gordon's Reloading Tool ali seznam kalibrov QuickLOAD" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="Neveljaven regularni izraz: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="Zamenjaj z:" edited="false" />
  <constant name="GMP_Find.kFind" value="Najdi:" edited="false" />
@@ -1539,6 +1547,18 @@
  <constant name="GMP_PropChart.kBnp1Model" value="Model Kolbe Ba·f(z)" edited="false" />
  <constant name="GMP_PropChart.kModel" value="Prilagojeni model BaΦ(z)" edited="false" />
  <constant name="GMP_PropChart.kTempDeviation" value="Odstopanje zaradi temp." edited="false" />
+ <constant name="GMP_QlImport.kCaliber" value="Kalibar: GMP išče kalibar po imenu med vašimi vnosi in v zbirki podatkov GMP. Če ni najden noben ali je najden napačen, znova izberite kalibar (pomembna sta le ime in premer cevi). Vrednosti tulca iz datoteke se ohranijo." edited="false" />
+ <constant name="GMP_QlImport.kIntro" value="Preden se zanesete na podatke, preverite, kaj je bilo uvoženo." edited="false" />
+ <constant name="GMP_QlImport.kPowder" value="Smodnik: podatki o smodniku iz QuickLOAD ne ustrezajo modelu smodnika v GMP in se nikoli ne uvozijo. Če zgoraj ni najden noben smodnik, ga izberite sami." edited="false" />
+ <constant name="GMP_QlImport.kTitle" value="Uvoz podatkov iz QuickLOAD" edited="false" />
+ <constant name="GMP_QlImport.kUnits" value="Enote: datoteke QuickLOAD uporabljajo palce, graine in MPa. GMP jih pretvori v svoje enote, zato se lahko pojavijo majhne razlike zaradi zaokroževanja. Primerjajte vrednosti z dejanskimi (prostornina tulca, dolžina tulca, dolžina naboja, globina vstavitve)." edited="false" />
+ <constant name="GMP_QlLoad.kBullet" value="Krogla: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kCaliber" value="Kalibar: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kNotFound" value="ni najdeno ({0})" edited="false" />
+ <constant name="GMP_QlLoad.kPowder" value="Smodnik: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kSaveCaliber" value="Kalibra »{0}« ni med vašimi vnosi niti v zbirki podatkov GMP. Ga shranim kot vaš kalibar, da ga bodo lahko uporabljale tudi druge polnitve?" edited="false" />
+ <constant name="GMP_QlLoad.kSaveNo" value="Ne zdaj" edited="false" />
+ <constant name="GMP_QlLoad.kSaveYes" value="Shrani kot moj kalibar" edited="false" />
  <constant name="GMP_Rd.kAdd" value="Dodaj" edited="false" />
  <constant name="GMP_Rd.kAddSection" value="Dodaj razdelek" edited="false" />
  <constant name="GMP_Rd.kAuto" value="Samodejno" edited="false" />

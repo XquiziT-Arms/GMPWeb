@@ -486,6 +486,12 @@
  <constant name="GMP_Cad.kScale" value="Scala" edited="false" />
  <constant name="GMP_Cad.kStandard" value="Norma" edited="false" />
  <constant name="GMP_Cad.kType" value="Tipo" edited="false" />
+ <constant name="GMP_CaliberList.kDescr" value="I calibri spuntati entrano nelle tue voci con i valori mostrati. Un calibro che hai già, o che il database GMP contiene già con quel nome, non è spuntato. Il disegno del bossolo non viene importato." edited="false" />
+ <constant name="GMP_CaliberList.kEmpty" value="{0} non contiene calibri con volume del bossolo, lunghezza del bossolo e diametro." edited="false" />
+ <constant name="GMP_CaliberList.kLeftOut" value="Esclusi, senza volume del bossolo, lunghezza del bossolo o diametro: {0}" edited="false" />
+ <constant name="GMP_CaliberList.kStandard" value="Norma" edited="false" />
+ <constant name="GMP_CaliberList.kTitle" value="Importa calibri da QuickLOAD" edited="false" />
+ <constant name="GMP_CaliberList.kValues" value="Volume del bossolo, lunghezza del bossolo, ∅, lunghezza della cartuccia, pressione massima" edited="false" />
  <constant name="GMP_Calibration.kAbort" value="Interrompi" edited="false" />
  <constant name="GMP_Calibration.kAborted" value="Fit interrotto dopo {0} esecuzioni: viene mostrato il miglior modello finora." edited="false" />
  <constant name="GMP_Calibration.kAddFiles" value="Aggiungi file di carico" edited="false" />
@@ -1033,12 +1039,14 @@
  <constant name="GMP_FileType.kLocale" value="File di localizzazione GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Immagini" edited="false" />
  <constant name="GMP_FileType.kPtc" value="File PressureTrace II" edited="false" />
+ <constant name="GMP_FileType.kQuickLoadLoad" value="Carica QuickLOAD" edited="false" />
  <constant name="GMP_FileType.kSearchConfig" value="Configurazione ricerca polvere" edited="false" />
  <constant name="GMP_FileType.kShotGroup" value="File gruppo di colpi GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kText" value="Testo semplice" edited="false" />
  <constant name="GMP_FileType.kTrace" value="File GRTrace/PressureTrace II" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Database utente Gordon's Reloading Tool" edited="false" />
  <constant name="GMP_FileType.kUserDbOrBulletList" value="Database utente di Gordon's Reloading Tool o elenco di palle QuickLOAD" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrCaliberList" value="Database utente di Gordon's Reloading Tool o elenco di calibri QuickLOAD" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="Espressione regolare non valida: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="Sostituisci con:" edited="false" />
  <constant name="GMP_Find.kFind" value="Trova:" edited="false" />
@@ -1539,6 +1547,18 @@
  <constant name="GMP_PropChart.kBnp1Model" value="Modello Kolbe Ba·f(z)" edited="false" />
  <constant name="GMP_PropChart.kModel" value="Modello adattato BaΦ(z)" edited="false" />
  <constant name="GMP_PropChart.kTempDeviation" value="Scostamento per temp." edited="false" />
+ <constant name="GMP_QlImport.kCaliber" value="Calibro: GMP cerca il calibro in base al nome nelle tue voci e nel database GMP. Se non ne trova nessuno, o trova quello sbagliato, scegli di nuovo il calibro (contano solo il nome e l'anima). I valori del bossolo del file vengono mantenuti." edited="false" />
+ <constant name="GMP_QlImport.kIntro" value="Controlla ciò che è stato importato prima di farvi affidamento." edited="false" />
+ <constant name="GMP_QlImport.kPowder" value="Polvere: i dati della polvere di QuickLOAD non si adattano al modello di polvere di GMP e non vengono mai importati. Se sopra non è stata trovata alcuna polvere, sceglila tu." edited="false" />
+ <constant name="GMP_QlImport.kTitle" value="Importazione dei dati QuickLOAD" edited="false" />
+ <constant name="GMP_QlImport.kUnits" value="Unità: i file QuickLOAD usano pollici, grani e MPa. GMP li converte nelle proprie unità, quindi possono comparire piccole differenze di arrotondamento. Confronta i valori con quelli reali (volume del bossolo, lunghezza del bossolo, lunghezza della cartuccia, profondità di inserimento)." edited="false" />
+ <constant name="GMP_QlLoad.kBullet" value="Palla: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kCaliber" value="Calibro: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kNotFound" value="non trovato ({0})" edited="false" />
+ <constant name="GMP_QlLoad.kPowder" value="Polvere: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kSaveCaliber" value="Il calibro &quot;{0}&quot; non è nelle tue voci né nel database GMP. Salvarlo come tuo calibro, così che altre cariche possano usarlo?" edited="false" />
+ <constant name="GMP_QlLoad.kSaveNo" value="Non ora" edited="false" />
+ <constant name="GMP_QlLoad.kSaveYes" value="Salva come mio calibro" edited="false" />
  <constant name="GMP_Rd.kAdd" value="Aggiungi" edited="false" />
  <constant name="GMP_Rd.kAddSection" value="Aggiungi sezione" edited="false" />
  <constant name="GMP_Rd.kAuto" value="Auto" edited="false" />

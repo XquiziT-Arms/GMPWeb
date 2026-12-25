@@ -486,6 +486,12 @@
  <constant name="GMP_Cad.kScale" value="Skaal" edited="false" />
  <constant name="GMP_Cad.kStandard" value="Standaard" edited="false" />
  <constant name="GMP_Cad.kType" value="Tipe" edited="false" />
+ <constant name="GMP_CaliberList.kDescr" value="Gemerkte kalibers kom in jou inskrywings met die waardes wat gewys word. 'n Kaliber wat jy reeds het, of een wat die GMP-databasis reeds onder daardie naam bevat, is nie gemerk nie. Die dop se tekening word nie ingebring nie." edited="false" />
+ <constant name="GMP_CaliberList.kEmpty" value="{0} bevat geen kalibers met 'n dopvolume, doplengte en deursnee nie." edited="false" />
+ <constant name="GMP_CaliberList.kLeftOut" value="Weggelaat, sonder dopvolume, doplengte of deursnee: {0}" edited="false" />
+ <constant name="GMP_CaliberList.kStandard" value="Standaard" edited="false" />
+ <constant name="GMP_CaliberList.kTitle" value="Voer QuickLOAD-kalibers in" edited="false" />
+ <constant name="GMP_CaliberList.kValues" value="Dopvolume, doplengte, ∅, patroonlengte, maksimum druk" edited="false" />
  <constant name="GMP_Calibration.kAbort" value="Staak" edited="false" />
  <constant name="GMP_Calibration.kAborted" value="Passing gestaak na {0} lopies: die beste model tot dusver word gewys." edited="false" />
  <constant name="GMP_Calibration.kAddFiles" value="Voeg ladingslêers by" edited="false" />
@@ -1033,12 +1039,14 @@
  <constant name="GMP_FileType.kLocale" value="GRTMultiPlatform Lokalisering Lêer" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Prente" edited="false" />
  <constant name="GMP_FileType.kPtc" value="PressureTrace II Lêer" edited="false" />
+ <constant name="GMP_FileType.kQuickLoadLoad" value="QuickLOAD-lading" edited="false" />
  <constant name="GMP_FileType.kSearchConfig" value="Kruitsoektog-konfigurasie" edited="false" />
  <constant name="GMP_FileType.kShotGroup" value="GRTMultiPlatform Skoot Groeperings Lêer" edited="false" />
  <constant name="GMP_FileType.kText" value="Gewone teks" edited="false" />
  <constant name="GMP_FileType.kTrace" value="GRTrace/PressureTrace II Lêer" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Gordon's Reloading Tool gebruikersdatabasis" edited="false" />
  <constant name="GMP_FileType.kUserDbOrBulletList" value="Gordon's Reloading Tool-gebruikersdatabasis of QuickLOAD-koeëllys" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrCaliberList" value="Gordon's Reloading Tool-gebruikersdatabasis of QuickLOAD-kaliberlys" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="Nie 'n geldige reguliere uitdrukking nie: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="Vervang met:" edited="false" />
  <constant name="GMP_Find.kFind" value="Soek:" edited="false" />
@@ -1539,6 +1547,18 @@
  <constant name="GMP_PropChart.kBnp1Model" value="Kolbe model Ba·f(z)" edited="false" />
  <constant name="GMP_PropChart.kModel" value="Gepaste model BaΦ(z)" edited="false" />
  <constant name="GMP_PropChart.kTempDeviation" value="Afwyking deur temp." edited="false" />
+ <constant name="GMP_QlImport.kCaliber" value="Kaliber: GMP soek die kaliber op sy naam in jou inskrywings en die GMP-databasis. As geen een, of die verkeerde een, gevind word nie, kies die kaliber weer (slegs sy naam en boring maak saak). Die lêer se eie dopwaardes word behou." edited="false" />
+ <constant name="GMP_QlImport.kIntro" value="Gaan asseblief na wat ingebring is voordat jy daarop staatmaak." edited="false" />
+ <constant name="GMP_QlImport.kPowder" value="Kruit: QuickLOAD se kruitdata pas nie in GMP se kruitmodel nie en word nooit ingebring nie. As geen kruit hierbo gevind is nie, kies dit self." edited="false" />
+ <constant name="GMP_QlImport.kTitle" value="Voer tans QuickLOAD-data in" edited="false" />
+ <constant name="GMP_QlImport.kUnits" value="Eenhede: QuickLOAD-lêers gebruik duim, grein en MPa. GMP skakel dit om na sy eie eenhede, dus kan klein afrondingsverskille voorkom. Vergelyk die waardes met jou werklike waardes (dopvolume, doplengte, patroonlengte, koeël diepte)." edited="false" />
+ <constant name="GMP_QlLoad.kBullet" value="Koeël: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kCaliber" value="Kaliber: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kNotFound" value="nie gevind nie ({0})" edited="false" />
+ <constant name="GMP_QlLoad.kPowder" value="Kruit: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kSaveCaliber" value="Die kaliber &quot;{0}&quot; is nie in jou inskrywings of die GMP-databasis nie. Stoor dit as jou eie kaliber, sodat ander ladings dit kan gebruik?" edited="false" />
+ <constant name="GMP_QlLoad.kSaveNo" value="Nie nou nie" edited="false" />
+ <constant name="GMP_QlLoad.kSaveYes" value="Stoor as my kaliber" edited="false" />
  <constant name="GMP_Rd.kAdd" value="Voeg by" edited="false" />
  <constant name="GMP_Rd.kAddSection" value="Voeg afdeling by" edited="false" />
  <constant name="GMP_Rd.kAuto" value="Outo" edited="false" />

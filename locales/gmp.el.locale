@@ -486,6 +486,12 @@
  <constant name="GMP_Cad.kScale" value="Κλίμακα" edited="false" />
  <constant name="GMP_Cad.kStandard" value="Στάνταρ" edited="false" />
  <constant name="GMP_Cad.kType" value="Τύπος" edited="false" />
+ <constant name="GMP_CaliberList.kDescr" value="Τα επιλεγμένα διαμετρήματα μπαίνουν στις καταχωρίσεις σας με τις τιμές που φαίνονται. Ένα διαμέτρημα που ήδη έχετε, ή που η βάση δεδομένων GMP ήδη περιέχει με αυτό το όνομα, δεν είναι επιλεγμένο. Το σχέδιο του κάλυκα δεν εισάγεται." edited="false" />
+ <constant name="GMP_CaliberList.kEmpty" value="Το {0} δεν περιέχει διαμετρήματα με όγκο κάλυκα, μήκος κάλυκα και διάμετρο." edited="false" />
+ <constant name="GMP_CaliberList.kLeftOut" value="Παραλείφθηκαν, χωρίς όγκο κάλυκα, μήκος κάλυκα ή διάμετρο: {0}" edited="false" />
+ <constant name="GMP_CaliberList.kStandard" value="Στάνταρ" edited="false" />
+ <constant name="GMP_CaliberList.kTitle" value="Εισαγωγή διαμετρημάτων QuickLOAD" edited="false" />
+ <constant name="GMP_CaliberList.kValues" value="Όγκος κάλυκα, μήκος κάλυκα, ∅, μήκος φυσιγγίου, μέγιστη πίεση" edited="false" />
  <constant name="GMP_Calibration.kAbort" value="Ματαίωση" edited="false" />
  <constant name="GMP_Calibration.kAborted" value="Η προσαρμογή διακόπηκε μετά από {0} εκτελέσεις: εμφανίζεται το καλύτερο μοντέλο μέχρι τώρα." edited="false" />
  <constant name="GMP_Calibration.kAddFiles" value="Προσθήκη αρχείων γόμωσης" edited="false" />
@@ -1033,12 +1039,14 @@
  <constant name="GMP_FileType.kLocale" value="Αρχείο τοπικοποίησης GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Εικόνες" edited="false" />
  <constant name="GMP_FileType.kPtc" value="Αρχείο PressureTrace II" edited="false" />
+ <constant name="GMP_FileType.kQuickLoadLoad" value="Γόμωση QuickLOAD" edited="false" />
  <constant name="GMP_FileType.kSearchConfig" value="Διαμόρφωση αναζήτησης πυρίτιδας" edited="false" />
  <constant name="GMP_FileType.kShotGroup" value="Αρχείο ομάδας βολών GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kText" value="Απλό κείμενο" edited="false" />
  <constant name="GMP_FileType.kTrace" value="Αρχείο GRTrace/PressureTrace II" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Βάση δεδομένων χρήστη Gordon's Reloading Tool" edited="false" />
  <constant name="GMP_FileType.kUserDbOrBulletList" value="Βάση δεδομένων χρήστη Gordon's Reloading Tool ή λίστα βλημάτων QuickLOAD" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrCaliberList" value="Βάση δεδομένων χρήστη Gordon's Reloading Tool ή λίστα διαμετρημάτων QuickLOAD" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="Μη έγκυρη κανονική έκφραση: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="Αντικατάσταση με:" edited="false" />
  <constant name="GMP_Find.kFind" value="Εύρεση:" edited="false" />
@@ -1539,6 +1547,18 @@
  <constant name="GMP_PropChart.kBnp1Model" value="Μοντέλο Kolbe Ba·f(z)" edited="false" />
  <constant name="GMP_PropChart.kModel" value="Προσαρμοσμένο μοντέλο BaΦ(z)" edited="false" />
  <constant name="GMP_PropChart.kTempDeviation" value="Απόκλιση λόγω θερμ." edited="false" />
+ <constant name="GMP_QlImport.kCaliber" value="Διαμέτρημα: το GMP αναζητά το διαμέτρημα με το όνομά του στις καταχωρίσεις σας και στη βάση δεδομένων GMP. Αν δεν βρεθεί κανένα, ή βρεθεί λάθος, επιλέξτε ξανά το διαμέτρημα (μόνο το όνομα και η κάννη έχουν σημασία)· διατηρούνται οι τιμές κάλυκα του αρχείου." edited="false" />
+ <constant name="GMP_QlImport.kIntro" value="Ελέγξτε τι εισήχθη προτού βασιστείτε σε αυτό." edited="false" />
+ <constant name="GMP_QlImport.kPowder" value="Πυρίτιδα: τα δεδομένα πυρίτιδας του QuickLOAD δεν ταιριάζουν στο μοντέλο πυρίτιδας του GMP και δεν εισάγονται ποτέ. Αν δεν έχει βρεθεί πυρίτιδα παραπάνω, επιλέξτε την εσείς." edited="false" />
+ <constant name="GMP_QlImport.kTitle" value="Εισαγωγή δεδομένων QuickLOAD" edited="false" />
+ <constant name="GMP_QlImport.kUnits" value="Μονάδες: τα αρχεία QuickLOAD χρησιμοποιούν ίντσες, grain και MPa. Το GMP τις μετατρέπει στις δικές του μονάδες, οπότε μπορεί να εμφανιστούν μικρές διαφορές στρογγυλοποίησης. Συγκρίνετε τις τιμές με τις πραγματικές σας (όγκος κάλυκα, μήκος κάλυκα, μήκος φυσιγγίου, βάθος τοποθέτησης)." edited="false" />
+ <constant name="GMP_QlLoad.kBullet" value="Βλήμα: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kCaliber" value="Διαμέτρημα: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kNotFound" value="δεν βρέθηκε ({0})" edited="false" />
+ <constant name="GMP_QlLoad.kPowder" value="Προωθητικό: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kSaveCaliber" value="Το διαμέτρημα «{0}» δεν υπάρχει στις καταχωρίσεις σας ούτε στη βάση δεδομένων GMP. Μπορείτε να το αποθηκεύσετε ως δικό σας διαμέτρημα, ώστε να το χρησιμοποιούν και άλλες γομώσεις." edited="false" />
+ <constant name="GMP_QlLoad.kSaveNo" value="Όχι τώρα" edited="false" />
+ <constant name="GMP_QlLoad.kSaveYes" value="Αποθήκευση ως δικό μου" edited="false" />
  <constant name="GMP_Rd.kAdd" value="Προσθήκη" edited="false" />
  <constant name="GMP_Rd.kAddSection" value="Προσθήκη ενότητας" edited="false" />
  <constant name="GMP_Rd.kAuto" value="Αυτόματα" edited="false" />

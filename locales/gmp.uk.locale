@@ -486,6 +486,12 @@
  <constant name="GMP_Cad.kScale" value="Масштаб" edited="false" />
  <constant name="GMP_Cad.kStandard" value="Стандарт" edited="false" />
  <constant name="GMP_Cad.kType" value="Тип" edited="false" />
+ <constant name="GMP_CaliberList.kDescr" value="Позначені калібри потрапляють у ваші записи з показаними значеннями. Калібр, який у вас уже є або вже є в базі даних GMP під цією назвою, не позначений. Креслення гільзи не переноситься." edited="false" />
+ <constant name="GMP_CaliberList.kEmpty" value="У {0} немає калібрів з об'ємом гільзи, довжиною гільзи та діаметром." edited="false" />
+ <constant name="GMP_CaliberList.kLeftOut" value="Пропущено (немає об'єму гільзи, довжини гільзи або діаметра): {0}" edited="false" />
+ <constant name="GMP_CaliberList.kStandard" value="Стандарт" edited="false" />
+ <constant name="GMP_CaliberList.kTitle" value="Імпорт калібрів із QuickLOAD" edited="false" />
+ <constant name="GMP_CaliberList.kValues" value="Об'єм гільзи, довжина гільзи, ∅, довжина набою, макс. тиск" edited="false" />
  <constant name="GMP_Calibration.kAbort" value="Перервати" edited="false" />
  <constant name="GMP_Calibration.kAborted" value="Підгонку перервано після {0} запусків: показано найкращу модель на цей момент." edited="false" />
  <constant name="GMP_Calibration.kAddFiles" value="Додати файли навісок" edited="false" />
@@ -1033,12 +1039,14 @@
  <constant name="GMP_FileType.kLocale" value="Файл локалізації GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Зображення" edited="false" />
  <constant name="GMP_FileType.kPtc" value="Файл PressureTrace II" edited="false" />
+ <constant name="GMP_FileType.kQuickLoadLoad" value="Спорядження QuickLOAD" edited="false" />
  <constant name="GMP_FileType.kSearchConfig" value="Конфігурація пошуку пороху" edited="false" />
  <constant name="GMP_FileType.kShotGroup" value="Файл групи влучань GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kText" value="Звичайний текст" edited="false" />
  <constant name="GMP_FileType.kTrace" value="Файл GRTrace/PressureTrace II" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Користувацька база даних Gordon's Reloading Tool" edited="false" />
  <constant name="GMP_FileType.kUserDbOrBulletList" value="Користувацька база Gordon's Reloading Tool або список куль QuickLOAD" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrCaliberList" value="Користувацька база Gordon's Reloading Tool або список калібрів QuickLOAD" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="Невірний регулярний вираз: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="Замінити на:" edited="false" />
  <constant name="GMP_Find.kFind" value="Знайти:" edited="false" />
@@ -1539,6 +1547,18 @@
  <constant name="GMP_PropChart.kBnp1Model" value="Модель Кольбе Ba·f(z)" edited="false" />
  <constant name="GMP_PropChart.kModel" value="Підібрана модель BaΦ(z)" edited="false" />
  <constant name="GMP_PropChart.kTempDeviation" value="Відхилення за темп." edited="false" />
+ <constant name="GMP_QlImport.kCaliber" value="Калібр: GMP шукає калібр за назвою у ваших записах і в базі даних GMP. Якщо нічого не знайдено або знайдено не той, виберіть калібр знову (важливі лише назва та діаметр каналу ствола). Значення гільзи з файлу зберігаються." edited="false" />
+ <constant name="GMP_QlImport.kIntro" value="Перевірте, що було перенесено, перш ніж на це покладатися." edited="false" />
+ <constant name="GMP_QlImport.kPowder" value="Порох: дані про порох із QuickLOAD не підходять для моделі пороху GMP і ніколи не переносяться. Якщо вище порох не знайдено, виберіть його самі." edited="false" />
+ <constant name="GMP_QlImport.kTitle" value="Імпорт даних QuickLOAD" edited="false" />
+ <constant name="GMP_QlImport.kUnits" value="Одиниці: файли QuickLOAD використовують дюйми, грани та MPa. GMP переводить їх у власні одиниці, тому можливі невеликі розбіжності через округлення. Порівняйте значення зі справжніми (об'єм гільзи, довжина гільзи, довжина набою, глибина посадки)." edited="false" />
+ <constant name="GMP_QlLoad.kBullet" value="Куля: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kCaliber" value="Калібр: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kNotFound" value="не знайдено ({0})" edited="false" />
+ <constant name="GMP_QlLoad.kPowder" value="Порох: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kSaveCaliber" value="Калібру «{0}» немає ні у ваших записах, ні в базі даних GMP. Зберегти його як свій калібр, щоб ним могли користуватися інші спорядження?" edited="false" />
+ <constant name="GMP_QlLoad.kSaveNo" value="Не зараз" edited="false" />
+ <constant name="GMP_QlLoad.kSaveYes" value="Зберегти як мій калібр" edited="false" />
  <constant name="GMP_Rd.kAdd" value="Додати" edited="false" />
  <constant name="GMP_Rd.kAddSection" value="Додати розділ" edited="false" />
  <constant name="GMP_Rd.kAuto" value="Авто" edited="false" />

@@ -486,6 +486,12 @@
  <constant name="GMP_Cad.kScale" value="Skala" edited="false" />
  <constant name="GMP_Cad.kStandard" value="Norma" edited="false" />
  <constant name="GMP_Cad.kType" value="Typ" edited="false" />
+ <constant name="GMP_CaliberList.kDescr" value="Zaznaczone kalibry trafiają do Twoich wpisów z pokazanymi wartościami. Kaliber, który już masz, lub który baza danych GMP już zawiera pod tą nazwą, nie jest zaznaczony. Rysunek łuski nie jest wczytywany." edited="false" />
+ <constant name="GMP_CaliberList.kEmpty" value="{0} nie zawiera kalibrów z objętością łuski, długością łuski i średnicą." edited="false" />
+ <constant name="GMP_CaliberList.kLeftOut" value="Pominięte, bez objętości łuski, długości łuski lub średnicy: {0}" edited="false" />
+ <constant name="GMP_CaliberList.kStandard" value="Norma" edited="false" />
+ <constant name="GMP_CaliberList.kTitle" value="Importuj kalibry z QuickLOAD" edited="false" />
+ <constant name="GMP_CaliberList.kValues" value="Objętość łuski, długość łuski, ∅, długość naboju, maks. ciśnienie" edited="false" />
  <constant name="GMP_Calibration.kAbort" value="Przerwij" edited="false" />
  <constant name="GMP_Calibration.kAborted" value="Dopasowanie przerwane po {0} przebiegach: pokazano dotychczas najlepszy model." edited="false" />
  <constant name="GMP_Calibration.kAddFiles" value="Dodaj pliki elaboracji" edited="false" />
@@ -1033,12 +1039,14 @@
  <constant name="GMP_FileType.kLocale" value="Plik lokalizacji GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Obrazy" edited="false" />
  <constant name="GMP_FileType.kPtc" value="Plik PressureTrace II" edited="false" />
+ <constant name="GMP_FileType.kQuickLoadLoad" value="Ładunek QuickLOAD" edited="false" />
  <constant name="GMP_FileType.kSearchConfig" value="Konfiguracja wyszukiwania prochów" edited="false" />
  <constant name="GMP_FileType.kShotGroup" value="Plik grupy strzałów GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kText" value="Zwykły tekst" edited="false" />
  <constant name="GMP_FileType.kTrace" value="Plik GRTrace/PressureTrace II" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Baza danych użytkownika Gordon's Reloading Tool" edited="false" />
  <constant name="GMP_FileType.kUserDbOrBulletList" value="Baza użytkownika Gordon's Reloading Tool lub lista pocisków QuickLOAD" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrCaliberList" value="Baza użytkownika Gordon's Reloading Tool lub lista kalibrów QuickLOAD" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="Nieprawidłowe wyrażenie regularne: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="Zastąp przez:" edited="false" />
  <constant name="GMP_Find.kFind" value="Znajdź:" edited="false" />
@@ -1539,6 +1547,18 @@
  <constant name="GMP_PropChart.kBnp1Model" value="Model Kolbe Ba·f(z)" edited="false" />
  <constant name="GMP_PropChart.kModel" value="Dopasowany model BaΦ(z)" edited="false" />
  <constant name="GMP_PropChart.kTempDeviation" value="Odchyłka od temp." edited="false" />
+ <constant name="GMP_QlImport.kCaliber" value="Kaliber: GMP szuka kalibru po nazwie w Twoich wpisach i w bazie danych GMP. Jeśli nie znajdzie żadnego lub znajdzie niewłaściwy, wybierz kaliber ponownie (liczą się tylko nazwa i średnica lufy). Wartości łuski z pliku zostają zachowane." edited="false" />
+ <constant name="GMP_QlImport.kIntro" value="Sprawdź, co zostało wczytane, zanim na tym polegasz." edited="false" />
+ <constant name="GMP_QlImport.kPowder" value="Proch: dane prochu z QuickLOAD nie pasują do modelu prochu w GMP i nigdy nie są wczytywane. Jeśli powyżej nie znaleziono prochu, wybierz go samodzielnie." edited="false" />
+ <constant name="GMP_QlImport.kTitle" value="Importowanie danych QuickLOAD" edited="false" />
+ <constant name="GMP_QlImport.kUnits" value="Jednostki: pliki QuickLOAD używają cali, grainów i MPa. GMP przelicza je na własne jednostki, więc mogą pojawić się niewielkie różnice z zaokrągleń. Porównaj wartości z rzeczywistymi (objętość łuski, długość łuski, długość naboju, głębokość osadzenia)." edited="false" />
+ <constant name="GMP_QlLoad.kBullet" value="Pocisk: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kCaliber" value="Kaliber: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kNotFound" value="nie znaleziono ({0})" edited="false" />
+ <constant name="GMP_QlLoad.kPowder" value="Proch: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kSaveCaliber" value="Kalibru „{0}” nie ma w Twoich wpisach ani w bazie danych GMP. Zapisać go jako własny kaliber, aby inne ładunki mogły z niego korzystać?" edited="false" />
+ <constant name="GMP_QlLoad.kSaveNo" value="Nie teraz" edited="false" />
+ <constant name="GMP_QlLoad.kSaveYes" value="Zapisz jako mój kaliber" edited="false" />
  <constant name="GMP_Rd.kAdd" value="Dodaj" edited="false" />
  <constant name="GMP_Rd.kAddSection" value="Dodaj sekcję" edited="false" />
  <constant name="GMP_Rd.kAuto" value="Auto" edited="false" />

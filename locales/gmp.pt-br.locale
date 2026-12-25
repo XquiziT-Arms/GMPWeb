@@ -486,6 +486,12 @@
  <constant name="GMP_Cad.kScale" value="Escala" edited="false" />
  <constant name="GMP_Cad.kStandard" value="Padrão" edited="false" />
  <constant name="GMP_Cad.kType" value="Tipo" edited="false" />
+ <constant name="GMP_CaliberList.kDescr" value="Os calibres marcados entram nas suas entradas com os valores mostrados. Um calibre que você já tem, ou que o banco de dados GMP já contém com esse nome, não fica marcado. O desenho do estojo não é importado." edited="false" />
+ <constant name="GMP_CaliberList.kEmpty" value="{0} não contém calibres com volume do estojo, comprimento do estojo e diâmetro." edited="false" />
+ <constant name="GMP_CaliberList.kLeftOut" value="Omitidos, sem volume do estojo, comprimento do estojo ou diâmetro: {0}" edited="false" />
+ <constant name="GMP_CaliberList.kStandard" value="Padrão" edited="false" />
+ <constant name="GMP_CaliberList.kTitle" value="Importar calibres do QuickLOAD" edited="false" />
+ <constant name="GMP_CaliberList.kValues" value="Volume do estojo, comprimento do estojo, ∅, comprimento do cartucho, pressão máxima" edited="false" />
  <constant name="GMP_Calibration.kAbort" value="Abortar" edited="false" />
  <constant name="GMP_Calibration.kAborted" value="Ajuste interrompido após {0} execuções: o melhor modelo até agora é exibido." edited="false" />
  <constant name="GMP_Calibration.kAddFiles" value="Adicionar arquivos de carga" edited="false" />
@@ -1033,12 +1039,14 @@
  <constant name="GMP_FileType.kLocale" value="Arquivo de localização do GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Imagens" edited="false" />
  <constant name="GMP_FileType.kPtc" value="Arquivo PressureTrace II" edited="false" />
+ <constant name="GMP_FileType.kQuickLoadLoad" value="Carga do QuickLOAD" edited="false" />
  <constant name="GMP_FileType.kSearchConfig" value="Configuração de pesquisa de pólvora" edited="false" />
  <constant name="GMP_FileType.kShotGroup" value="Arquivo de grupamento de tiros do GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kText" value="Texto simples" edited="false" />
  <constant name="GMP_FileType.kTrace" value="Arquivo GRTrace/PressureTrace II" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Banco de dados do usuário do Gordon's Reloading Tool" edited="false" />
  <constant name="GMP_FileType.kUserDbOrBulletList" value="Banco de dados do usuário do Gordon's Reloading Tool ou lista de projéteis do QuickLOAD" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrCaliberList" value="Banco de dados do usuário do Gordon's Reloading Tool ou lista de calibres do QuickLOAD" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="Não é uma expressão regular válida: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="Substituir por:" edited="false" />
  <constant name="GMP_Find.kFind" value="Localizar:" edited="false" />
@@ -1539,6 +1547,18 @@
  <constant name="GMP_PropChart.kBnp1Model" value="Modelo Kolbe Ba·f(z)" edited="false" />
  <constant name="GMP_PropChart.kModel" value="Modelo ajustado BaΦ(z)" edited="false" />
  <constant name="GMP_PropChart.kTempDeviation" value="Desvio por temp." edited="false" />
+ <constant name="GMP_QlImport.kCaliber" value="Calibre: o GMP procura o calibre pelo nome nas suas entradas e no banco de dados GMP. Se nenhum for encontrado, ou vier o errado, escolha o calibre novamente (só o nome e a alma importam). Os valores do estojo do próprio arquivo são mantidos." edited="false" />
+ <constant name="GMP_QlImport.kIntro" value="Verifique o que foi importado antes de confiar nisso." edited="false" />
+ <constant name="GMP_QlImport.kPowder" value="Pólvora: os dados de pólvora do QuickLOAD não se ajustam ao modelo de pólvora do GMP e nunca são importados. Se nenhuma pólvora for encontrada acima, escolha-a você mesmo." edited="false" />
+ <constant name="GMP_QlImport.kTitle" value="Importando dados do QuickLOAD" edited="false" />
+ <constant name="GMP_QlImport.kUnits" value="Unidades: os arquivos do QuickLOAD usam polegadas, grains e MPa. O GMP os converte para as próprias unidades, por isso podem surgir pequenas diferenças de arredondamento. Compare os valores com os reais (volume do estojo, comprimento do estojo, comprimento do cartucho, profundidade de assentamento)." edited="false" />
+ <constant name="GMP_QlLoad.kBullet" value="Projétil: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kCaliber" value="Calibre: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kNotFound" value="não encontrado ({0})" edited="false" />
+ <constant name="GMP_QlLoad.kPowder" value="Pólvora: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kSaveCaliber" value="O calibre &quot;{0}&quot; não está nas suas entradas nem no banco de dados GMP. Salvá-lo como seu próprio calibre, para que outras cargas possam usá-lo?" edited="false" />
+ <constant name="GMP_QlLoad.kSaveNo" value="Agora não" edited="false" />
+ <constant name="GMP_QlLoad.kSaveYes" value="Salvar como meu calibre" edited="false" />
  <constant name="GMP_Rd.kAdd" value="Adicionar" edited="false" />
  <constant name="GMP_Rd.kAddSection" value="Adicionar seção" edited="false" />
  <constant name="GMP_Rd.kAuto" value="Auto" edited="false" />

@@ -486,6 +486,12 @@
  <constant name="GMP_Cad.kScale" value="배율" edited="false" />
  <constant name="GMP_Cad.kStandard" value="표준" edited="false" />
  <constant name="GMP_Cad.kType" value="종류" edited="false" />
+ <constant name="GMP_CaliberList.kDescr" value="체크한 구경은 표시된 값으로 내 항목에 추가됩니다. 이미 가지고 있거나 GMP 데이터베이스에 같은 이름으로 이미 있는 구경은 체크되지 않습니다. 탄피 도면은 가져오지 않습니다." edited="false" />
+ <constant name="GMP_CaliberList.kEmpty" value="{0}에 탄피 용적, 탄피 길이, 지름이 있는 구경이 없습니다." edited="false" />
+ <constant name="GMP_CaliberList.kLeftOut" value="탄피 용적, 탄피 길이 또는 지름이 없어 제외됨: {0}" edited="false" />
+ <constant name="GMP_CaliberList.kStandard" value="표준" edited="false" />
+ <constant name="GMP_CaliberList.kTitle" value="QuickLOAD 구경 가져오기" edited="false" />
+ <constant name="GMP_CaliberList.kValues" value="탄피 용적, 탄피 길이, ∅, 탄약 길이, 최대 압력" edited="false" />
  <constant name="GMP_Calibration.kAbort" value="중단" edited="false" />
  <constant name="GMP_Calibration.kAborted" value="{0}회 실행 후 피팅이 중단되었습니다. 지금까지의 최적 모델을 표시합니다." edited="false" />
  <constant name="GMP_Calibration.kAddFiles" value="로드 파일 추가" edited="false" />
@@ -1033,12 +1039,14 @@
  <constant name="GMP_FileType.kLocale" value="GRTMultiPlatform 현지화 파일" edited="false" />
  <constant name="GMP_FileType.kPicture" value="이미지" edited="false" />
  <constant name="GMP_FileType.kPtc" value="PressureTrace II 파일" edited="false" />
+ <constant name="GMP_FileType.kQuickLoadLoad" value="QuickLOAD 로드" edited="false" />
  <constant name="GMP_FileType.kSearchConfig" value="화약 검색 설정" edited="false" />
  <constant name="GMP_FileType.kShotGroup" value="GRTMultiPlatform 탄착군 파일" edited="false" />
  <constant name="GMP_FileType.kText" value="일반 텍스트" edited="false" />
  <constant name="GMP_FileType.kTrace" value="GRTrace/PressureTrace II 파일" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Gordon's Reloading Tool 사용자 데이터베이스" edited="false" />
  <constant name="GMP_FileType.kUserDbOrBulletList" value="Gordon's Reloading Tool 사용자 데이터베이스 또는 QuickLOAD 탄두 목록" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrCaliberList" value="Gordon's Reloading Tool 사용자 데이터베이스 또는 QuickLOAD 구경 목록" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="올바른 정규식이 아닙니다: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="바꿀 내용:" edited="false" />
  <constant name="GMP_Find.kFind" value="찾기:" edited="false" />
@@ -1539,6 +1547,18 @@
  <constant name="GMP_PropChart.kBnp1Model" value="Kolbe 모델 Ba·f(z)" edited="false" />
  <constant name="GMP_PropChart.kModel" value="피팅된 모델 BaΦ(z)" edited="false" />
  <constant name="GMP_PropChart.kTempDeviation" value="온도에 의한 편차." edited="false" />
+ <constant name="GMP_QlImport.kCaliber" value="구경: GMP는 내 항목과 GMP 데이터베이스에서 이름으로 구경을 찾습니다. 찾지 못했거나 잘못 찾았다면 구경을 다시 선택하세요(이름과 보어만 중요합니다). 파일 자체의 탄피 값은 유지됩니다." edited="false" />
+ <constant name="GMP_QlImport.kIntro" value="믿고 사용하기 전에 가져온 내용을 확인하세요." edited="false" />
+ <constant name="GMP_QlImport.kPowder" value="화약: QuickLOAD의 화약 데이터는 GMP의 화약 모델에 맞지 않아 가져오지 않습니다. 위에 화약이 없으면 직접 선택하세요." edited="false" />
+ <constant name="GMP_QlImport.kTitle" value="QuickLOAD 데이터 가져오기" edited="false" />
+ <constant name="GMP_QlImport.kUnits" value="단위: QuickLOAD 파일은 인치, 그레인, MPa를 사용합니다. GMP가 자체 단위로 변환하므로 작은 반올림 차이가 생길 수 있습니다. 값을 실제 값(탄피 용적, 탄피 길이, 탄약 길이, 장전 깊이)과 비교하세요." edited="false" />
+ <constant name="GMP_QlLoad.kBullet" value="탄두: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kCaliber" value="구경: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kNotFound" value="찾지 못함 ({0})" edited="false" />
+ <constant name="GMP_QlLoad.kPowder" value="화약: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kSaveCaliber" value="구경 &quot;{0}&quot;은(는) 내 항목에도 GMP 데이터베이스에도 없습니다. 다른 로드에서도 쓸 수 있도록 내 구경으로 저장할까요?" edited="false" />
+ <constant name="GMP_QlLoad.kSaveNo" value="나중에" edited="false" />
+ <constant name="GMP_QlLoad.kSaveYes" value="내 구경으로 저장" edited="false" />
  <constant name="GMP_Rd.kAdd" value="추가" edited="false" />
  <constant name="GMP_Rd.kAddSection" value="구역 추가" edited="false" />
  <constant name="GMP_Rd.kAuto" value="자동" edited="false" />

@@ -486,6 +486,12 @@
  <constant name="GMP_Cad.kScale" value="Échelle" edited="false" />
  <constant name="GMP_Cad.kStandard" value="Standard" edited="false" />
  <constant name="GMP_Cad.kType" value="Type" edited="false" />
+ <constant name="GMP_CaliberList.kDescr" value="Les calibres cochés entrent dans vos entrées avec les valeurs affichées. Un calibre que vous avez déjà, ou que la base de données GMP contient déjà sous ce nom, n'est pas coché. Le dessin de l'étui n'est pas importé." edited="false" />
+ <constant name="GMP_CaliberList.kEmpty" value="{0} ne contient aucun calibre avec volume d'étui, longueur d'étui et diamètre." edited="false" />
+ <constant name="GMP_CaliberList.kLeftOut" value="Omis, sans volume d'étui, longueur d'étui ou diamètre : {0}" edited="false" />
+ <constant name="GMP_CaliberList.kStandard" value="Standard" edited="false" />
+ <constant name="GMP_CaliberList.kTitle" value="Importer des calibres QuickLOAD" edited="false" />
+ <constant name="GMP_CaliberList.kValues" value="Volume de l'étui, longueur de l'étui, ∅, longueur de la cartouche, pression maximale" edited="false" />
  <constant name="GMP_Calibration.kAbort" value="Abandonner" edited="false" />
  <constant name="GMP_Calibration.kAborted" value="Ajustement abandonné après {0} exécutions : le meilleur modèle obtenu est affiché." edited="false" />
  <constant name="GMP_Calibration.kAddFiles" value="Ajouter des fichiers de charge" edited="false" />
@@ -1033,12 +1039,14 @@
  <constant name="GMP_FileType.kLocale" value="Fichier de localisation GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Images" edited="false" />
  <constant name="GMP_FileType.kPtc" value="Fichier PressureTrace II" edited="false" />
+ <constant name="GMP_FileType.kQuickLoadLoad" value="Charge QuickLOAD" edited="false" />
  <constant name="GMP_FileType.kSearchConfig" value="Configuration de recherche de poudre" edited="false" />
  <constant name="GMP_FileType.kShotGroup" value="Fichier de groupement de tir GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kText" value="Texte brut" edited="false" />
  <constant name="GMP_FileType.kTrace" value="Fichier GRTrace/PressureTrace II" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Base de données utilisateur Gordon's Reloading Tool" edited="false" />
  <constant name="GMP_FileType.kUserDbOrBulletList" value="Base de données utilisateur de Gordon's Reloading Tool ou liste de projectiles QuickLOAD" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrCaliberList" value="Base de données utilisateur de Gordon's Reloading Tool ou liste de calibres QuickLOAD" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="Expression régulière invalide : {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="Remplacer par :" edited="false" />
  <constant name="GMP_Find.kFind" value="Rechercher :" edited="false" />
@@ -1539,6 +1547,18 @@
  <constant name="GMP_PropChart.kBnp1Model" value="Modèle Kolbe Ba·f(z)" edited="false" />
  <constant name="GMP_PropChart.kModel" value="Modèle ajusté BaΦ(z)" edited="false" />
  <constant name="GMP_PropChart.kTempDeviation" value="Écart dû à la temp." edited="false" />
+ <constant name="GMP_QlImport.kCaliber" value="Calibre : GMP recherche le calibre par son nom dans vos entrées et dans la base de données GMP. Si aucun n'est trouvé, ou le mauvais, choisissez à nouveau le calibre (seuls son nom et l'âme comptent) . Les valeurs de l'étui du fichier sont conservées." edited="false" />
+ <constant name="GMP_QlImport.kIntro" value="Vérifiez ce qui a été importé avant de vous y fier." edited="false" />
+ <constant name="GMP_QlImport.kPowder" value="Poudre : les données de poudre de QuickLOAD ne correspondent pas au modèle de poudre de GMP et ne sont jamais importées. Si aucune poudre n'est trouvée ci-dessus, choisissez-la vous-même." edited="false" />
+ <constant name="GMP_QlImport.kTitle" value="Importation de données QuickLOAD" edited="false" />
+ <constant name="GMP_QlImport.kUnits" value="Unités : les fichiers QuickLOAD utilisent les pouces, les grains et les MPa. GMP les convertit dans ses propres unités, de petites différences d'arrondi peuvent donc apparaître. Comparez les valeurs avec les vôtres (volume de l'étui, longueur de l'étui, longueur de la cartouche, profondeur de siegeage)." edited="false" />
+ <constant name="GMP_QlLoad.kBullet" value="Projectile : {0}" edited="false" />
+ <constant name="GMP_QlLoad.kCaliber" value="Calibre : {0}" edited="false" />
+ <constant name="GMP_QlLoad.kNotFound" value="introuvable ({0})" edited="false" />
+ <constant name="GMP_QlLoad.kPowder" value="Poudre : {0}" edited="false" />
+ <constant name="GMP_QlLoad.kSaveCaliber" value="Le calibre « {0} » n'est ni dans vos entrées ni dans la base de données GMP. L'enregistrer comme votre propre calibre, pour que d'autres charges puissent l'utiliser ?" edited="false" />
+ <constant name="GMP_QlLoad.kSaveNo" value="Pas maintenant" edited="false" />
+ <constant name="GMP_QlLoad.kSaveYes" value="Enregistrer comme mon calibre" edited="false" />
  <constant name="GMP_Rd.kAdd" value="Ajouter" edited="false" />
  <constant name="GMP_Rd.kAddSection" value="Ajouter une section" edited="false" />
  <constant name="GMP_Rd.kAuto" value="Auto" edited="false" />

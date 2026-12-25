@@ -486,6 +486,12 @@
  <constant name="GMP_Cad.kScale" value="Skala" edited="false" />
  <constant name="GMP_Cad.kStandard" value="Standard" edited="false" />
  <constant name="GMP_Cad.kType" value="Typ" edited="false" />
+ <constant name="GMP_CaliberList.kDescr" value="Markerade kalibrar kommer in i dina poster med de värden som visas. En kaliber du redan har, eller som GMP-databasen redan innehåller under det namnet, är inte markerad. Hylsritningen hämtas inte in." edited="false" />
+ <constant name="GMP_CaliberList.kEmpty" value="{0} innehåller inga kalibrar med hylsvolym, hylslängd och diameter." edited="false" />
+ <constant name="GMP_CaliberList.kLeftOut" value="Utelämnade, utan hylsvolym, hylslängd eller diameter: {0}" edited="false" />
+ <constant name="GMP_CaliberList.kStandard" value="Standard" edited="false" />
+ <constant name="GMP_CaliberList.kTitle" value="Importera QuickLOAD-kalibrar" edited="false" />
+ <constant name="GMP_CaliberList.kValues" value="Hylsvolym, hylslängd, ∅, patronlängd, max. tryck" edited="false" />
  <constant name="GMP_Calibration.kAbort" value="Avbryt" edited="false" />
  <constant name="GMP_Calibration.kAborted" value="Anpassningen avbröts efter {0} körningar: den hittills bästa modellen visas." edited="false" />
  <constant name="GMP_Calibration.kAddFiles" value="Lägg till laddningsfiler" edited="false" />
@@ -1033,12 +1039,14 @@
  <constant name="GMP_FileType.kLocale" value="GRTMultiPlatform-språkfil" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Bilder" edited="false" />
  <constant name="GMP_FileType.kPtc" value="PressureTrace II-fil" edited="false" />
+ <constant name="GMP_FileType.kQuickLoadLoad" value="QuickLOAD-laddning" edited="false" />
  <constant name="GMP_FileType.kSearchConfig" value="Konfiguration för krutsökning" edited="false" />
  <constant name="GMP_FileType.kShotGroup" value="GRTMultiPlatform-skottgruppsfil" edited="false" />
  <constant name="GMP_FileType.kText" value="Oformaterad text" edited="false" />
  <constant name="GMP_FileType.kTrace" value="GRTrace-/PressureTrace II-fil" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Gordon's Reloading Tool-användardatabas" edited="false" />
  <constant name="GMP_FileType.kUserDbOrBulletList" value="Gordon's Reloading Tool-användardatabas eller QuickLOAD-kullista" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrCaliberList" value="Gordon's Reloading Tool-användardatabas eller QuickLOAD-kaliberlista" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="Inte ett giltigt reguljärt uttryck: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="Ersätt med:" edited="false" />
  <constant name="GMP_Find.kFind" value="Sök:" edited="false" />
@@ -1539,6 +1547,18 @@
  <constant name="GMP_PropChart.kBnp1Model" value="Kolbe-modell Ba·f(z)" edited="false" />
  <constant name="GMP_PropChart.kModel" value="Anpassad modell BaΦ(z)" edited="false" />
  <constant name="GMP_PropChart.kTempDeviation" value="Avvikelse p.g.a. temp." edited="false" />
+ <constant name="GMP_QlImport.kCaliber" value="Kaliber: GMP söker efter kalibern på namnet i dina poster och i GMP-databasen. Hittas ingen, eller fel, välj kalibern igen (bara namnet och borrningen spelar roll). Filens egna hylsvärden behålls." edited="false" />
+ <constant name="GMP_QlImport.kIntro" value="Kontrollera vad som hämtades in innan du förlitar dig på det." edited="false" />
+ <constant name="GMP_QlImport.kPowder" value="Krut: QuickLOADs krutdata passar inte GMP:s krutmodell och hämtas aldrig in. Om inget krut hittades ovan, välj det själv." edited="false" />
+ <constant name="GMP_QlImport.kTitle" value="Importerar QuickLOAD-data" edited="false" />
+ <constant name="GMP_QlImport.kUnits" value="Enheter: QuickLOAD-filer använder tum, grain och MPa. GMP räknar om dem till sina egna enheter, så små avrundningsskillnader kan uppstå. Jämför värdena med dina verkliga (hylsvolym, hylslängd, patronlängd, kulsättningsdjup)." edited="false" />
+ <constant name="GMP_QlLoad.kBullet" value="Kula: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kCaliber" value="Kaliber: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kNotFound" value="hittades inte ({0})" edited="false" />
+ <constant name="GMP_QlLoad.kPowder" value="Krut: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kSaveCaliber" value="Kalibern &quot;{0}&quot; finns varken i dina poster eller i GMP-databasen. Spara den som din egen kaliber, så att andra laddningar kan använda den?" edited="false" />
+ <constant name="GMP_QlLoad.kSaveNo" value="Inte nu" edited="false" />
+ <constant name="GMP_QlLoad.kSaveYes" value="Spara som min kaliber" edited="false" />
  <constant name="GMP_Rd.kAdd" value="Lägg till" edited="false" />
  <constant name="GMP_Rd.kAddSection" value="Lägg till avsnitt" edited="false" />
  <constant name="GMP_Rd.kAuto" value="Auto" edited="false" />

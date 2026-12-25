@@ -2619,14 +2619,15 @@ $("upload").onchange = e => {
   e.target.value = "";
   if (f) uploadLoad(f);
 };
-// GMP's OnFileDrop: .grtload / .gmpload files dragged onto the window open like File ▸ Open, in order; a part that takes drops
-// itself (the gallery) keeps them, other files are left alone (a .grtproject too: the page's projects live in the loads folder)
+// GMP's OnFileDrop: .grtload / .gmpload files (and QuickLOAD .dat loads, GMP 1.1.29) dragged onto the window open like
+// File ▸ Open, in order; a part that takes drops itself (the gallery) keeps them, other files are left alone (a .grtproject
+// too: the page's projects live in the loads folder)
 const dragHasFiles = e => [...(e.dataTransfer?.types || [])].includes("Files");
 document.addEventListener("dragover", e => { if (e.defaultPrevented || !dragHasFiles(e)) return; e.preventDefault(); e.dataTransfer.dropEffect = "copy"; });
 document.addEventListener("drop", async e => {
   if (e.defaultPrevented || !dragHasFiles(e)) return;
   e.preventDefault();
-  const files = [...e.dataTransfer.files].filter(f => /\.(grtload|gmpload)$/i.test(f.name));
+  const files = [...e.dataTransfer.files].filter(f => /\.(grtload|gmpload|dat)$/i.test(f.name));
   const held = verifyHold = {};
   try { for (const f of files) await uploadLoad(f); }
   finally { if (verifyHold === held) verifyHold = null; }

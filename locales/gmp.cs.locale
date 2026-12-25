@@ -486,6 +486,12 @@
  <constant name="GMP_Cad.kScale" value="Měřítko" edited="false" />
  <constant name="GMP_Cad.kStandard" value="Norma" edited="false" />
  <constant name="GMP_Cad.kType" value="Typ" edited="false" />
+ <constant name="GMP_CaliberList.kDescr" value="Zaškrtnuté ráže se přidají do vašich položek se zobrazenými hodnotami. Ráže, kterou už máte, nebo kterou pod tímto názvem už obsahuje databáze GMP, zaškrtnutá není. Výkres nábojnice se nenačítá." edited="false" />
+ <constant name="GMP_CaliberList.kEmpty" value="{0} neobsahuje žádné ráže s objemem nábojnice, délkou nábojnice a průměrem." edited="false" />
+ <constant name="GMP_CaliberList.kLeftOut" value="Vynecháno (bez objemu nábojnice, délky nábojnice nebo průměru): {0}" edited="false" />
+ <constant name="GMP_CaliberList.kStandard" value="Norma" edited="false" />
+ <constant name="GMP_CaliberList.kTitle" value="Import ráží z QuickLOAD" edited="false" />
+ <constant name="GMP_CaliberList.kValues" value="Objem nábojnice, délka nábojnice, ∅, délka náboje, max. tlak" edited="false" />
  <constant name="GMP_Calibration.kAbort" value="Přerušit" edited="false" />
  <constant name="GMP_Calibration.kAborted" value="Fit přerušen po {0} během: zobrazen dosud nejlepší model." edited="false" />
  <constant name="GMP_Calibration.kAddFiles" value="Přidat soubory nábojů" edited="false" />
@@ -1033,12 +1039,14 @@
  <constant name="GMP_FileType.kLocale" value="Soubor lokalizace GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Obrázky" edited="false" />
  <constant name="GMP_FileType.kPtc" value="Soubor PressureTrace II" edited="false" />
+ <constant name="GMP_FileType.kQuickLoadLoad" value="Náplň QuickLOAD" edited="false" />
  <constant name="GMP_FileType.kSearchConfig" value="Konfigurace hledání prachu" edited="false" />
  <constant name="GMP_FileType.kShotGroup" value="Soubor skupiny ran GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kText" value="Prostý text" edited="false" />
  <constant name="GMP_FileType.kTrace" value="Soubor GRTrace/PressureTrace II" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Uživatelská databáze Gordon's Reloading Tool" edited="false" />
  <constant name="GMP_FileType.kUserDbOrBulletList" value="Uživatelská databáze Gordon's Reloading Tool nebo seznam střel QuickLOAD" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrCaliberList" value="Uživatelská databáze Gordon's Reloading Tool nebo seznam ráží QuickLOAD" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="Neplatný regulární výraz: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="Nahradit za:" edited="false" />
  <constant name="GMP_Find.kFind" value="Najít:" edited="false" />
@@ -1539,6 +1547,18 @@
  <constant name="GMP_PropChart.kBnp1Model" value="Model Kolbe Ba·f(z)" edited="false" />
  <constant name="GMP_PropChart.kModel" value="Přizpůsobený model BaΦ(z)" edited="false" />
  <constant name="GMP_PropChart.kTempDeviation" value="Odchylka kvůli teplotě" edited="false" />
+ <constant name="GMP_QlImport.kCaliber" value="Ráže: GMP hledá ráži podle názvu ve vašich položkách a v databázi GMP. Pokud se žádná nenajde, nebo se najde nesprávná, vyberte ráži znovu (záleží jen na názvu a vývrtu). Vlastní hodnoty nábojnice ze souboru zůstanou." edited="false" />
+ <constant name="GMP_QlImport.kIntro" value="Než se na data spolehnete, zkontrolujte, co se načetlo." edited="false" />
+ <constant name="GMP_QlImport.kPowder" value="Prach: údaje o prachu z QuickLOAD neodpovídají modelu prachu v GMP a nikdy se nenačítají. Pokud výše není nalezen žádný prach, vyberte ho sami." edited="false" />
+ <constant name="GMP_QlImport.kTitle" value="Import dat z QuickLOAD" edited="false" />
+ <constant name="GMP_QlImport.kUnits" value="Jednotky: soubory QuickLOAD používají palce, grainy a MPa. GMP je převádí na své jednotky, takže mohou vzniknout drobné rozdíly ze zaokrouhlení. Porovnejte hodnoty se skutečnými (objem nábojnice, délka nábojnice, délka náboje, hloubka zapuštění)." edited="false" />
+ <constant name="GMP_QlLoad.kBullet" value="Střela: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kCaliber" value="Ráže: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kNotFound" value="nenalezeno ({0})" edited="false" />
+ <constant name="GMP_QlLoad.kPowder" value="Prach: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kSaveCaliber" value="Ráže „{0}“ není ve vašich položkách ani v databázi GMP. Uložit ji jako vlastní ráži, aby ji mohly používat i jiné náplně?" edited="false" />
+ <constant name="GMP_QlLoad.kSaveNo" value="Teď ne" edited="false" />
+ <constant name="GMP_QlLoad.kSaveYes" value="Uložit jako mou ráži" edited="false" />
  <constant name="GMP_Rd.kAdd" value="Přidat" edited="false" />
  <constant name="GMP_Rd.kAddSection" value="Přidat sekci" edited="false" />
  <constant name="GMP_Rd.kAuto" value="Auto" edited="false" />

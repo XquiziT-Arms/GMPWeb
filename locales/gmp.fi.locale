@@ -486,6 +486,12 @@
  <constant name="GMP_Cad.kScale" value="Mittakaava" edited="false" />
  <constant name="GMP_Cad.kStandard" value="Vakio" edited="false" />
  <constant name="GMP_Cad.kType" value="Tyyppi" edited="false" />
+ <constant name="GMP_CaliberList.kDescr" value="Valitut kaliiperit tulevat merkintöihisi näytetyillä arvoilla. Kaliiperi, joka sinulla jo on tai joka GMP-tietokannassa jo on sillä nimellä, ei ole valittuna. Hylsyn piirustusta ei tuoda." edited="false" />
+ <constant name="GMP_CaliberList.kEmpty" value="{0} ei sisällä kaliipereja, joilla on hylsyn tilavuus, hylsyn pituus ja halkaisija." edited="false" />
+ <constant name="GMP_CaliberList.kLeftOut" value="Jätetty pois, ei hylsyn tilavuutta, hylsyn pituutta tai halkaisijaa: {0}" edited="false" />
+ <constant name="GMP_CaliberList.kStandard" value="Vakio" edited="false" />
+ <constant name="GMP_CaliberList.kTitle" value="Tuo QuickLOAD-kaliiperit" edited="false" />
+ <constant name="GMP_CaliberList.kValues" value="Hylsyn tilavuus, hylsyn pituus, ∅, patruunan pituus, suurin paine" edited="false" />
  <constant name="GMP_Calibration.kAbort" value="Keskeytä" edited="false" />
  <constant name="GMP_Calibration.kAborted" value="Sovitus keskeytettiin {0} ajon jälkeen: paras tähän mennessä löytynyt malli näytetään." edited="false" />
  <constant name="GMP_Calibration.kAddFiles" value="Lisää latausdatatiedostoja" edited="false" />
@@ -1033,12 +1039,14 @@
  <constant name="GMP_FileType.kLocale" value="GRTMultiPlatform -lokalisointitiedosto" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Kuvat" edited="false" />
  <constant name="GMP_FileType.kPtc" value="PressureTrace II -tiedosto" edited="false" />
+ <constant name="GMP_FileType.kQuickLoadLoad" value="QuickLOAD-lataus" edited="false" />
  <constant name="GMP_FileType.kSearchConfig" value="Ruutihaun määritys" edited="false" />
  <constant name="GMP_FileType.kShotGroup" value="GRTMultiPlatform -osumaryhmätiedosto" edited="false" />
  <constant name="GMP_FileType.kText" value="Pelkkä teksti" edited="false" />
  <constant name="GMP_FileType.kTrace" value="GRTrace-/PressureTrace II -tiedosto" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Gordon's Reloading Tool -käyttäjän tietokanta" edited="false" />
  <constant name="GMP_FileType.kUserDbOrBulletList" value="Gordon's Reloading Tool -käyttäjätietokanta tai QuickLOAD-luotilista" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrCaliberList" value="Gordon's Reloading Tool -käyttäjätietokanta tai QuickLOAD-kaliiperilista" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="Ei kelvollinen säännöllinen lauseke: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="Korvaa tällä:" edited="false" />
  <constant name="GMP_Find.kFind" value="Etsi:" edited="false" />
@@ -1539,6 +1547,18 @@
  <constant name="GMP_PropChart.kBnp1Model" value="Kolbe-malli Ba·f(z)" edited="false" />
  <constant name="GMP_PropChart.kModel" value="Sovitettu malli BaΦ(z)" edited="false" />
  <constant name="GMP_PropChart.kTempDeviation" value="Poikkeama lämpötilan vuoksi." edited="false" />
+ <constant name="GMP_QlImport.kCaliber" value="Kaliiperi: GMP etsii kaliiperia nimen perusteella merkinnöistäsi ja GMP-tietokannasta. Jos mitään ei löydy tai löytyy väärä, valitse kaliiperi uudelleen (vain nimi ja piipun sisähalkaisija ratkaisevat). Tiedoston omat hylsyarvot säilytetään." edited="false" />
+ <constant name="GMP_QlImport.kIntro" value="Tarkista, mitä tuotiin, ennen kuin luotat siihen." edited="false" />
+ <constant name="GMP_QlImport.kPowder" value="Ruuti: QuickLOADin ruutitiedot eivät sovi GMP:n ruutimalliin, eikä niitä koskaan tuoda. Jos yllä ei löytynyt ruutia, valitse se itse." edited="false" />
+ <constant name="GMP_QlImport.kTitle" value="Tuodaan QuickLOAD-tietoja" edited="false" />
+ <constant name="GMP_QlImport.kUnits" value="Yksiköt: QuickLOAD-tiedostot käyttävät tuumia, grainia ja MPa:ta. GMP muuntaa ne omiin yksiköihinsä, joten pieniä pyöristyseroja voi esiintyä. Vertaa arvoja todellisiin arvoihisi (hylsyn tilavuus, hylsyn pituus, patruunan pituus, luotisyvyys)." edited="false" />
+ <constant name="GMP_QlLoad.kBullet" value="Luoti: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kCaliber" value="Kaliiperi: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kNotFound" value="ei löytynyt ({0})" edited="false" />
+ <constant name="GMP_QlLoad.kPowder" value="Ruuti: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kSaveCaliber" value="Kaliiperia &quot;{0}&quot; ei ole merkinnöissäsi eikä GMP-tietokannassa. Tallennetaanko se omaksi kaliiperiksesi, jotta muutkin lataukset voivat käyttää sitä?" edited="false" />
+ <constant name="GMP_QlLoad.kSaveNo" value="Ei nyt" edited="false" />
+ <constant name="GMP_QlLoad.kSaveYes" value="Tallenna omaksi" edited="false" />
  <constant name="GMP_Rd.kAdd" value="Lisää" edited="false" />
  <constant name="GMP_Rd.kAddSection" value="Lisää osio" edited="false" />
  <constant name="GMP_Rd.kAuto" value="Auto" edited="false" />

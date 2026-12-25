@@ -486,6 +486,12 @@
  <constant name="GMP_Cad.kScale" value="Méretarány" edited="false" />
  <constant name="GMP_Cad.kStandard" value="Szabvány" edited="false" />
  <constant name="GMP_Cad.kType" value="Típus" edited="false" />
+ <constant name="GMP_CaliberList.kDescr" value="A bejelölt kaliberek a látható értékekkel kerülnek a bejegyzéseid közé. Az a kaliber, amely már megvan, vagy amelyet a GMP adatbázis már tartalmaz ezen a néven, nincs bejelölve. A hüvely rajza nem kerül be." edited="false" />
+ <constant name="GMP_CaliberList.kEmpty" value="A(z) {0} nem tartalmaz hüvelytérfogattal, hüvelyhosszal és átmérővel rendelkező kalibert." edited="false" />
+ <constant name="GMP_CaliberList.kLeftOut" value="Kihagyva, hüvelytérfogat, hüvelyhossz vagy átmérő nélkül: {0}" edited="false" />
+ <constant name="GMP_CaliberList.kStandard" value="Szabvány" edited="false" />
+ <constant name="GMP_CaliberList.kTitle" value="QuickLOAD kaliberek importálása" edited="false" />
+ <constant name="GMP_CaliberList.kValues" value="Hüvelytérfogat, hüvelyhossz, ∅, lőszerhossz, max. nyomás" edited="false" />
  <constant name="GMP_Calibration.kAbort" value="Megszakítás" edited="false" />
  <constant name="GMP_Calibration.kAborted" value="Az illesztés megszakadt {0} futás után: a legjobb eddigi modell látható." edited="false" />
  <constant name="GMP_Calibration.kAddFiles" value="Töltetfájlok hozzáadása" edited="false" />
@@ -1033,12 +1039,14 @@
  <constant name="GMP_FileType.kLocale" value="GRTMultiPlatform lokalizációs fájl" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Képek" edited="false" />
  <constant name="GMP_FileType.kPtc" value="PressureTrace II-fájl" edited="false" />
+ <constant name="GMP_FileType.kQuickLoadLoad" value="QuickLOAD töltet" edited="false" />
  <constant name="GMP_FileType.kSearchConfig" value="Lőpor-keresés konfigurációja" edited="false" />
  <constant name="GMP_FileType.kShotGroup" value="GRTMultiPlatform lövéscsoport-fájl" edited="false" />
  <constant name="GMP_FileType.kText" value="Egyszerű szöveg" edited="false" />
  <constant name="GMP_FileType.kTrace" value="GRTrace/PressureTrace II-fájl" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Gordon's Reloading Tool felhasználói adatbázis" edited="false" />
  <constant name="GMP_FileType.kUserDbOrBulletList" value="Gordon's Reloading Tool felhasználói adatbázis vagy QuickLOAD lövedéklista" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrCaliberList" value="Gordon's Reloading Tool felhasználói adatbázis vagy QuickLOAD kaliberlista" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="Érvénytelen reguláris kifejezés: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="Csere erre:" edited="false" />
  <constant name="GMP_Find.kFind" value="Keresés:" edited="false" />
@@ -1539,6 +1547,18 @@
  <constant name="GMP_PropChart.kBnp1Model" value="Kolbe modell Ba·f(z)" edited="false" />
  <constant name="GMP_PropChart.kModel" value="Illesztett modell BaΦ(z)" edited="false" />
  <constant name="GMP_PropChart.kTempDeviation" value="Eltérés hőmérséklet szerint." edited="false" />
+ <constant name="GMP_QlImport.kCaliber" value="Kaliber: a GMP a neve alapján keresi a kalibert a bejegyzéseid között és a GMP adatbázisban. Ha nem talál ilyet, vagy rosszat talál, válaszd ki újra a kalibert (csak a neve és a furat számít). A fájl saját hüvelyadatai megmaradnak." edited="false" />
+ <constant name="GMP_QlImport.kIntro" value="Kérjük, ellenőrizd, mi került be, mielőtt megbízol benne." edited="false" />
+ <constant name="GMP_QlImport.kPowder" value="Lőpor: a QuickLOAD lőporadatai nem illenek a GMP lőpormodelljébe, ezért soha nem kerülnek be. Ha fent nincs talált lőpor, válaszd ki magad." edited="false" />
+ <constant name="GMP_QlImport.kTitle" value="QuickLOAD adatok importálása" edited="false" />
+ <constant name="GMP_QlImport.kUnits" value="Mértékegységek: a QuickLOAD fájlok hüvelyket, grain-t és MPa-t használnak. A GMP ezeket a saját mértékegységeire váltja át, ezért kis kerekítési eltérések előfordulhatnak. Vesd össze az értékeket a valódiakkal (hüvelytérfogat, hüvelyhossz, lőszerhossz, beültetési mélység)." edited="false" />
+ <constant name="GMP_QlLoad.kBullet" value="Lövedék: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kCaliber" value="Kaliber: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kNotFound" value="nem található ({0})" edited="false" />
+ <constant name="GMP_QlLoad.kPowder" value="Lőpor: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kSaveCaliber" value="A(z) „{0}” kaliber nincs sem a bejegyzéseid között, sem a GMP adatbázisban. Elmented saját kaliberként, hogy más töltetek is használhassák?" edited="false" />
+ <constant name="GMP_QlLoad.kSaveNo" value="Most nem" edited="false" />
+ <constant name="GMP_QlLoad.kSaveYes" value="Mentés saját kaliberként" edited="false" />
  <constant name="GMP_Rd.kAdd" value="Hozzáadás" edited="false" />
  <constant name="GMP_Rd.kAddSection" value="Szakasz hozzáadása" edited="false" />
  <constant name="GMP_Rd.kAuto" value="Auto" edited="false" />

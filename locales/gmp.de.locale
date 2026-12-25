@@ -486,6 +486,12 @@
  <constant name="GMP_Cad.kScale" value="Maßstab" edited="false" />
  <constant name="GMP_Cad.kStandard" value="Norm" edited="false" />
  <constant name="GMP_Cad.kType" value="Typ" edited="false" />
+ <constant name="GMP_CaliberList.kDescr" value="Angehakte Kaliber kommen mit den gezeigten Werten in Ihre Einträge. Ein Kaliber, das Sie schon haben oder das die GMP-Datenbank schon unter diesem Namen enthält, ist nicht angehakt. Die Hülsenzeichnung wird nicht übernommen." edited="false" />
+ <constant name="GMP_CaliberList.kEmpty" value="{0} enthält keine Kaliber mit Hülsenvolumen, Hülsenlänge und Durchmesser." edited="false" />
+ <constant name="GMP_CaliberList.kLeftOut" value="Ausgelassen, ohne Hülsenvolumen, Hülsenlänge oder Durchmesser: {0}" edited="false" />
+ <constant name="GMP_CaliberList.kStandard" value="Norm" edited="false" />
+ <constant name="GMP_CaliberList.kTitle" value="QuickLOAD-Kaliber importieren" edited="false" />
+ <constant name="GMP_CaliberList.kValues" value="Hülsenvolumen, Hülsenlänge, ∅, Patronenlänge, max. Druck" edited="false" />
  <constant name="GMP_Calibration.kAbort" value="Abbrechen" edited="false" />
  <constant name="GMP_Calibration.kAborted" value="Anpassung nach {0} Durchläufen abgebrochen: Das bisher beste Modell wird angezeigt." edited="false" />
  <constant name="GMP_Calibration.kAddFiles" value="Ladungsdateien hinzufügen" edited="false" />
@@ -1033,12 +1039,14 @@
  <constant name="GMP_FileType.kLocale" value="GRTMultiPlatform Lokalisierungsdatei" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Bilder" edited="false" />
  <constant name="GMP_FileType.kPtc" value="PressureTrace II-Datei" edited="false" />
+ <constant name="GMP_FileType.kQuickLoadLoad" value="QuickLOAD-Ladung" edited="false" />
  <constant name="GMP_FileType.kSearchConfig" value="Pulversuche-Konfiguration" edited="false" />
  <constant name="GMP_FileType.kShotGroup" value="GRTMultiPlatform Schussgruppen-Datei" edited="false" />
  <constant name="GMP_FileType.kText" value="Nur Text" edited="false" />
  <constant name="GMP_FileType.kTrace" value="GRTrace/PressureTrace II-Datei" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Gordon's Reloading Tool Benutzer-Datenbank" edited="false" />
  <constant name="GMP_FileType.kUserDbOrBulletList" value="Gordon's Reloading Tool Benutzer-Datenbank oder QuickLOAD-Geschossliste" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrCaliberList" value="Gordon's Reloading Tool Benutzer-Datenbank oder QuickLOAD-Kaliberliste" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="Kein gültiger regulärer Ausdruck: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="Ersetzen durch:" edited="false" />
  <constant name="GMP_Find.kFind" value="Suchen:" edited="false" />
@@ -1539,6 +1547,18 @@
  <constant name="GMP_PropChart.kBnp1Model" value="Kolbe-Modell Ba·f(z)" edited="false" />
  <constant name="GMP_PropChart.kModel" value="Angepasstes Modell BaΦ(z)" edited="false" />
  <constant name="GMP_PropChart.kTempDeviation" value="Abweichung durch Temp." edited="false" />
+ <constant name="GMP_QlImport.kCaliber" value="Kaliber: GMP sucht das Kaliber anhand des Namens in Ihren Einträgen und der GMP-Datenbank. Wird keines oder das falsche gefunden, wählen Sie das Kaliber erneut (nur Name und Bohrung zählen). Die Hülsenwerte der Datei bleiben erhalten." edited="false" />
+ <constant name="GMP_QlImport.kIntro" value="Bitte prüfen Sie, was übernommen wurde, bevor Sie sich darauf verlassen." edited="false" />
+ <constant name="GMP_QlImport.kPowder" value="Pulver: Die Pulverdaten von QuickLOAD passen nicht zum Pulvermodell von GMP und werden nie übernommen. Wird oben kein Pulver gefunden, wählen Sie es selbst." edited="false" />
+ <constant name="GMP_QlImport.kTitle" value="QuickLOAD-Daten werden importiert" edited="false" />
+ <constant name="GMP_QlImport.kUnits" value="Einheiten: QuickLOAD-Dateien verwenden Zoll, Grain und MPa. GMP rechnet sie in seine eigenen Einheiten um, daher können kleine Rundungsunterschiede auftreten. Vergleichen Sie die Werte mit Ihren tatsächlichen (Hülsenvolumen, Hülsenlänge, Patronenlänge, Setztiefe)." edited="false" />
+ <constant name="GMP_QlLoad.kBullet" value="Geschoss: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kCaliber" value="Kaliber: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kNotFound" value="nicht gefunden ({0})" edited="false" />
+ <constant name="GMP_QlLoad.kPowder" value="Pulver: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kSaveCaliber" value="Das Kaliber „{0}“ ist weder in Ihren Einträgen noch in der GMP-Datenbank. Als eigenes Kaliber speichern, damit andere Ladungen es nutzen können?" edited="false" />
+ <constant name="GMP_QlLoad.kSaveNo" value="Nicht jetzt" edited="false" />
+ <constant name="GMP_QlLoad.kSaveYes" value="Als mein Kaliber speichern" edited="false" />
  <constant name="GMP_Rd.kAdd" value="Hinzufügen" edited="false" />
  <constant name="GMP_Rd.kAddSection" value="Abschnitt hinzufügen" edited="false" />
  <constant name="GMP_Rd.kAuto" value="Auto" edited="false" />

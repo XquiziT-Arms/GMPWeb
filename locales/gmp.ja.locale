@@ -486,6 +486,12 @@
  <constant name="GMP_Cad.kScale" value="スケール" edited="false" />
  <constant name="GMP_Cad.kStandard" value="標準" edited="false" />
  <constant name="GMP_Cad.kType" value="種類" edited="false" />
+ <constant name="GMP_CaliberList.kDescr" value="チェックした口径は、表示された値であなたのエントリーに追加されます。すでに持っている口径や、GMP データベースに同じ名前ですでにある口径にはチェックが入りません。ケースの図面は取り込まれません。" edited="false" />
+ <constant name="GMP_CaliberList.kEmpty" value="{0} にはケース容積・ケース長・直径のある口径がありません。" edited="false" />
+ <constant name="GMP_CaliberList.kLeftOut" value="ケース容積・ケース長・直径がないため除外: {0}" edited="false" />
+ <constant name="GMP_CaliberList.kStandard" value="標準" edited="false" />
+ <constant name="GMP_CaliberList.kTitle" value="QuickLOAD の口径をインポート" edited="false" />
+ <constant name="GMP_CaliberList.kValues" value="ケース容積、ケース長、∅、カートリッジ長、最大圧力" edited="false" />
  <constant name="GMP_Calibration.kAbort" value="中止" edited="false" />
  <constant name="GMP_Calibration.kAborted" value="{0} 回の実行後にフィットを中止しました。これまでの最良のモデルを表示しています。" edited="false" />
  <constant name="GMP_Calibration.kAddFiles" value="ロードファイルを追加" edited="false" />
@@ -1033,12 +1039,14 @@
  <constant name="GMP_FileType.kLocale" value="GRTMultiPlatform ローカライズファイル" edited="false" />
  <constant name="GMP_FileType.kPicture" value="画像" edited="false" />
  <constant name="GMP_FileType.kPtc" value="PressureTrace II ファイル" edited="false" />
+ <constant name="GMP_FileType.kQuickLoadLoad" value="QuickLOAD のロード" edited="false" />
  <constant name="GMP_FileType.kSearchConfig" value="火薬検索の設定" edited="false" />
  <constant name="GMP_FileType.kShotGroup" value="GRTMultiPlatform 着弾群ファイル" edited="false" />
  <constant name="GMP_FileType.kText" value="テキスト" edited="false" />
  <constant name="GMP_FileType.kTrace" value="GRTrace/PressureTrace II ファイル" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Gordon's Reloading Tool ユーザーデータベース" edited="false" />
  <constant name="GMP_FileType.kUserDbOrBulletList" value="Gordon's Reloading Tool ユーザーデータベースまたは QuickLOAD 弾頭リスト" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrCaliberList" value="Gordon's Reloading Tool ユーザーデータベースまたは QuickLOAD 口径リスト" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="有効な正規表現ではありません: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="置換後の文字列:" edited="false" />
  <constant name="GMP_Find.kFind" value="検索:" edited="false" />
@@ -1539,6 +1547,18 @@
  <constant name="GMP_PropChart.kBnp1Model" value="Kolbe モデル Ba·f(z)" edited="false" />
  <constant name="GMP_PropChart.kModel" value="近似モデル BaΦ(z)" edited="false" />
  <constant name="GMP_PropChart.kTempDeviation" value="温度によるずれ." edited="false" />
+ <constant name="GMP_QlImport.kCaliber" value="口径: GMP は名前を手がかりに、あなたのエントリーと GMP データベースから口径を探します。見つからない場合や違うものが選ばれた場合は、口径を選び直してください（重要なのは名前とボアだけです）。ファイル自体のケースの値は保たれます。" edited="false" />
+ <constant name="GMP_QlImport.kIntro" value="取り込まれた内容を、信頼して使う前にご確認ください。" edited="false" />
+ <constant name="GMP_QlImport.kPowder" value="火薬: QuickLOAD の火薬データは GMP の火薬モデルに合わないため、取り込まれることはありません。上で火薬が見つからない場合は、ご自身で選んでください。" edited="false" />
+ <constant name="GMP_QlImport.kTitle" value="QuickLOAD データのインポート" edited="false" />
+ <constant name="GMP_QlImport.kUnits" value="単位: QuickLOAD ファイルはインチ、グレイン、MPa を使います。GMP はそれを独自の単位に変換するため、わずかな丸め誤差が出ることがあります。値を実際の値（ケース容積、ケース長、カートリッジ長、シーティング深さ）と比べてください。" edited="false" />
+ <constant name="GMP_QlLoad.kBullet" value="弾頭: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kCaliber" value="口径: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kNotFound" value="見つかりません（{0}）" edited="false" />
+ <constant name="GMP_QlLoad.kPowder" value="火薬: {0}" edited="false" />
+ <constant name="GMP_QlLoad.kSaveCaliber" value="口径「{0}」はあなたのエントリーにも GMP データベースにもありません。ほかのロードでも使えるように、自分の口径として保存しますか？" edited="false" />
+ <constant name="GMP_QlLoad.kSaveNo" value="今はしない" edited="false" />
+ <constant name="GMP_QlLoad.kSaveYes" value="自分の口径として保存" edited="false" />
  <constant name="GMP_Rd.kAdd" value="追加" edited="false" />
  <constant name="GMP_Rd.kAddSection" value="セクションを追加" edited="false" />
  <constant name="GMP_Rd.kAuto" value="自動" edited="false" />

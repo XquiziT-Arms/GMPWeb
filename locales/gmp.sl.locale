@@ -443,6 +443,13 @@
  <constant name="GMP_BringBack.kTitle" value="Prenesi spremembe nazaj" edited="false" />
  <constant name="GMP_BringBack.kUnreadable" value="Druge kopije ni bilo mogoče prebrati: {0}" edited="false" />
  <constant name="GMP_BringBack.kWhat" value="Kaj" edited="false" />
+ <constant name="GMP_BulletList.kDescr" value="Označene krogle pridejo med vaše vnose s prikazanimi vrednostmi. Krogla, ki jo že imate, ali ki jo zbirka podatkov GMP že vsebuje, ni označena. Vrednosti, ki jih seznam izpušča, dobijo privzete vrednosti, in opomba krogle to navaja." edited="false" />
+ <constant name="GMP_BulletList.kEmpty" value="{0} ne vsebuje krogel z maso, dolžino in premerom." edited="false" />
+ <constant name="GMP_BulletList.kInGmp" value="V zbirki podatkov GMP: {0}" edited="false" />
+ <constant name="GMP_BulletList.kInYours" value="Že med vašimi vnosi" edited="false" />
+ <constant name="GMP_BulletList.kLeftOut" value="Izpuščeno, brez mase, dolžine ali premera: {0}" edited="false" />
+ <constant name="GMP_BulletList.kTitle" value="Uvoz krogel iz QuickLOAD" edited="false" />
+ <constant name="GMP_BulletList.kValues" value="∅, masa, dolžina, BC" edited="false" />
  <constant name="GMP_BurnRate.kAgainst" value="glede na {0}" edited="false" />
  <constant name="GMP_BurnRate.kBrisance" value="Razvrščeno po brizanci" edited="false" />
  <constant name="GMP_BurnRate.kByMaker" value="Tabela po proizvajalcih" edited="false" />
@@ -1031,6 +1038,7 @@
  <constant name="GMP_FileType.kText" value="Navadno besedilo" edited="false" />
  <constant name="GMP_FileType.kTrace" value="Datoteka GRTrace/PressureTrace II" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Uporabnikova zbirka podatkov Gordon's Reloading Tool" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrBulletList" value="Uporabniška zbirka podatkov Gordon's Reloading Tool ali seznam krogel QuickLOAD" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="Neveljaven regularni izraz: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="Zamenjaj z:" edited="false" />
  <constant name="GMP_Find.kFind" value="Najdi:" edited="false" />

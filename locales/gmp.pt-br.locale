@@ -443,6 +443,13 @@
  <constant name="GMP_BringBack.kTitle" value="Trazer alterações de volta" edited="false" />
  <constant name="GMP_BringBack.kUnreadable" value="Não foi possível ler a outra cópia: {0}" edited="false" />
  <constant name="GMP_BringBack.kWhat" value="O quê" edited="false" />
+ <constant name="GMP_BulletList.kDescr" value="Os projéteis marcados entram nas suas entradas com os valores mostrados. Um projétil que você já tem, ou que o banco de dados GMP já contém, não fica marcado. Os valores que a lista omite recebem valores padrão, e a nota do projétil informa isso." edited="false" />
+ <constant name="GMP_BulletList.kEmpty" value="{0} não contém projéteis com peso, comprimento e diâmetro." edited="false" />
+ <constant name="GMP_BulletList.kInGmp" value="No banco de dados GMP: {0}" edited="false" />
+ <constant name="GMP_BulletList.kInYours" value="Já nas suas entradas" edited="false" />
+ <constant name="GMP_BulletList.kLeftOut" value="Omitidas, sem peso, comprimento ou diâmetro: {0}" edited="false" />
+ <constant name="GMP_BulletList.kTitle" value="Importar projéteis do QuickLOAD" edited="false" />
+ <constant name="GMP_BulletList.kValues" value="∅, peso, comprimento, BC" edited="false" />
  <constant name="GMP_BurnRate.kAgainst" value="vs. {0}" edited="false" />
  <constant name="GMP_BurnRate.kBrisance" value="Ordenado por brisância" edited="false" />
  <constant name="GMP_BurnRate.kByMaker" value="Tabela por fabricante" edited="false" />
@@ -1031,6 +1038,7 @@
  <constant name="GMP_FileType.kText" value="Texto simples" edited="false" />
  <constant name="GMP_FileType.kTrace" value="Arquivo GRTrace/PressureTrace II" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Banco de dados do usuário do Gordon's Reloading Tool" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrBulletList" value="Banco de dados do usuário do Gordon's Reloading Tool ou lista de projéteis do QuickLOAD" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="Não é uma expressão regular válida: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="Substituir por:" edited="false" />
  <constant name="GMP_Find.kFind" value="Localizar:" edited="false" />

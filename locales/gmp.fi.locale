@@ -443,6 +443,13 @@
  <constant name="GMP_BringBack.kTitle" value="Tuo muutokset takaisin" edited="false" />
  <constant name="GMP_BringBack.kUnreadable" value="Toista kopiota ei voitu lukea: {0}" edited="false" />
  <constant name="GMP_BringBack.kWhat" value="Mikä" edited="false" />
+ <constant name="GMP_BulletList.kDescr" value="Valitut luodit tulevat merkintöihisi näytetyillä arvoilla. Luoti, joka sinulla jo on tai joka GMP-tietokannassa jo on, ei ole valittuna. Arvot, jotka listasta puuttuvat, saavat oletusarvot, ja luodin huomautus kertoo sen." edited="false" />
+ <constant name="GMP_BulletList.kEmpty" value="{0} ei sisällä luoteja, joilla on paino, pituus ja halkaisija." edited="false" />
+ <constant name="GMP_BulletList.kInGmp" value="GMP-tietokannassa: {0}" edited="false" />
+ <constant name="GMP_BulletList.kInYours" value="Jo merkinnöissäsi" edited="false" />
+ <constant name="GMP_BulletList.kLeftOut" value="Jätetty pois, ei painoa, pituutta tai halkaisijaa: {0}" edited="false" />
+ <constant name="GMP_BulletList.kTitle" value="Tuo QuickLOAD-luodit" edited="false" />
+ <constant name="GMP_BulletList.kValues" value="∅, paino, pituus, BC" edited="false" />
  <constant name="GMP_BurnRate.kAgainst" value="vs. {0}" edited="false" />
  <constant name="GMP_BurnRate.kBrisance" value="Järjestetty murtovoiman mukaan" edited="false" />
  <constant name="GMP_BurnRate.kByMaker" value="Taulukko valmistajittain" edited="false" />
@@ -1031,6 +1038,7 @@
  <constant name="GMP_FileType.kText" value="Pelkkä teksti" edited="false" />
  <constant name="GMP_FileType.kTrace" value="GRTrace-/PressureTrace II -tiedosto" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Gordon's Reloading Tool -käyttäjän tietokanta" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrBulletList" value="Gordon's Reloading Tool -käyttäjätietokanta tai QuickLOAD-luotilista" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="Ei kelvollinen säännöllinen lauseke: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="Korvaa tällä:" edited="false" />
  <constant name="GMP_Find.kFind" value="Etsi:" edited="false" />

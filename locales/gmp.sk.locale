@@ -443,6 +443,13 @@
  <constant name="GMP_BringBack.kTitle" value="Preniesť zmeny späť" edited="false" />
  <constant name="GMP_BringBack.kUnreadable" value="Druhú kópiu sa nepodarilo prečítať: {0}" edited="false" />
  <constant name="GMP_BringBack.kWhat" value="Čo" edited="false" />
+ <constant name="GMP_BulletList.kDescr" value="Zaškrtnuté strely sa pridajú do vašich položiek so zobrazenými hodnotami. Strela, ktorú už máte, alebo ktorú už obsahuje databáza GMP, nie je zaškrtnutá. Hodnoty, ktoré zoznam neuvádza, dostanú predvolené hodnoty a poznámka strely to uvádza." edited="false" />
+ <constant name="GMP_BulletList.kEmpty" value="{0} neobsahuje žiadne strely s hmotnosťou, dĺžkou a priemerom." edited="false" />
+ <constant name="GMP_BulletList.kInGmp" value="V databáze GMP: {0}" edited="false" />
+ <constant name="GMP_BulletList.kInYours" value="Už vo vašich položkách" edited="false" />
+ <constant name="GMP_BulletList.kLeftOut" value="Vynechané (bez hmotnosti, dĺžky alebo priemeru): {0}" edited="false" />
+ <constant name="GMP_BulletList.kTitle" value="Import striel z QuickLOAD" edited="false" />
+ <constant name="GMP_BulletList.kValues" value="∅, hmotnosť, dĺžka, BC" edited="false" />
  <constant name="GMP_BurnRate.kAgainst" value="oproti {0}" edited="false" />
  <constant name="GMP_BurnRate.kBrisance" value="Zoradené podľa brizancie" edited="false" />
  <constant name="GMP_BurnRate.kByMaker" value="Tabuľka podľa výrobcu" edited="false" />
@@ -1031,6 +1038,7 @@
  <constant name="GMP_FileType.kText" value="Obyčajný text" edited="false" />
  <constant name="GMP_FileType.kTrace" value="Súbor GRTrace/PressureTrace II" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Používateľská databáza Gordon's Reloading Tool" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrBulletList" value="Používateľská databáza Gordon's Reloading Tool alebo zoznam striel QuickLOAD" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="Neplatný regulárny výraz: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="Nahradiť výrazom:" edited="false" />
  <constant name="GMP_Find.kFind" value="Hľadať:" edited="false" />

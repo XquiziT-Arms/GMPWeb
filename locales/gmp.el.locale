@@ -443,6 +443,13 @@
  <constant name="GMP_BringBack.kTitle" value="Επαναφορά αλλαγών" edited="false" />
  <constant name="GMP_BringBack.kUnreadable" value="Το άλλο αντίγραφο δεν ήταν δυνατό να διαβαστεί: {0}" edited="false" />
  <constant name="GMP_BringBack.kWhat" value="Τι" edited="false" />
+ <constant name="GMP_BulletList.kDescr" value="Τα επιλεγμένα βλήματα μπαίνουν στις καταχωρίσεις σας με τις τιμές που φαίνονται. Ένα βλήμα που ήδη έχετε, ή που ήδη περιέχει η βάση δεδομένων GMP, δεν είναι επιλεγμένο. Οι τιμές που λείπουν από τη λίστα παίρνουν προεπιλογές, και η σημείωση του βλήματος το αναφέρει." edited="false" />
+ <constant name="GMP_BulletList.kEmpty" value="Το {0} δεν περιέχει βλήματα με βάρος, μήκος και διάμετρο." edited="false" />
+ <constant name="GMP_BulletList.kInGmp" value="Στη βάση δεδομένων GMP: {0}" edited="false" />
+ <constant name="GMP_BulletList.kInYours" value="Ήδη στις καταχωρίσεις σας" edited="false" />
+ <constant name="GMP_BulletList.kLeftOut" value="Παραλείφθηκαν, χωρίς βάρος, μήκος ή διάμετρο: {0}" edited="false" />
+ <constant name="GMP_BulletList.kTitle" value="Εισαγωγή βλημάτων QuickLOAD" edited="false" />
+ <constant name="GMP_BulletList.kValues" value="∅, βάρος, μήκος, BC" edited="false" />
  <constant name="GMP_BurnRate.kAgainst" value="έναντι {0}" edited="false" />
  <constant name="GMP_BurnRate.kBrisance" value="Ταξινόμηση κατά brisance" edited="false" />
  <constant name="GMP_BurnRate.kByMaker" value="Πίνακας ανά κατασκευαστή" edited="false" />
@@ -1031,6 +1038,7 @@
  <constant name="GMP_FileType.kText" value="Απλό κείμενο" edited="false" />
  <constant name="GMP_FileType.kTrace" value="Αρχείο GRTrace/PressureTrace II" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Βάση δεδομένων χρήστη Gordon's Reloading Tool" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrBulletList" value="Βάση δεδομένων χρήστη Gordon's Reloading Tool ή λίστα βλημάτων QuickLOAD" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="Μη έγκυρη κανονική έκφραση: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="Αντικατάσταση με:" edited="false" />
  <constant name="GMP_Find.kFind" value="Εύρεση:" edited="false" />

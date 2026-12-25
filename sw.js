@@ -3,7 +3,7 @@
 // GMP Web's service worker (static build). Every response it gives has the headers that make the page cross-origin
 // isolated (the runtime's threads need it) and the ones GMP Web's server sends (Guard.cs); the site's files come from a
 // cache per version. Every /api/ request goes to the page that runs GMP (boot.js, which hands it to gmp-worker.js).
-const VERSION = "1.1.26-w973";   // the build's stamp (tools/pages/boot-site.py)
+const VERSION = "1.1.27-w980";   // the build's stamp (tools/pages/boot-site.py)
 const CACHE = "gmp-" + VERSION;
 const HOST = "gmp-host";   // the page that runs GMP (its client id), kept here too: the worker may be stopped between requests
 const SCOPE = new URL(self.registration.scope).pathname;

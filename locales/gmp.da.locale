@@ -443,6 +443,13 @@
  <constant name="GMP_BringBack.kTitle" value="Hent ændringer tilbage" edited="false" />
  <constant name="GMP_BringBack.kUnreadable" value="Den anden kopi kunne ikke læses: {0}" edited="false" />
  <constant name="GMP_BringBack.kWhat" value="Hvad" edited="false" />
+ <constant name="GMP_BulletList.kDescr" value="Afkrydsede kugler kommer ind i dine poster med de viste værdier. En kugle, du allerede har, eller som GMP-databasen allerede har, er ikke afkrydset. Værdier, som listen udelader, får standardværdier, og kuglens note siger det." edited="false" />
+ <constant name="GMP_BulletList.kEmpty" value="{0} indeholder ingen kugler med vægt, længde og diameter." edited="false" />
+ <constant name="GMP_BulletList.kInGmp" value="I GMP-databasen: {0}" edited="false" />
+ <constant name="GMP_BulletList.kInYours" value="Allerede i dine poster" edited="false" />
+ <constant name="GMP_BulletList.kLeftOut" value="Udeladt, uden vægt, længde eller diameter: {0}" edited="false" />
+ <constant name="GMP_BulletList.kTitle" value="Importér QuickLOAD-kugler" edited="false" />
+ <constant name="GMP_BulletList.kValues" value="∅, vægt, længde, BC" edited="false" />
  <constant name="GMP_BurnRate.kAgainst" value="mod {0}" edited="false" />
  <constant name="GMP_BurnRate.kBrisance" value="Sorteret efter brisans" edited="false" />
  <constant name="GMP_BurnRate.kByMaker" value="Tabel efter producent" edited="false" />
@@ -1031,6 +1038,7 @@
  <constant name="GMP_FileType.kText" value="Almindelig tekst" edited="false" />
  <constant name="GMP_FileType.kTrace" value="GRTrace-/PressureTrace II-fil" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Gordon's Reloading Tool-brugerdatabase" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrBulletList" value="Gordon's Reloading Tool-brugerdatabase eller QuickLOAD-kugleliste" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="Ikke et gyldigt regulært udtryk: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="Erstat med:" edited="false" />
  <constant name="GMP_Find.kFind" value="Find:" edited="false" />

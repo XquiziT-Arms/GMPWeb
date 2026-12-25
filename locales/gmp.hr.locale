@@ -443,6 +443,13 @@
  <constant name="GMP_BringBack.kTitle" value="Vrati promjene" edited="false" />
  <constant name="GMP_BringBack.kUnreadable" value="Druga kopija nije se mogla pročitati: {0}" edited="false" />
  <constant name="GMP_BringBack.kWhat" value="Što" edited="false" />
+ <constant name="GMP_BulletList.kDescr" value="Označena zrna ulaze u vaše unose s prikazanim vrijednostima. Zrno koje već imate, ili koje baza podataka GMP već sadrži, nije označeno. Vrijednosti koje popis izostavlja dobivaju zadane vrijednosti, a napomena zrna to navodi." edited="false" />
+ <constant name="GMP_BulletList.kEmpty" value="{0} ne sadrži zrna s masom, duljinom i promjerom." edited="false" />
+ <constant name="GMP_BulletList.kInGmp" value="U bazi podataka GMP: {0}" edited="false" />
+ <constant name="GMP_BulletList.kInYours" value="Već u vašim unosima" edited="false" />
+ <constant name="GMP_BulletList.kLeftOut" value="Izostavljeno, bez mase, duljine ili promjera: {0}" edited="false" />
+ <constant name="GMP_BulletList.kTitle" value="Uvoz zrna iz QuickLOAD-a" edited="false" />
+ <constant name="GMP_BulletList.kValues" value="∅, masa, duljina, BC" edited="false" />
  <constant name="GMP_BurnRate.kAgainst" value="prema {0}" edited="false" />
  <constant name="GMP_BurnRate.kBrisance" value="Razvrstano po brizantnosti" edited="false" />
  <constant name="GMP_BurnRate.kByMaker" value="Tablica po proizvođaču" edited="false" />
@@ -1031,6 +1038,7 @@
  <constant name="GMP_FileType.kText" value="Običan tekst" edited="false" />
  <constant name="GMP_FileType.kTrace" value="GRTrace/PressureTrace II datoteka" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Korisnička baza podataka programa Gordon's Reloading Tool" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrBulletList" value="Korisnička baza podataka Gordon's Reloading Tool ili popis zrna QuickLOAD" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="Nije valjan regularni izraz: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="Zamijeni s:" edited="false" />
  <constant name="GMP_Find.kFind" value="Pronađi:" edited="false" />

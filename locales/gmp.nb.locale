@@ -443,6 +443,13 @@
  <constant name="GMP_BringBack.kTitle" value="Hent endringer tilbake" edited="false" />
  <constant name="GMP_BringBack.kUnreadable" value="Den andre kopien kunne ikke leses: {0}" edited="false" />
  <constant name="GMP_BringBack.kWhat" value="Hva" edited="false" />
+ <constant name="GMP_BulletList.kDescr" value="Avkryssede kuler kommer inn i oppføringene dine med verdiene som vises. En kule du allerede har, eller som GMP-databasen allerede har, er ikke avkrysset. Verdier listen utelater, får standardverdier, og kulens merknad sier det." edited="false" />
+ <constant name="GMP_BulletList.kEmpty" value="{0} inneholder ingen kuler med vekt, lengde og diameter." edited="false" />
+ <constant name="GMP_BulletList.kInGmp" value="I GMP-databasen: {0}" edited="false" />
+ <constant name="GMP_BulletList.kInYours" value="Allerede i oppføringene dine" edited="false" />
+ <constant name="GMP_BulletList.kLeftOut" value="Utelatt, uten vekt, lengde eller diameter: {0}" edited="false" />
+ <constant name="GMP_BulletList.kTitle" value="Importer QuickLOAD-kuler" edited="false" />
+ <constant name="GMP_BulletList.kValues" value="∅, vekt, lengde, BC" edited="false" />
  <constant name="GMP_BurnRate.kAgainst" value="mot {0}" edited="false" />
  <constant name="GMP_BurnRate.kBrisance" value="Sortert etter brisans" edited="false" />
  <constant name="GMP_BurnRate.kByMaker" value="Tabell etter produsent" edited="false" />
@@ -1031,6 +1038,7 @@
  <constant name="GMP_FileType.kText" value="Ren tekst" edited="false" />
  <constant name="GMP_FileType.kTrace" value="GRTrace-/PressureTrace II-fil" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Gordon's Reloading Tool-brukerdatabase" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrBulletList" value="Gordon's Reloading Tool-brukerdatabase eller QuickLOAD-kuleliste" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="Ikke et gyldig regulært uttrykk: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="Erstatt med:" edited="false" />
  <constant name="GMP_Find.kFind" value="Finn:" edited="false" />

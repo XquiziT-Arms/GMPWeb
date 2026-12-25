@@ -443,6 +443,13 @@
  <constant name="GMP_BringBack.kTitle" value="带回更改" edited="false" />
  <constant name="GMP_BringBack.kUnreadable" value="无法读取另一份副本：{0}" edited="false" />
  <constant name="GMP_BringBack.kWhat" value="类型" edited="false" />
+ <constant name="GMP_BulletList.kDescr" value="勾选的弹头会以显示的数值加入你的条目。你已有的弹头，或 GMP 数据库已有的弹头，不会被勾选。列表中缺少的数值使用默认值，弹头的备注会注明。" edited="false" />
+ <constant name="GMP_BulletList.kEmpty" value="{0} 中没有带重量、长度和直径的弹头。" edited="false" />
+ <constant name="GMP_BulletList.kInGmp" value="已在 GMP 数据库中：{0}" edited="false" />
+ <constant name="GMP_BulletList.kInYours" value="已在你的条目中" edited="false" />
+ <constant name="GMP_BulletList.kLeftOut" value="因缺少重量、长度或直径而略过：{0}" edited="false" />
+ <constant name="GMP_BulletList.kTitle" value="导入 QuickLOAD 弹头" edited="false" />
+ <constant name="GMP_BulletList.kValues" value="∅、重量、长度、BC" edited="false" />
  <constant name="GMP_BurnRate.kAgainst" value="与 {0} 相比" edited="false" />
  <constant name="GMP_BurnRate.kBrisance" value="按猛度排序" edited="false" />
  <constant name="GMP_BurnRate.kByMaker" value="按厂商列表" edited="false" />
@@ -1031,6 +1038,7 @@
  <constant name="GMP_FileType.kText" value="纯文本" edited="false" />
  <constant name="GMP_FileType.kTrace" value="GRTrace/PressureTrace II 文件" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Gordon's Reloading Tool 用户数据库" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrBulletList" value="Gordon's Reloading Tool 用户数据库或 QuickLOAD 弹头列表" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="不是有效的正则表达式: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="替换为:" edited="false" />
  <constant name="GMP_Find.kFind" value="查找:" edited="false" />

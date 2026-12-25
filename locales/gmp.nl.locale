@@ -443,6 +443,13 @@
  <constant name="GMP_BringBack.kTitle" value="Wijzigingen terughalen" edited="false" />
  <constant name="GMP_BringBack.kUnreadable" value="De andere kopie kon niet worden gelezen: {0}" edited="false" />
  <constant name="GMP_BringBack.kWhat" value="Wat" edited="false" />
+ <constant name="GMP_BulletList.kDescr" value="Aangevinkte kogels komen in uw items met de getoonde waarden. Een kogel die u al hebt, of die de GMP-database al bevat, is niet aangevinkt. Waarden die de lijst weglaat krijgen standaardwaarden, en de notitie van de kogel vermeldt dat." edited="false" />
+ <constant name="GMP_BulletList.kEmpty" value="{0} bevat geen kogels met gewicht, lengte en diameter." edited="false" />
+ <constant name="GMP_BulletList.kInGmp" value="In de GMP-database: {0}" edited="false" />
+ <constant name="GMP_BulletList.kInYours" value="Al in uw items" edited="false" />
+ <constant name="GMP_BulletList.kLeftOut" value="Weggelaten, zonder gewicht, lengte of diameter: {0}" edited="false" />
+ <constant name="GMP_BulletList.kTitle" value="QuickLOAD-kogels importeren" edited="false" />
+ <constant name="GMP_BulletList.kValues" value="∅, gewicht, lengte, BC" edited="false" />
  <constant name="GMP_BurnRate.kAgainst" value="t.o.v. {0}" edited="false" />
  <constant name="GMP_BurnRate.kBrisance" value="Gesorteerd op brisantie" edited="false" />
  <constant name="GMP_BurnRate.kByMaker" value="Tabel per fabrikant" edited="false" />
@@ -1031,6 +1038,7 @@
  <constant name="GMP_FileType.kText" value="Platte tekst" edited="false" />
  <constant name="GMP_FileType.kTrace" value="GRTrace/PressureTrace II-bestand" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Gordon's Reloading Tool-gebruikersdatabase" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrBulletList" value="Gordon's Reloading Tool-gebruikersdatabase of QuickLOAD-kogellijst" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="Geen geldige reguliere expressie: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="Vervangen door:" edited="false" />
  <constant name="GMP_Find.kFind" value="Zoeken:" edited="false" />

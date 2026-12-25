@@ -443,6 +443,13 @@
  <constant name="GMP_BringBack.kTitle" value="Перенести зміни назад" edited="false" />
  <constant name="GMP_BringBack.kUnreadable" value="Не вдалося прочитати іншу копію: {0}" edited="false" />
  <constant name="GMP_BringBack.kWhat" value="Що" edited="false" />
+ <constant name="GMP_BulletList.kDescr" value="Позначені кулі потрапляють у ваші записи з показаними значеннями. Куля, яка у вас уже є або вже є в базі даних GMP, не позначена. Значення, яких немає у списку, отримують типові значення, і примітка кулі про це каже." edited="false" />
+ <constant name="GMP_BulletList.kEmpty" value="У {0} немає куль із вагою, довжиною та діаметром." edited="false" />
+ <constant name="GMP_BulletList.kInGmp" value="У базі даних GMP: {0}" edited="false" />
+ <constant name="GMP_BulletList.kInYours" value="Уже у ваших записах" edited="false" />
+ <constant name="GMP_BulletList.kLeftOut" value="Пропущено (немає маси, довжини або діаметра): {0}" edited="false" />
+ <constant name="GMP_BulletList.kTitle" value="Імпорт куль із QuickLOAD" edited="false" />
+ <constant name="GMP_BulletList.kValues" value="∅, вага, довжина, BC" edited="false" />
  <constant name="GMP_BurnRate.kAgainst" value="до {0}" edited="false" />
  <constant name="GMP_BurnRate.kBrisance" value="За бризантністю" edited="false" />
  <constant name="GMP_BurnRate.kByMaker" value="Таблиця за виробниками" edited="false" />
@@ -1031,6 +1038,7 @@
  <constant name="GMP_FileType.kText" value="Звичайний текст" edited="false" />
  <constant name="GMP_FileType.kTrace" value="Файл GRTrace/PressureTrace II" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Користувацька база даних Gordon's Reloading Tool" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrBulletList" value="Користувацька база Gordon's Reloading Tool або список куль QuickLOAD" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="Невірний регулярний вираз: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="Замінити на:" edited="false" />
  <constant name="GMP_Find.kFind" value="Знайти:" edited="false" />

@@ -443,6 +443,13 @@
  <constant name="GMP_BringBack.kTitle" value="Adu modificările înapoi" edited="false" />
  <constant name="GMP_BringBack.kUnreadable" value="Cealaltă copie nu a putut fi citită: {0}" edited="false" />
  <constant name="GMP_BringBack.kWhat" value="Ce" edited="false" />
+ <constant name="GMP_BulletList.kDescr" value="Proiectilele bifate intră în intrările tale cu valorile afișate. Un proiectil pe care îl ai deja, sau pe care baza de date GMP îl conține deja, nu este bifat. Valorile pe care lista le omite primesc valori implicite, iar nota proiectilului spune asta." edited="false" />
+ <constant name="GMP_BulletList.kEmpty" value="{0} nu conține proiectile cu masă, lungime și diametru." edited="false" />
+ <constant name="GMP_BulletList.kInGmp" value="În baza de date GMP: {0}" edited="false" />
+ <constant name="GMP_BulletList.kInYours" value="Deja în intrările tale" edited="false" />
+ <constant name="GMP_BulletList.kLeftOut" value="Omise, fără greutate, lungime sau diametru: {0}" edited="false" />
+ <constant name="GMP_BulletList.kTitle" value="Importă proiectile din QuickLOAD" edited="false" />
+ <constant name="GMP_BulletList.kValues" value="∅, masă, lungime, BC" edited="false" />
  <constant name="GMP_BurnRate.kAgainst" value="față de {0}" edited="false" />
  <constant name="GMP_BurnRate.kBrisance" value="Sortat după brisanță" edited="false" />
  <constant name="GMP_BurnRate.kByMaker" value="Tabel după producător" edited="false" />
@@ -1031,6 +1038,7 @@
  <constant name="GMP_FileType.kText" value="Text simplu" edited="false" />
  <constant name="GMP_FileType.kTrace" value="Fișier GRTrace/PressureTrace II" edited="false" />
  <constant name="GMP_FileType.kUserDb" value="Baza de date a utilizatorului Gordon's Reloading Tool" edited="false" />
+ <constant name="GMP_FileType.kUserDbOrBulletList" value="Baza de date a utilizatorului Gordon's Reloading Tool sau listă de proiectile QuickLOAD" edited="false" />
  <constant name="GMP_Find.kBadRegex" value="Nu este o expresie regulată validă: {0}" edited="false" />
  <constant name="GMP_Find.kDoReplace" value="Înlocuire cu:" edited="false" />
  <constant name="GMP_Find.kFind" value="Căutare:" edited="false" />

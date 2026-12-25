@@ -720,7 +720,7 @@ public sealed class ShotGroupsTool : ITool
         sb.Append($"<rect class=\"grab\" {attr} x=\"{F(x - 4 * px)}\" y=\"{F(y - 4 * px)}\" width=\"{F(8 * px)}\" height=\"{F(8 * px)}\" fill=\"#ffffff\" stroke=\"#000000\" stroke-width=\"{F(px)}\" opacity=\"0\"/>");
 
     /// <summary>A text's width in a proportional font, estimated per character.</summary>
-    static double TextWidth(string s, double fs) => s.Sum(ch => ch switch
+    internal static double TextWidth(string s, double fs) => s.Sum(ch => ch switch
     {
         ' ' => 0.28, 'i' or 'l' or 'j' or 't' or 'f' or 'r' or 'I' or '.' or ',' or ':' or '\'' or '(' or ')' or '/' or '|' => 0.3,
         'm' or 'w' or 'M' or 'W' => 0.85, _ when char.IsUpper(ch) => 0.68, _ when char.IsDigit(ch) => 0.56, _ => 0.54,

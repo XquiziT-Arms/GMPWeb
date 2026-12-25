@@ -147,7 +147,21 @@ public static class MeasurementChart
         }
         Polyline(l.VelocityLine, vel);
         Polyline(l.PressureLine, red);
-        var tick = p.Mode == ChartMode.VP;
+        // GMP 1.1.33: each charge's shots joined (v~p and a charge's view), 2 px solid
+        foreach (var sl in l.ShotLines)
+            if (sl.Points.Count > 1)
+                b.Append(Inv, $"<polyline points=\"{string.Join(" ", sl.Points.Select(q => N(q.X) + "," + N(q.Y)))}\" fill=\"none\" stroke=\"{(sl.IsPressure ? red : vel)}\" stroke-width=\"2\"/>");
+        // the average's value in a small filled box centred on the end of its line, kept on the plot (GMP's AverageLabel)
+        foreach (var a in l.AverageLabels)
+        {
+            const double pad = 4;
+            var w = ShotGroupsTool.TextWidth(a.Text, 12 * textScale) + 2 * pad;
+            var x = Math.Clamp(a.At.X - w / 2, plot.Left + 1, Math.Max(plot.Left + 1, plot.Right - w - 1));
+            var y = a.At.Y - lineH * textScale / 2 - 2;
+            b.Append(Inv, $"<rect x=\"{N(x + 0.5)}\" y=\"{N(y + 0.5)}\" width=\"{N(w - 1)}\" height=\"{N(lineH * textScale + 3)}\" fill=\"{k.Hex("color_diagram_mousetip_bg")}\" stroke=\"{k.Hex("color_diagram_mousetip_border")}\"/>");
+            Text(a.Text, x + pad, y + 2, ink);
+        }
+        var tick = p.Mode == ChartMode.VP && !l.IsShotView;
         const double sq = MeasurementChartLayout.Square;
         foreach (var m in l.Markers)
         {
@@ -159,8 +173,9 @@ public static class MeasurementChart
         }
         foreach (var br in l.Brackets)
         {
-            b.Append(Inv, $"<polyline points=\"{N(br.Left)},{N(br.Y - 3)} {N(br.Left)},{N(br.Y)} {N(br.Right)},{N(br.Y)} {N(br.Right)},{N(br.Y - 3)}\" fill=\"none\" stroke=\"{ink}\" stroke-width=\"1\"/>");
-            Text(br.Label, (br.Left + br.Right) / 2, br.Y + 1, ink, "middle");
+            const double bt = MeasurementChartLayout.BracketTick;
+            b.Append(Inv, $"<polyline points=\"{N(br.Left)},{N(br.Y - bt)} {N(br.Left)},{N(br.Y)} {N(br.Right)},{N(br.Y)} {N(br.Right)},{N(br.Y - bt)}\" fill=\"none\" stroke=\"{ink}\" stroke-width=\"1\"/>");
+            Text(br.Label, (br.Left + br.Right) / 2, br.Y + 3, ink, "middle");
         }
         b.Append("</g>");
         // ◀ ▶ ▲ ▼ in small framed squares when zoomed

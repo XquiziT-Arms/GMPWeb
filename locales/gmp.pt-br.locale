@@ -1366,6 +1366,7 @@
  <constant name="GMP_Meas.kChartShot" value="Tiro" edited="false" />
  <constant name="GMP_Meas.kChronoVsSim" value="Cronógrafo vs. _simulação…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="Recolher" edited="false" />
+ <constant name="GMP_Meas.kCollapseAll" value="Recolher todas as cargas" edited="false" />
  <constant name="GMP_Meas.kCopy" value="Copi_ar" edited="false" />
  <constant name="GMP_Meas.kCut" value="_Recortar" edited="false" />
  <constant name="GMP_Meas.kDelete" value="_Excluir" edited="false" />
@@ -1374,9 +1375,9 @@
  <constant name="GMP_Meas.kEditValue" value="Editar valor: {0}" edited="false" />
  <constant name="GMP_Meas.kExclude" value="Deixar _fora do resumo" edited="false" />
  <constant name="GMP_Meas.kExpand" value="Expandir" edited="false" />
+ <constant name="GMP_Meas.kExpandAll" value="Expandir todas as cargas" edited="false" />
  <constant name="GMP_Meas.kExportChartData" value="_Exportar dados do gráfico (JSON)…" edited="false" />
  <constant name="GMP_Meas.kExportChartPicture" value="Exportar imagem _do gráfico…" edited="false" />
- <constant name="GMP_Meas.kFoldAll" value="Recolher todas as cargas" edited="false" />
  <constant name="GMP_Meas.kImport" value="Importar" edited="false" />
  <constant name="GMP_Meas.kMerge" value="_Juntar cargas" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
@@ -1393,7 +1394,6 @@
  <constant name="GMP_Meas.kShowTrackingDiagram" value="&quot;{0}&quot;: mostrar dia_grama de rastreamento" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="Classificar em _ordem crescente" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="Classificar em ordem _decrescente" edited="false" />
- <constant name="GMP_Meas.kUnfoldAll" value="Expandir todas as cargas" edited="false" />
  <constant name="GMP_Menu.kBnp1HeatLoss" value="Pe_rda de calor Kolbe" edited="false" />
  <constant name="GMP_Menu.kBnp1Options" value="Opções do modelo Kolbe" edited="false" />
  <constant name="GMP_Menu.kEdit" value="_Editar" edited="false" />

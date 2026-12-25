@@ -1366,6 +1366,7 @@
  <constant name="GMP_Meas.kChartShot" value="Disparo" edited="false" />
  <constant name="GMP_Meas.kChronoVsSim" value="Cronógrafo _vs. simulación…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="Contraer" edited="false" />
+ <constant name="GMP_Meas.kCollapseAll" value="Contraer todas las cargas" edited="false" />
  <constant name="GMP_Meas.kCopy" value="_Copiar" edited="false" />
  <constant name="GMP_Meas.kCut" value="Cor_tar" edited="false" />
  <constant name="GMP_Meas.kDelete" value="_Eliminar" edited="false" />
@@ -1374,9 +1375,9 @@
  <constant name="GMP_Meas.kEditValue" value="Editar valor: {0}" edited="false" />
  <constant name="GMP_Meas.kExclude" value="Dejar _fuera del resumen" edited="false" />
  <constant name="GMP_Meas.kExpand" value="Expandir" edited="false" />
+ <constant name="GMP_Meas.kExpandAll" value="Expandir todas las cargas" edited="false" />
  <constant name="GMP_Meas.kExportChartData" value="_Exportar datos del gráfico (JSON)…" edited="false" />
  <constant name="GMP_Meas.kExportChartPicture" value="Exportar imagen _del gráfico…" edited="false" />
- <constant name="GMP_Meas.kFoldAll" value="Contraer todas las cargas" edited="false" />
  <constant name="GMP_Meas.kImport" value="Importar" edited="false" />
  <constant name="GMP_Meas.kMerge" value="Unir car_gas" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
@@ -1393,7 +1394,6 @@
  <constant name="GMP_Meas.kShowTrackingDiagram" value="&quot;{0}&quot;: Mostrar diagrama de _seguimiento" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="Ordenar de forma _ascendente" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="_Ordenar de forma descendente" edited="false" />
- <constant name="GMP_Meas.kUnfoldAll" value="Expandir todas las cargas" edited="false" />
  <constant name="GMP_Menu.kBnp1HeatLoss" value="P_érdida de calor Kolbe" edited="false" />
  <constant name="GMP_Menu.kBnp1Options" value="Opciones del modelo Kolbe" edited="false" />
  <constant name="GMP_Menu.kEdit" value="_Editar" edited="false" />

@@ -1366,6 +1366,7 @@
  <constant name="GMP_Meas.kChartShot" value="Skudd" edited="false" />
  <constant name="GMP_Meas.kChronoVsSim" value="Kronograf _mot simulering…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="Skjul" edited="false" />
+ <constant name="GMP_Meas.kCollapseAll" value="Skjul alle ladninger" edited="false" />
  <constant name="GMP_Meas.kCopy" value="Kop_ier" edited="false" />
  <constant name="GMP_Meas.kCut" value="_Klipp ut" edited="false" />
  <constant name="GMP_Meas.kDelete" value="Sl_ett" edited="false" />
@@ -1374,9 +1375,9 @@
  <constant name="GMP_Meas.kEditValue" value="Rediger verdi: {0}" edited="false" />
  <constant name="GMP_Meas.kExclude" value="_Utelat fra sammendraget" edited="false" />
  <constant name="GMP_Meas.kExpand" value="Vis" edited="false" />
+ <constant name="GMP_Meas.kExpandAll" value="Vis alle ladninger" edited="false" />
  <constant name="GMP_Meas.kExportChartData" value="_Eksporter diagramdata (JSON)…" edited="false" />
  <constant name="GMP_Meas.kExportChartPicture" value="Eksporter _diagrambilde…" edited="false" />
- <constant name="GMP_Meas.kFoldAll" value="Skjul alle ladninger" edited="false" />
  <constant name="GMP_Meas.kImport" value="Importer" edited="false" />
  <constant name="GMP_Meas.kMerge" value="Sl_å sammen ladninger" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
@@ -1393,7 +1394,6 @@
  <constant name="GMP_Meas.kShowTrackingDiagram" value="«{0}»: Vis sporingsdi_agram" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="_Sorter stigende" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="Sorter synken_de" edited="false" />
- <constant name="GMP_Meas.kUnfoldAll" value="Vis alle ladninger" edited="false" />
  <constant name="GMP_Menu.kBnp1HeatLoss" value="Kolbe-varmetap i l_øpet" edited="false" />
  <constant name="GMP_Menu.kBnp1Options" value="Innstillinger for Kolbe-modellen" edited="false" />
  <constant name="GMP_Menu.kEdit" value="_Rediger" edited="false" />

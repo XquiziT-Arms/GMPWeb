@@ -1366,6 +1366,7 @@
  <constant name="GMP_Meas.kChartShot" value="Schot" edited="false" />
  <constant name="GMP_Meas.kChronoVsSim" value="_Chrono vs. simulatie…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="Samenvouwen" edited="false" />
+ <constant name="GMP_Meas.kCollapseAll" value="Alle ladingen samenvouwen" edited="false" />
  <constant name="GMP_Meas.kCopy" value="_Kopiëren" edited="false" />
  <constant name="GMP_Meas.kCut" value="K_nippen" edited="false" />
  <constant name="GMP_Meas.kDelete" value="Verwij_deren" edited="false" />
@@ -1374,9 +1375,9 @@
  <constant name="GMP_Meas.kEditValue" value="Waarde bewerken: {0}" edited="false" />
  <constant name="GMP_Meas.kExclude" value="_Weglaten uit de samenvatting" edited="false" />
  <constant name="GMP_Meas.kExpand" value="Uitvouwen" edited="false" />
+ <constant name="GMP_Meas.kExpandAll" value="Alle ladingen uitvouwen" edited="false" />
  <constant name="GMP_Meas.kExportChartData" value="_Grafiekgegevens exporteren (JSON)…" edited="false" />
  <constant name="GMP_Meas.kExportChartPicture" value="Grafiekafbeelding _exporteren…" edited="false" />
- <constant name="GMP_Meas.kFoldAll" value="Alle ladingen samenvouwen" edited="false" />
  <constant name="GMP_Meas.kImport" value="Importeren" edited="false" />
  <constant name="GMP_Meas.kMerge" value="Lad_ingen samenvoegen" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
@@ -1393,7 +1394,6 @@
  <constant name="GMP_Meas.kShowTrackingDiagram" value="&quot;{0}&quot;: _trackingdiagram tonen" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="Oplop_end sorteren" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="_Aflopend sorteren" edited="false" />
- <constant name="GMP_Meas.kUnfoldAll" value="Alle ladingen uitvouwen" edited="false" />
  <constant name="GMP_Menu.kBnp1HeatLoss" value="Kolbe-warmteverlies i_n de loop" edited="false" />
  <constant name="GMP_Menu.kBnp1Options" value="Opties van het Kolbe-model" edited="false" />
  <constant name="GMP_Menu.kEdit" value="B_ewerken" edited="false" />

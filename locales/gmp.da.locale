@@ -1366,6 +1366,7 @@
  <constant name="GMP_Meas.kChartShot" value="Skud" edited="false" />
  <constant name="GMP_Meas.kChronoVsSim" value="Kronograf _mod simulering…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="Fold sammen" edited="false" />
+ <constant name="GMP_Meas.kCollapseAll" value="Fold alle ladninger sammen" edited="false" />
  <constant name="GMP_Meas.kCopy" value="_Kopiér" edited="false" />
  <constant name="GMP_Meas.kCut" value="K_lip" edited="false" />
  <constant name="GMP_Meas.kDelete" value="Sl_et" edited="false" />
@@ -1374,9 +1375,9 @@
  <constant name="GMP_Meas.kEditValue" value="Rediger værdi: {0}" edited="false" />
  <constant name="GMP_Meas.kExclude" value="_Udelad fra oversigten" edited="false" />
  <constant name="GMP_Meas.kExpand" value="Fold ud" edited="false" />
+ <constant name="GMP_Meas.kExpandAll" value="Fold alle ladninger ud" edited="false" />
  <constant name="GMP_Meas.kExportChartData" value="_Eksportér diagramdata (JSON)…" edited="false" />
  <constant name="GMP_Meas.kExportChartPicture" value="Eksportér _diagrambillede…" edited="false" />
- <constant name="GMP_Meas.kFoldAll" value="Fold alle ladninger sammen" edited="false" />
  <constant name="GMP_Meas.kImport" value="Importér" edited="false" />
  <constant name="GMP_Meas.kMerge" value="Fle_t ladninger" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
@@ -1393,7 +1394,6 @@
  <constant name="GMP_Meas.kShowTrackingDiagram" value="&quot;{0}&quot;: Vis sporin_gsdiagram" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="_Sortér stigende" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="Sortér f_aldende" edited="false" />
- <constant name="GMP_Meas.kUnfoldAll" value="Fold alle ladninger ud" edited="false" />
  <constant name="GMP_Menu.kBnp1HeatLoss" value="Kolbe-varmetab i l_øbet" edited="false" />
  <constant name="GMP_Menu.kBnp1Options" value="Indstillinger for Kolbe-modellen" edited="false" />
  <constant name="GMP_Menu.kEdit" value="_Rediger" edited="false" />

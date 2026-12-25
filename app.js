@@ -49,7 +49,9 @@ async function direct(url, opts) {
   const get = q.method === "GET" || q.method === "HEAD";
   const a = await api({ method: q.method, path, query: u.search, type: q.headers.get("content-type"), body: get ? null : await q.arrayBuffer() });
   if (!a || a.notHost || (get && a.status >= 300 && a.status < 400)) return null;
-  return new Response(a.status === 204 || a.status === 304 ? null : a.body, { status: a.status, headers: { "content-type": a.type || "application/octet-stream" } });
+  const headers = { "content-type": a.type || "application/octet-stream" };
+  if (a.file) headers["content-disposition"] = `attachment; filename*=UTF-8''${encodeURIComponent(a.file)}`;   // sw.js's
+  return new Response(a.status === 204 || a.status === 304 ? null : a.body, { status: a.status, headers });
 }
 
 async function call(method, url, body) {
@@ -1378,12 +1380,17 @@ function useModel(on) {
 }
 // the page's own items, after GMP's entry of that key
 const PAGE_AFTER = {
+  // a load file to and from the device (a phone or tablet has no loads folder to put it in)
+  Cmd_Open: [{ label: "Open from this device…", web: "Web_OpenFromDevice", run: () => $("upload").click() }],
+  Cmd_SaveAs: [
+    { label: "Save a copy to this device", web: "Web_SaveToDevice", run: () => { if (state) saveToDevice(); }, needsLoad: true },
+    // only where the browser's Share sheet takes a file
+    { label: "Share…", web: "Web_Share", run: () => { if (state) shareLoad(); }, needsLoad: true, hidden: () => !canShareFiles() },
+  ],
   Cmd_OpenToNewWindow: [
-    { label: "Upload .grtload…", web: "Web_UploadLoad", run: () => $("upload").click() },
     // the loads folder the next start uses, only in GMP Web on this computer (never with --lan or --host)
     { label: "Loads folder…", web: "Web_LoadsFolderMenu", run: () => chooseLoadsFolder(), hidden: () => !info.loadsFolderMenu },
   ],
-  Cmd_ExportResultsDiagram: [{ label: "Download .grtload", web: "Web_DownloadLoad", run: () => { if (state) location.href = `api/s/${state.id}/download`; }, needsLoad: true }],
 };
 // GMP's tab menu items (the tab's right-click), Close among them, at the end of File: the page is GMP's one window, so its
 // File ▸ Close window (desktopOnly: only with another window open) is left out and the tab's Close takes its place, with
@@ -2614,11 +2621,57 @@ function uploadLoad(f) {
   form.append("file", f);
   return openWith(call("POST", "api/upload", form));
 }
+// the names of the files GMP Web opens as a load (Open from this device, a drop)
+const LOAD_FILE = /\.(grtload|gmpload|dat)$/i;
+// the picker has no accept filter (phones grey out types they don't know), so the name is checked once picked
 $("upload").onchange = e => {
   const f = e.target.files[0];
   e.target.value = "";
-  if (f) uploadLoad(f);
+  if (!f) return;
+  if (!LOAD_FILE.test(f.name)) return notice(T("Error_NotALoad").replace("{0}", () => f.name), true);
+  uploadLoad(f);
 };
+
+// The open load as a file, as the server (or the static build's GMP) writes it, under the name it gives
+async function loadAsFile() {
+  const id = state.id, header = state.header;
+  await queue;   // changes on their way first
+  const url = `api/s/${id}/download`;
+  const r = await direct(url) ?? await fetch(url);
+  if (!r.ok) {
+    let error;
+    try { error = (await r.json()).error; } catch { }
+    throw Object.assign(new Error(error || `${r.status} ${r.statusText}`), { status: r.status });
+  }
+  const named = r.headers.get("content-disposition")?.match(/filename\*=UTF-8''([^;]+)/i);
+  return new File([await r.blob()], named ? decodeURIComponent(named[1]) : `${header}.grtload`, { type: "application/octet-stream" });
+}
+async function saveToDevice() {
+  try { const f = await loadAsFile(); tool.save({ name: f.name, type: f.type, text: f }); } catch (e) { failed(e); }
+}
+function canShareFiles() {
+  try { return !!navigator.canShare?.({ files: [new File(["x"], "x.grtload", { type: "application/octet-stream" })] }); }
+  catch { return false; }
+}
+async function shareLoad() {
+  let file;
+  try { file = await loadAsFile(); } catch (e) { return failed(e); }
+  // a share needs a fresh tap: when the file took too long to come, ask for one
+  const tapped = navigator.userActivation?.isActive;
+  const send = () => navigator.share({ files: [file] });
+  // a browser may say it can share a file and then refuse this type (Chromium on Android, with a .grtload): the file is
+  // saved as Save a copy does, to be shared from the device's Files app. AbortError: the user cancelled
+  const refused = e => {
+    if (e.name === "AbortError") return;
+    tool.save({ name: file.name, type: file.type, text: file });
+    notice(T("Web_SharedSaved"));
+  };
+  try { await send(); }
+  catch (e) {
+    if (e.name !== "NotAllowedError" || tapped) return refused(e);
+    if (await ask(T("Web_Share"), file.name, [T("Web_Share"), prompts().cancel]) === 0) await send().catch(refused);
+  }
+}
 // GMP's OnFileDrop: .grtload / .gmpload files (and QuickLOAD .dat loads, GMP 1.1.29) dragged onto the window open like
 // File ▸ Open, in order; a part that takes drops itself (the gallery) keeps them, other files are left alone (a .grtproject
 // too: the page's projects live in the loads folder)
@@ -2627,7 +2680,7 @@ document.addEventListener("dragover", e => { if (e.defaultPrevented || !dragHasF
 document.addEventListener("drop", async e => {
   if (e.defaultPrevented || !dragHasFiles(e)) return;
   e.preventDefault();
-  const files = [...e.dataTransfer.files].filter(f => /\.(grtload|gmpload|dat)$/i.test(f.name));
+  const files = [...e.dataTransfer.files].filter(f => LOAD_FILE.test(f.name));
   const held = verifyHold = {};
   try { for (const f of files) await uploadLoad(f); }
   finally { if (verifyHold === held) verifyHold = null; }

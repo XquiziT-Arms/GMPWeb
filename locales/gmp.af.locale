@@ -1366,6 +1366,7 @@
  <constant name="GMP_Meas.kChartShot" value="Skoot" edited="false" />
  <constant name="GMP_Meas.kChronoVsSim" value="_Chrono vs. simulasie…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="Vou toe" edited="false" />
+ <constant name="GMP_Meas.kCollapseAll" value="Vou alle ladings toe" edited="false" />
  <constant name="GMP_Meas.kCopy" value="_Kopieer" edited="false" />
  <constant name="GMP_Meas.kCut" value="_Sny" edited="false" />
  <constant name="GMP_Meas.kDelete" value="_Verwyder" edited="false" />
@@ -1374,9 +1375,9 @@
  <constant name="GMP_Meas.kEditValue" value="Wysig waarde: {0}" edited="false" />
  <constant name="GMP_Meas.kExclude" value="_Laat uit die opsomming weg" edited="false" />
  <constant name="GMP_Meas.kExpand" value="Vou oop" edited="false" />
+ <constant name="GMP_Meas.kExpandAll" value="Vou alle ladings oop" edited="false" />
  <constant name="GMP_Meas.kExportChartData" value="_Voer grafiekdata uit (JSON)…" edited="false" />
  <constant name="GMP_Meas.kExportChartPicture" value="Voer _grafiekprent uit…" edited="false" />
- <constant name="GMP_Meas.kFoldAll" value="Vou alle ladings toe" edited="false" />
  <constant name="GMP_Meas.kImport" value="Voer in" edited="false" />
  <constant name="GMP_Meas.kMerge" value="Voeg ladi_ngs saam" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
@@ -1393,7 +1394,6 @@
  <constant name="GMP_Meas.kShowTrackingDiagram" value="&quot;{0}&quot;: Wys spoordiagra_m" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="Sort_eer stygend" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="Sorteer _dalend" edited="false" />
- <constant name="GMP_Meas.kUnfoldAll" value="Vou alle ladings oop" edited="false" />
  <constant name="GMP_Menu.kBnp1HeatLoss" value="Kolbe-_hitteverlies" edited="false" />
  <constant name="GMP_Menu.kBnp1Options" value="Kolbe model-opsies" edited="false" />
  <constant name="GMP_Menu.kEdit" value="_Wysig" edited="false" />

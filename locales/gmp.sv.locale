@@ -1366,6 +1366,7 @@
  <constant name="GMP_Meas.kChartShot" value="Skott" edited="false" />
  <constant name="GMP_Meas.kChronoVsSim" value="Kronograf _mot simulering…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="Komprimera" edited="false" />
+ <constant name="GMP_Meas.kCollapseAll" value="Komprimera alla laddningar" edited="false" />
  <constant name="GMP_Meas.kCopy" value="Kopier_a" edited="false" />
  <constant name="GMP_Meas.kCut" value="_Klipp ut" edited="false" />
  <constant name="GMP_Meas.kDelete" value="Ta _bort" edited="false" />
@@ -1374,9 +1375,9 @@
  <constant name="GMP_Meas.kEditValue" value="Redigera värde: {0}" edited="false" />
  <constant name="GMP_Meas.kExclude" value="_Utelämna från sammanfattningen" edited="false" />
  <constant name="GMP_Meas.kExpand" value="Expandera" edited="false" />
+ <constant name="GMP_Meas.kExpandAll" value="Expandera alla laddningar" edited="false" />
  <constant name="GMP_Meas.kExportChartData" value="_Exportera diagramdata (JSON)…" edited="false" />
  <constant name="GMP_Meas.kExportChartPicture" value="Exportera _diagrambild…" edited="false" />
- <constant name="GMP_Meas.kFoldAll" value="Komprimera alla laddningar" edited="false" />
  <constant name="GMP_Meas.kImport" value="Importera" edited="false" />
  <constant name="GMP_Meas.kMerge" value="S_lå samman laddningar" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
@@ -1393,7 +1394,6 @@
  <constant name="GMP_Meas.kShowTrackingDiagram" value="&quot;{0}&quot;: Visa spårnings_diagram" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="_Sortera stigande" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="Sort_era fallande" edited="false" />
- <constant name="GMP_Meas.kUnfoldAll" value="Expandera alla laddningar" edited="false" />
  <constant name="GMP_Menu.kBnp1HeatLoss" value="Kolbe-värmef_örlust" edited="false" />
  <constant name="GMP_Menu.kBnp1Options" value="Alternativ för Kolbe-modellen" edited="false" />
  <constant name="GMP_Menu.kEdit" value="_Redigera" edited="false" />

@@ -1366,6 +1366,7 @@
  <constant name="GMP_Meas.kChartShot" value="Laukaus" edited="false" />
  <constant name="GMP_Meas.kChronoVsSim" value="Kronografi _vs. simulaatio…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="Supista" edited="false" />
+ <constant name="GMP_Meas.kCollapseAll" value="Supista kaikki panokset" edited="false" />
  <constant name="GMP_Meas.kCopy" value="_Kopioi" edited="false" />
  <constant name="GMP_Meas.kCut" value="L_eikkaa" edited="false" />
  <constant name="GMP_Meas.kDelete" value="_Poista" edited="false" />
@@ -1374,9 +1375,9 @@
  <constant name="GMP_Meas.kEditValue" value="Muokkaa arvoa: {0}" edited="false" />
  <constant name="GMP_Meas.kExclude" value="_Jätä pois yhteenvedosta" edited="false" />
  <constant name="GMP_Meas.kExpand" value="Laajenna" edited="false" />
+ <constant name="GMP_Meas.kExpandAll" value="Laajenna kaikki panokset" edited="false" />
  <constant name="GMP_Meas.kExportChartData" value="_Vie kaaviotiedot (JSON)…" edited="false" />
  <constant name="GMP_Meas.kExportChartPicture" value="Vie _kaavion kuva…" edited="false" />
- <constant name="GMP_Meas.kFoldAll" value="Supista kaikki panokset" edited="false" />
  <constant name="GMP_Meas.kImport" value="Tuo" edited="false" />
  <constant name="GMP_Meas.kMerge" value="Yhdistä panokset (_G)" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
@@ -1393,7 +1394,6 @@
  <constant name="GMP_Meas.kShowTrackingDiagram" value="&quot;{0}&quot;: Näytä seurantakaavi_o" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="Lajittele _nousevasti" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="Laj_ittele laskevasti" edited="false" />
- <constant name="GMP_Meas.kUnfoldAll" value="Laajenna kaikki panokset" edited="false" />
  <constant name="GMP_Menu.kBnp1HeatLoss" value="Kolbe-l_ämpöhäviö" edited="false" />
  <constant name="GMP_Menu.kBnp1Options" value="Kolbe-mallin asetukset" edited="false" />
  <constant name="GMP_Menu.kEdit" value="_Muokkaa" edited="false" />

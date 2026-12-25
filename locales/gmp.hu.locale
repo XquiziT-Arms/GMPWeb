@@ -1366,6 +1366,7 @@
  <constant name="GMP_Meas.kChartShot" value="Lövés" edited="false" />
  <constant name="GMP_Meas.kChronoVsSim" value="Kronográf és _szimuláció…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="Összecsukás" edited="false" />
+ <constant name="GMP_Meas.kCollapseAll" value="Összes töltet összecsukása" edited="false" />
  <constant name="GMP_Meas.kCopy" value="_Másolás" edited="false" />
  <constant name="GMP_Meas.kCut" value="_Kivágás" edited="false" />
  <constant name="GMP_Meas.kDelete" value="_Törlés" edited="false" />
@@ -1374,9 +1375,9 @@
  <constant name="GMP_Meas.kEditValue" value="Érték szerkesztése: {0}" edited="false" />
  <constant name="GMP_Meas.kExclude" value="Kihagyás _az összegzésből" edited="false" />
  <constant name="GMP_Meas.kExpand" value="Kibontás" edited="false" />
+ <constant name="GMP_Meas.kExpandAll" value="Összes töltet kibontása" edited="false" />
  <constant name="GMP_Meas.kExportChartData" value="_Diagramadatok exportálása (JSON)…" edited="false" />
  <constant name="GMP_Meas.kExportChartPicture" value="Diagramkép _exportálása…" edited="false" />
- <constant name="GMP_Meas.kFoldAll" value="Összes töltet összecsukása" edited="false" />
  <constant name="GMP_Meas.kImport" value="Importálás" edited="false" />
  <constant name="GMP_Meas.kMerge" value="Töltetek e_gyesítése" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
@@ -1393,7 +1394,6 @@
  <constant name="GMP_Meas.kShowTrackingDiagram" value="&quot;{0}&quot;: Követési _diagram megjelenítése" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="_Rendezés növekvő sorrendben" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="Rendezés _csökkenő sorrendben" edited="false" />
- <constant name="GMP_Meas.kUnfoldAll" value="Összes töltet kibontása" edited="false" />
  <constant name="GMP_Menu.kBnp1HeatLoss" value="Kolbe h_őveszteség" edited="false" />
  <constant name="GMP_Menu.kBnp1Options" value="A Kolbe modell beállításai" edited="false" />
  <constant name="GMP_Menu.kEdit" value="S_zerkesztés" edited="false" />

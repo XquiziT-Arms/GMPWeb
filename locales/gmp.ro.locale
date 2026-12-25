@@ -1366,6 +1366,7 @@
  <constant name="GMP_Meas.kChartShot" value="Foc" edited="false" />
  <constant name="GMP_Meas.kChronoVsSim" value="Cronograf _vs. simulare…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="Restrânge" edited="false" />
+ <constant name="GMP_Meas.kCollapseAll" value="Restrânge toate încărcăturile" edited="false" />
  <constant name="GMP_Meas.kCopy" value="_Copiere" edited="false" />
  <constant name="GMP_Meas.kCut" value="_Decupare" edited="false" />
  <constant name="GMP_Meas.kDelete" value="_Ștergere" edited="false" />
@@ -1374,9 +1375,9 @@
  <constant name="GMP_Meas.kEditValue" value="Editare valoare: {0}" edited="false" />
  <constant name="GMP_Meas.kExclude" value="_Excludere din rezumat" edited="false" />
  <constant name="GMP_Meas.kExpand" value="Extinde" edited="false" />
+ <constant name="GMP_Meas.kExpandAll" value="Extinde toate încărcăturile" edited="false" />
  <constant name="GMP_Meas.kExportChartData" value="Export _date grafic (JSON)…" edited="false" />
  <constant name="GMP_Meas.kExportChartPicture" value="_Export imagine grafic…" edited="false" />
- <constant name="GMP_Meas.kFoldAll" value="Restrânge toate încărcăturile" edited="false" />
  <constant name="GMP_Meas.kImport" value="Import" edited="false" />
  <constant name="GMP_Meas.kMerge" value="_Unire încărcături" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
@@ -1393,7 +1394,6 @@
  <constant name="GMP_Meas.kShowTrackingDiagram" value="„{0}”: _Afișare diagramă de urmărire" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="S_ortare crescătoare" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="_Sortare descrescătoare" edited="false" />
- <constant name="GMP_Meas.kUnfoldAll" value="Extinde toate încărcăturile" edited="false" />
  <constant name="GMP_Menu.kBnp1HeatLoss" value="Pierdere de c_ăldură Kolbe" edited="false" />
  <constant name="GMP_Menu.kBnp1Options" value="Opțiunile modelului Kolbe" edited="false" />
  <constant name="GMP_Menu.kEdit" value="_Editare" edited="false" />

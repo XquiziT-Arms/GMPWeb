@@ -1373,6 +1373,7 @@
  <constant name="GMP_Meas.kExportChartPicture" value="Voer _grafiekprent uit…" edited="false" />
  <constant name="GMP_Meas.kFoldAll" value="Vou alle ladings toe" edited="false" />
  <constant name="GMP_Meas.kImport" value="Voer in" edited="false" />
+ <constant name="GMP_Meas.kMerge" value="Voeg ladi_ngs saam" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
  <constant name="GMP_Meas.kModeVP" value="v:p" edited="false" />
@@ -1380,6 +1381,7 @@
  <constant name="GMP_Meas.kMoveDown" value="_Af" edited="false" />
  <constant name="GMP_Meas.kMoveUp" value="_Op" edited="false" />
  <constant name="GMP_Meas.kPaste" value="_Plak" edited="false" />
+ <constant name="GMP_Meas.kPasteMerge" value="Plak en voeg sko_te sam in &quot;{0}&quot;" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="Sit die _grafiek in die verslag" edited="false" />
  <constant name="GMP_Meas.kShowShots" value="&quot;{0}&quot;: _Wys skote" edited="false" />
  <constant name="GMP_Meas.kShowSummary" value="&quot;{0}&quot;: Wys opsomm_ing" edited="false" />

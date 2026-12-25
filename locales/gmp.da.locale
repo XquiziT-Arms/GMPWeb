@@ -1373,6 +1373,7 @@
  <constant name="GMP_Meas.kExportChartPicture" value="Eksportér _diagrambillede…" edited="false" />
  <constant name="GMP_Meas.kFoldAll" value="Fold alle ladninger sammen" edited="false" />
  <constant name="GMP_Meas.kImport" value="Importér" edited="false" />
+ <constant name="GMP_Meas.kMerge" value="Fle_t ladninger" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
  <constant name="GMP_Meas.kModeVP" value="v:p" edited="false" />
@@ -1380,6 +1381,7 @@
  <constant name="GMP_Meas.kMoveDown" value="Flyt _ned" edited="false" />
  <constant name="GMP_Meas.kMoveUp" value="_Flyt op" edited="false" />
  <constant name="GMP_Meas.kPaste" value="Sæt _ind" edited="false" />
+ <constant name="GMP_Meas.kPasteMerge" value="S_æt ind og flet skud i &quot;{0}&quot;" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="Medtag _diagrammet i rapporten" edited="false" />
  <constant name="GMP_Meas.kShowShots" value="&quot;{0}&quot;: _Vis skud" edited="false" />
  <constant name="GMP_Meas.kShowSummary" value="&quot;{0}&quot;: Vis _oversigt" edited="false" />

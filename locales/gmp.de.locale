@@ -1373,6 +1373,7 @@
  <constant name="GMP_Meas.kExportChartPicture" value="Diagrammbild _exportieren…" edited="false" />
  <constant name="GMP_Meas.kFoldAll" value="Alle Ladungen zuklappen" edited="false" />
  <constant name="GMP_Meas.kImport" value="Importieren" edited="false" />
+ <constant name="GMP_Meas.kMerge" value="Ladun_gen zusammenführen" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
  <constant name="GMP_Meas.kModeVP" value="v:p" edited="false" />
@@ -1380,6 +1381,7 @@
  <constant name="GMP_Meas.kMoveDown" value="_Nach unten" edited="false" />
  <constant name="GMP_Meas.kMoveUp" value="Nach _oben" edited="false" />
  <constant name="GMP_Meas.kPaste" value="_Einfügen" edited="false" />
+ <constant name="GMP_Meas.kPasteMerge" value="Einf_ügen und Schüsse in „{0}“ zusammenführen" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="_Diagramm in den Bericht aufnehmen" edited="false" />
  <constant name="GMP_Meas.kShowShots" value="&quot;{0}&quot;: _Schüsse anzeigen" edited="false" />
  <constant name="GMP_Meas.kShowSummary" value="&quot;{0}&quot;: _Zusammenfassung anzeigen" edited="false" />

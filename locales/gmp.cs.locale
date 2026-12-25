@@ -1373,6 +1373,7 @@
  <constant name="GMP_Meas.kExportChartPicture" value="Exportovat obrázek _diagramu…" edited="false" />
  <constant name="GMP_Meas.kFoldAll" value="Sbalit všechny navážky" edited="false" />
  <constant name="GMP_Meas.kImport" value="Importovat" edited="false" />
+ <constant name="GMP_Meas.kMerge" value="S_loučit náplně" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
  <constant name="GMP_Meas.kModeVP" value="v:p" edited="false" />
@@ -1380,6 +1381,7 @@
  <constant name="GMP_Meas.kMoveDown" value="_Posunout dolů" edited="false" />
  <constant name="GMP_Meas.kMoveUp" value="Posunout _nahoru" edited="false" />
  <constant name="GMP_Meas.kPaste" value="Vlož_it" edited="false" />
+ <constant name="GMP_Meas.kPasteMerge" value="Vložit a slo_učit rány do „{0}“" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="Vložit _graf do zprávy" edited="false" />
  <constant name="GMP_Meas.kShowShots" value="&quot;{0}&quot;: Zobrazit _rány" edited="false" />
  <constant name="GMP_Meas.kShowSummary" value="&quot;{0}&quot;: Zo_brazit souhrn" edited="false" />

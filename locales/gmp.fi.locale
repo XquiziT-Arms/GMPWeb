@@ -1373,6 +1373,7 @@
  <constant name="GMP_Meas.kExportChartPicture" value="Vie _kaavion kuva…" edited="false" />
  <constant name="GMP_Meas.kFoldAll" value="Supista kaikki panokset" edited="false" />
  <constant name="GMP_Meas.kImport" value="Tuo" edited="false" />
+ <constant name="GMP_Meas.kMerge" value="Yhdistä panokset (_G)" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
  <constant name="GMP_Meas.kModeVP" value="v:p" edited="false" />
@@ -1380,6 +1381,7 @@
  <constant name="GMP_Meas.kMoveDown" value="Siirrä _alas" edited="false" />
  <constant name="GMP_Meas.kMoveUp" value="_Siirrä ylös" edited="false" />
  <constant name="GMP_Meas.kPaste" value="_Liitä" edited="false" />
+ <constant name="GMP_Meas.kPasteMerge" value="Liitä ja y_hdistä laukaukset kohteeseen &quot;{0}&quot;" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="Lisää kaavio _raporttiin" edited="false" />
  <constant name="GMP_Meas.kShowShots" value="&quot;{0}&quot;: Näy_tä laukaukset" edited="false" />
  <constant name="GMP_Meas.kShowSummary" value="&quot;{0}&quot;: Näytä _yhteenveto" edited="false" />

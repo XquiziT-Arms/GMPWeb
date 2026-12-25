@@ -1373,6 +1373,7 @@
  <constant name="GMP_Meas.kExportChartPicture" value="Exportovať obrázok _grafu…" edited="false" />
  <constant name="GMP_Meas.kFoldAll" value="Zbaliť všetky nálože" edited="false" />
  <constant name="GMP_Meas.kImport" value="Importovať" edited="false" />
+ <constant name="GMP_Meas.kMerge" value="Z_lúčiť náplne" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
  <constant name="GMP_Meas.kModeVP" value="v:p" edited="false" />
@@ -1380,6 +1381,7 @@
  <constant name="GMP_Meas.kMoveDown" value="_Posunúť nadol" edited="false" />
  <constant name="GMP_Meas.kMoveUp" value="Posunúť _nahor" edited="false" />
  <constant name="GMP_Meas.kPaste" value="Pril_epiť" edited="false" />
+ <constant name="GMP_Meas.kPasteMerge" value="P_rilepiť a zlúčiť výstrely do „{0}“" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="Vložiť _graf do správy" edited="false" />
  <constant name="GMP_Meas.kShowShots" value="&quot;{0}&quot;: Zo_braziť výstrely" edited="false" />
  <constant name="GMP_Meas.kShowSummary" value="&quot;{0}&quot;: Zobraziť _súhrn" edited="false" />

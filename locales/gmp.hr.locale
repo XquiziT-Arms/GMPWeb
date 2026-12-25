@@ -1373,6 +1373,7 @@
  <constant name="GMP_Meas.kExportChartPicture" value="Izvezi sliku _grafikona…" edited="false" />
  <constant name="GMP_Meas.kFoldAll" value="Sažmi sva punjenja" edited="false" />
  <constant name="GMP_Meas.kImport" value="Uvoz" edited="false" />
+ <constant name="GMP_Meas.kMerge" value="Spoji pu_njenja" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
  <constant name="GMP_Meas.kModeVP" value="v:p" edited="false" />
@@ -1380,6 +1381,7 @@
  <constant name="GMP_Meas.kMoveDown" value="_Pomakni dolje" edited="false" />
  <constant name="GMP_Meas.kMoveUp" value="Pomakni _gore" edited="false" />
  <constant name="GMP_Meas.kPaste" value="_Zalijepi" edited="false" />
+ <constant name="GMP_Meas.kPasteMerge" value="Za_lijepi i spoji hice u „{0}“" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="_Umetni grafikon u izvješće" edited="false" />
  <constant name="GMP_Meas.kShowShots" value="&quot;{0}&quot;: prikaži _hice" edited="false" />
  <constant name="GMP_Meas.kShowSummary" value="&quot;{0}&quot;: prik_aži sažetak" edited="false" />

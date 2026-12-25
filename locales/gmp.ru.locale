@@ -1373,6 +1373,7 @@
  <constant name="GMP_Meas.kExportChartPicture" value="Экспортировать изображение _диаграммы…" edited="false" />
  <constant name="GMP_Meas.kFoldAll" value="Свернуть все заряды" edited="false" />
  <constant name="GMP_Meas.kImport" value="Импорт" edited="false" />
+ <constant name="GMP_Meas.kMerge" value="Об_ъединить заряды" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
  <constant name="GMP_Meas.kModeVP" value="v:p" edited="false" />
@@ -1380,6 +1381,7 @@
  <constant name="GMP_Meas.kMoveDown" value="Вни_з" edited="false" />
  <constant name="GMP_Meas.kMoveUp" value="Вв_ерх" edited="false" />
  <constant name="GMP_Meas.kPaste" value="Встав_ить" edited="false" />
+ <constant name="GMP_Meas.kPasteMerge" value="Вставить и объединить выстрелы в «{0}» (_N)" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="Включить _график в отчёт" edited="false" />
  <constant name="GMP_Meas.kShowShots" value="&quot;{0}&quot;: _показать выстрелы" edited="false" />
  <constant name="GMP_Meas.kShowSummary" value="&quot;{0}&quot;: пок_азать сводку" edited="false" />

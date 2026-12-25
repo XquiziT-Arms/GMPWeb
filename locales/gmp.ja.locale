@@ -1373,6 +1373,7 @@
  <constant name="GMP_Meas.kExportChartPicture" value="グラフ画像をエクスポート(_C)…" edited="false" />
  <constant name="GMP_Meas.kFoldAll" value="すべての装薬を折りたたむ" edited="false" />
  <constant name="GMP_Meas.kImport" value="インポート" edited="false" />
+ <constant name="GMP_Meas.kMerge" value="装薬を結合(_G)" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
  <constant name="GMP_Meas.kModeVP" value="v:p" edited="false" />
@@ -1380,6 +1381,7 @@
  <constant name="GMP_Meas.kMoveDown" value="下へ移動(_M)" edited="false" />
  <constant name="GMP_Meas.kMoveUp" value="上へ移動(_U)" edited="false" />
  <constant name="GMP_Meas.kPaste" value="貼り付け(_P)" edited="false" />
+ <constant name="GMP_Meas.kPasteMerge" value="貼り付けて発射を「{0}」に結合(_N)" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="レポートにグラフを含める(_I)" edited="false" />
  <constant name="GMP_Meas.kShowShots" value="「{0}」: 発射を表示(_H)" edited="false" />
  <constant name="GMP_Meas.kShowSummary" value="「{0}」: サマリーを表示(_R)" edited="false" />

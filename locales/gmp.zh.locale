@@ -1373,6 +1373,7 @@
  <constant name="GMP_Meas.kExportChartPicture" value="导出图表图片(_C)…" edited="false" />
  <constant name="GMP_Meas.kFoldAll" value="折叠所有装药" edited="false" />
  <constant name="GMP_Meas.kImport" value="导入" edited="false" />
+ <constant name="GMP_Meas.kMerge" value="合并装药(_G)" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
  <constant name="GMP_Meas.kModeVP" value="v:p" edited="false" />
@@ -1380,6 +1381,7 @@
  <constant name="GMP_Meas.kMoveDown" value="下移(_M)" edited="false" />
  <constant name="GMP_Meas.kMoveUp" value="上移(_U)" edited="false" />
  <constant name="GMP_Meas.kPaste" value="粘贴(_P)" edited="false" />
+ <constant name="GMP_Meas.kPasteMerge" value="粘贴并将射击合并到“{0}”(_N)" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="在报告中包含图表(_I)" edited="false" />
  <constant name="GMP_Meas.kShowShots" value="&quot;{0}&quot;: 显示射击(_H)" edited="false" />
  <constant name="GMP_Meas.kShowSummary" value="&quot;{0}&quot;: 显示摘要(_R)" edited="false" />

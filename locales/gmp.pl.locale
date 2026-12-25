@@ -1373,6 +1373,7 @@
  <constant name="GMP_Meas.kExportChartPicture" value="_Eksportuj obraz wykresu…" edited="false" />
  <constant name="GMP_Meas.kFoldAll" value="Zwiń wszystkie naważki" edited="false" />
  <constant name="GMP_Meas.kImport" value="Importuj" edited="false" />
+ <constant name="GMP_Meas.kMerge" value="Połącz _ładunki" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
  <constant name="GMP_Meas.kModeVP" value="v:p" edited="false" />
@@ -1380,6 +1381,7 @@
  <constant name="GMP_Meas.kMoveDown" value="Przesuń w _dół" edited="false" />
  <constant name="GMP_Meas.kMoveUp" value="Przesuń w _górę" edited="false" />
  <constant name="GMP_Meas.kPaste" value="Wkl_ej" edited="false" />
+ <constant name="GMP_Meas.kPasteMerge" value="Wklej i połącz strzały w „{0}” (_N)" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="_Umieść wykres w raporcie" edited="false" />
  <constant name="GMP_Meas.kShowShots" value="„{0}”: Pok_aż strzały" edited="false" />
  <constant name="GMP_Meas.kShowSummary" value="„{0}”: Pokaż podsumowan_ie" edited="false" />

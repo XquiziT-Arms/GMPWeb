@@ -1373,6 +1373,7 @@
  <constant name="GMP_Meas.kExportChartPicture" value="_Export imagine grafic…" edited="false" />
  <constant name="GMP_Meas.kFoldAll" value="Restrânge toate încărcăturile" edited="false" />
  <constant name="GMP_Meas.kImport" value="Import" edited="false" />
+ <constant name="GMP_Meas.kMerge" value="_Unire încărcături" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
  <constant name="GMP_Meas.kModeVP" value="v:p" edited="false" />
@@ -1380,6 +1381,7 @@
  <constant name="GMP_Meas.kMoveDown" value="Mutare în _jos" edited="false" />
  <constant name="GMP_Meas.kMoveUp" value="_Mutare în sus" edited="false" />
  <constant name="GMP_Meas.kPaste" value="_Lipire" edited="false" />
+ <constant name="GMP_Meas.kPasteMerge" value="Lipire și u_nire focuri în „{0}”" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="_Includere grafic în raport" edited="false" />
  <constant name="GMP_Meas.kShowShots" value="„{0}”: Afișare _focuri" edited="false" />
  <constant name="GMP_Meas.kShowSummary" value="„{0}”: Afișare _rezumat" edited="false" />

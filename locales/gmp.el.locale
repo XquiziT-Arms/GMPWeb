@@ -1373,6 +1373,7 @@
  <constant name="GMP_Meas.kExportChartPicture" value="Εξαγωγή εικόνας _γραφήματος…" edited="false" />
  <constant name="GMP_Meas.kFoldAll" value="Σύμπτυξη όλων των γομώσεων" edited="false" />
  <constant name="GMP_Meas.kImport" value="Εισαγωγή" edited="false" />
+ <constant name="GMP_Meas.kMerge" value="Σ_υγχώνευση γομώσεων" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
  <constant name="GMP_Meas.kModeVP" value="v:p" edited="false" />
@@ -1380,6 +1381,7 @@
  <constant name="GMP_Meas.kMoveDown" value="Μετακίνηση _κάτω" edited="false" />
  <constant name="GMP_Meas.kMoveUp" value="_Μετακίνηση πάνω" edited="false" />
  <constant name="GMP_Meas.kPaste" value="_Επικόλληση" edited="false" />
+ <constant name="GMP_Meas.kPasteMerge" value="Επικ_όλληση και συγχώνευση βολών στο «{0}»" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="Συμπερίληψη του _γραφήματος στην αναφορά" edited="false" />
  <constant name="GMP_Meas.kShowShots" value="&quot;{0}&quot;: Εμφάνιση _βολών" edited="false" />
  <constant name="GMP_Meas.kShowSummary" value="&quot;{0}&quot;: Εμφάνιση _περίληψης" edited="false" />

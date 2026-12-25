@@ -1373,6 +1373,7 @@
  <constant name="GMP_Meas.kExportChartPicture" value="Exportar imagen _del gráfico…" edited="false" />
  <constant name="GMP_Meas.kFoldAll" value="Contraer todas las cargas" edited="false" />
  <constant name="GMP_Meas.kImport" value="Importar" edited="false" />
+ <constant name="GMP_Meas.kMerge" value="Unir car_gas" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
  <constant name="GMP_Meas.kModeVP" value="v:p" edited="false" />
@@ -1380,6 +1381,7 @@
  <constant name="GMP_Meas.kMoveDown" value="Mover _hacia abajo" edited="false" />
  <constant name="GMP_Meas.kMoveUp" value="_Mover hacia arriba" edited="false" />
  <constant name="GMP_Meas.kPaste" value="_Pegar" edited="false" />
+ <constant name="GMP_Meas.kPasteMerge" value="Pegar y u_nir disparos en &quot;{0}&quot;" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="_Incluir el gráfico en el informe" edited="false" />
  <constant name="GMP_Meas.kShowShots" value="&quot;{0}&quot;: Mostrar _disparos" edited="false" />
  <constant name="GMP_Meas.kShowSummary" value="&quot;{0}&quot;: Mostrar _resumen" edited="false" />

@@ -1373,6 +1373,7 @@
  <constant name="GMP_Meas.kExportChartPicture" value="Izvozi sliko _grafikona…" edited="false" />
  <constant name="GMP_Meas.kFoldAll" value="Strni vse polnitve" edited="false" />
  <constant name="GMP_Meas.kImport" value="Uvozi" edited="false" />
+ <constant name="GMP_Meas.kMerge" value="_Združi polnitve" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
  <constant name="GMP_Meas.kModeVP" value="v:p" edited="false" />
@@ -1380,6 +1381,7 @@
  <constant name="GMP_Meas.kMoveDown" value="Premakni navzdo_l" edited="false" />
  <constant name="GMP_Meas.kMoveUp" value="Premakni navz_gor" edited="false" />
  <constant name="GMP_Meas.kPaste" value="_Prilepi" edited="false" />
+ <constant name="GMP_Meas.kPasteMerge" value="Prilepi in zdr_uži strele v „{0}“" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="_Vstavi grafikon v poročilo" edited="false" />
  <constant name="GMP_Meas.kShowShots" value="&quot;{0}&quot;: pokaži _strele" edited="false" />
  <constant name="GMP_Meas.kShowSummary" value="&quot;{0}&quot;: pok_aži povzetek" edited="false" />

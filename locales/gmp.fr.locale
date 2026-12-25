@@ -1373,6 +1373,7 @@
  <constant name="GMP_Meas.kExportChartPicture" value="Exporter l'image _du diagramme…" edited="false" />
  <constant name="GMP_Meas.kFoldAll" value="Replier toutes les charges" edited="false" />
  <constant name="GMP_Meas.kImport" value="Importer" edited="false" />
+ <constant name="GMP_Meas.kMerge" value="_Fusionner les charges" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
  <constant name="GMP_Meas.kModeVP" value="v:p" edited="false" />
@@ -1380,6 +1381,7 @@
  <constant name="GMP_Meas.kMoveDown" value="_Descendre" edited="false" />
  <constant name="GMP_Meas.kMoveUp" value="_Monter" edited="false" />
  <constant name="GMP_Meas.kPaste" value="_Coller" edited="false" />
+ <constant name="GMP_Meas.kPasteMerge" value="C_oller et fusionner les coups dans « {0} »" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="Mettre le _graphique dans le rapport" edited="false" />
  <constant name="GMP_Meas.kShowShots" value="« {0} » : _afficher les coups" edited="false" />
  <constant name="GMP_Meas.kShowSummary" value="« {0} » : afficher le _résumé" edited="false" />

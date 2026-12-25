@@ -1373,6 +1373,7 @@
  <constant name="GMP_Meas.kExportChartPicture" value="차트 이미지 내보내기(_C)…" edited="false" />
  <constant name="GMP_Meas.kFoldAll" value="모든 장약 접기" edited="false" />
  <constant name="GMP_Meas.kImport" value="가져오기" edited="false" />
+ <constant name="GMP_Meas.kMerge" value="장약 병합(_G)" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
  <constant name="GMP_Meas.kModeVP" value="v:p" edited="false" />
@@ -1380,6 +1381,7 @@
  <constant name="GMP_Meas.kMoveDown" value="아래로 이동(_M)" edited="false" />
  <constant name="GMP_Meas.kMoveUp" value="위로 이동(_U)" edited="false" />
  <constant name="GMP_Meas.kPaste" value="붙여넣기(_P)" edited="false" />
+ <constant name="GMP_Meas.kPasteMerge" value="붙여넣고 발사를 &quot;{0}&quot;에 병합(_N)" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="보고서에 차트 포함(_I)" edited="false" />
  <constant name="GMP_Meas.kShowShots" value="&quot;{0}&quot;: 발사 표시(_H)" edited="false" />
  <constant name="GMP_Meas.kShowSummary" value="&quot;{0}&quot;: 요약 표시(_R)" edited="false" />

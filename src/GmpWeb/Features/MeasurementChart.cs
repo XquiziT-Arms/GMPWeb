@@ -13,7 +13,7 @@ namespace GmpWeb.Features;
 
 /// <summary>The Measurement tab's Chart sub-tab as GMP paints it (Views/MeasurementChart.cs): the picture laid out by
 /// MeasurementChartLayout for the page's size and zoom, painted as SVG in the preset's diagram colours, with the
-/// geometry the page needs for GMP's pointer work (the charge clusters and markers for the hover / pinned info box,
+/// geometry the page needs for GMP's pointer work (the charge clusters and markers, with each marker's shot, for the hover / pinned info box,
 /// the axes for the shot-view readout, the scroll arrows) and the two exports of GMP's chart menu.</summary>
 public static class MeasurementChart
 {
@@ -57,7 +57,9 @@ public static class MeasurementChart
                     x = Axis(l.X), v = Axis(l.Velocity), p = Axis(l.Pressure),
                     vSymbol = p.Velocity.Symbol, pSymbol = p.Pressure.Symbol,
                     clusters = l.Clusters.Select(c => new { charge = c.Charge, box = R(c.Bounds) }),
-                    markers = l.Markers.Select(mk => new { charge = mk.Charge, x = mk.At.X, y = mk.At.Y, pressure = mk.IsPressure }),
+                    markers = l.Markers.Select(mk => new { charge = mk.Charge, shot = mk.Shot, x = mk.At.X, y = mk.At.Y, pressure = mk.IsPressure }),
+                    // how near a marker the pointer still counts as on it (GMP's MarkerAt: Square / 2 + 3)
+                    reach = MeasurementChartLayout.Square / 2 + 3,
                     arrows = l.Arrows.Select(a => new { side = a.Side.ToString(), box = R(a.At) }),
                     info = charges.Select(c => MeasurementChartLayout.Info(p, c)).Select((i, n) => new { charge = charges[n], title = i?.Title, rows = i?.Rows }),
                     colours = new

@@ -1,6 +1,4 @@
-GRTMultiPlatform 1.1.34 build 4469
+GRTMultiPlatform 1.1.35 build 4473
 ======
-- Changed: a charge too small or too high now gives no result, as in Gordon's Reloading Tool: the warning shows, the numbers and charts stay blank. Before, GMP showed numbers next to the warning. Loads at their own charge are not affected; light ladder steps and Auto calibration targets that fall in this range now come out blank.
-- New: Gordon's model adds notes under a valid result: friction energy below zero, shot shell loads are experimental, compressed charge (load ratio over 103 %), a load ratio of 115 % or more will hardly fit, and less than 85 % of the powder burnt in the barrel (not for shot shells). Powder Search marks compressed charges from 103 % too (was 105 %).
-- New: typed values outside these limits are refused, as in Gordon's Reloading Tool: barrel length up to 2000 mm, twist 0 or more, Ba 0.1 to 15, k 1.0001 to 1.5, powder temperature −20 to 60 °C. Values already in a load file are kept.
-- Fixed: the powder's zb search starts from 0 each time, so a powder used again never keeps an older value.
+- Changed: Measurements: on the Chart tab the shot table now opens at the top left of the chart, like Gordon's Reloading Tool, so it no longer covers the average line between charge steps. A thin dotted line leads from the table to its shots.
+- New: Measurements: point at a shot on the chart and its velocity or pressure is framed in the table, with a dotted line to the shot, like Gordon's Reloading Tool.

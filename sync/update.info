@@ -1,5 +1,5 @@
-GRTMultiPlatform 1.1.30 build 4452
+GRTMultiPlatform 1.1.31 build 4456
 ======
-- New: Measurements: the arrow next to a charge now folds it down to its name line, as in Gordon's Reloading Tool; unfold it and the shots and summary show as Show shots / Show summary say. The fold is saved with the load.
-- New: Measurements: two buttons next to "Show in report" fold or unfold every charge at once.
-- New: Measurements: Shift+click selects every charge, or every shot, from the last one you clicked to this one, as in other programs. Ctrl/Cmd+click still adds or removes one (all three asked for by titi, approved by Charlie)
+- New: Measurements: Paste works on the blank part of a tab that already has charges (or its header row), not only on a charge's name line. The copied charges are added after the last one.
+- New: Measurements: with charges copied, right-click a charge of the same mass and choose "Paste and merge shots into …": the copied shots join that charge, no new charge, and its summary counts them all.
+- New: Measurements: select two or more charges of the same mass and choose Merge charges: their shots go into the first one and the others are removed. One Undo puts them back. No more zero-velocity placeholder shot (asked for by Charlie)

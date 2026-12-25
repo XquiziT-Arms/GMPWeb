@@ -794,7 +794,8 @@ html.busy { cursor: progress; }
 .tabbar { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; background: var(--head); padding: 3px 6px; margin: 8px 0; }
 .tabbar .title { min-width: 160px; font-weight: 700; }
 .tabbar .folds { display: inline-flex; gap: 2px; }
-.tabbar .folds button { min-width: 0; padding: 3px 6px; }
+/* the Expand / Collapse arrows: big, in the text colour, a 28px target */
+.tabbar .folds button { min-width: max(28px, calc(28px * var(--gui))); min-height: max(28px, calc(28px * var(--gui))); margin: -2px 0; padding: 0; color: var(--ink); font-size: calc(34px * var(--gui)); line-height: .8; }
 .tabbar .count { border: 1px solid var(--line); border-radius: 3px; min-width: 32px; padding: 0 8px; text-align: center; font-weight: 700; align-self: stretch; display: inline-flex; align-items: center; justify-content: center; }
 /* the note editor: GMP's NoteNumberColorizer as a mirror layer under a box with transparent text (same metrics, so the colours sit
    under the letters); the box keeps its class and data-key for Find/Replace and the doku preview */
@@ -836,7 +837,11 @@ html.busy { cursor: progress; }
 .measure .cell input:focus { background: var(--input); border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); outline: none; }
 .measure td.num .cell input { text-align: left; }
 .measure .pen { color: var(--muted); font-size: calc(11px * var(--gui)); flex: none; }
-.measure .tog { display: inline-block; width: 16px; padding: 0; text-align: center; flex: none; font-size: calc(10px * var(--gui)); }
+.measure .tog { display: inline-block; width: max(28px, calc(28px * var(--gui))); margin-left: -4px; padding: 0; text-align: center; flex: none; color: var(--ink); font-size: calc(34px * var(--gui)); line-height: .8; }
+.measure button.tog { height: max(28px, calc(28px * var(--gui))); }
+.measure .chips { display: flex; flex-wrap: wrap; gap: 4px; padding: 0 0 3px 24px; }
+.measure button.chip { font: inherit; min-height: 24px; padding: 0 8px; border: 1.5px solid var(--seg-on); border-radius: 12px; background: none; color: var(--ink2); }
+.measure button.chip[aria-pressed="true"] { background: var(--seg-on); color: var(--seg-on-text); }
 .measure .shotmark { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--shot); margin: 0 4px 0 2px; flex: none; }
 .measure .ruler { padding: 0 3px; color: var(--muted); flex: none; }
 .measure button.add { font: inherit; padding: 0 8px 0 3px; margin: 1px 0; height: 18px; line-height: 16px; flex: none; }

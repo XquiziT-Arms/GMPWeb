@@ -1371,6 +1371,7 @@
  <constant name="GMP_Meas.kExpand" value="展开" edited="false" />
  <constant name="GMP_Meas.kExportChartData" value="导出图表数据 (JSON)(_E)…" edited="false" />
  <constant name="GMP_Meas.kExportChartPicture" value="导出图表图片(_C)…" edited="false" />
+ <constant name="GMP_Meas.kFoldAll" value="折叠所有装药" edited="false" />
  <constant name="GMP_Meas.kImport" value="导入" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
@@ -1385,6 +1386,7 @@
  <constant name="GMP_Meas.kShowTrackingDiagram" value="&quot;{0}&quot;: 显示跟踪图(_T)" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="升序排序(_A)" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="降序排序(_S)" edited="false" />
+ <constant name="GMP_Meas.kUnfoldAll" value="展开所有装药" edited="false" />
  <constant name="GMP_Menu.kBnp1HeatLoss" value="Kolbe 热损失(_T)" edited="false" />
  <constant name="GMP_Menu.kBnp1Options" value="Kolbe 模型选项" edited="false" />
  <constant name="GMP_Menu.kEdit" value="编辑(_E)" edited="false" />

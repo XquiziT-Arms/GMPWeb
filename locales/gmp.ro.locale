@@ -1371,6 +1371,7 @@
  <constant name="GMP_Meas.kExpand" value="Extinde" edited="false" />
  <constant name="GMP_Meas.kExportChartData" value="Export _date grafic (JSON)…" edited="false" />
  <constant name="GMP_Meas.kExportChartPicture" value="_Export imagine grafic…" edited="false" />
+ <constant name="GMP_Meas.kFoldAll" value="Restrânge toate încărcăturile" edited="false" />
  <constant name="GMP_Meas.kImport" value="Import" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
@@ -1385,6 +1386,7 @@
  <constant name="GMP_Meas.kShowTrackingDiagram" value="„{0}”: _Afișare diagramă de urmărire" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="S_ortare crescătoare" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="_Sortare descrescătoare" edited="false" />
+ <constant name="GMP_Meas.kUnfoldAll" value="Extinde toate încărcăturile" edited="false" />
  <constant name="GMP_Menu.kBnp1HeatLoss" value="Pierdere de c_ăldură Kolbe" edited="false" />
  <constant name="GMP_Menu.kBnp1Options" value="Opțiunile modelului Kolbe" edited="false" />
  <constant name="GMP_Menu.kEdit" value="_Editare" edited="false" />

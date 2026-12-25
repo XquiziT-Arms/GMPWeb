@@ -1371,6 +1371,7 @@
  <constant name="GMP_Meas.kExpand" value="Laajenna" edited="false" />
  <constant name="GMP_Meas.kExportChartData" value="_Vie kaaviotiedot (JSON)…" edited="false" />
  <constant name="GMP_Meas.kExportChartPicture" value="Vie _kaavion kuva…" edited="false" />
+ <constant name="GMP_Meas.kFoldAll" value="Supista kaikki panokset" edited="false" />
  <constant name="GMP_Meas.kImport" value="Tuo" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
@@ -1385,6 +1386,7 @@
  <constant name="GMP_Meas.kShowTrackingDiagram" value="&quot;{0}&quot;: Näytä seurantakaavi_o" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="Lajittele _nousevasti" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="Laj_ittele laskevasti" edited="false" />
+ <constant name="GMP_Meas.kUnfoldAll" value="Laajenna kaikki panokset" edited="false" />
  <constant name="GMP_Menu.kBnp1HeatLoss" value="Kolbe-l_ämpöhäviö" edited="false" />
  <constant name="GMP_Menu.kBnp1Options" value="Kolbe-mallin asetukset" edited="false" />
  <constant name="GMP_Menu.kEdit" value="_Muokkaa" edited="false" />

@@ -1371,6 +1371,7 @@
  <constant name="GMP_Meas.kExpand" value="Ανάπτυξη" edited="false" />
  <constant name="GMP_Meas.kExportChartData" value="_Εξαγωγή δεδομένων γραφήματος (JSON)…" edited="false" />
  <constant name="GMP_Meas.kExportChartPicture" value="Εξαγωγή εικόνας _γραφήματος…" edited="false" />
+ <constant name="GMP_Meas.kFoldAll" value="Σύμπτυξη όλων των γομώσεων" edited="false" />
  <constant name="GMP_Meas.kImport" value="Εισαγωγή" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
@@ -1385,6 +1386,7 @@
  <constant name="GMP_Meas.kShowTrackingDiagram" value="&quot;{0}&quot;: Εμφάνιση διαγράμματος _ιχνηλάτησης" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="Αύξουσα _ταξινόμηση" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="_Φθίνουσα ταξινόμηση" edited="false" />
+ <constant name="GMP_Meas.kUnfoldAll" value="Ανάπτυξη όλων των γομώσεων" edited="false" />
  <constant name="GMP_Menu.kBnp1HeatLoss" value="Απ_ώλεια θερμότητας Kolbe" edited="false" />
  <constant name="GMP_Menu.kBnp1Options" value="Επιλογές μοντέλου Kolbe" edited="false" />
  <constant name="GMP_Menu.kEdit" value="_Επεξεργασία" edited="false" />

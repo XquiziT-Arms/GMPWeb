@@ -793,6 +793,8 @@ html.busy { cursor: progress; }
 .atab.guess { color: var(--ink); }
 .tabbar { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; background: var(--head); padding: 3px 6px; margin: 8px 0; }
 .tabbar .title { min-width: 160px; font-weight: 700; }
+.tabbar .folds { display: inline-flex; gap: 2px; }
+.tabbar .folds button { min-width: 0; padding: 3px 6px; }
 .tabbar .count { border: 1px solid var(--line); border-radius: 3px; min-width: 32px; padding: 0 8px; text-align: center; font-weight: 700; align-self: stretch; display: inline-flex; align-items: center; justify-content: center; }
 /* the note editor: GMP's NoteNumberColorizer as a mirror layer under a box with transparent text (same metrics, so the colours sit
    under the letters); the box keeps its class and data-key for Find/Replace and the doku preview */

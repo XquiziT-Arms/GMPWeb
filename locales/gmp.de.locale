@@ -1371,6 +1371,7 @@
  <constant name="GMP_Meas.kExpand" value="Aufklappen" edited="false" />
  <constant name="GMP_Meas.kExportChartData" value="_Diagrammdaten exportieren (JSON)…" edited="false" />
  <constant name="GMP_Meas.kExportChartPicture" value="Diagrammbild _exportieren…" edited="false" />
+ <constant name="GMP_Meas.kFoldAll" value="Alle Ladungen zuklappen" edited="false" />
  <constant name="GMP_Meas.kImport" value="Importieren" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
@@ -1385,6 +1386,7 @@
  <constant name="GMP_Meas.kShowTrackingDiagram" value="&quot;{0}&quot;: _Tracking-Diagramm anzeigen" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="Au_fsteigend sortieren" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="A_bsteigend sortieren" edited="false" />
+ <constant name="GMP_Meas.kUnfoldAll" value="Alle Ladungen aufklappen" edited="false" />
  <constant name="GMP_Menu.kBnp1HeatLoss" value="Kolbe-W_ärmeverlust" edited="false" />
  <constant name="GMP_Menu.kBnp1Options" value="Optionen des Kolbe-Modells" edited="false" />
  <constant name="GMP_Menu.kEdit" value="_Bearbeiten" edited="false" />

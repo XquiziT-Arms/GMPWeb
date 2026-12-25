@@ -1371,6 +1371,7 @@
  <constant name="GMP_Meas.kExpand" value="Expandir" edited="false" />
  <constant name="GMP_Meas.kExportChartData" value="_Exportar dados do gráfico (JSON)…" edited="false" />
  <constant name="GMP_Meas.kExportChartPicture" value="Exportar imagem _do gráfico…" edited="false" />
+ <constant name="GMP_Meas.kFoldAll" value="Recolher todas as cargas" edited="false" />
  <constant name="GMP_Meas.kImport" value="Importar" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
@@ -1385,6 +1386,7 @@
  <constant name="GMP_Meas.kShowTrackingDiagram" value="&quot;{0}&quot;: mostrar dia_grama de rastreamento" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="Classificar em _ordem crescente" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="Classificar em ordem _decrescente" edited="false" />
+ <constant name="GMP_Meas.kUnfoldAll" value="Expandir todas as cargas" edited="false" />
  <constant name="GMP_Menu.kBnp1HeatLoss" value="Pe_rda de calor Kolbe" edited="false" />
  <constant name="GMP_Menu.kBnp1Options" value="Opções do modelo Kolbe" edited="false" />
  <constant name="GMP_Menu.kEdit" value="_Editar" edited="false" />

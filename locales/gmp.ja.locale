@@ -1371,6 +1371,7 @@
  <constant name="GMP_Meas.kExpand" value="展開" edited="false" />
  <constant name="GMP_Meas.kExportChartData" value="グラフデータをエクスポート (JSON)(_E)…" edited="false" />
  <constant name="GMP_Meas.kExportChartPicture" value="グラフ画像をエクスポート(_C)…" edited="false" />
+ <constant name="GMP_Meas.kFoldAll" value="すべての装薬を折りたたむ" edited="false" />
  <constant name="GMP_Meas.kImport" value="インポート" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
@@ -1385,6 +1386,7 @@
  <constant name="GMP_Meas.kShowTrackingDiagram" value="「{0}」: トラッキングのグラフを表示(_T)" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="昇順で並べ替え(_A)" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="降順で並べ替え(_S)" edited="false" />
+ <constant name="GMP_Meas.kUnfoldAll" value="すべての装薬を展開" edited="false" />
  <constant name="GMP_Menu.kBnp1HeatLoss" value="Kolbe 熱損失(_T)" edited="false" />
  <constant name="GMP_Menu.kBnp1Options" value="Kolbe モデルのオプション" edited="false" />
  <constant name="GMP_Menu.kEdit" value="編集(_E)" edited="false" />

@@ -1371,6 +1371,7 @@
  <constant name="GMP_Meas.kExpand" value="Rozbalit" edited="false" />
  <constant name="GMP_Meas.kExportChartData" value="_Exportovat data diagramu (JSON)…" edited="false" />
  <constant name="GMP_Meas.kExportChartPicture" value="Exportovat obrázek _diagramu…" edited="false" />
+ <constant name="GMP_Meas.kFoldAll" value="Sbalit všechny navážky" edited="false" />
  <constant name="GMP_Meas.kImport" value="Importovat" edited="false" />
  <constant name="GMP_Meas.kModeP" value="p" edited="false" />
  <constant name="GMP_Meas.kModeV" value="v" edited="false" />
@@ -1385,6 +1386,7 @@
  <constant name="GMP_Meas.kShowTrackingDiagram" value="&quot;{0}&quot;: Zobrazit _diagram sledování" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="Seř_adit vzestupně" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="S_eřadit sestupně" edited="false" />
+ <constant name="GMP_Meas.kUnfoldAll" value="Rozbalit všechny navážky" edited="false" />
  <constant name="GMP_Menu.kBnp1HeatLoss" value="Tepe_lná ztráta Kolbe" edited="false" />
  <constant name="GMP_Menu.kBnp1Options" value="Možnosti modelu Kolbe" edited="false" />
  <constant name="GMP_Menu.kEdit" value="_Upravit" edited="false" />

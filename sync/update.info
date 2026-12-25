@@ -1,3 +1,5 @@
-GRTMultiPlatform 1.1.28 build 4442
+GRTMultiPlatform 1.1.29 build 4447
 ======
-- Fixed: a Shot group tab's title could not be changed. It is now a box like the Note, Measurement and Pictures tabs' titles: type a new name and press Enter (or click elsewhere); Esc puts the old one back, and Undo works (#12, reported by Gunpowder Badger).
+- New: File ▸ Open (or dropping a file on the window) also opens load files (.dat) as a new load. GMP looks up the caliber, bullet and powder by name and tells you what it found; a caliber it can't find can be saved as your own. Powder data is never brought in.
+- New: Caliber Database ▸ Import… also opens caliber lists (.vol), with the same tick list as bullet lists. Calibers you already have, or that the GMP Database holds by that name, start unticked.
+- New: before any of these imports, a note asks you to check the values: units are converted, so small rounding differences can appear.

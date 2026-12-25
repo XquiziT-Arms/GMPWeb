@@ -8,7 +8,8 @@ namespace GmpWeb.Features;
 /// <summary>Projectile Database ▸ Import… of a QuickLOAD bullet list (.bul) as GMP 1.1.27's ImportBulletListWindow: the
 /// file's bullets with the values GMP will use, each with a tick (new ones ticked), Tick all / Tick none / Cancel / Import.
 /// GMP's ImportCommand asks the dialog proxy for the window; the database window answers by opening this dialog over itself,
-/// and the command waits until Import or Cancel. With several .bul files the next one's list comes into this dialog.</summary>
+/// and the command waits until Import or Cancel. With several .bul files the next one's list comes into this dialog.
+/// GMP 1.1.29: the same window over the Caliber Database for a QuickLOAD caliber list (.vol), with its own title and headers.</summary>
 sealed class ImportBulletListTool : ITool
 {
     readonly UserDbTool _parent;
@@ -37,16 +38,16 @@ sealed class ImportBulletListTool : ITool
 
     static string S(string key) => Strings.Plain(key);
 
-    public string Title => S("BulletList_Title");
+    public string Title => _vm.Title;   // GMP 1.1.29: the bullet or the caliber list's (Caliber Database ▸ Import… of a .vol)
     public bool Wide => true;   // GMP's 980 px window
     /// <summary>✕ / Escape run Cancel, as GMP's IsCancel button (Cancel ends the import of the remaining lists).</summary>
     public string? CloseAction => "close";
 
     public IReadOnlyList<ToolRow> Rows()
     {
-        var rows = new List<ToolRow> { ToolRow.Heading(_vm.From), ToolRow.Note(S("BulletList_Descr")) };
+        var rows = new List<ToolRow> { ToolRow.Heading(_vm.From), ToolRow.Note(_vm.Descr) };
         if (_vm.HasLeftOut) rows.Add(ToolRow.Note(_vm.LeftOut));
-        rows.Add(ToolRow.Table("rows", [S("BringBack_Name"), S("BringBack_Caliber"), S("BulletList_Values"), S("BringBack_Change")],
+        rows.Add(ToolRow.Table("rows", [S("BringBack_Name"), _vm.CaliberHeader, _vm.ValuesHeader, S("BringBack_Change")],
             _vm.Rows.Select(r => (IReadOnlyList<string>)[r.Name, r.Caliber, r.Values, r.Status]).ToList(),
             checks: _vm.Rows.Select(r => (bool?)r.Bring).ToList()));
         return rows;

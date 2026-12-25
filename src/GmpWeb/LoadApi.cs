@@ -101,20 +101,31 @@ public static class LoadApi
         {
             // the browser sends a quote in the name as %22 (and only that is decoded: a name may hold a real "%41")
             var name = Path.GetFileName(file.FileName.Replace("%22", "\""));
-            if (!GrtLoadFile.IsLoadPath(name) || name.IndexOfAny(Path.GetInvalidFileNameChars()) >= 0 || file.Length > 5_000_000)
-                return Api.Bad("Choose a .grtload or .gmpload file.");
+            // GMP 1.1.29: File ▸ Open also takes a QuickLOAD load (.dat), opened as a new load
+            bool quickLoad = QuickLoadLoads.IsLoadFile(name);
+            if (!(GrtLoadFile.IsLoadPath(name) || quickLoad) || name.IndexOfAny(Path.GetInvalidFileNameChars()) >= 0 || file.Length > 5_000_000)
+                return Api.Bad("Choose a .grtload, .gmpload or QuickLOAD .dat file.");
             var dir = Directory.CreateTempSubdirectory("gmp-web-");
             LoadDocument doc;
+            QuickLoadLoad? ql = null;
             try
             {
                 var path = Path.Combine(dir.FullName, name);
                 await using (var fs = File.Create(path)) await file.CopyToAsync(fs);
-                doc = GrtLoadFile.Open(path);
+                if (quickLoad)
+                {
+                    // GMP's ImportQuickLoadAsync: caliber, bullet and powder looked up in the user's entries and the GMP Database
+                    lock (st.DbGate) ql = QuickLoadLoads.Read(path, QuickLoadLookup.From(st.Db, st.User));
+                    doc = ql.Document;
+                }
+                else doc = GrtLoadFile.Open(path);
             }
+            catch (FormatException) when (quickLoad) { return Api.Bad(string.Format(Strings.Plain("Error_NotALoad"), name)); }
             catch (Exception e) { return Api.Bad($"Can't open {name}: {e.Message}"); }
             finally { try { dir.Delete(true); } catch (Exception e) when (e is IOException or UnauthorizedAccessException) { } }
             var s = TellRestored(st.Start(doc, null));
             s.TellOpened();
+            if (ql != null) s.Dialogs.Notice(Strings.Plain("QlImport_Title") + ": " + QuickLoadNote(ql));
             return await Api.Show(s);
         }).DisableAntiforgery();
 
@@ -587,6 +598,20 @@ public static class LoadApi
     }).ToList();
 
     static LoadSession Remembered(AppState st, LoadSession s, string path) { st.Remember(path); return s; }
+
+    /// <summary>GMP 1.1.29's MainWindowViewModel.QuickLoadNote (internal there): what was found for a QuickLOAD load's
+    /// caliber, bullet and powder, then a tester's note on checking an import (units, caliber, powder).</summary>
+    static string QuickLoadNote(QuickLoadLoad load)
+    {
+        static string Line(string key, string? found, string file) => Strings.Format(key,
+            found ?? (file.Trim().Length == 0 ? "–" : Strings.Format("QlLoad_NotFound", file.Trim())));
+        return string.Join("\n\n",
+            Strings.Get("QlImport_Intro"),
+            string.Join("\n", Line("QlLoad_Caliber", load.CaliberFound, load.Caliber),
+                Line("QlLoad_Bullet", load.BulletFound, load.Bullet),
+                Line("QlLoad_Powder", load.PowderFound, load.Powder)),
+            Strings.Get("QlImport_Units"), Strings.Get("QlImport_Caliber"), Strings.Get("QlImport_Powder"));
+    }
 
     internal static LoadSession TellRestored(LoadSession s)
     {

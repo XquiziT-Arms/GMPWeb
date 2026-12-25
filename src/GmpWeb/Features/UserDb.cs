@@ -436,8 +436,10 @@ sealed class UserDbTool : ITool, IEntryEditorHost, IDesignHost
             // In DbWindow's File menu (this footer) while Edit database is on, not in its button row
             .. (_vm.IsEditing ? [MoveListedAction()] : Array.Empty<ToolAction>()),
             .. (_vm.IsCaliber ? ListedActions() : []),   // before Import in GMP's File menu
-            // GMP 1.1.27: the projectiles' Import… also takes QuickLOAD bullet lists (Dialogs.UserFilesOrBulletLists)
-            new("import", S("Picker_Import"), Enabled: _vm.ImportCommand.CanExecute(null), Upload: ".xml,." + _table + (_vm.IsProjectile ? ",.bul" : ""),
+            // GMP 1.1.27: the projectiles' Import… also takes QuickLOAD bullet lists (Dialogs.UserFilesOrBulletLists),
+            // 1.1.29 the calibers' QuickLOAD caliber lists (UserFilesOrCaliberLists)
+            new("import", S("Picker_Import"), Enabled: _vm.ImportCommand.CanExecute(null),
+                Upload: ".xml,." + _table + (_vm.IsProjectile ? ",.bul" : _vm.IsCaliber ? ",.vol" : ""),
                 Key: "Ctrl+I", Multiple: true),
             new("exportall", S("Picker_ExportAll"), Enabled: _vm.ExportAllCommand.CanExecute(null)),
             new("exportsel", S("Picker_ExportSelected"), Enabled: _vm.ExportSelectedCommand.CanExecute(null), Key: "Ctrl+E"),
@@ -583,8 +585,9 @@ sealed class UserDbTool : ITool, IEntryEditorHost, IDesignHost
     {
         await Task.WhenAny(_run!, _asked.Task);
         if (_editor != null) return new ToolResult(Open: "entry-editor");
-        // GMP 1.1.27's tick list of a .bul file; the other files' summary stays in the notices until the command ends
-        if (_bulletList != null) return new ToolResult(Open: "import-bullet-list");
+        // GMP 1.1.27's tick list of a .bul (1.1.29: or .vol) file. GMP 1.1.29 shows its note on checking imported values
+        // (QlImport_Title) before the first list, so what GMP said so far comes with the list (the page shows it first)
+        if (_bulletList != null) return Extras.WithNotices(_d, new ToolResult(Open: "import-bullet-list"));
         if (_confirm != null) return ToolResult.Stay with { Ask = ToolAsk.Confirm(_question!, _questionYes, "q-yes", "q-no") };   // GMP's PromptWindow
         if (_typed != null)   // GMP's AskTextAsync, as the Kolbe list's (Bnp1Powders)
             return ToolResult.Stay with { Ask = new ToolAsk(_textAsk.Title, "", [new("text-yes", Strings.Plain("Ok")), new("text-no", Strings.Plain("Cancel"))], Input: _textAsk.Suggested) };

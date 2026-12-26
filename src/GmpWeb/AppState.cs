@@ -1133,6 +1133,10 @@ public sealed class WebPrefs
     public PowderSynthesisPrefs Synth { get; set; } = new();
     /// <summary>Powder Calibration's load files, as GMP remembers its list between sessions.</summary>
     public List<string> CalibrationFiles { get; set; } = [];
+    /// <summary>GMP 1.1.41's Powder Calibration "Remember my settings" (session CalibrationRemember / Calibration): the lock
+    /// boxes, Fit with and pressure weight the window opens with while it is ticked; null / missing when it is not.</summary>
+    public bool? CalibrationRemember { get; set; }
+    public CalibrationSettings? Calibration { get; set; }
     /// <summary>Find/Replace's texts and switches (GMP's FindText … FindDoReplace session entries).</summary>
     public Grt.App.ViewModels.FindPrefs Find { get; set; } = new();
     /// <summary>The translation editor's languages, item and search texts (GMP's session entries).</summary>

@@ -60,8 +60,16 @@ public sealed class PowderCalibrationTool : ITool, IEntryEditorHost
         var (proxy, state) = WebDialogs.New();
         _dialogs = state;
         _context = new LoadSession.GateContext(_gate);
-        var prefs = new CalibrationPrefs { Files = [.. _app.Prefs.CalibrationFiles] };
-        prefs.Changed = () => { _app.Prefs.CalibrationFiles = [.. prefs.Files]; _app.Prefs.Save(); };
+        // GMP 1.1.41: Remember my settings and the settings it keeps, as MainWindowViewModel loads and saves them
+        var remember = _app.Prefs.CalibrationRemember == true;
+        var prefs = new CalibrationPrefs { Files = [.. _app.Prefs.CalibrationFiles], Remember = remember, Settings = remember ? _app.Prefs.Calibration : null };
+        prefs.Changed = () =>
+        {
+            _app.Prefs.CalibrationFiles = [.. prefs.Files];
+            _app.Prefs.CalibrationRemember = prefs.Remember ? true : null;
+            _app.Prefs.Calibration = prefs.Remember ? prefs.Settings : null;
+            _app.Prefs.Save();
+        };
         var s = _s;
         // The selected load's own model when it has one (Selected?.ModelSettings)
         _vm = new PowderCalibrationViewModel(s?.Vm.ModelSettings ?? _app.Settings,_app.User, proxy, () => _app.Sessions.All.Select(x => x.Document).ToList(),
@@ -304,6 +312,9 @@ public sealed class PowderCalibrationTool : ITool, IEntryEditorHost
             foreach (var line in vm.Log.TakeLast(8)) rows.Add(ToolRow.Note(line, "dim"));
         }
         if (vm.Busy) rows.Add(ToolRow.Progress(vm.Progress));   // GMP's ProgressBar above the buttons while the fit runs
+        // GMP 1.1.41: Remember my settings, in GMP's bottom bar beside Close (its tip, Calibration_RememberTip:
+        // check rows carry none)
+        rows.Add(ToolRow.Check("remember", S("Db_FilterRemember"), vm.RememberSettings));
         return rows;
     }
 
@@ -548,6 +559,9 @@ public sealed class PowderCalibrationTool : ITool, IEntryEditorHost
                 return;
             case "show":
                 if (!vm.Busy && vm.CanShowBoth && input.Choice is { } sh && sh is 0 or 1) vm.ShowKolbe = sh == 1;
+                return;
+            case "remember":   // GMP 1.1.41: kept in the prefs at once (CalibrationPrefs.Changed)
+                if (input.Checked is { } rm) vm.RememberSettings = rm;
                 return;
             case "bnp1base":
                 if (input.Choice is { } k) vm.Bnp1BaseIndex = k;

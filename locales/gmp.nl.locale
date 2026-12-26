@@ -1592,6 +1592,7 @@
  <constant name="GMP_Rd.kGroupPictures" value="Afbeeldingen" edited="false" />
  <constant name="GMP_Rd.kGroupResults" value="Resultaten" edited="false" />
  <constant name="GMP_Rd.kGroupTabs" value="Tabbladen" edited="false" />
+ <constant name="GMP_Rd.kGroupText" value="Tekst" edited="false" />
  <constant name="GMP_Rd.kHeading" value="Kop" edited="false" />
  <constant name="GMP_Rd.kLabel" value="Label" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="Labelbreedte %25" edited="false" />
@@ -1621,6 +1622,8 @@
  <constant name="GMP_Rd.kSecResults" value="Resultaten" edited="false" />
  <constant name="GMP_Rd.kSecTabs" value="Tabbladen" edited="false" />
  <constant name="GMP_Rd.kShow" value="Tonen" edited="false" />
+ <constant name="GMP_Rd.kTextLine" value="Tekstregel" edited="false" />
+ <constant name="GMP_Rd.kTextTip" value="Wat de regel zegt, rechts van het label. **//x//** drukt x vet cursief af." edited="false" />
  <constant name="GMP_Rd.kTitle" value="Rapportontwerper" edited="false" />
  <constant name="GMP_Rd.kUnknown" value="Onbekend item: {0}" edited="false" />
  <constant name="GMP_Rd.kUp" value="Omhoog" edited="false" />

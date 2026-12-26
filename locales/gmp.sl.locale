@@ -1592,6 +1592,7 @@
  <constant name="GMP_Rd.kGroupPictures" value="Slike" edited="false" />
  <constant name="GMP_Rd.kGroupResults" value="Rezultati" edited="false" />
  <constant name="GMP_Rd.kGroupTabs" value="Zavihki" edited="false" />
+ <constant name="GMP_Rd.kGroupText" value="Besedilo" edited="false" />
  <constant name="GMP_Rd.kHeading" value="Naslov" edited="false" />
  <constant name="GMP_Rd.kLabel" value="Oznaka" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="Širina oznake %25" edited="false" />
@@ -1621,6 +1622,8 @@
  <constant name="GMP_Rd.kSecResults" value="Rezultati" edited="false" />
  <constant name="GMP_Rd.kSecTabs" value="Zavihki" edited="false" />
  <constant name="GMP_Rd.kShow" value="Pokaži" edited="false" />
+ <constant name="GMP_Rd.kTextLine" value="Vrstica besedila" edited="false" />
+ <constant name="GMP_Rd.kTextTip" value="Kaj piše v vrstici, desno od oznake. **//x//** natisne x krepko ležeče." edited="false" />
  <constant name="GMP_Rd.kTitle" value="Oblikovalnik poročil" edited="false" />
  <constant name="GMP_Rd.kUnknown" value="Neznan element: {0}" edited="false" />
  <constant name="GMP_Rd.kUp" value="Navzgor" edited="false" />

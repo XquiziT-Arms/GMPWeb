@@ -1592,6 +1592,7 @@
  <constant name="GMP_Rd.kGroupPictures" value="Képek" edited="false" />
  <constant name="GMP_Rd.kGroupResults" value="Eredmények" edited="false" />
  <constant name="GMP_Rd.kGroupTabs" value="Lapok" edited="false" />
+ <constant name="GMP_Rd.kGroupText" value="Szöveg" edited="false" />
  <constant name="GMP_Rd.kHeading" value="Címsor" edited="false" />
  <constant name="GMP_Rd.kLabel" value="Felirat" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="Felirat szélessége %25" edited="false" />
@@ -1621,6 +1622,8 @@
  <constant name="GMP_Rd.kSecResults" value="Eredmények" edited="false" />
  <constant name="GMP_Rd.kSecTabs" value="Lapok" edited="false" />
  <constant name="GMP_Rd.kShow" value="Megjelenítés" edited="false" />
+ <constant name="GMP_Rd.kTextLine" value="Szövegsor" edited="false" />
+ <constant name="GMP_Rd.kTextTip" value="Amit a sor mond, a címkéjétől jobbra. A **//x//** az x-et félkövér dőlttel nyomtatja." edited="false" />
  <constant name="GMP_Rd.kTitle" value="Jelentéstervező" edited="false" />
  <constant name="GMP_Rd.kUnknown" value="Ismeretlen elem: {0}" edited="false" />
  <constant name="GMP_Rd.kUp" value="Fel" edited="false" />

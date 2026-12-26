@@ -1592,6 +1592,7 @@
  <constant name="GMP_Rd.kGroupPictures" value="이미지" edited="false" />
  <constant name="GMP_Rd.kGroupResults" value="결과" edited="false" />
  <constant name="GMP_Rd.kGroupTabs" value="탭" edited="false" />
+ <constant name="GMP_Rd.kGroupText" value="텍스트" edited="false" />
  <constant name="GMP_Rd.kHeading" value="제목" edited="false" />
  <constant name="GMP_Rd.kLabel" value="레이블" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="레이블 너비 %25" edited="false" />
@@ -1621,6 +1622,8 @@
  <constant name="GMP_Rd.kSecResults" value="결과" edited="false" />
  <constant name="GMP_Rd.kSecTabs" value="탭" edited="false" />
  <constant name="GMP_Rd.kShow" value="표시" edited="false" />
+ <constant name="GMP_Rd.kTextLine" value="텍스트 줄" edited="false" />
+ <constant name="GMP_Rd.kTextTip" value="레이블 오른쪽에 표시되는 줄의 내용. **//x//** 는 x를 굵은 기울임꼴로 인쇄합니다." edited="false" />
  <constant name="GMP_Rd.kTitle" value="보고서 디자이너" edited="false" />
  <constant name="GMP_Rd.kUnknown" value="알 수 없는 항목: {0}" edited="false" />
  <constant name="GMP_Rd.kUp" value="위로" edited="false" />

@@ -1592,6 +1592,7 @@
  <constant name="GMP_Rd.kGroupPictures" value="Imagini" edited="false" />
  <constant name="GMP_Rd.kGroupResults" value="Rezultate" edited="false" />
  <constant name="GMP_Rd.kGroupTabs" value="File" edited="false" />
+ <constant name="GMP_Rd.kGroupText" value="Text" edited="false" />
  <constant name="GMP_Rd.kHeading" value="Titlu" edited="false" />
  <constant name="GMP_Rd.kLabel" value="Etichetă" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="Lățime etichetă %25" edited="false" />
@@ -1621,6 +1622,8 @@
  <constant name="GMP_Rd.kSecResults" value="Rezultate" edited="false" />
  <constant name="GMP_Rd.kSecTabs" value="File" edited="false" />
  <constant name="GMP_Rd.kShow" value="Afișare" edited="false" />
+ <constant name="GMP_Rd.kTextLine" value="Rând de text" edited="false" />
+ <constant name="GMP_Rd.kTextTip" value="Ce spune rândul, în dreapta etichetei. **//x//** tipărește x aldin cursiv." edited="false" />
  <constant name="GMP_Rd.kTitle" value="Designer de rapoarte" edited="false" />
  <constant name="GMP_Rd.kUnknown" value="Element necunoscut: {0}" edited="false" />
  <constant name="GMP_Rd.kUp" value="Sus" edited="false" />

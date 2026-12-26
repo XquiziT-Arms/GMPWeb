@@ -1592,6 +1592,7 @@
  <constant name="GMP_Rd.kGroupPictures" value="Obrázky" edited="false" />
  <constant name="GMP_Rd.kGroupResults" value="Výsledky" edited="false" />
  <constant name="GMP_Rd.kGroupTabs" value="Karty" edited="false" />
+ <constant name="GMP_Rd.kGroupText" value="Text" edited="false" />
  <constant name="GMP_Rd.kHeading" value="Nadpis" edited="false" />
  <constant name="GMP_Rd.kLabel" value="Označenie" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="Šírka označenia %25" edited="false" />
@@ -1621,6 +1622,8 @@
  <constant name="GMP_Rd.kSecResults" value="Výsledky" edited="false" />
  <constant name="GMP_Rd.kSecTabs" value="Karty" edited="false" />
  <constant name="GMP_Rd.kShow" value="Zobraziť" edited="false" />
+ <constant name="GMP_Rd.kTextLine" value="Riadok textu" edited="false" />
+ <constant name="GMP_Rd.kTextTip" value="Čo riadok hovorí, vpravo od popisu. **//x//** vytlačí x tučnou kurzívou." edited="false" />
  <constant name="GMP_Rd.kTitle" value="Návrhár správ" edited="false" />
  <constant name="GMP_Rd.kUnknown" value="Neznáma položka: {0}" edited="false" />
  <constant name="GMP_Rd.kUp" value="Nahor" edited="false" />

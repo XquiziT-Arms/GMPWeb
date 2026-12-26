@@ -1592,6 +1592,7 @@
  <constant name="GMP_Rd.kGroupPictures" value="Εικόνες" edited="false" />
  <constant name="GMP_Rd.kGroupResults" value="Αποτελέσματα" edited="false" />
  <constant name="GMP_Rd.kGroupTabs" value="Καρτέλες" edited="false" />
+ <constant name="GMP_Rd.kGroupText" value="Κείμενο" edited="false" />
  <constant name="GMP_Rd.kHeading" value="Επικεφαλίδα" edited="false" />
  <constant name="GMP_Rd.kLabel" value="Ετικέτα" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="Πλάτος ετικέτας %25" edited="false" />
@@ -1621,6 +1622,8 @@
  <constant name="GMP_Rd.kSecResults" value="Αποτελέσματα" edited="false" />
  <constant name="GMP_Rd.kSecTabs" value="Καρτέλες" edited="false" />
  <constant name="GMP_Rd.kShow" value="Εμφάνιση" edited="false" />
+ <constant name="GMP_Rd.kTextLine" value="Γραμμή κειμένου" edited="false" />
+ <constant name="GMP_Rd.kTextTip" value="Τι λέει η γραμμή, δεξιά από την ετικέτα της. Το **//x//** τυπώνει το x έντονα πλάγια." edited="false" />
  <constant name="GMP_Rd.kTitle" value="Σχεδιαστής αναφορών" edited="false" />
  <constant name="GMP_Rd.kUnknown" value="Άγνωστο στοιχείο: {0}" edited="false" />
  <constant name="GMP_Rd.kUp" value="Πάνω" edited="false" />

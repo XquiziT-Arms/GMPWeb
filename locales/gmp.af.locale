@@ -1592,6 +1592,7 @@
  <constant name="GMP_Rd.kGroupPictures" value="Prente" edited="false" />
  <constant name="GMP_Rd.kGroupResults" value="Resultate" edited="false" />
  <constant name="GMP_Rd.kGroupTabs" value="Oortjies" edited="false" />
+ <constant name="GMP_Rd.kGroupText" value="Teks" edited="false" />
  <constant name="GMP_Rd.kHeading" value="Opskrif" edited="false" />
  <constant name="GMP_Rd.kLabel" value="Byskrif" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="Byskrif wydte %25" edited="false" />
@@ -1621,6 +1622,8 @@
  <constant name="GMP_Rd.kSecResults" value="Resultate" edited="false" />
  <constant name="GMP_Rd.kSecTabs" value="Oortjies" edited="false" />
  <constant name="GMP_Rd.kShow" value="Wys" edited="false" />
+ <constant name="GMP_Rd.kTextLine" value="Teksreël" edited="false" />
+ <constant name="GMP_Rd.kTextTip" value="Wat die reël sê, regs van sy byskrif. **//x//** druk x vet kursief." edited="false" />
  <constant name="GMP_Rd.kTitle" value="Verslag Ontwerper" edited="false" />
  <constant name="GMP_Rd.kUnknown" value="Onbekende item: {0}" edited="false" />
  <constant name="GMP_Rd.kUp" value="Op" edited="false" />

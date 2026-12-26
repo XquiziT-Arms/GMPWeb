@@ -3277,7 +3277,7 @@ const tool = {
         } : null }, el("table", r.pick ? { role: "presentation" } : {},
         r.cols && el("thead", r.pick ? { role: "rowgroup" } : {}, el("tr", r.pick ? { role: "row" } : {}, r.checks && el("th", r.pick ? { role: "columnheader" } : {}, r.label || null), r.cols.map((c, i) => r.sort?.[i]
           ? el("th", { class: "sort", title: T("Web_Sort", "Sort"), role: r.pick ? "columnheader" : null, onclick: () => onSet(key, { text: r.sort[i] }) }, c) : el("th", r.pick ? { role: "columnheader" } : {}, c)))),
-        el("tbody", r.pick ? { role: "rowgroup" } : {}, r.cells.map((cells, i) => el("tr", { class: (r.pick ? "pick" : "") + (isSel(i) ? " selected" : "") + (multi && lead === i ? " lead" : "") + (r.bold?.includes(i) ? " bold" : "") + (r.dim?.includes(i) ? " dim" : ""),
+        el("tbody", r.pick ? { role: "rowgroup" } : {}, r.cells.map((cells, i) => el("tr", { class: (r.pick ? "pick" : "") + (isSel(i) ? " selected" : "") + (multi && lead === i ? " lead" : "") + (r.bold?.includes(i) ? " bold" : "") + (r.dim?.includes(i) ? " dim" : "") + (r.rowButtons?.[i] ? " rbtn rbtn-" + r.rowButtons[i] : ""),
           ...(r.pick ? { role: "row", id: id + "-" + i, "aria-selected": String(isSel(i)) } : {}),
           // Shift+click selects rows, not the page's text; the list still takes the focus for its keys
           onmousedown: multi ? e => { if (e.shiftKey && e.button === 0) { e.preventDefault(); e.currentTarget.closest(".ttable").focus({ preventScroll: true }); } } : null,

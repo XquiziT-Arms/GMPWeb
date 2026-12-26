@@ -1592,6 +1592,7 @@
  <constant name="GMP_Rd.kGroupPictures" value="Зображення" edited="false" />
  <constant name="GMP_Rd.kGroupResults" value="Результати" edited="false" />
  <constant name="GMP_Rd.kGroupTabs" value="Вкладки" edited="false" />
+ <constant name="GMP_Rd.kGroupText" value="Текст" edited="false" />
  <constant name="GMP_Rd.kHeading" value="Заголовок" edited="false" />
  <constant name="GMP_Rd.kLabel" value="Мітка" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="Ширина мітки %25" edited="false" />
@@ -1621,6 +1622,8 @@
  <constant name="GMP_Rd.kSecResults" value="Результати" edited="false" />
  <constant name="GMP_Rd.kSecTabs" value="Вкладки" edited="false" />
  <constant name="GMP_Rd.kShow" value="Показати" edited="false" />
+ <constant name="GMP_Rd.kTextLine" value="Рядок тексту" edited="false" />
+ <constant name="GMP_Rd.kTextTip" value="Що каже рядок, праворуч від його підпису. **//x//** друкує x жирним курсивом." edited="false" />
  <constant name="GMP_Rd.kTitle" value="Конструктор звітів" edited="false" />
  <constant name="GMP_Rd.kUnknown" value="Невідомий елемент: {0}" edited="false" />
  <constant name="GMP_Rd.kUp" value="Вгору" edited="false" />

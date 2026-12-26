@@ -1592,6 +1592,7 @@
  <constant name="GMP_Rd.kGroupPictures" value="Bilder" edited="false" />
  <constant name="GMP_Rd.kGroupResults" value="Ergebnisse" edited="false" />
  <constant name="GMP_Rd.kGroupTabs" value="Tabs" edited="false" />
+ <constant name="GMP_Rd.kGroupText" value="Text" edited="false" />
  <constant name="GMP_Rd.kHeading" value="Überschrift" edited="false" />
  <constant name="GMP_Rd.kLabel" value="Bezeichnung" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="Breite der Bezeichnung %25" edited="false" />
@@ -1621,6 +1622,8 @@
  <constant name="GMP_Rd.kSecResults" value="Ergebnisse" edited="false" />
  <constant name="GMP_Rd.kSecTabs" value="Tabs" edited="false" />
  <constant name="GMP_Rd.kShow" value="Anzeigen" edited="false" />
+ <constant name="GMP_Rd.kTextLine" value="Textzeile" edited="false" />
+ <constant name="GMP_Rd.kTextTip" value="Was die Zeile sagt, rechts neben ihrer Beschriftung. **//x//** druckt x fett kursiv." edited="false" />
  <constant name="GMP_Rd.kTitle" value="Report-Designer" edited="false" />
  <constant name="GMP_Rd.kUnknown" value="Unbekanntes Element: {0}" edited="false" />
  <constant name="GMP_Rd.kUp" value="Nach oben" edited="false" />

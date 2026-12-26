@@ -1592,6 +1592,7 @@
  <constant name="GMP_Rd.kGroupPictures" value="Изображения" edited="false" />
  <constant name="GMP_Rd.kGroupResults" value="Результаты" edited="false" />
  <constant name="GMP_Rd.kGroupTabs" value="Вкладки" edited="false" />
+ <constant name="GMP_Rd.kGroupText" value="Текст" edited="false" />
  <constant name="GMP_Rd.kHeading" value="Заголовок" edited="false" />
  <constant name="GMP_Rd.kLabel" value="Метка" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="Ширина метки %25" edited="false" />
@@ -1621,6 +1622,8 @@
  <constant name="GMP_Rd.kSecResults" value="Результаты" edited="false" />
  <constant name="GMP_Rd.kSecTabs" value="Вкладки" edited="false" />
  <constant name="GMP_Rd.kShow" value="Показать" edited="false" />
+ <constant name="GMP_Rd.kTextLine" value="Строка текста" edited="false" />
+ <constant name="GMP_Rd.kTextTip" value="Что говорит строка, справа от её подписи. **//x//** печатает x жирным курсивом." edited="false" />
  <constant name="GMP_Rd.kTitle" value="Конструктор отчётов" edited="false" />
  <constant name="GMP_Rd.kUnknown" value="Неизвестный элемент: {0}" edited="false" />
  <constant name="GMP_Rd.kUp" value="Вверх" edited="false" />

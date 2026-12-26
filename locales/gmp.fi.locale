@@ -1592,6 +1592,7 @@
  <constant name="GMP_Rd.kGroupPictures" value="Kuvat" edited="false" />
  <constant name="GMP_Rd.kGroupResults" value="Tulokset" edited="false" />
  <constant name="GMP_Rd.kGroupTabs" value="Välilehdet" edited="false" />
+ <constant name="GMP_Rd.kGroupText" value="Teksti" edited="false" />
  <constant name="GMP_Rd.kHeading" value="Otsikko" edited="false" />
  <constant name="GMP_Rd.kLabel" value="Nimiö" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="Nimiön leveys %25" edited="false" />
@@ -1621,6 +1622,8 @@
  <constant name="GMP_Rd.kSecResults" value="Tulokset" edited="false" />
  <constant name="GMP_Rd.kSecTabs" value="Välilehdet" edited="false" />
  <constant name="GMP_Rd.kShow" value="Näytä" edited="false" />
+ <constant name="GMP_Rd.kTextLine" value="Tekstirivi" edited="false" />
+ <constant name="GMP_Rd.kTextTip" value="Mitä rivillä lukee, nimen oikealla puolella. **//x//** tulostaa x:n lihavoituna kursiivina." edited="false" />
  <constant name="GMP_Rd.kTitle" value="Raporttisuunnittelu" edited="false" />
  <constant name="GMP_Rd.kUnknown" value="Tuntematon kohde: {0}" edited="false" />
  <constant name="GMP_Rd.kUp" value="Ylös" edited="false" />

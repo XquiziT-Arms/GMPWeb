@@ -1592,6 +1592,7 @@
  <constant name="GMP_Rd.kGroupPictures" value="图片" edited="false" />
  <constant name="GMP_Rd.kGroupResults" value="结果" edited="false" />
  <constant name="GMP_Rd.kGroupTabs" value="标签页" edited="false" />
+ <constant name="GMP_Rd.kGroupText" value="文本" edited="false" />
  <constant name="GMP_Rd.kHeading" value="标题" edited="false" />
  <constant name="GMP_Rd.kLabel" value="标签" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="标签宽度 %25" edited="false" />
@@ -1621,6 +1622,8 @@
  <constant name="GMP_Rd.kSecResults" value="结果" edited="false" />
  <constant name="GMP_Rd.kSecTabs" value="标签页" edited="false" />
  <constant name="GMP_Rd.kShow" value="显示" edited="false" />
+ <constant name="GMP_Rd.kTextLine" value="文本行" edited="false" />
+ <constant name="GMP_Rd.kTextTip" value="该行的内容，显示在其标签右侧。**//x//** 将 x 打印为粗斜体。" edited="false" />
  <constant name="GMP_Rd.kTitle" value="报告设计器" edited="false" />
  <constant name="GMP_Rd.kUnknown" value="未知项目: {0}" edited="false" />
  <constant name="GMP_Rd.kUp" value="上移" edited="false" />

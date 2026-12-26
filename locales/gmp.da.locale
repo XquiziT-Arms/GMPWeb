@@ -1592,6 +1592,7 @@
  <constant name="GMP_Rd.kGroupPictures" value="Billeder" edited="false" />
  <constant name="GMP_Rd.kGroupResults" value="Resultater" edited="false" />
  <constant name="GMP_Rd.kGroupTabs" value="Faner" edited="false" />
+ <constant name="GMP_Rd.kGroupText" value="Tekst" edited="false" />
  <constant name="GMP_Rd.kHeading" value="Overskrift" edited="false" />
  <constant name="GMP_Rd.kLabel" value="Etiket" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="Etiketbredde %25" edited="false" />
@@ -1621,6 +1622,8 @@
  <constant name="GMP_Rd.kSecResults" value="Resultater" edited="false" />
  <constant name="GMP_Rd.kSecTabs" value="Faner" edited="false" />
  <constant name="GMP_Rd.kShow" value="Vis" edited="false" />
+ <constant name="GMP_Rd.kTextLine" value="Tekstlinje" edited="false" />
+ <constant name="GMP_Rd.kTextTip" value="Hvad linjen siger, til højre for dens etiket. **//x//** udskriver x fed kursiv." edited="false" />
  <constant name="GMP_Rd.kTitle" value="Rapportdesigner" edited="false" />
  <constant name="GMP_Rd.kUnknown" value="Ukendt element: {0}" edited="false" />
  <constant name="GMP_Rd.kUp" value="Op" edited="false" />

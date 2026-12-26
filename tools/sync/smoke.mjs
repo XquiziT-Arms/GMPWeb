@@ -229,6 +229,52 @@ try {
   const number = (firstPressure ?? "").split(" ")[0];
   if (number && shown.includes(number)) ok(`page: opened ${pageLoad} and shows ${firstPressure}`);
   else bad(`page: ${firstPressure ?? "the pressure"} isn't on the page after opening ${pageLoad}`);
+  // GMP's PropertyGrid: the first click, or tap, into a number box selects its whole value, so typing replaces it
+  const pick = `const b = [...document.querySelectorAll("input[type=text][data-key]")].find(b => b.offsetParent && !b.readOnly
+    && !b.disabled && !b.closest("dialog") && /^-?[0-9][0-9.,]*$/.test(b.value));`;
+  // a load's notices (User verified values) open over the page: close them with their own Close buttons
+  for (let i = 0; i < 10; i++) {
+    const open = (await run(`const d = [...document.querySelectorAll("dialog[open]")]; d.forEach(x => x.close());
+      return d.map(x => x.querySelector("header strong")?.textContent);`))?.result?.value ?? [];
+    if (!open.length) break;
+    console.log("info  closed " + JSON.stringify(open));
+    await sleep(500);
+  }
+  for (const how of ["click", "tap"]) {
+    await run(`document.activeElement?.blur(); return 1;`);
+    const at = (await run(`${pick} if (!b) return null; b.scrollIntoView({ block: "center" }); const r = b.getBoundingClientRect();
+      return { key: b.dataset.key, x: r.left + r.width / 2, y: r.top + r.height / 2 };`))?.result?.value;
+    if (!at) { bad(`page: no number box to ${how} into`); break; }
+    if (how === "click")
+      for (const type of ["mousePressed", "mouseReleased"])
+        await send("Input.dispatchMouseEvent", { type, x: at.x, y: at.y, button: "left", clickCount: 1 });
+    else await send("Input.synthesizeTapGesture", { x: at.x, y: at.y, gestureSourceType: "touch" });
+    await sleep(300);
+    const sel = (await run(`const b = document.activeElement; return b?.dataset?.key === ${JSON.stringify(at.key)}
+      ? [b.selectionStart, b.selectionEnd, b.value.length] : [b?.tagName, b?.dataset?.key];`))?.result?.value;
+    if (sel && sel[2] > 0 && sel[0] === 0 && sel[1] === sel[2]) ok(`page: a ${how} into ${at.key} selects its value`);
+    else bad(`page: a ${how} into ${at.key}: focus/selection ${JSON.stringify(sel)}, not the whole value`);
+  }
+  // GMP's PropertyGrid: Tab goes from box to box; the ruler, tick, ★, ⓘ, ✎ and Default are for the mouse (Unlock stays)
+  const from = (await run(`const b = [...document.querySelectorAll(".row input[type=text][data-key]")].find(b => b.offsetParent
+    && !b.disabled && !b.closest("dialog") && b.closest(".row").querySelector(".unit button, .mark button"));
+    if (!b) return null; b.focus(); return b.dataset.key;`))?.result?.value;
+  if (!from) bad("page: no box with a ruler or tick to Tab from");
+  else {
+    const stops = [];
+    for (let i = 0; i < 12; i++) {
+      for (const type of ["rawKeyDown", "keyUp"])
+        await send("Input.dispatchKeyEvent", { type, key: "Tab", code: "Tab", windowsVirtualKeyCode: 9, nativeVirtualKeyCode: 9 });
+      await sleep(80);
+      stops.push((await run(`const e = document.activeElement; return { tag: e?.tagName, key: e?.dataset?.key ?? null,
+        rowButton: !!(e?.tagName === "BUTTON" && e.closest(".row") && e.closest(".unit, .mark") && !e.textContent.includes("🔒")),
+        label: e?.getAttribute("aria-label") || e?.title || "" };`))?.result?.value ?? {});
+    }
+    const wrong = stops.filter(s => s.rowButton), boxes = stops.filter(s => s.key).length;
+    if (!wrong.length && boxes >= 3) ok(`page: Tab from ${from} goes box to box (${boxes} boxes in 12 presses, no ruler or tick)`);
+    else bad(`page: Tab from ${from} stopped on ${JSON.stringify(wrong.map(s => s.label))}, ${boxes} boxes in 12 presses`);
+  }
+  await run(`document.activeElement?.blur(); return 1;`);
   if (errors.length) errors.forEach(e => bad("page: " + e)); else ok("page: no script errors, failed requests or console errors");
   ws.close();
 } catch (e) { bad("page: " + e.message); }

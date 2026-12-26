@@ -1,3 +1,5 @@
-GRTMultiPlatform 1.1.41 build 4525
+GRTMultiPlatform 1.1.42 build 4530
 ======
-- New: Powder Calibration: a **Remember my settings** tick at the bottom of the window. Ticked, the window opens with your own lock boxes, models to fit and pressure weight, kept from version to version; unticked (as at first), it opens with the usual settings as in 1.1.40 (Charlie)
+- New: Help ▸ **Symbols and abbreviations…**: one page that explains the short names and symbols GMP shows in its fields, results, diagrams and measurements (V₀, Pmax, Ba, a0, z1, Aeff, OBT, BT, CBTO, BBTO, ES, SD and more), with links to the pages that go into detail. Also in the help Contents and the FAQ (Scotty-B's request)
+- New: a **GMP Web** help page: the File menu items GMP Web adds (Open from this device…, Save a copy to this device, Share…, Loads folder…), where your loads are kept, moving a load between devices, and what to do when GMP Web says it is already open in another tab (Charlie)
+- Fixed: the help page "Where does GMP Web keep my loads?" named the old menu items Download .grtload and Upload .grtload…; it now names Save a copy to this device and Open from this device…

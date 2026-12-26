@@ -591,6 +591,15 @@ function selectOnClick(box) {
     box.focus();
     box.select();
   });
+  // a tap (touch or pen): the browser may focus the box and place the cursor before any mousedown, so the tap that
+  // brought the focus selects the value when it ends
+  let tapped = false;
+  box.addEventListener("pointerdown", e => { tapped = e.pointerType !== "mouse" && document.activeElement !== box; });
+  box.addEventListener("click", () => {
+    if (!tapped) return;
+    tapped = false;
+    if (!box.readOnly && !box.disabled && document.activeElement === box) box.setSelectionRange(0, box.value.length);
+  });
 }
 document.addEventListener("focusin", () => { committed = null; });
 document.addEventListener("keydown", e => {
@@ -624,6 +633,9 @@ function grid(box, rows) {
 const gridId = (pre, key) => pre + "-" + String(key).replace(/\s+/g, "_");
 // a glyph button is named by the title it shows
 const glyph = (props, text) => el("button", { ...props, "aria-label": props.title }, el("span", { "aria-hidden": "true" }, text));
+// GMP's PropertyGrid: the ruler, ★, ⓘ, ✎, tick / untick and Default are for the mouse, so Tab goes from box to box;
+// Unlock stays in the chain because it stands in for the box (Tab stopped on the ruler and the tick)
+const MOUSE_ONLY = { tabindex: "-1" };
 
 // GMP's load-grid colours keep Gordon's look; what each means is said to screen readers through a hidden text
 // per meaning (pageTexts), which the label / input points at with aria-describedby: red a pressure, green a temperature or
@@ -649,9 +661,9 @@ function row(r, pre = "g") {
       // value and unit columns, the ruler alone at its right like GMP's ruler icon
       ...(r.span
         ? [el("span", { class: "text span" }, el("span", {}, r.text),
-            r.ruler ? el("button", { class: "ruler", title: T("Field_ChangeUnit", "Change unit"), "aria-label": T("Field_ChangeUnit", "Change unit"), onclick: () => change("ruler", { key: r.id }) }, "⇄") : null)]
+            r.ruler ? el("button", { ...MOUSE_ONLY, class: "ruler", title: T("Field_ChangeUnit", "Change unit"), "aria-label": T("Field_ChangeUnit", "Change unit"), onclick: () => change("ruler", { key: r.id }) }, "⇄") : null)]
         : [el("span", { class: "text" }, r.text), unit(r.unit, r.ruler, r.id)]),
-      el("span", { class: "mark" }, r.tool ? glyph({ class: "star", title: info?.editTip || "Edit", onclick: () => GMP.tool.open(r.tool) }, "★") : null));
+      el("span", { class: "mark" }, r.tool ? glyph({ ...MOUSE_ONLY, class: "star", title: info?.editTip || "Edit", onclick: () => GMP.tool.open(r.tool) }, "★") : null));
     case "field": return r.shown || !r.child ? field(r, pre) : null;
     case "bnp1": return bnp1Row(r, pre);
   }
@@ -701,7 +713,7 @@ function bnp1Row(r, pre) {
 
 function unit(text, ruler, key, before, id) {
   return el("span", { class: "unit", id: id || null }, before || null, ruler && text
-    ? el("button", { title: T("Field_ChangeUnit", "Change unit"), onclick: () => change("ruler", { key }) }, text)
+    ? el("button", { ...MOUSE_ONLY, title: T("Field_ChangeUnit", "Change unit"), onclick: () => change("ruler", { key }) }, text)
     : text || "");
 }
 
@@ -734,6 +746,9 @@ function field(f, pre) {
         if (e.key === "Enter") return enterCommit(e);
         if (e.key === "Escape") { e.target.value = e.target.dataset.orig; e.target.blur(); }
       } });
+    // GMP's PropertyGrid: the first click into a number box selects its value, so typing replaces it; text boxes
+    // keep the cursor where clicked (the load boxes did not select their value as GMP's do)
+    if (f.kind === "Number" || f.kind === "Integer") selectOnClick(input);
   }
   if (f.tip) input.title = f.tip;
   input.id = id;
@@ -750,21 +765,21 @@ function field(f, pre) {
 
   let mark = el("span", { class: "mark" });
   const extras = [];
-  if (f.assist) extras.push(glyph({ class: "star", title: info?.assistTip || "Assistant", onclick: () => GMP.assist?.(f) }, "★"));
-  if (f.infoWindow) extras.push(glyph({ title: info?.infoTip || "Information", onclick: () => GMP.infoWindow?.(f) }, "ⓘ"));
-  if (f.edit) extras.push(glyph({ title: info?.editTip || "Edit", onclick: () => GMP.editField?.(f) }, "✎"));
+  if (f.assist) extras.push(glyph({ ...MOUSE_ONLY, class: "star", title: info?.assistTip || "Assistant", onclick: () => GMP.assist?.(f) }, "★"));
+  if (f.infoWindow) extras.push(glyph({ ...MOUSE_ONLY, title: info?.infoTip || "Information", onclick: () => GMP.infoWindow?.(f) }, "ⓘ"));
+  if (f.edit) extras.push(glyph({ ...MOUSE_ONLY, title: info?.editTip || "Edit", onclick: () => GMP.editField?.(f) }, "✎"));
   // GMP's UnlockJumpAsync: the Info - Primer Impulse Jump window (js/dokuwin.js) asks first; only the jump field has an unlock
   if (f.canUnlock) mark = el("span", { class: "mark" }, glyph({ title: f.unlockTip || T("Field_Unlock_Tip", "Unlock"), onclick: () => GMP.gjump?.(f) }, "🔒"));
   // GMP's tick / untick buttons with GMP's Field_Measure_Confirm / Unconfirm tips
-  else if (f.measure && f.measure !== "Verified") mark = el("span", { class: "mark" }, glyph({ class: "tick",
+  else if (f.measure && f.measure !== "Verified") mark = el("span", { class: "mark" }, glyph({ ...MOUSE_ONLY, class: "tick",
     title: info?.measureConfirm || "Mark as verified", onclick: () => change("measure", { key: f.key, checked: true }) }, "✓"));
-  else if (f.measure === "Verified") mark = el("span", { class: "mark" }, glyph({ class: "untick",
+  else if (f.measure === "Verified") mark = el("span", { class: "mark" }, glyph({ ...MOUSE_ONLY, class: "untick",
     title: info?.measureUnconfirm || "Take the verification back", onclick: () => change("measure", { key: f.key, checked: false }) }, "✕"));
 
   if (extras.length) mark.prepend(...extras);
   // GMP's PropertyGrid "Default" button (CanUseStandard: a standard-value field holding its own value): back to the standard,
   // docked in the unit column before the unit text as in GMP
-  const std = f.canStandard && el("button", { class: "standard", title: info?.fieldDefaultTip || "Use the standard value again",
+  const std = f.canStandard && el("button", { ...MOUSE_ONLY, class: "standard", title: info?.fieldDefaultTip || "Use the standard value again",
     onclick: () => change("standard", { key: f.key }) }, info?.fieldDefault || "Default");
   return el("div", { class: cls, "data-info": f.info || null, "data-ikey": f.key }, label, el("span", { class: "value" }, input), unit(f.unit, f.ruler, f.key, std, id + "-u"), mark,
     f.tip && el("span", { id: id + "-t", hidden: true }, f.tip), mstate && el("span", { id: id + "-s", hidden: true }, mstate));

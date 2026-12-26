@@ -735,6 +735,7 @@
  <constant name="GMP_Cmd.kInspector" value="检查器 / 工具提示(_T)" edited="false" />
  <constant name="GMP_Cmd.kKeyboardShortcuts" value="键盘快捷键(_K)…" edited="false" />
  <constant name="GMP_Cmd.kLater" value="稍后" edited="false" />
+ <constant name="GMP_Cmd.kLegend" value="符号和缩写(_S)…" edited="false" />
  <constant name="GMP_Cmd.kModelGordons" value="Gordon's Reloading Tool 的模型(_F)" edited="false" />
  <constant name="GMP_Cmd.kMonoIcons" value="单色图标(_N)" edited="false" />
  <constant name="GMP_Cmd.kNew" value="新建(_N)" edited="false" />

@@ -735,6 +735,7 @@
  <constant name="GMP_Cmd.kInspector" value="Ispettore / Suggerime_nti" edited="false" />
  <constant name="GMP_Cmd.kKeyboardShortcuts" value="Sc_orciatoie da tastiera…" edited="false" />
  <constant name="GMP_Cmd.kLater" value="Più tardi" edited="false" />
+ <constant name="GMP_Cmd.kLegend" value="Sim_boli e abbreviazioni…" edited="false" />
  <constant name="GMP_Cmd.kModelGordons" value="Il modello di Gordon's Reloading Tool (imposta_zione predefinita)" edited="false" />
  <constant name="GMP_Cmd.kMonoIcons" value="Icone monocromatic_he" edited="false" />
  <constant name="GMP_Cmd.kNew" value="_Nuovo" edited="false" />

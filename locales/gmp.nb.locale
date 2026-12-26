@@ -735,6 +735,7 @@
  <constant name="GMP_Cmd.kInspector" value="Inspektør / verktø_ytips" edited="false" />
  <constant name="GMP_Cmd.kKeyboardShortcuts" value="_Hurtigtaster…" edited="false" />
  <constant name="GMP_Cmd.kLater" value="Senere" edited="false" />
+ <constant name="GMP_Cmd.kLegend" value="Symboler og _forkortelser…" edited="false" />
  <constant name="GMP_Cmd.kModelGordons" value="Gordon's Reloading Tools modell (forh_åndsvalgt)" edited="false" />
  <constant name="GMP_Cmd.kMonoIcons" value="Enf_argede ikoner" edited="false" />
  <constant name="GMP_Cmd.kNew" value="_Ny" edited="false" />

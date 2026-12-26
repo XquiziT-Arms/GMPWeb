@@ -1,0 +1,45 @@
+====== GMP Web ======
+
+GMP Web is GRTMultiPlatform in a web browser. It has the same load screen, results and diagrams as the desktop app, and it opens and saves the same ''.grtload'' files. This page covers what is different in the browser.
+
+===== Where your loads are kept =====
+
+GMP Web from the web keeps your loads, your settings and the database in **that browser on that device**. Nothing is sent anywhere, and there is no account. (GMP Web started on your own computer keeps the loads in its loads folder instead; see **Loads folder…** below.)
+
+  * Another browser, phone or computer starts empty. Browser sync does not copy your loads.
+  * Clearing the site's data in the browser deletes them.
+  * Keep a file of every load you want to keep (see **Save a copy to this device** below).
+
+More: [[en:faq:faq-gmpweb-storage|Where does GMP Web keep my loads?]]
+
+===== The File menu in GMP Web =====
+
+Most of the File menu works as on the desktop: **Open…** lists the loads saved in this browser, and **Save** and **Save as…** save to the browser. GMP Web adds these items:
+
+^ Item ^ What it does ^
+| **Open from this device…** | Opens a ''.grtload'' or ''.gmpload'' file from the computer, phone or tablet, for example one saved by GRTMultiPlatform on the desktop or sent to you by e-mail. Its place in the menu is right after **Open…**. |
+| **Save a copy to this device** | Saves the open load as a ''.grtload'' file in the device's downloads. Use it to keep a safe copy, or to move the load to another device or to the desktop app. |
+| **Share…** | Hands the load file to the device's share sheet (mail, messages, a cloud drive). Shown only where the browser can share files, mostly on phones and tablets. Where sharing is refused, GMP Web saves the file instead, as **Save a copy to this device** does. |
+| **Loads folder…** | Chooses the folder GMP Web uses for your loads. Only in GMP Web running on your own computer, not in the browser version from the web. |
+
+You can also drag a ''.grtload'' or ''.gmpload'' file onto the page to open it.
+
+===== One tab at a time =====
+
+GMP Web from the web runs in one tab or window of a browser at a time. Two would write to the same saved loads and could overwrite each other's changes. When it is already open, a second tab shows "GMP Web is already open in another tab or window of this browser." Your loads are safe. To carry on:
+
+  - Find the other tab or window with GMP Web and use that one, or close it. If you installed GMP Web as an app, check for its own window too.
+  - Reload the page.
+  - If you cannot find the other one, quit the browser completely (Cmd+Q on a Mac, or close every window and the browser's icon in the Windows tray) and open GMP Web again.
+
+Another browser on the same computer (say Chrome and Firefox) is not blocked, but it has its own, separate loads.
+
+===== Move a load to another device =====
+
+  - On the first device, open the load and choose **Save a copy to this device** (or **Share…**) in the File menu.
+  - Move the file to the other device (e-mail, a USB stick, a cloud folder).
+  - On the other device, choose **Open from this device…** in the File menu, or drag the file onto the page.
+
+The same file opens in GRTMultiPlatform on the desktop too, and a file saved there opens in GMP Web.
+
+Symbols and short names used across GMP are explained in [[en:doku:legend|Symbols and abbreviations]]. See also the [[en:doku:start|Contents]] and the [[en:faq:faq|questions and answers]].

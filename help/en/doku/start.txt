@@ -41,7 +41,14 @@ What you can do with it:
 | [[en:doku:inputfields-projectile|Projectile fields]] | The bullet values. |
 | [[en:doku:inputfields-propellant|Propellant fields]] | The powder values. |
 | [[en:doku:outputfields|Results and output]] | What the result values mean. |
+| [[en:doku:legend|Symbols and abbreviations]] | What V₀, Pmax, Ba, OBT, CBTO and the other short names mean. |
 | [[en:syntax|Page syntax]] | How these help pages are written. |
+
+==== GMP Web ====
+
+^ Page ^ What it covers ^
+| [[en:doku:gmpweb|GMP Web]] | GMP in a web browser: its own File menu items, where the loads are kept, and one tab at a time. |
+| [[en:faq:faq-gmpweb-storage|Where GMP Web keeps your loads]] | What stays in the browser and how to keep a copy. |
 
 ==== Databases ====
 

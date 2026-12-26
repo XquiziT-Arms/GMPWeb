@@ -1,0 +1,120 @@
+====== Symbols and abbreviations ======
+
+GMP's fields, charts and measurements use many short names and symbols. This page lists them in one place, grouped by where you meet them. Each row links to the page that explains the value in full.
+
+===== Results and charts =====
+
+^ Symbol ^ Meaning ^ Unit ^
+| V₀, v0 (often written Vo or MV) | Muzzle velocity: the bullet's speed as it leaves the muzzle. Compare it to your chronograph. | ft/s, m/s |
+| Pmax, pmax | Maximum pressure: the highest gas pressure of the shot. In the caliber group, Pmax is the highest average pressure the standard allows. | bar, psi, MPa |
+| E0 | Projectile energy at the muzzle. | J, ft·lbf |
+| BT | Barrel time, total: the time from the start of the shot until the bullet leaves the muzzle. | ms |
+| BLT | Bullet lead time: the time from 10 % of Pmax until the bullet leaves the muzzle. | ms |
+| OBT | Optimal Barrel Time: a barrel time at which the muzzle is calmest. See [[en:doku:obtconcept|OBT concept]]. | ms |
+| Node | One of the OBT times, numbered. A half-node lies between two nodes. | |
+| Fill, Load ratio | How much of the room in the case the powder fills. Above 100 % the powder is compressed. | % |
+| Burnt | Share of the powder that has burnt when the bullet leaves the muzzle. | % |
+| Eff. | Effective efficiency: bullet energy at the muzzle divided by the heat energy of the charge. | % |
+| IPSC factor | Bullet mass in grain × velocity in ft/s ÷ 1000. | |
+| MIP factor | Bullet mass in gram × velocity in m/s ÷ 10. | |
+| z1, z2 (chart marks) | The points where the powder's burn changes (see Powder below). | |
+| 10 %, 95 % (chart marks) | Where the pressure has reached 10 % and 95 % of Pmax. | |
+| Burnout (chart mark) | Where in the barrel the powder is burnt up. | |
+| HL | Heat loss factor, in Kolbe's model: how much of the heat lost to the barrel walls is counted (set under the toolbar's **Model** button; 100 % is the default). | % |
+
+More: [[en:doku:outputfields|Results and output]].
+
+===== Powder =====
+
+^ Symbol ^ Meaning ^ Unit ^
+| Qex | Heat of explosion: the heat one kilogram of powder gives off. | kJ/kg |
+| k, κ | Isentropic exponent: how the powder gas cools as it expands. It is Cp ÷ Cv, the gas's heat capacity at constant pressure divided by that at constant volume. | |
+| Ba | Combustion coefficient (vivacity): how fast the powder burns. Larger is faster. It is the main value fitted to measured velocities. | |
+| a0, a1 | Burn progression factors: whether the burning surface grows (progressive) or shrinks (degressive) as the powder burns away. | |
+| z1, z2 | Transition limits: the burnt fractions where the burn behavior changes. | |
+| Pc | Material density: the density of one powder grain. | kg/m³ |
+| Pcd | Bulk density: the density of loose powder as it lies in the case. | kg/m³ |
+| Pt | Powder temperature at the shot. | °C, °F |
+| tcc, tch | Cold and hot temperature coefficients: how strongly the burn rate reacts to temperatures below and above the reference temperature. | |
+| mc | Powder mass: the charge. | grain, g |
+| eta, η | Gas covolume: the room the gas molecules themselves take up. | cm³/kg |
+| Pressure exponent | The burn rate goes as pressure to this power; 1 is Gordon's Reloading Tool. | |
+| γ, n | Gas values in Kolbe's model. | |
+
+More: [[en:doku:inputfields-propellant|Propellant and charge]], [[en:doku:formalism|Calculation model]].
+
+===== Caliber, case and barrel =====
+
+^ Symbol ^ Meaning ^ Unit ^
+| Aeff, Q | Effective cross-section: the bullet area the gas pressure really pushes on. It depends on the number and shape of the grooves. | mm² |
+| Z | Barrel diameter across the grooves. | mm, in |
+| F | Barrel diameter across the lands (the bore). | mm, in |
+| b, N | Groove width and number of grooves. | mm |
+| L3, CL | Case length. | mm, in |
+| L6, OAL, COAL | Overall cartridge length: case base to bullet tip. | mm, in |
+| CBTO | Cartridge base to ogive: the loaded round measured with a comparator, so the bullet tip does not count. | mm, in |
+| xe | Barrel length, chamber included. | mm, in |
+| xeEff | Effective projectile path: how far the bullet travels until it leaves the muzzle, measured from the bullet base. | mm, in |
+| V, case volume | Inner volume of a fired case, up to the mouth, often given as grains of water (H₂O). | grain H₂O, cm³ |
+| Sebert factor | Share of the powder charge that moves along with the bullet. | |
+| PK | The highest single pressure the C.I.P. rules allow (Pmax plus 15 %). | bar |
+| PE | Proof-test pressure under C.I.P. rules (Pmax plus 25 %). | bar |
+| EE | The smallest proof-test energy. | J |
+| M | Where the pressure sensor hole sits on a proof barrel. | mm |
+| C.I.P., SAAMI | The European and the American body that set cartridge and chamber standards. | |
+
+The letters of the cartridge and chamber drawing (L1 to L6, P1, P2, H1, H2, G1, G2, R, R1, S, α and more) are listed in [[en:doku:cartridgedesigner|Cartridge designer]]. More: [[en:doku:inputfields-caliber|Caliber and gun]], [[en:doku:assist-aeffcalculator|Aeff calculator]].
+
+===== Bullet =====
+
+^ Symbol ^ Meaning ^ Unit ^
+| BC, G1 BC, G7 BC | Ballistic coefficient for the G1 and G7 standard drag models. Used for the flight, not for the pressure. | |
+| BBTO | Bullet base to ogive, measured with the same comparator as CBTO. With CBTO it sets the seating depth. | mm, in |
+| gsd | Sectional density: bullet mass in relation to its cross-section. | |
+| ps | Initial pressure: the pressure it takes to get the bullet moving. | bar |
+| A, B, L (tail) | Tail diameters A and B and tail length of a boattail or hollowbase bullet. | mm |
+| UBCS | Universal Bullet Classification Scheme: a code for the bullet's design. For information only. | |
+
+More: [[en:doku:inputfields-projectile|Projectile]], [[en:faq:faq-cbto|CBTO]].
+
+===== Measurements and shot groups =====
+
+^ Symbol ^ Meaning ^ Unit ^
+| AVG | Average. | |
+| ES | Extreme spread: the highest value minus the lowest, of velocities or of shots on target. | ft/s, m/s, mm, MOA |
+| SD | Standard deviation: how much the values scatter around their average. | ft/s, m/s, mm |
+| SD1, SD2, SD3 | Circles of one, two and three standard deviations around the group's center. | |
+| POA | Point of aim. | |
+| Flyer | A shot left out of the group's statistics. | |
+| MOA | Minute of angle: about 1.047 in at 100 yd (29.1 mm at 100 m). | |
+| mil | Milliradian: 10 cm at 100 m (3.6 in at 100 yd). | |
+| Chrono vs Sim | Your chronograph's average velocity compared with GMP's simulated V₀ at the same charge. | |
+| FPS, MPS | Feet per second, meters per second. | |
+
+More: [[en:doku:shotgroup|Shot groups]].
+
+===== Ballistic table =====
+
+^ Symbol ^ Meaning ^
+| Range | Distance to the target. |
+| Drop | How far the bullet has fallen below the line of the bore. |
+| Elev. | Elevation: the sight correction for the drop, in MOA or mil. |
+| Wind | Wind drift and its sight correction. |
+| Mach | Speed as a multiple of the speed of sound. |
+| Sg | Gyroscopic stability (Miller's formula). Below 1.0 the bullet is not stable; Miller asks for 1.4 or more. |
+
+===== Units =====
+
+^ Unit ^ Meaning ^
+| gr, grain | 1/7000 of a pound, 0.0648 g. Used for bullet and powder mass, and for case volume in grains of water. |
+| g | Gram. |
+| mm, in | Millimeter, inch (25.4 mm). |
+| bar, psi, MPa | Pressure: 1 bar = 14.5 psi = 0.1 MPa. |
+| ft/s, m/s | Feet and meters per second. |
+| J, ft·lbf | Energy: joule, foot-pound force (1.356 J). |
+| ms | Millisecond. |
+| cm³ | Cubic centimeter (milliliter). |
+
+The units GMP shows can be changed in the **View** menu, and with the [[en:doku:unitcalculator|Unit calculator]] you can convert a value.
+
+See also the [[en:doku:start|Contents]].

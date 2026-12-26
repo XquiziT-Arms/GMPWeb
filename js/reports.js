@@ -343,6 +343,8 @@
   menu("Menu_Help", { text: "Cmd_Documentation", run: () => open("help", null) });
   // GMP shows Documentation (PDF)… only when doku/pdf exists beside the program, enabled when a manual PDF is there
   menu("Menu_Help", { text: "Cmd_DocumentationPdf", run: () => GMP.update.manual(), hidden: () => !help().manualFolder, enabled: () => !!help().manual });
+  // GMP 1.1.42 (FR-25): Symbols and abbreviations, the help page HelpViewModel.LegendId
+  menu("Menu_Help", { text: "Cmd_Legend", run: () => open("help", "doku:legend") });
   menu("Menu_Help", { text: "Cmd_DokuSyntax", run: () => open("help", "syntax") });
   menu("Menu_Help", { text: "Cmd_Translate", run: () => GMP.translate() });   // js/translate.js
   menu("Menu_Help", { text: "Cmd_Discord", run: () => GMP.update.link(help().discord) });

@@ -735,6 +735,7 @@
  <constant name="GMP_Cmd.kInspector" value="Inspector / In_formación emergente" edited="false" />
  <constant name="GMP_Cmd.kKeyboardShortcuts" value="Atajos de te_clado…" edited="false" />
  <constant name="GMP_Cmd.kLater" value="Más tarde" edited="false" />
+ <constant name="GMP_Cmd.kLegend" value="S_ímbolos y abreviaturas…" edited="false" />
  <constant name="GMP_Cmd.kModelGordons" value="El modelo de Gordon's Reloading Tool (por de_fecto)" edited="false" />
  <constant name="GMP_Cmd.kMonoIcons" value="Ico_nos monocromos" edited="false" />
  <constant name="GMP_Cmd.kNew" value="_Nuevo" edited="false" />

@@ -735,6 +735,7 @@
  <constant name="GMP_Cmd.kInspector" value="インスペクター / ツールヒント(_T)" edited="false" />
  <constant name="GMP_Cmd.kKeyboardShortcuts" value="キーボード ショートカット(_K)…" edited="false" />
  <constant name="GMP_Cmd.kLater" value="後で" edited="false" />
+ <constant name="GMP_Cmd.kLegend" value="記号と略語(_S)…" edited="false" />
  <constant name="GMP_Cmd.kModelGordons" value="Gordon's Reloading Tool のモデル(_F)" edited="false" />
  <constant name="GMP_Cmd.kMonoIcons" value="モノクロアイコン(_N)" edited="false" />
  <constant name="GMP_Cmd.kNew" value="新規作成(_N)" edited="false" />

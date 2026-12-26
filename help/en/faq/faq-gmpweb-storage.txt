@@ -8,9 +8,9 @@ GMP Web, the version of GRTMultiPlatform that runs in a web browser, has no serv
 
 ===== Move a load to another device =====
 
-  - On the first device, open the load and choose **Download .grtload** in the File menu.
+  - On the first device, open the load and choose **Save a copy to this device** in the File menu.
   - Move the file to the other device (e-mail, a USB stick, a cloud folder).
-  - On the other device, open GMP Web and choose **Upload .grtload…** in the File menu.
+  - On the other device, open GMP Web and choose **Open from this device…** in the File menu, or drag the file onto the page.
 
 The same ''.grtload'' file opens in GRTMultiPlatform on the desktop too.
 
@@ -20,4 +20,4 @@ Keep a file of every load you want to keep, as you would with GRTMultiPlatform o
 
 The first time you save a load in the browser, GMP Web shows a short notice with these points. It does not show it again.
 
-See also the [[en:faq:faq|questions and answers]].
+More on GMP Web: [[en:doku:gmpweb|GMP Web]]. See also the [[en:faq:faq|questions and answers]].

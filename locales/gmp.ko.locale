@@ -735,6 +735,7 @@
  <constant name="GMP_Cmd.kInspector" value="검사기 / 도구 설명(_T)" edited="false" />
  <constant name="GMP_Cmd.kKeyboardShortcuts" value="바로 가기 키(_K)…" edited="false" />
  <constant name="GMP_Cmd.kLater" value="나중에" edited="false" />
+ <constant name="GMP_Cmd.kLegend" value="기호 및 약어(_S)…" edited="false" />
  <constant name="GMP_Cmd.kModelGordons" value="Gordon's Reloading Tool 모델(_F)" edited="false" />
  <constant name="GMP_Cmd.kMonoIcons" value="단색 아이콘(_N)" edited="false" />
  <constant name="GMP_Cmd.kNew" value="새로 만들기(_N)" edited="false" />

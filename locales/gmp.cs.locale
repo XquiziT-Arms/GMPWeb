@@ -735,6 +735,7 @@
  <constant name="GMP_Cmd.kInspector" value="Inspektor / _Nápovědy" edited="false" />
  <constant name="GMP_Cmd.kKeyboardShortcuts" value="_Klávesové zkratky…" edited="false" />
  <constant name="GMP_Cmd.kLater" value="Později" edited="false" />
+ <constant name="GMP_Cmd.kLegend" value="S_ymboly a zkratky…" edited="false" />
  <constant name="GMP_Cmd.kModelGordons" value="V_ýpočetní model Gordon's Reloading Tool" edited="false" />
  <constant name="GMP_Cmd.kMonoIcons" value="_Jednobarevné ikony" edited="false" />
  <constant name="GMP_Cmd.kNew" value="Nov_ý" edited="false" />

@@ -13,6 +13,8 @@ Short answers to common questions, and step-by-step guides.
   * [[en:faq:faq-qlpowder|Can I use powder data from QuickLOAD?]]
   * [[en:faq:faq-another-os|Which operating systems does GRTMultiPlatform run on?]]
   * [[en:faq:faq-gmpweb-storage|Where does GMP Web keep my loads?]]
+  * [[en:doku:gmpweb|GMP Web says it is already open in another tab. What do I do?]]
+  * [[en:doku:legend|What do V₀, Pmax, Ba, OBT, CBTO and the other short names mean?]]
 
 ===== How to =====
 

@@ -61,6 +61,9 @@ public static class Appearance
             if (ChromeVars.TryGetValue(key, out var v)) d[v] = c.Hex(preset);
         foreach (var (key, colour) in PresetChrome.MixedActive(c))
             if (ChromeVars.TryGetValue(key, out var v)) d[v] = Hex(colour);
+        // the results diagram's pressure zones take the preset's colors whatever its switches, as ChartPainter.PaletteFor
+        foreach (var k in (string[])["area_pmax", "area_pmax15", "area_pmax25"])
+            d[k.Replace('_', '-')] = c.Hex("color_diagram_" + k);
         if (d.TryGetValue("ink", out var ink) && d.TryGetValue("panel", out var panel))
             d["ink2"] = Hex(PresetChrome.Mix(Color.Parse(ink), Color.Parse(panel), 0.3));
         // the muted text (units, marks, chart axis labels) stays readable on the preset's panel and window: 4.5:1

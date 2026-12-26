@@ -150,6 +150,13 @@ public static class StateJson
     /// <summary>ResultsChartLayout as the page paints it: the lines in drawing order (a curve's by its index and quantity,
     /// the curves' arrays sent once above; a trace's thinned points with it), the energy squares, the band and marker label
     /// places, the axes' ranges and ScottPlot's frame; null fields are left out of the JSON.</summary>
+    static string AreaVar(Grt.App.Views.ResultsChartRole r) => r switch
+    {
+        Grt.App.Views.ResultsChartRole.AreaPmax => "area-pmax",
+        Grt.App.Views.ResultsChartRole.AreaPmax15 => "area-pmax15",
+        _ => "area-pmax25",
+    };
+
     static object Layout(Grt.App.Views.ResultsChartLayout l, int[]? squaresKeep)
     {
         static double[]? R(Grt.App.Views.ResultsChartRange? r) => r is { } v ? [v.Min, v.Max] : null;
@@ -166,6 +173,9 @@ public static class StateJson
             }).ToList(),
             squares = ChartThinning.Renumber(l.EnergySquares, squaresKeep), squaresCurve = l.EnergySquaresCurve,
             bands = l.Bands.Select(b => new { a = b.Alpha, d = b.Dashed, below = b.Below }).ToList(),
+            // the pressure zones under the Pmax lines (ChartPainter's area fill): from, to (null = the plot's top) and the
+            // preset color's CSS variable
+            areas = l.Areas.Select(a => new { from = a.From, to = a.To, c = AreaVar(a.Role) }).ToList(),
             rows = l.Markers.Select(m => m.Row).ToList(),
             top = l.TopMargin, legend = l.ShowLegend, note = l.Note,
             x = R(l.X), p = R(l.Pressure), v = R(l.Velocity), e = R(l.Energy),

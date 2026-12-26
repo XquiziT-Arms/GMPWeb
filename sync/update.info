@@ -1,5 +1,3 @@
-GRTMultiPlatform 1.1.43 build 4535
+GRTMultiPlatform 1.1.44 build 4541
 ======
-- New: the Report Designer has two more built-in reports, **CIP Cartridge Legend** and **CIP Chamber Legend**: the symbol references for the cartridge and chamber drawings in the GMP report format, every section with the same column widths so the meanings line up. Like GMP standard they can't be changed, but Duplicate makes your own copy. The old symbol-reference pages stay as they were (Charlie)
-- New: in the Report Designer's list the built-in reports are blue buttons and your own reports orange (Charlie)
-- New: report designs can hold a **Text line** (in the item list under Text): a label and a line of your own text, with **//x//** for bold italic
+- Fixed: Measurement ▸ Import ▸ Garmin Xero now reads files saved by the ShotView app in another language, such as German (Tempo, Durchschnitt, decimal commas like "826,9" and "7.642,6"). Before, GMP said it could not find any data in them (#22, reported by dingolino)

@@ -6,6 +6,7 @@
   --bg: #f4f5f7; --panel: #ffffff; --ink: #1d2127; --ink2: #545b66; --muted: #5f6670; --line: #d9dde3; --input-line: #767d88;   /* text and control colours measured: muted 5.8:1 on the panel, input border 4.2:1 on the input */
   --accent: #2d6cdf; --on-accent: #ffffff; --danger: #c62828; --good: #2e7d32; --orange: #d9822b; --orange-text: #a85d12; --warnbg: #fff4e0; --derived: #686f7a;
   --pressure: #c8382e; --velocity: #2d6cdf; --energy: #1f8f8f; --time: #8a7d3a; --energy-text: #167272; --time-text: #6e6330; --compare: #8a919c; --input: #ffffff; --head: #e3e6ea; --list-title: #dde2e8; --list-charge: #e3e8ee; --list-charge-alt: #e8ecf1; --list: #ffffff; --list-alt: #f4f6f8; --list-stat: #eef2f6; --list-stat-alt: #f1f4f8; --shot: #2e9d47; --shot-x: #d43c37;
+  --area-pmax: #fbdada; --area-pmax15: #fde6d4; --area-pmax25: #fdf3d3;   /* the results diagram's pressure zones: the Default preset's color_diagram_area_* */
   --yellow: #ffe97a; --on-yellow: #222222;   /* the headline's highlight marker, the same in both themes */
   --note-num: #5b3fb5; --note-dec: #a3369e;   /* GMP's GrtNoteNumber / GrtNoteDecimal: the Default preset's doku code number / float colours */
   --note-link: #1a5fb4;   /* GMP's GrtLink (AppLook light; dark #4ea1ff): a note's pasted link (#202) */
@@ -32,6 +33,7 @@
     --bg: #15181c; --panel: #1e2227; --ink: #e6e8eb; --ink2: #b0b6bf; --muted: #a0a7b1; --line: #343a42; --input-line: #737c88;
     --accent: #6b9cf0; --on-accent: #0f1720; --danger: #ef6b5f; --good: #63b968; --orange: #e8a052; --orange-text: #e8a052; --warnbg: #3a2e1c; --derived: #9aa3ae;
     --pressure: #ef6b5f; --velocity: #6b9cf0; --energy: #50c0c0; --time: #d8d0a0; --energy-text: #50c0c0; --time-text: #d8d0a0; --compare: #7d8590; --input: #15181c; --head: #353c47; --list-title: #353c47; --list-charge: #1d2128; --list-charge-alt: #20252c; --list: #262b33; --list-alt: #2a3038; --list-stat: #2c323b; --list-stat-alt: #2f353f; --shot: #5fd068; --shot-x: #ff6b66;
+    --area-pmax: #4d2c33; --area-pmax15: #4a3529; --area-pmax25: #403d2a;   /* DefaultDark's color_diagram_area_* */
     --note-num: #7cc6d6; --note-dec: #e6a0dc; --note-link: #4ea1ff;
     --tab-border: #4fa3e0;
     --menu-line: #c8cdd4;
@@ -44,6 +46,7 @@
   --bg: #15181c; --panel: #1e2227; --ink: #e6e8eb; --ink2: #b0b6bf; --muted: #a0a7b1; --line: #343a42; --input-line: #737c88;
   --accent: #6b9cf0; --on-accent: #0f1720; --danger: #ef6b5f; --good: #63b968; --orange: #e8a052; --orange-text: #e8a052; --warnbg: #3a2e1c; --derived: #9aa3ae;
   --pressure: #ef6b5f; --velocity: #6b9cf0; --energy: #50c0c0; --time: #d8d0a0; --energy-text: #50c0c0; --time-text: #d8d0a0; --compare: #7d8590; --input: #15181c; --head: #353c47; --list-title: #353c47; --list-charge: #1d2128; --list-charge-alt: #20252c; --list: #262b33; --list-alt: #2a3038; --list-stat: #2c323b; --list-stat-alt: #2f353f; --shot: #5fd068; --shot-x: #ff6b66;
+  --area-pmax: #4d2c33; --area-pmax15: #4a3529; --area-pmax25: #403d2a;   /* DefaultDark's color_diagram_area_* */
   --note-num: #7cc6d6; --note-dec: #e6a0dc; --note-link: #4ea1ff;
   --tab-border: #4fa3e0;
   --menu-line: #c8cdd4;

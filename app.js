@@ -984,6 +984,7 @@ function chart(c, size, opts) {   // opts.readout: a dialog chart's readout line
 
   // The grid and ticks: ScottPlot's major ticks of the bottom and left axes as grid lines, each axis' labels at its side
   const tickLen = 4, inside = (v, r) => r && v >= Math.min(...r) - 1e-9 && v <= Math.max(...r) + 1e-9;
+  const zones = sv("g", { class: "zones" });
   const grid = sv("g", { class: "grid" });
   for (const [v, label] of fr.xt) if (inside(v, lay.x)) grid.append(sv("line", { x1: X(v), x2: X(v), y1: fr.t, y2: fr.b }),
     sv("line", { x1: X(v), x2: X(v), y1: fr.b, y2: fr.b + tickLen }),
@@ -1010,6 +1011,13 @@ function chart(c, size, opts) {   // opts.readout: a dialog chart's readout line
   const clip = `chart-clip-${++clipSeq}`;
   const defs = sv("defs", {}, sv("clipPath", { id: clip }, sv("rect", { x: fr.l, y: fr.t, width: fr.r - fr.l, height: fr.b - fr.t })));
   const inner = sv("g", { "clip-path": `url(#${clip})` });
+
+  // The pressure zones under the Pmax lines in the preset's area colors (ChartPainter's area fill): above Pmax, Pmax −15 %
+  // up to Pmax and Pmax −25 % up to Pmax −15 %, behind the grid and the curves
+  for (const a of lay.areas || []) {
+    const y1 = a.to == null ? fr.t : Math.max(fr.t, P(num(a.to))), y2 = Math.min(fr.b, P(num(a.from)));
+    if (Number.isFinite(y1) && Number.isFinite(y2) && y2 > y1) zones.append(sv("rect", { x: fr.l, y: y1, width: fr.r - fr.l, height: y2 - y1, fill: `var(--${a.c})` }));
+  }
 
   // The lines in ChartPainter's order: per curve pressure, velocity and energy (ladder steps 1 px at .45, the load's and
   // Compare's 2 px, Compare dashed), then the trace file's curves (the file's colour or GRT's automatic ones, splined
@@ -1070,7 +1078,7 @@ function chart(c, size, opts) {   // opts.readout: a dialog chart's readout line
   const big = !size && state?.results?.headline?.length ? ". " + state.results.headline.map(x => `${x.label}: ${x.value}`).join(", ") : "";
   const svg = sv("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `${c.pressureLabel} and ${c.velocityLabel} over ${c.xLabel}${big}`,
     ...(size ? {} : { tabindex: "0", "data-key": opts?.readout ? null : "chart" }) },
-    defs, grid, titles, inner, marks, legend, cross, crossH, hit);
+    defs, zones, grid, titles, inner, marks, legend, cross, crossH, hit);
 
   // GMP's pointer readout in the toolbar line: v, p, e, t and x of the sample under the cursor (ChartSeries.ReadoutAt);
   // the crosshair rides the nearer of the pressure and velocity curves.

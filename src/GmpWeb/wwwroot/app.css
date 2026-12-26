@@ -709,6 +709,15 @@ dialog.tool.wide:has(.tgroup.csynth) { width: min(1200px, calc(100vw - 32px)); }
 .ttable:focus-visible tr.lead { outline: 1px dashed var(--accent); outline-offset: -1px; }   /* the database lists: where the arrow keys are among several selected rows */
 .ttable tr.bold td { font-weight: 600; }   /* GMP's highlighted row (Chrono vs Sim: the lowest SD) */
 .ttable tr.dim td { color: var(--muted); }   /* Powder Calibration: a charge ticked off */
+/* GMP 1.1.43's Report Designer list: each report a button, the built-ins blue (GrtAccent) and your own orange
+   (GrtUserFile), the open one framed in the text colour, a hovered one a little paler */
+.ttable table:has(tr.rbtn) { border-collapse: separate; border-spacing: 0 4px; }
+.ttable tr.rbtn td, .ttable tr.rbtn:hover td, .ttable tr.rbtn.selected td { border: 2px solid transparent; border-radius: 6px; padding: 6px 10px; font-weight: 600;
+  overflow: hidden; text-overflow: ellipsis; max-width: 0; width: 100%; }
+.ttable tr.rbtn-blue td, .ttable tr.rbtn-blue:hover td, .ttable tr.rbtn-blue.selected td { background: var(--accent); color: var(--on-accent); }
+.ttable tr.rbtn-orange td, .ttable tr.rbtn-orange:hover td, .ttable tr.rbtn-orange.selected td { background: var(--orange); color: #222222; }   /* dark text: >= 4.5:1 on both themes' orange */
+.ttable tr.rbtn:hover td { opacity: 0.85; }
+.ttable tr.rbtn.selected td { border-color: var(--ink); opacity: 1; }
 .ttable td.tick { width: 1px; padding-right: 0; }
 /* GMP's templated ListBox (the powder search's result list): the name 15 px semibold over the wrapped 12 px cells in GMP's
    SynthTones = the deviation bands GrtSynthBand0..5 and the danger colour for a value out of its range, the pressure mark right */

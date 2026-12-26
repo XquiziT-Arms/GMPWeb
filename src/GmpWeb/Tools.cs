@@ -56,6 +56,9 @@ public sealed class ToolRow
     public IReadOnlyList<bool?>? Checks { get; init; }
     /// <summary>Rows shown muted (Powder Calibration's charges ticked off).</summary>
     public IReadOnlyList<int>? Dim { get; init; }
+    /// <summary>Rows drawn as buttons (GMP 1.1.43's Report Designer list): per row "blue" (a built-in report),
+    /// "orange" (your own) or null (a plain row).</summary>
+    public IReadOnlyList<string?>? RowButtons { get; init; }
     public IReadOnlyList<string?>? Sort { get; init; }
     public string? Action { get; init; }
     public IReadOnlyList<ToolAction>? Menu { get; init; }
@@ -153,9 +156,9 @@ public sealed class ToolRow
     public static ToolRow Table(string key, IReadOnlyList<string>? cols, IReadOnlyList<IReadOnlyList<string>> cells, bool pick = false, int? selected = null, IReadOnlyList<int>? bold = null,
         IReadOnlyList<bool?>? checks = null, IReadOnlyList<int>? dim = null, string? group = null, IReadOnlyList<string?>? sort = null, string? action = null,
         IReadOnlyList<ToolAction>? menu = null, bool tree = false, string? delete = null, string? widths = null,
-        IReadOnlyList<int>? selectedRows = null, int? lead = null)
+        IReadOnlyList<int>? selectedRows = null, int? lead = null, IReadOnlyList<string?>? rowButtons = null)
         => new() { Kind = "table", Key = key, Cols = cols, Cells = cells, Pick = pick ? true : null, Choice = selected, Bold = bold, Checks = checks, Dim = dim, Group = group, Sort = sort, Action = action,
-            Menu = menu, Tree = tree ? true : null, Delete = delete, Widths = widths, Selected = selectedRows, Lead = lead };
+            Menu = menu, Tree = tree ? true : null, Delete = delete, Widths = widths, Selected = selectedRows, Lead = lead, RowButtons = rowButtons };
     /// <summary>The page sets the markup as HTML. Elements with data-pick="i" send { key, choice: i } when clicked.</summary>
     /// <summary>A multi-line editor; the whole text comes back in ToolInput.Text on blur.</summary>
     public static ToolRow TextArea(string key, string label, string text, string? group = null, string? editor = null)

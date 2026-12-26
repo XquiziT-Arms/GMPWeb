@@ -76,7 +76,9 @@ public sealed class ReportDesignerTool : ITool
         var left = new List<ToolRow>
         {
             ToolRow.Heading(S("Rd_Reports")),
-            ToolRow.Table("designs", null, names.Select(n => (IReadOnlyList<string>)[n]).ToList(), pick: true, selected: picked < 0 ? null : picked),
+            // GMP 1.1.43: the reports as buttons, the built-ins blue and your own orange, the open one framed
+            ToolRow.Table("designs", null, names.Select(n => (IReadOnlyList<string>)[n]).ToList(), pick: true, selected: picked < 0 ? null : picked,
+                rowButtons: names.Select(n => (string?)(ReportDesigns.IsBuiltInName(n) ? "blue" : "orange")).ToList()),
             ToolRow.Button(S("Rd_New"), "new", "lb:lb"),
             ToolRow.Button(S("Rd_Duplicate"), "duplicate", "lb:lb"),
             ToolRow.Button(S("Rd_Delete"), ro ? "" : "delete", "lb:lb"),
@@ -112,7 +114,9 @@ public sealed class ReportDesignerTool : ITool
             {
                 mid.Add(ToolRow.Info(item.Name, item.Group.Length > 0 ? item.Group : null));
                 mid.Add(ToolRow.Input("label", S("Rd_Label"), item.Label, tip: item.Name, readOnly: ro));
-                mid.Add(ToolRow.Input("decimals", S("Rd_Decimals"), item.Decimals, error: item.DecimalsInvalid ? S("Rd_Decimals") : null, readOnly: ro || !item.HasDecimals, maxLength: 1));   // GMP's DecimalsBox MaxLength 1
+                // GMP 1.1.43's text line: its text box under the label in place of the decimals
+                if (item.IsText) mid.Add(ToolRow.Input("text", S("Rd_GroupText"), item.Text, tip: S("Rd_TextTip"), readOnly: ro));
+                else mid.Add(ToolRow.Input("decimals", S("Rd_Decimals"), item.Decimals, error: item.DecimalsInvalid ? S("Rd_Decimals") : null, readOnly: ro || !item.HasDecimals, maxLength: 1));   // GMP's DecimalsBox MaxLength 1
             }
             mid.Add(ToolRow.Button(S("Rd_Up"), ro || ii < 1 ? "" : "item-up", "ib:ib"));
             mid.Add(ToolRow.Button(S("Rd_Down"), ro || ii < 0 || ii >= s2.Items.Count - 1 ? "" : "item-down", "ib:ib"));
@@ -181,6 +185,7 @@ public sealed class ReportDesignerTool : ITool
             case "valueWidth": if (_vm.SelectedSection is { } vw && input.Text != null) vw.ValueWidth = text; break;
             case "label": if (_vm.SelectedItem is { } l && input.Text != null) l.Label = text; break;
             case "decimals": if (_vm.SelectedItem is { } d && input.Text != null) d.Decimals = text; break;
+            case "text": if (_vm.SelectedItem is { IsText: true } t && input.Text != null) t.Text = text; break;
             default: throw new ToolError($"Unknown field {key}.");
         }
     }

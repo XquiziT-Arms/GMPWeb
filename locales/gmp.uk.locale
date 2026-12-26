@@ -541,6 +541,7 @@
  <constant name="GMP_Calibration.kPressureWeight" value="Вага тиску (0 = лише швидкість, 1 = рівна)" edited="false" />
  <constant name="GMP_Calibration.kPtTip" value="Зміщення рахують кожен файл за його власної температури пороху. «Застосувати до файлів навісок» записує це значення в кожен файл." edited="false" />
  <constant name="GMP_Calibration.kRange" value="Діапазон від {0} до {1}" edited="false" />
+ <constant name="GMP_Calibration.kRememberTip" value="Відкривати це вікно з вашими блокуваннями, моделями для підгонки та вагою тиску, що зберігаються від версії до версії. Без позначки воно знову відкривається зі звичайними налаштуваннями." edited="false" />
  <constant name="GMP_Calibration.kRemove" value="Прибрати" edited="false" />
  <constant name="GMP_Calibration.kRemoveTip" value="Прибрати вибраний файл або порох з усіма його файлами зі списку (Delete). Самі файли не змінюються." edited="false" />
  <constant name="GMP_Calibration.kReset" value="Скинути" edited="false" />

@@ -541,6 +541,7 @@
  <constant name="GMP_Calibration.kPressureWeight" value="Utež tlaka (0 = samo hitrost, 1 = enako)" edited="false" />
  <constant name="GMP_Calibration.kPtTip" value="Odmiki zaženejo vsako datoteko pri njeni temperaturi smodnika. Uporabi za datoteke polnitev zapiše to vrednost v vsako datoteko." edited="false" />
  <constant name="GMP_Calibration.kRange" value="Obseg {0} do {1}" edited="false" />
+ <constant name="GMP_Calibration.kRememberTip" value="Odpri to okno z lastnimi polji za zaklepanje, modeli za prileganje in utežjo tlaka, ohranjenimi od različice do različice. Brez kljukice se znova odpre z običajnimi nastavitvami." edited="false" />
  <constant name="GMP_Calibration.kRemove" value="Odstrani" edited="false" />
  <constant name="GMP_Calibration.kRemoveTip" value="Odstrani izbrano datoteko ali smodnik z vsemi njegovimi datotekami s seznama (Delete). Datoteke se ne spremenijo." edited="false" />
  <constant name="GMP_Calibration.kReset" value="Ponastavi" edited="false" />

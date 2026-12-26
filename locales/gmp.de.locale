@@ -541,6 +541,7 @@
  <constant name="GMP_Calibration.kPressureWeight" value="Druckgewichtung (0 = nur Geschwindigkeit, 1 = gleich)" edited="false" />
  <constant name="GMP_Calibration.kPtTip" value="Die Offsets rechnen jede Datei mit ihrer eigenen Pulvertemperatur. Auf Ladungsdateien anwenden schreibt diesen Wert in jede Datei." edited="false" />
  <constant name="GMP_Calibration.kRange" value="Bereich {0} bis {1}" edited="false" />
+ <constant name="GMP_Calibration.kRememberTip" value="Dieses Fenster mit Ihren eigenen Sperrfeldern, zu anpassenden Modellen und Druckgewichtung öffnen, von Version zu Version behalten. Ohne Haken öffnet es wieder mit den üblichen Einstellungen." edited="false" />
  <constant name="GMP_Calibration.kRemove" value="Entfernen" edited="false" />
  <constant name="GMP_Calibration.kRemoveTip" value="Die ausgewählte Datei oder das Pulver mit allen seinen Dateien aus der Liste nehmen (Entf). Die Dateien selbst bleiben unverändert." edited="false" />
  <constant name="GMP_Calibration.kReset" value="Zurücksetzen" edited="false" />

@@ -541,6 +541,7 @@
  <constant name="GMP_Calibration.kPressureWeight" value="Peso da pressão (0 = somente velocidade, 1 = igual)" edited="false" />
  <constant name="GMP_Calibration.kPtTip" value="Os deslocamentos executam cada arquivo na sua própria temperatura da pólvora. Aplicar aos arquivos de carga grava este valor em todos os arquivos." edited="false" />
  <constant name="GMP_Calibration.kRange" value="Faixa de {0} a {1}" edited="false" />
+ <constant name="GMP_Calibration.kRememberTip" value="Abrir esta janela com suas próprias caixas de travar, modelos a ajustar e peso da pressão, mantidos de uma versão para outra. Desmarcado, ela abre de novo com as configurações de costume." edited="false" />
  <constant name="GMP_Calibration.kRemove" value="Remover" edited="false" />
  <constant name="GMP_Calibration.kRemoveTip" value="Remover da lista o arquivo selecionado, ou a pólvora com todos os seus arquivos (Delete). Os arquivos não são alterados." edited="false" />
  <constant name="GMP_Calibration.kReset" value="Redefinir" edited="false" />

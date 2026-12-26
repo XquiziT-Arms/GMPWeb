@@ -541,6 +541,7 @@
  <constant name="GMP_Calibration.kPressureWeight" value="压力权重（0 = 仅速度，1 = 相同）" edited="false" />
  <constant name="GMP_Calibration.kPtTip" value="偏移量按每个文件各自的火药温度运行。应用到装药文件会将此值写入每个文件。" edited="false" />
  <constant name="GMP_Calibration.kRange" value="范围 {0} 到 {1}" edited="false" />
+ <constant name="GMP_Calibration.kRememberTip" value="以你自己的锁定选项、要拟合的模型和压力权重打开此窗口，并在各版本间保留。不勾选时，会再次以常用设置打开。" edited="false" />
  <constant name="GMP_Calibration.kRemove" value="移除" edited="false" />
  <constant name="GMP_Calibration.kRemoveTip" value="将所选文件或火药及其所有文件从列表中移除 (Delete)。文件不会被更改。" edited="false" />
  <constant name="GMP_Calibration.kReset" value="重置" edited="false" />

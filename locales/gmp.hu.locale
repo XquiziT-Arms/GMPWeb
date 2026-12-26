@@ -541,6 +541,7 @@
  <constant name="GMP_Calibration.kPressureWeight" value="Nyomás súlya (0 = csak sebesség, 1 = egyenlő)" edited="false" />
  <constant name="GMP_Calibration.kPtTip" value="Az eltolások minden fájlt a saját lőporhőmérsékletén futtatnak. Az Alkalmazás a töltetfájlokra ezt az értéket minden fájlba beírja." edited="false" />
  <constant name="GMP_Calibration.kRange" value="Tartomány: {0} - {1}" edited="false" />
+ <constant name="GMP_Calibration.kRememberTip" value="Az ablak megnyitása a saját zárolási jelölőnégyzeteivel, illesztendő modelljeivel és nyomássúlyával, verzióról verzióra megtartva. Bejelölés nélkül ismét a szokásos beállításokkal nyílik meg." edited="false" />
  <constant name="GMP_Calibration.kRemove" value="Eltávolítás" edited="false" />
  <constant name="GMP_Calibration.kRemoveTip" value="A kijelölt fájl, illetve a lőpor az összes fájljával együtt lekerül a listáról (Delete). A fájlok nem változnak." edited="false" />
  <constant name="GMP_Calibration.kReset" value="Visszaállítás" edited="false" />

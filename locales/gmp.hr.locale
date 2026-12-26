@@ -541,6 +541,7 @@
  <constant name="GMP_Calibration.kPressureWeight" value="Težina tlaka (0 = samo brzina, 1 = jednako)" edited="false" />
  <constant name="GMP_Calibration.kPtTip" value="Pomaci pokreću svaku datoteku pri njezinoj vlastitoj temperaturi baruta. Primjena na datoteke punjenja zapisuje ovu vrijednost u svaku datoteku." edited="false" />
  <constant name="GMP_Calibration.kRange" value="Domet {0} do {1}" edited="false" />
+ <constant name="GMP_Calibration.kRememberTip" value="Otvori ovaj prozor s vlastitim okvirima zaključavanja, modelima za prilagodbu i težinom tlaka, zadržanima iz verzije u verziju. Bez kvačice ponovno se otvara s uobičajenim postavkama." edited="false" />
  <constant name="GMP_Calibration.kRemove" value="Ukloni" edited="false" />
  <constant name="GMP_Calibration.kRemoveTip" value="Ukloni odabranu datoteku ili barut sa svim njegovim datotekama s popisa (Delete). Datoteke se ne mijenjaju." edited="false" />
  <constant name="GMP_Calibration.kReset" value="Vrati" edited="false" />

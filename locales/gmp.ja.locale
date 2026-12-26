@@ -541,6 +541,7 @@
  <constant name="GMP_Calibration.kPressureWeight" value="圧力の重み (0 = 速度のみ、1 = 同等)" edited="false" />
  <constant name="GMP_Calibration.kPtTip" value="オフセットは、各ファイルをそれぞれの火薬温度で実行します。ロードファイルに適用すると、この値がすべてのファイルに書き込まれます。" edited="false" />
  <constant name="GMP_Calibration.kRange" value="範囲 {0} から {1}" edited="false" />
+ <constant name="GMP_Calibration.kRememberTip" value="このウィンドウを、自分のロック設定、フィットするモデル、圧力の重みで開きます。バージョンが変わっても保持されます。オフにすると、通常の設定で開きます。" edited="false" />
  <constant name="GMP_Calibration.kRemove" value="削除" edited="false" />
  <constant name="GMP_Calibration.kRemoveTip" value="選択したファイル、または火薬とそのすべてのファイルをリストから外します (Delete)。ファイルは変更されません。" edited="false" />
  <constant name="GMP_Calibration.kReset" value="リセット" edited="false" />

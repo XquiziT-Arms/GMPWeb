@@ -541,6 +541,7 @@
  <constant name="GMP_Calibration.kPressureWeight" value="Tryckvikt (0 = endast hastighet, 1 = lika)" edited="false" />
  <constant name="GMP_Calibration.kPtTip" value="Förskjutningarna kör varje fil vid sin egen krutets temperatur. Använd på laddningsfiler skriver det här värdet i varje fil." edited="false" />
  <constant name="GMP_Calibration.kRange" value="Intervall {0} till {1}" edited="false" />
+ <constant name="GMP_Calibration.kRememberTip" value="Öppna det här fönstret med dina egna låsrutor, modeller att anpassa och tryckvikt, kvar från version till version. Utan bock öppnas det igen med de vanliga inställningarna." edited="false" />
  <constant name="GMP_Calibration.kRemove" value="Ta bort" edited="false" />
  <constant name="GMP_Calibration.kRemoveTip" value="Ta bort den markerade filen, eller krutet med alla dess filer, från listan (Delete). Filerna ändras inte." edited="false" />
  <constant name="GMP_Calibration.kReset" value="Återställ" edited="false" />

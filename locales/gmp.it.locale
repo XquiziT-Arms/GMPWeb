@@ -541,6 +541,7 @@
  <constant name="GMP_Calibration.kPressureWeight" value="Peso della pressione (0 = solo velocità, 1 = uguale)" edited="false" />
  <constant name="GMP_Calibration.kPtTip" value="Gli scostamenti calcolano ogni file alla sua temperatura della polvere. Applica ai file di carico scrive questo valore in ogni file." edited="false" />
  <constant name="GMP_Calibration.kRange" value="Intervallo da {0} a {1}" edited="false" />
+ <constant name="GMP_Calibration.kRememberTip" value="Apri questa finestra con le tue caselle di blocco, i modelli da adattare e il peso della pressione, mantenuti da una versione all’altra. Senza spunta, si apre di nuovo con le impostazioni abituali." edited="false" />
  <constant name="GMP_Calibration.kRemove" value="Togli" edited="false" />
  <constant name="GMP_Calibration.kRemoveTip" value="Togli dall'elenco il file selezionato, o la polvere con tutti i suoi file (Elimina). I file non vengono modificati." edited="false" />
  <constant name="GMP_Calibration.kReset" value="Reimposta" edited="false" />

@@ -541,6 +541,7 @@
  <constant name="GMP_Calibration.kPressureWeight" value="Váha tlaku (0 = iba rýchlosť, 1 = rovnaká)" edited="false" />
  <constant name="GMP_Calibration.kPtTip" value="Posuny spúšťajú každý súbor pri jeho vlastnej teplote prachu. Použitie na súbory náloží zapíše túto hodnotu do každého súboru." edited="false" />
  <constant name="GMP_Calibration.kRange" value="Rozsah {0} až {1}" edited="false" />
+ <constant name="GMP_Calibration.kRememberTip" value="Otvoriť toto okno s vlastnými zámkami, modelmi na fitovanie a váhou tlaku, zachovanými z verzie na verziu. Bez začiarknutia sa otvorí opäť s obvyklým nastavením." edited="false" />
  <constant name="GMP_Calibration.kRemove" value="Odstrániť" edited="false" />
  <constant name="GMP_Calibration.kRemoveTip" value="Odstrániť vybraný súbor alebo prach so všetkými jeho súbormi zo zoznamu (Delete). Súbory sa nezmenia." edited="false" />
  <constant name="GMP_Calibration.kReset" value="Obnoviť" edited="false" />

@@ -541,6 +541,7 @@
  <constant name="GMP_Calibration.kPressureWeight" value="Вес давления (0 = только скорость, 1 = равный)" edited="false" />
  <constant name="GMP_Calibration.kPtTip" value="Смещения считают каждый файл при его собственной температуре пороха. «Применить к файлам навесок» записывает это значение в каждый файл." edited="false" />
  <constant name="GMP_Calibration.kRange" value="Диапазон от {0} до {1}" edited="false" />
+ <constant name="GMP_Calibration.kRememberTip" value="Открывать это окно с вашими отметками фиксации, моделями для подгонки и весом давления, сохраняемыми от версии к версии. Без отметки оно снова открывается с обычными настройками." edited="false" />
  <constant name="GMP_Calibration.kRemove" value="Убрать" edited="false" />
  <constant name="GMP_Calibration.kRemoveTip" value="Убрать выбранный файл или порох со всеми его файлами из списка (Delete). Файлы не изменяются." edited="false" />
  <constant name="GMP_Calibration.kReset" value="Сбросить" edited="false" />

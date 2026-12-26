@@ -541,6 +541,7 @@
  <constant name="GMP_Calibration.kPressureWeight" value="Βάρος πίεσης (0 = μόνο ταχύτητα, 1 = ίσο)" edited="false" />
  <constant name="GMP_Calibration.kPtTip" value="Οι αποκλίσεις εκτελούν κάθε αρχείο στη δική του θερμοκρασία πυρίτιδας. Η εφαρμογή στα αρχεία γόμωσης γράφει αυτή την τιμή σε κάθε αρχείο." edited="false" />
  <constant name="GMP_Calibration.kRange" value="Εύρος {0} έως {1}" edited="false" />
+ <constant name="GMP_Calibration.kRememberTip" value="Άνοιγμα αυτού του παραθύρου με τα δικά σας κουτιά κλειδώματος, τα μοντέλα προς προσαρμογή και το βάρος πίεσης, που διατηρούνται από έκδοση σε έκδοση. Χωρίς σημάδι, ανοίγει πάλι με τις συνήθεις ρυθμίσεις." edited="false" />
  <constant name="GMP_Calibration.kRemove" value="Κατάργηση" edited="false" />
  <constant name="GMP_Calibration.kRemoveTip" value="Αφαίρεση του επιλεγμένου αρχείου ή της πυρίτιδας με όλα τα αρχεία της από τη λίστα (Delete). Τα αρχεία δεν αλλάζουν." edited="false" />
  <constant name="GMP_Calibration.kReset" value="Επαναφορά" edited="false" />

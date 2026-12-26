@@ -541,6 +541,7 @@
  <constant name="GMP_Calibration.kPressureWeight" value="압력 가중치(0 = 속도만, 1 = 동일)" edited="false" />
  <constant name="GMP_Calibration.kPtTip" value="오프셋은 각 파일을 해당 파일의 화약 온도로 실행합니다. 로드 파일에 적용하면 이 값이 모든 파일에 기록됩니다." edited="false" />
  <constant name="GMP_Calibration.kRange" value="거리 {0} ~ {1}" edited="false" />
+ <constant name="GMP_Calibration.kRememberTip" value="이 창을 내 잠금 상자, 피팅할 모델, 압력 가중치로 엽니다. 버전이 바뀌어도 유지됩니다. 선택하지 않으면 다시 기본 설정으로 열립니다." edited="false" />
  <constant name="GMP_Calibration.kRemove" value="제거" edited="false" />
  <constant name="GMP_Calibration.kRemoveTip" value="선택한 파일 또는 화약과 그 모든 파일을 목록에서 제거합니다(Delete). 파일은 변경되지 않습니다." edited="false" />
  <constant name="GMP_Calibration.kReset" value="초기화" edited="false" />

@@ -541,6 +541,7 @@
  <constant name="GMP_Calibration.kPressureWeight" value="Waga ciśnienia (0 = tylko prędkość, 1 = równa)" edited="false" />
  <constant name="GMP_Calibration.kPtTip" value="Przesunięcia liczą każdy plik w jego własnej temperaturze prochu. Zastosuj do plików elaboracji zapisuje tę wartość w każdym pliku." edited="false" />
  <constant name="GMP_Calibration.kRange" value="Zakres od {0} do {1}" edited="false" />
+ <constant name="GMP_Calibration.kRememberTip" value="Otwieraj to okno z własnymi polami blokady, modelami do dopasowania i wagą ciśnienia, zachowanymi z wersji na wersję. Bez zaznaczenia otwiera się znów z ustawieniami domyślnymi." edited="false" />
  <constant name="GMP_Calibration.kRemove" value="Usuń" edited="false" />
  <constant name="GMP_Calibration.kRemoveTip" value="Usuń z listy zaznaczony plik lub proch ze wszystkimi jego plikami (Delete). Pliki nie zostaną zmienione." edited="false" />
  <constant name="GMP_Calibration.kReset" value="Resetuj" edited="false" />

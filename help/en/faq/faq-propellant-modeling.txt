@@ -28,6 +28,7 @@ The tab **Chrono vs Sim** (button **Chrono vs Sim…** on the measurement tab) s
   - The table of offsets shows for every file how far the simulation is from the measurement at each charge. You can switch single charges off.
   - **Options** opens the **Pressure weight** slider. It sets how much the pressures count against the velocities: 0 uses velocities only, 1 counts both equally.
   - A **Lock** keeps a value fixed while the fit changes the others. **Reset** goes back to the original.
+  - The window opens with the usual lock boxes, models to fit and pressure weight. Tick **Remember my settings** at the bottom to open it with your own choices instead, kept from version to version. Untick it to go back to the usual settings.
 
 ==== Save the result ====
 

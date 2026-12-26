@@ -541,6 +541,7 @@
  <constant name="GMP_Calibration.kPressureWeight" value="Trykkvekt (0 = bare hastighet, 1 = lik)" edited="false" />
  <constant name="GMP_Calibration.kPtTip" value="Forskyvningene kjører hver fil ved sin egen krutttemperatur. Bruk på ladefiler skriver denne verdien inn i hver fil." edited="false" />
  <constant name="GMP_Calibration.kRange" value="Avstand {0} til {1}" edited="false" />
+ <constant name="GMP_Calibration.kRememberTip" value="Åpne dette vinduet med dine egne låsebokser, modeller som skal tilpasses og trykkvekt, beholdt fra versjon til versjon. Uten hake åpnes det igjen med de vanlige innstillingene." edited="false" />
  <constant name="GMP_Calibration.kRemove" value="Fjern" edited="false" />
  <constant name="GMP_Calibration.kRemoveTip" value="Ta den valgte filen, eller kruttet med alle filene, bort fra listen (Delete). Filene endres ikke." edited="false" />
  <constant name="GMP_Calibration.kReset" value="Tilbakestill" edited="false" />

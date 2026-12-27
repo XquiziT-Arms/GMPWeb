@@ -194,10 +194,13 @@ GRTMultiPlatform ships with these components, each under its own licence
     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
     SOFTWARE.
 
-  Colour themes: the Tokyo Night and Dracula presets in View > Appearance use the
-    colour values of the Tokyo Night theme for Visual Studio Code (MIT, enkia) and
-    of the Dracula theme (MIT, Dracula Theme). Only the colours are used; no code
-    or files of either theme are included.
+  Colour themes: the Tokyo Night, Dracula, macOS Modern and Winter is Coming
+    presets in View > Appearance use the colour values of the Tokyo Night theme
+    for Visual Studio Code (MIT, enkia), of the Dracula theme (MIT, Dracula
+    Theme), of the macOS Modern theme (MIT, Copyright (c) 2022 David B. Waters)
+    and of the Winter is Coming theme (MIT, Copyright (c) 2015-2017 JohnPapa.net,
+    LLC). Only the colours are used; no code or files of these themes are
+    included.
 
 Other programs in this repository (not shipped with GRTMultiPlatform) also use:
   Avalonia.Controls.DataGrid 12.1.2 - MIT, The AvaloniaUI Project

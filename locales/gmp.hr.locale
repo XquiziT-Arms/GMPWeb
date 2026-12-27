@@ -1038,6 +1038,7 @@
  <constant name="GMP_FileType.kGrtProject" value="Datoteka projektnog prozora programa GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kGrtrace" value="GRTrace datoteka" edited="false" />
  <constant name="GMP_FileType.kHtml" value="HTML stranica" edited="false" />
+ <constant name="GMP_FileType.kLoadAs" value="Punjenje programa GRTMultiPlatform ({0})" edited="false" />
  <constant name="GMP_FileType.kLocale" value="Datoteka lokalizacije programa GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Slike" edited="false" />
  <constant name="GMP_FileType.kPtc" value="PressureTrace II datoteka" edited="false" />
@@ -1132,10 +1133,12 @@
  <constant name="GMP_GunDb.kNameTaken" value="Oružje naziva &quot;{0}&quot; već postoji u bazi podataka. Odaberite drugi naziv." edited="false" />
  <constant name="GMP_GunDb.kNew" value="_Novo…" edited="false" />
  <constant name="GMP_GunDb.kNoMatchUnnamed" value="Nije pronađeno točno podudaranje. Želite li uvesti kao novi unos u bazu podataka?" edited="false" />
+ <constant name="GMP_GunDb.kSameNameOtherValues" value="Oružje &quot;{0}&quot; nalazi se u bazi podataka, ali ovo punjenje ima druge vrijednosti: {1}. Želite li ažurirati spremljeno oružje vrijednostima iz punjenja, dodati ih kao novo oružje ili odabrati oružje iz baze podataka?" edited="false" />
  <constant name="GMP_GunDb.kSave" value="_Spremi promjene" edited="false" />
  <constant name="GMP_GunDb.kSelectFromDb" value="Odaberi iz baze podataka…" edited="false" />
  <constant name="GMP_GunDb.kTitle" value="Baza podataka oružja" edited="false" />
  <constant name="GMP_GunDb.kUnreadable" value="Podaci ovog oružja ne mogu se pročitati." edited="false" />
+ <constant name="GMP_GunDb.kUpdateSaved" value="_Ažuriraj spremljeno oružje" edited="false" />
  <constant name="GMP_Help.kCopyPage" value="_Kopiraj stranicu" edited="false" />
  <constant name="GMP_Help.kCredit" value="GRTMultiPlatform © 2026 XquiziT Arms" edited="false" />
  <constant name="GMP_Help.kOpenFailed" value="Nije bilo moguće otvoriti &quot;{0}&quot;: nijedna aplikacija na ovom računalu ne otvara tu datoteku." edited="false" />

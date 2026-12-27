@@ -1038,6 +1038,7 @@
  <constant name="GMP_FileType.kGrtProject" value="GRTMultiPlatform 项目窗口文件" edited="false" />
  <constant name="GMP_FileType.kGrtrace" value="GRTrace 文件" edited="false" />
  <constant name="GMP_FileType.kHtml" value="HTML 页面" edited="false" />
+ <constant name="GMP_FileType.kLoadAs" value="GRTMultiPlatform 装药 ({0})" edited="false" />
  <constant name="GMP_FileType.kLocale" value="GRTMultiPlatform 本地化文件" edited="false" />
  <constant name="GMP_FileType.kPicture" value="图片" edited="false" />
  <constant name="GMP_FileType.kPtc" value="PressureTrace II 文件" edited="false" />
@@ -1132,10 +1133,12 @@
  <constant name="GMP_GunDb.kNameTaken" value="数据库中已有名为“{0}”的枪支。请选择其他名称。" edited="false" />
  <constant name="GMP_GunDb.kNew" value="新建(_N)…" edited="false" />
  <constant name="GMP_GunDb.kNoMatchUnnamed" value="未找到精确匹配。是否作为新条目导入数据库？" edited="false" />
+ <constant name="GMP_GunDb.kSameNameOtherValues" value="数据库中有枪支“{0}”，但此装药的值不同：{1}。要用装药的值更新已保存的枪支、将其作为新枪支添加，还是从数据库中选择枪支？" edited="false" />
  <constant name="GMP_GunDb.kSave" value="保存更改(_S)" edited="false" />
  <constant name="GMP_GunDb.kSelectFromDb" value="从数据库选择…" edited="false" />
  <constant name="GMP_GunDb.kTitle" value="枪支数据库" edited="false" />
  <constant name="GMP_GunDb.kUnreadable" value="无法读取此枪支的数据。" edited="false" />
+ <constant name="GMP_GunDb.kUpdateSaved" value="更新已保存的枪支(_U)" edited="false" />
  <constant name="GMP_Help.kCopyPage" value="复制页面(_P)" edited="false" />
  <constant name="GMP_Help.kCredit" value="GRTMultiPlatform © 2026 XquiziT Arms" edited="false" />
  <constant name="GMP_Help.kOpenFailed" value="无法打开“{0}”: 此计算机上没有可打开它的应用。" edited="false" />

@@ -1038,6 +1038,7 @@
  <constant name="GMP_FileType.kGrtProject" value="GRTMultiPlatform -projektin ikkunatiedosto" edited="false" />
  <constant name="GMP_FileType.kGrtrace" value="GRTrace-tiedosto" edited="false" />
  <constant name="GMP_FileType.kHtml" value="HTML-sivu" edited="false" />
+ <constant name="GMP_FileType.kLoadAs" value="GRTMultiPlatform -lataus ({0})" edited="false" />
  <constant name="GMP_FileType.kLocale" value="GRTMultiPlatform -lokalisointitiedosto" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Kuvat" edited="false" />
  <constant name="GMP_FileType.kPtc" value="PressureTrace II -tiedosto" edited="false" />
@@ -1132,10 +1133,12 @@
  <constant name="GMP_GunDb.kNameTaken" value="Ase nimeltä &quot;{0}&quot; on jo tietokannassa. Valitse toinen nimi." edited="false" />
  <constant name="GMP_GunDb.kNew" value="_Uusi…" edited="false" />
  <constant name="GMP_GunDb.kNoMatchUnnamed" value="Täsmällistä osumaa ei löytynyt. Haluatko tuoda sen uutena kohteena tietokantaan?" edited="false" />
+ <constant name="GMP_GunDb.kSameNameOtherValues" value="Ase &quot;{0}&quot; on tietokannassa, mutta tässä latauksessa on muita arvoja: {1}. Haluatko päivittää tallennetun aseen latauksen arvoilla, lisätä ne uutena aseena vai valita aseen tietokannasta?" edited="false" />
  <constant name="GMP_GunDb.kSave" value="T_allenna muutokset" edited="false" />
  <constant name="GMP_GunDb.kSelectFromDb" value="Valitse tietokannasta…" edited="false" />
  <constant name="GMP_GunDb.kTitle" value="Asetietokanta" edited="false" />
  <constant name="GMP_GunDb.kUnreadable" value="Tämän aseen tietoja ei voi lukea." edited="false" />
+ <constant name="GMP_GunDb.kUpdateSaved" value="_Päivitä tallennettu ase" edited="false" />
  <constant name="GMP_Help.kCopyPage" value="_Kopioi sivu" edited="false" />
  <constant name="GMP_Help.kCredit" value="GRTMultiPlatform © 2026 XquiziT Arms" edited="false" />
  <constant name="GMP_Help.kOpenFailed" value="Tiedostoa &quot;{0}&quot; ei voitu avata: tässä tietokoneessa ei ole sovellusta, joka avaa sen." edited="false" />

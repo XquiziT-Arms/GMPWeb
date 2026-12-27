@@ -1038,6 +1038,7 @@
  <constant name="GMP_FileType.kGrtProject" value="GRTMultiPlatform-prosjektvindusfil" edited="false" />
  <constant name="GMP_FileType.kGrtrace" value="GRTrace-fil" edited="false" />
  <constant name="GMP_FileType.kHtml" value="HTML-side" edited="false" />
+ <constant name="GMP_FileType.kLoadAs" value="GRTMultiPlatform-lading ({0})" edited="false" />
  <constant name="GMP_FileType.kLocale" value="GRTMultiPlatform-lokaliseringsfil" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Bilder" edited="false" />
  <constant name="GMP_FileType.kPtc" value="PressureTrace II-fil" edited="false" />
@@ -1132,10 +1133,12 @@
  <constant name="GMP_GunDb.kNameTaken" value="Et våpen med navnet «{0}» finnes allerede i databasen. Velg et annet navn." edited="false" />
  <constant name="GMP_GunDb.kNew" value="_Ny…" edited="false" />
  <constant name="GMP_GunDb.kNoMatchUnnamed" value="Fant ingen eksakt treff. Vil du importere som en ny oppføring i databasen?" edited="false" />
+ <constant name="GMP_GunDb.kSameNameOtherValues" value="Våpenet «{0}» finnes i databasen, men denne ladingen har andre verdier: {1}. Vil du oppdatere det lagrede våpenet med verdiene fra ladingen, legge dem til som et nytt våpen eller velge et våpen fra databasen?" edited="false" />
  <constant name="GMP_GunDb.kSave" value="L_agre endringer" edited="false" />
  <constant name="GMP_GunDb.kSelectFromDb" value="Velg fra databasen…" edited="false" />
  <constant name="GMP_GunDb.kTitle" value="Våpendatabase" edited="false" />
  <constant name="GMP_GunDb.kUnreadable" value="Dataene for dette våpenet kan ikke leses." edited="false" />
+ <constant name="GMP_GunDb.kUpdateSaved" value="_Oppdater det lagrede våpenet" edited="false" />
  <constant name="GMP_Help.kCopyPage" value="_Kopier side" edited="false" />
  <constant name="GMP_Help.kCredit" value="GRTMultiPlatform © 2026 XquiziT Arms" edited="false" />
  <constant name="GMP_Help.kOpenFailed" value="Kunne ikke åpne «{0}»: ingen app på denne datamaskinen åpner den." edited="false" />

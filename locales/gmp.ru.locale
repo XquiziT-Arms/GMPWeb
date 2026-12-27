@@ -1038,6 +1038,7 @@
  <constant name="GMP_FileType.kGrtProject" value="Файл окна проекта GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kGrtrace" value="Файл GRTrace" edited="false" />
  <constant name="GMP_FileType.kHtml" value="Страница HTML" edited="false" />
+ <constant name="GMP_FileType.kLoadAs" value="Навеска GRTMultiPlatform ({0})" edited="false" />
  <constant name="GMP_FileType.kLocale" value="Файл локализации GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Изображения" edited="false" />
  <constant name="GMP_FileType.kPtc" value="Файл PressureTrace II" edited="false" />
@@ -1132,10 +1133,12 @@
  <constant name="GMP_GunDb.kNameTaken" value="Оружие с названием &quot;{0}&quot; уже есть в базе. Выберите другое название." edited="false" />
  <constant name="GMP_GunDb.kNew" value="Созд_ать…" edited="false" />
  <constant name="GMP_GunDb.kNoMatchUnnamed" value="Точное совпадение не найдено. Импортировать как новую запись в базу?" edited="false" />
+ <constant name="GMP_GunDb.kSameNameOtherValues" value="Оружие &quot;{0}&quot; есть в базе данных, но в этой навеске другие значения: {1}. Обновить сохранённое оружие значениями из навески, добавить их как новое оружие или выбрать оружие из базы данных?" edited="false" />
  <constant name="GMP_GunDb.kSave" value="_Сохранить изменения" edited="false" />
  <constant name="GMP_GunDb.kSelectFromDb" value="Выбрать из базы данных…" edited="false" />
  <constant name="GMP_GunDb.kTitle" value="База оружия" edited="false" />
  <constant name="GMP_GunDb.kUnreadable" value="Данные этого оружия не удаётся прочитать." edited="false" />
+ <constant name="GMP_GunDb.kUpdateSaved" value="_Обновить сохранённое оружие" edited="false" />
  <constant name="GMP_Help.kCopyPage" value="_Копировать страницу" edited="false" />
  <constant name="GMP_Help.kCredit" value="GRTMultiPlatform © 2026 XquiziT Arms" edited="false" />
  <constant name="GMP_Help.kOpenFailed" value="Не удалось открыть &quot;{0}&quot;: на этом компьютере нет приложения для его открытия." edited="false" />

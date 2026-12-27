@@ -1038,6 +1038,7 @@
  <constant name="GMP_FileType.kGrtProject" value="Súbor projektového okna GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kGrtrace" value="Súbor GRTrace" edited="false" />
  <constant name="GMP_FileType.kHtml" value="Stránka HTML" edited="false" />
+ <constant name="GMP_FileType.kLoadAs" value="Nálož GRTMultiPlatform ({0})" edited="false" />
  <constant name="GMP_FileType.kLocale" value="Lokalizačný súbor GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Obrázky" edited="false" />
  <constant name="GMP_FileType.kPtc" value="Súbor PressureTrace II" edited="false" />
@@ -1132,10 +1133,12 @@
  <constant name="GMP_GunDb.kNameTaken" value="Zbraň s názvom &quot;{0}&quot; už v databáze je. Zvoľte iný názov." edited="false" />
  <constant name="GMP_GunDb.kNew" value="_Nový…" edited="false" />
  <constant name="GMP_GunDb.kNoMatchUnnamed" value="Nenašla sa presná zhoda. Chcete ju importovať ako novú položku do databázy?" edited="false" />
+ <constant name="GMP_GunDb.kSameNameOtherValues" value="Zbraň &quot;{0}&quot; je v databáze, ale táto nálož má iné hodnoty: {1}. Chcete uloženú zbraň aktualizovať hodnotami z nálože, pridať ich ako novú zbraň alebo vybrať zbraň z databázy?" edited="false" />
  <constant name="GMP_GunDb.kSave" value="_Uložiť zmeny" edited="false" />
  <constant name="GMP_GunDb.kSelectFromDb" value="Vybrať z databázy…" edited="false" />
  <constant name="GMP_GunDb.kTitle" value="Databáza zbraní" edited="false" />
  <constant name="GMP_GunDb.kUnreadable" value="Údaje tejto zbrane sa nedajú prečítať." edited="false" />
+ <constant name="GMP_GunDb.kUpdateSaved" value="_Aktualizovať uloženú zbraň" edited="false" />
  <constant name="GMP_Help.kCopyPage" value="_Kopírovať stránku" edited="false" />
  <constant name="GMP_Help.kCredit" value="GRTMultiPlatform © 2026 XquiziT Arms" edited="false" />
  <constant name="GMP_Help.kOpenFailed" value="&quot;{0}&quot; sa nepodarilo otvoriť: v tomto počítači ho neotvára žiadna aplikácia." edited="false" />

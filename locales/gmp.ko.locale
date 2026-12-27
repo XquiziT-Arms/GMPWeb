@@ -1038,6 +1038,7 @@
  <constant name="GMP_FileType.kGrtProject" value="GRTMultiPlatform 프로젝트 창 파일" edited="false" />
  <constant name="GMP_FileType.kGrtrace" value="GRTrace 파일" edited="false" />
  <constant name="GMP_FileType.kHtml" value="HTML 페이지" edited="false" />
+ <constant name="GMP_FileType.kLoadAs" value="GRTMultiPlatform 로드 ({0})" edited="false" />
  <constant name="GMP_FileType.kLocale" value="GRTMultiPlatform 현지화 파일" edited="false" />
  <constant name="GMP_FileType.kPicture" value="이미지" edited="false" />
  <constant name="GMP_FileType.kPtc" value="PressureTrace II 파일" edited="false" />
@@ -1132,10 +1133,12 @@
  <constant name="GMP_GunDb.kNameTaken" value="&quot;{0}&quot;라는 총기가 이미 데이터베이스에 있습니다. 다른 이름을 선택하십시오." edited="false" />
  <constant name="GMP_GunDb.kNew" value="새로 만들기(_N)…" edited="false" />
  <constant name="GMP_GunDb.kNoMatchUnnamed" value="정확히 일치하는 항목을 찾지 못했습니다. 새 항목으로 데이터베이스에 가져오시겠습니까?" edited="false" />
+ <constant name="GMP_GunDb.kSameNameOtherValues" value="&quot;{0}&quot; 총기가 데이터베이스에 있지만 이 로드의 값이 다릅니다: {1}. 저장된 총기를 로드의 값으로 업데이트하거나, 새 총기로 추가하거나, 데이터베이스에서 총기를 선택하시겠습니까?" edited="false" />
  <constant name="GMP_GunDb.kSave" value="변경 내용 저장(_S)" edited="false" />
  <constant name="GMP_GunDb.kSelectFromDb" value="데이터베이스에서 선택…" edited="false" />
  <constant name="GMP_GunDb.kTitle" value="총기 데이터베이스" edited="false" />
  <constant name="GMP_GunDb.kUnreadable" value="이 총기의 데이터를 읽을 수 없습니다." edited="false" />
+ <constant name="GMP_GunDb.kUpdateSaved" value="저장된 총기 업데이트(_U)" edited="false" />
  <constant name="GMP_Help.kCopyPage" value="페이지 복사(_P)" edited="false" />
  <constant name="GMP_Help.kCredit" value="GRTMultiPlatform © 2026 XquiziT Arms" edited="false" />
  <constant name="GMP_Help.kOpenFailed" value="&quot;{0}&quot;을(를) 열 수 없습니다: 이 컴퓨터에 이를 여는 앱이 없습니다." edited="false" />

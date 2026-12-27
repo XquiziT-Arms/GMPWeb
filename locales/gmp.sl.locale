@@ -1038,6 +1038,7 @@
  <constant name="GMP_FileType.kGrtProject" value="Datoteka projektnega okna GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kGrtrace" value="Datoteka GRTrace" edited="false" />
  <constant name="GMP_FileType.kHtml" value="Stran HTML" edited="false" />
+ <constant name="GMP_FileType.kLoadAs" value="Polnitev GRTMultiPlatform ({0})" edited="false" />
  <constant name="GMP_FileType.kLocale" value="Datoteka lokalizacije GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Slike" edited="false" />
  <constant name="GMP_FileType.kPtc" value="Datoteka PressureTrace II" edited="false" />
@@ -1132,10 +1133,12 @@
  <constant name="GMP_GunDb.kNameTaken" value="Orožje z imenom &quot;{0}&quot; je že v zbirki podatkov. Izberite drugo ime." edited="false" />
  <constant name="GMP_GunDb.kNew" value="_Novo…" edited="false" />
  <constant name="GMP_GunDb.kNoMatchUnnamed" value="Natančnega ujemanja ni mogoče najti. Ali ga želite uvoziti kot nov vnos v zbirko podatkov?" edited="false" />
+ <constant name="GMP_GunDb.kSameNameOtherValues" value="Orožje &quot;{0}&quot; je v zbirki podatkov, vendar ima ta polnitev druge vrednosti: {1}. Ali želite shranjeno orožje posodobiti z vrednostmi polnitve, jih dodati kot novo orožje ali izbrati orožje iz zbirke podatkov?" edited="false" />
  <constant name="GMP_GunDb.kSave" value="_Shrani spremembe" edited="false" />
  <constant name="GMP_GunDb.kSelectFromDb" value="Izberi iz zbirke podatkov…" edited="false" />
  <constant name="GMP_GunDb.kTitle" value="Zbirka podatkov o orožju" edited="false" />
  <constant name="GMP_GunDb.kUnreadable" value="Podatkov tega orožja ni mogoče prebrati." edited="false" />
+ <constant name="GMP_GunDb.kUpdateSaved" value="_Posodobi shranjeno orožje" edited="false" />
  <constant name="GMP_Help.kCopyPage" value="_Kopiraj stran" edited="false" />
  <constant name="GMP_Help.kCredit" value="GRTMultiPlatform © 2026 XquiziT Arms" edited="false" />
  <constant name="GMP_Help.kOpenFailed" value="&quot;{0}&quot; ni bilo mogoče odpreti: v tem računalniku ga ne odpre nobena aplikacija." edited="false" />

@@ -1038,6 +1038,7 @@
  <constant name="GMP_FileType.kGrtProject" value="Файл вікон проєкту GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kGrtrace" value="Файл GRTrace" edited="false" />
  <constant name="GMP_FileType.kHtml" value="Сторінка HTML" edited="false" />
+ <constant name="GMP_FileType.kLoadAs" value="Навіска GRTMultiPlatform ({0})" edited="false" />
  <constant name="GMP_FileType.kLocale" value="Файл локалізації GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Зображення" edited="false" />
  <constant name="GMP_FileType.kPtc" value="Файл PressureTrace II" edited="false" />
@@ -1132,10 +1133,12 @@
  <constant name="GMP_GunDb.kNameTaken" value="Зброя з назвою &quot;{0}&quot; уже є в базі даних. Оберіть іншу назву." edited="false" />
  <constant name="GMP_GunDb.kNew" value="_Створити…" edited="false" />
  <constant name="GMP_GunDb.kNoMatchUnnamed" value="Точного збігу не знайдено. Бажаєте імпортувати як новий запис до бази даних?" edited="false" />
+ <constant name="GMP_GunDb.kSameNameOtherValues" value="Зброя &quot;{0}&quot; є в базі даних, але ця навіска має інші значення: {1}. Бажаєте оновити збережену зброю значеннями з навіски, додати їх як нову зброю чи обрати зброю з бази даних?" edited="false" />
  <constant name="GMP_GunDb.kSave" value="_Зберегти зміни" edited="false" />
  <constant name="GMP_GunDb.kSelectFromDb" value="Обрати з бази даних…" edited="false" />
  <constant name="GMP_GunDb.kTitle" value="База зброї" edited="false" />
  <constant name="GMP_GunDb.kUnreadable" value="Дані цієї зброї неможливо прочитати." edited="false" />
+ <constant name="GMP_GunDb.kUpdateSaved" value="_Оновити збережену зброю" edited="false" />
  <constant name="GMP_Help.kCopyPage" value="_Копіювати сторінку" edited="false" />
  <constant name="GMP_Help.kCredit" value="GRTMultiPlatform © 2026 XquiziT Arms" edited="false" />
  <constant name="GMP_Help.kOpenFailed" value="Не вдалося відкрити &quot;{0}&quot;: на цьому комп'ютері немає програми, яка його відкриває." edited="false" />

@@ -1038,6 +1038,7 @@
  <constant name="GMP_FileType.kGrtProject" value="Soubor okna projektu GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kGrtrace" value="Soubor GRTrace" edited="false" />
  <constant name="GMP_FileType.kHtml" value="Stránka HTML" edited="false" />
+ <constant name="GMP_FileType.kLoadAs" value="Náboj GRTMultiPlatform ({0})" edited="false" />
  <constant name="GMP_FileType.kLocale" value="Soubor lokalizace GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Obrázky" edited="false" />
  <constant name="GMP_FileType.kPtc" value="Soubor PressureTrace II" edited="false" />
@@ -1132,10 +1133,12 @@
  <constant name="GMP_GunDb.kNameTaken" value="Zbraň s názvem &quot;{0}&quot; již v databázi je. Zvolte prosím jiný název." edited="false" />
  <constant name="GMP_GunDb.kNew" value="_Nová…" edited="false" />
  <constant name="GMP_GunDb.kNoMatchUnnamed" value="Nenalezena přesná shoda. Chcete importovat jako novou položku do databáze?" edited="false" />
+ <constant name="GMP_GunDb.kSameNameOtherValues" value="Zbraň &quot;{0}&quot; je v databázi, ale tento náboj má jiné hodnoty: {1}. Chcete uloženou zbraň aktualizovat hodnotami z náboje, přidat je jako novou zbraň, nebo zvolit zbraň z databáze?" edited="false" />
  <constant name="GMP_GunDb.kSave" value="_Uložit změny" edited="false" />
  <constant name="GMP_GunDb.kSelectFromDb" value="Zvolit z databáze…" edited="false" />
  <constant name="GMP_GunDb.kTitle" value="Databáze zbraní" edited="false" />
  <constant name="GMP_GunDb.kUnreadable" value="Data této zbraně nelze přečíst." edited="false" />
+ <constant name="GMP_GunDb.kUpdateSaved" value="_Aktualizovat uloženou zbraň" edited="false" />
  <constant name="GMP_Help.kCopyPage" value="_Kopírovat stránku" edited="false" />
  <constant name="GMP_Help.kCredit" value="GRTMultiPlatform © 2026 XquiziT Arms" edited="false" />
  <constant name="GMP_Help.kOpenFailed" value="Nelze otevřít &quot;{0}&quot;: v tomto počítači jej žádná aplikace neotevře." edited="false" />

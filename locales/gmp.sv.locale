@@ -1038,6 +1038,7 @@
  <constant name="GMP_FileType.kGrtProject" value="GRTMultiPlatform-projektfönsterfil" edited="false" />
  <constant name="GMP_FileType.kGrtrace" value="GRTrace-fil" edited="false" />
  <constant name="GMP_FileType.kHtml" value="HTML-sida" edited="false" />
+ <constant name="GMP_FileType.kLoadAs" value="GRTMultiPlatform-laddning ({0})" edited="false" />
  <constant name="GMP_FileType.kLocale" value="GRTMultiPlatform-språkfil" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Bilder" edited="false" />
  <constant name="GMP_FileType.kPtc" value="PressureTrace II-fil" edited="false" />
@@ -1132,10 +1133,12 @@
  <constant name="GMP_GunDb.kNameTaken" value="Ett vapen med namnet &quot;{0}&quot; finns redan i databasen. Välj ett annat namn." edited="false" />
  <constant name="GMP_GunDb.kNew" value="_Ny…" edited="false" />
  <constant name="GMP_GunDb.kNoMatchUnnamed" value="Ingen exakt träff hittades. Vill du importera som en ny post i databasen?" edited="false" />
+ <constant name="GMP_GunDb.kSameNameOtherValues" value="Vapnet &quot;{0}&quot; finns i databasen, men den här laddningen har andra värden: {1}. Vill du uppdatera det sparade vapnet med laddningens värden, lägga till dem som ett nytt vapen eller välja ett vapen från databasen?" edited="false" />
  <constant name="GMP_GunDb.kSave" value="_Spara ändringar" edited="false" />
  <constant name="GMP_GunDb.kSelectFromDb" value="Välj från databasen…" edited="false" />
  <constant name="GMP_GunDb.kTitle" value="Vapendatabas" edited="false" />
  <constant name="GMP_GunDb.kUnreadable" value="Det här vapnets data kan inte läsas." edited="false" />
+ <constant name="GMP_GunDb.kUpdateSaved" value="_Uppdatera det sparade vapnet" edited="false" />
  <constant name="GMP_Help.kCopyPage" value="_Kopiera sida" edited="false" />
  <constant name="GMP_Help.kCredit" value="GRTMultiPlatform © 2026 XquiziT Arms" edited="false" />
  <constant name="GMP_Help.kOpenFailed" value="Kunde inte öppna &quot;{0}&quot;: ingen app på den här datorn öppnar den." edited="false" />

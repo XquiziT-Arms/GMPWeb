@@ -1038,6 +1038,7 @@
  <constant name="GMP_FileType.kGrtProject" value="GRTMultiPlatform projektablak-fájl" edited="false" />
  <constant name="GMP_FileType.kGrtrace" value="GRTrace-fájl" edited="false" />
  <constant name="GMP_FileType.kHtml" value="HTML-oldal" edited="false" />
+ <constant name="GMP_FileType.kLoadAs" value="GRTMultiPlatform töltet ({0})" edited="false" />
  <constant name="GMP_FileType.kLocale" value="GRTMultiPlatform lokalizációs fájl" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Képek" edited="false" />
  <constant name="GMP_FileType.kPtc" value="PressureTrace II-fájl" edited="false" />
@@ -1132,10 +1133,12 @@
  <constant name="GMP_GunDb.kNameTaken" value="A(z) &quot;{0}&quot; nevű fegyver már szerepel az adatbázisban. Válasszon másik nevet." edited="false" />
  <constant name="GMP_GunDb.kNew" value="_Új…" edited="false" />
  <constant name="GMP_GunDb.kNoMatchUnnamed" value="Nem található pontos egyezés. Importálja új bejegyzésként az adatbázisba?" edited="false" />
+ <constant name="GMP_GunDb.kSameNameOtherValues" value="A(z) &quot;{0}&quot; fegyver szerepel az adatbázisban, de ennek a töltetnek más értékei vannak: {1}. Frissíti a mentett fegyvert a töltet értékeivel, hozzáadja őket új fegyverként, vagy választ egy fegyvert az adatbázisból?" edited="false" />
  <constant name="GMP_GunDb.kSave" value="_Változások mentése" edited="false" />
  <constant name="GMP_GunDb.kSelectFromDb" value="Választás az adatbázisból…" edited="false" />
  <constant name="GMP_GunDb.kTitle" value="Fegyveradatbázis" edited="false" />
  <constant name="GMP_GunDb.kUnreadable" value="Ennek a fegyvernek az adatai nem olvashatók." edited="false" />
+ <constant name="GMP_GunDb.kUpdateSaved" value="A mentett fegyver _frissítése" edited="false" />
  <constant name="GMP_Help.kCopyPage" value="_Oldal másolása" edited="false" />
  <constant name="GMP_Help.kCredit" value="GRTMultiPlatform © 2026 XquiziT Arms" edited="false" />
  <constant name="GMP_Help.kOpenFailed" value="A(z) &quot;{0}&quot; nem nyitható meg: nincs olyan alkalmazás ezen a számítógépen, amely megnyitná." edited="false" />

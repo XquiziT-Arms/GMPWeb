@@ -1038,6 +1038,7 @@
  <constant name="GMP_FileType.kGrtProject" value="Αρχείο παραθύρου έργου GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kGrtrace" value="Αρχείο GRTrace" edited="false" />
  <constant name="GMP_FileType.kHtml" value="Σελίδα HTML" edited="false" />
+ <constant name="GMP_FileType.kLoadAs" value="Γόμωση GRTMultiPlatform ({0})" edited="false" />
  <constant name="GMP_FileType.kLocale" value="Αρχείο τοπικοποίησης GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Εικόνες" edited="false" />
  <constant name="GMP_FileType.kPtc" value="Αρχείο PressureTrace II" edited="false" />
@@ -1132,10 +1133,12 @@
  <constant name="GMP_GunDb.kNameTaken" value="Ένα όπλο με το όνομα &quot;{0}&quot; υπάρχει ήδη στη βάση δεδομένων. Επιλέξτε άλλο όνομα." edited="false" />
  <constant name="GMP_GunDb.kNew" value="_Νέο…" edited="false" />
  <constant name="GMP_GunDb.kNoMatchUnnamed" value="Δεν βρέθηκε ακριβής αντιστοιχία. Θέλετε να την εισαγάγετε ως νέα εγγραφή στη βάση δεδομένων?" edited="false" />
+ <constant name="GMP_GunDb.kSameNameOtherValues" value="Το όπλο &quot;{0}&quot; υπάρχει στη βάση δεδομένων, αλλά αυτή η γόμωση έχει άλλες τιμές: {1}. Θέλετε να ενημερώσετε το αποθηκευμένο όπλο με τις τιμές της γόμωσης, να τις προσθέσετε ως νέο όπλο ή να επιλέξετε ένα όπλο από τη βάση δεδομένων?" edited="false" />
  <constant name="GMP_GunDb.kSave" value="_Αποθήκευση αλλαγών" edited="false" />
  <constant name="GMP_GunDb.kSelectFromDb" value="Επιλογή από τη βάση δεδομένων…" edited="false" />
  <constant name="GMP_GunDb.kTitle" value="Βάση δεδομένων όπλων" edited="false" />
  <constant name="GMP_GunDb.kUnreadable" value="Τα δεδομένα αυτού του όπλου δεν μπορούν να διαβαστούν." edited="false" />
+ <constant name="GMP_GunDb.kUpdateSaved" value="_Ενημέρωση του αποθηκευμένου όπλου" edited="false" />
  <constant name="GMP_Help.kCopyPage" value="_Αντιγραφή σελίδας" edited="false" />
  <constant name="GMP_Help.kCredit" value="GRTMultiPlatform © 2026 XquiziT Arms" edited="false" />
  <constant name="GMP_Help.kOpenFailed" value="Δεν ήταν δυνατό το άνοιγμα του &quot;{0}&quot;: καμία εφαρμογή σε αυτόν τον υπολογιστή δεν το ανοίγει." edited="false" />

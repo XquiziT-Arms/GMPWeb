@@ -1038,6 +1038,7 @@
  <constant name="GMP_FileType.kGrtProject" value="GRTMultiPlatform projekvenster-lêer" edited="false" />
  <constant name="GMP_FileType.kGrtrace" value="GRTrace Lêer" edited="false" />
  <constant name="GMP_FileType.kHtml" value="HTML bladsy" edited="false" />
+ <constant name="GMP_FileType.kLoadAs" value="GRTMultiPlatform lading ({0})" edited="false" />
  <constant name="GMP_FileType.kLocale" value="GRTMultiPlatform Lokalisering Lêer" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Prente" edited="false" />
  <constant name="GMP_FileType.kPtc" value="PressureTrace II Lêer" edited="false" />
@@ -1132,10 +1133,12 @@
  <constant name="GMP_GunDb.kNameTaken" value="'n Geweer met die naam &quot;{0}&quot; is reeds in die databasis. Kies asseblief 'n ander naam." edited="false" />
  <constant name="GMP_GunDb.kNew" value="_Nuut…" edited="false" />
  <constant name="GMP_GunDb.kNoMatchUnnamed" value="Geen presiese ooreenkoms gevind nie. Wil jy as 'n nuwe inskrywing in die databasis invoer?" edited="false" />
+ <constant name="GMP_GunDb.kSameNameOtherValues" value="Die geweer &quot;{0}&quot; is in die databasis, maar hierdie lading het ander waardes: {1}. Wil jy die gestoorde geweer met die lading se waardes opdateer, dit as 'n nuwe geweer byvoeg, of 'n geweer uit die databasis kies?" edited="false" />
  <constant name="GMP_GunDb.kSave" value="_Stoor veranderinge" edited="false" />
  <constant name="GMP_GunDb.kSelectFromDb" value="Kies uit databasis…" edited="false" />
  <constant name="GMP_GunDb.kTitle" value="Geweerdatabasis" edited="false" />
  <constant name="GMP_GunDb.kUnreadable" value="Hierdie geweer se data kan nie gelees word nie." edited="false" />
+ <constant name="GMP_GunDb.kUpdateSaved" value="Dateer die gestoorde geweer _op" edited="false" />
  <constant name="GMP_Help.kCopyPage" value="_Kopieer bladsy" edited="false" />
  <constant name="GMP_Help.kCredit" value="GRTMultiPlatform © 2026 XquiziT Arms" edited="false" />
  <constant name="GMP_Help.kOpenFailed" value="Kon nie &quot;{0}&quot; oopmaak nie: geen toepassing op hierdie rekenaar maak dit oop nie." edited="false" />

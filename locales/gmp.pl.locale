@@ -1038,6 +1038,7 @@
  <constant name="GMP_FileType.kGrtProject" value="Plik okna projektu GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kGrtrace" value="Plik GRTrace" edited="false" />
  <constant name="GMP_FileType.kHtml" value="Strona HTML" edited="false" />
+ <constant name="GMP_FileType.kLoadAs" value="Elaboracja GRTMultiPlatform ({0})" edited="false" />
  <constant name="GMP_FileType.kLocale" value="Plik lokalizacji GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Obrazy" edited="false" />
  <constant name="GMP_FileType.kPtc" value="Plik PressureTrace II" edited="false" />
@@ -1132,10 +1133,12 @@
  <constant name="GMP_GunDb.kNameTaken" value="Broń o nazwie „{0}” jest już w bazie danych. Wybierz inną nazwę." edited="false" />
  <constant name="GMP_GunDb.kNew" value="_Nowa…" edited="false" />
  <constant name="GMP_GunDb.kNoMatchUnnamed" value="Nie znaleziono dokładnego dopasowania. Czy zaimportować jako nowy wpis do bazy danych?" edited="false" />
+ <constant name="GMP_GunDb.kSameNameOtherValues" value="Broń „{0}” jest w bazie danych, ale ta elaboracja ma inne wartości: {1}. Czy chcesz zaktualizować zapisaną broń wartościami z elaboracji, dodać je jako nową broń, czy wybrać broń z bazy danych?" edited="false" />
  <constant name="GMP_GunDb.kSave" value="_Zapisz zmiany" edited="false" />
  <constant name="GMP_GunDb.kSelectFromDb" value="Wybierz z bazy…" edited="false" />
  <constant name="GMP_GunDb.kTitle" value="Baza broni" edited="false" />
  <constant name="GMP_GunDb.kUnreadable" value="Nie można odczytać danych tej broni." edited="false" />
+ <constant name="GMP_GunDb.kUpdateSaved" value="_Zaktualizuj zapisaną broń" edited="false" />
  <constant name="GMP_Help.kCopyPage" value="_Kopiuj stronę" edited="false" />
  <constant name="GMP_Help.kCredit" value="GRTMultiPlatform © 2026 XquiziT Arms" edited="false" />
  <constant name="GMP_Help.kOpenFailed" value="Nie można otworzyć „{0}”: żadna aplikacja na tym komputerze go nie otwiera." edited="false" />

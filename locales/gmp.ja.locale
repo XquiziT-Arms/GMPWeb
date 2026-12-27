@@ -1038,6 +1038,7 @@
  <constant name="GMP_FileType.kGrtProject" value="GRTMultiPlatform プロジェクトウィンドウファイル" edited="false" />
  <constant name="GMP_FileType.kGrtrace" value="GRTrace ファイル" edited="false" />
  <constant name="GMP_FileType.kHtml" value="HTML ページ" edited="false" />
+ <constant name="GMP_FileType.kLoadAs" value="GRTMultiPlatform ロード ({0})" edited="false" />
  <constant name="GMP_FileType.kLocale" value="GRTMultiPlatform ローカライズファイル" edited="false" />
  <constant name="GMP_FileType.kPicture" value="画像" edited="false" />
  <constant name="GMP_FileType.kPtc" value="PressureTrace II ファイル" edited="false" />
@@ -1132,10 +1133,12 @@
  <constant name="GMP_GunDb.kNameTaken" value="「{0}」という名前の銃は既にデータベースにあります。別の名前を選択してください。" edited="false" />
  <constant name="GMP_GunDb.kNew" value="新規作成(_N)…" edited="false" />
  <constant name="GMP_GunDb.kNoMatchUnnamed" value="完全に一致するものは見つかりませんでした。新しいエントリとしてデータベースにインポートしますか?" edited="false" />
+ <constant name="GMP_GunDb.kSameNameOtherValues" value="銃「{0}」はデータベースにありますが、このロードには異なる値があります: {1}。保存済みの銃をロードの値で更新しますか、新しい銃として追加しますか、それともデータベースから銃を選択しますか?" edited="false" />
  <constant name="GMP_GunDb.kSave" value="変更を保存(_S)" edited="false" />
  <constant name="GMP_GunDb.kSelectFromDb" value="データベースから選択…" edited="false" />
  <constant name="GMP_GunDb.kTitle" value="銃データベース" edited="false" />
  <constant name="GMP_GunDb.kUnreadable" value="この銃のデータを読み取れません。" edited="false" />
+ <constant name="GMP_GunDb.kUpdateSaved" value="保存済みの銃を更新(_U)" edited="false" />
  <constant name="GMP_Help.kCopyPage" value="ページをコピー(_P)" edited="false" />
  <constant name="GMP_Help.kCredit" value="GRTMultiPlatform © 2026 XquiziT Arms" edited="false" />
  <constant name="GMP_Help.kOpenFailed" value="「{0}」を開けませんでした。このコンピューターには、それを開くアプリがありません。" edited="false" />

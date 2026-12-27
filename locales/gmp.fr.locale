@@ -1038,6 +1038,7 @@
  <constant name="GMP_FileType.kGrtProject" value="Fichier de fenêtre de projet GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kGrtrace" value="Fichier GRTrace" edited="false" />
  <constant name="GMP_FileType.kHtml" value="Page HTML" edited="false" />
+ <constant name="GMP_FileType.kLoadAs" value="Charge GRTMultiPlatform ({0})" edited="false" />
  <constant name="GMP_FileType.kLocale" value="Fichier de localisation GRTMultiPlatform" edited="false" />
  <constant name="GMP_FileType.kPicture" value="Images" edited="false" />
  <constant name="GMP_FileType.kPtc" value="Fichier PressureTrace II" edited="false" />
@@ -1132,10 +1133,12 @@
  <constant name="GMP_GunDb.kNameTaken" value="Une arme nommée « {0} » existe déjà dans la base de données. Veuillez choisir un autre nom." edited="false" />
  <constant name="GMP_GunDb.kNew" value="_Nouveau…" edited="false" />
  <constant name="GMP_GunDb.kNoMatchUnnamed" value="Aucune correspondance exacte trouvée. Voulez-vous l'importer comme nouvelle entrée dans la base de données ?" edited="false" />
+ <constant name="GMP_GunDb.kSameNameOtherValues" value="L'arme « {0} » est dans la base de données, mais cette charge a d'autres valeurs : {1}. Voulez-vous mettre à jour l'arme enregistrée avec les valeurs de la charge, les ajouter comme nouvelle arme ou choisir une arme dans la base de données ?" edited="false" />
  <constant name="GMP_GunDb.kSave" value="Enregi_strer les modifications" edited="false" />
  <constant name="GMP_GunDb.kSelectFromDb" value="Choisir dans la base de données…" edited="false" />
  <constant name="GMP_GunDb.kTitle" value="Base de données des armes" edited="false" />
  <constant name="GMP_GunDb.kUnreadable" value="Les données de cette arme sont illisibles." edited="false" />
+ <constant name="GMP_GunDb.kUpdateSaved" value="_Mettre à jour l'arme enregistrée" edited="false" />
  <constant name="GMP_Help.kCopyPage" value="_Copier la page" edited="false" />
  <constant name="GMP_Help.kCredit" value="GRTMultiPlatform © 2026 XquiziT Arms" edited="false" />
  <constant name="GMP_Help.kOpenFailed" value="Impossible d'ouvrir « {0} » : aucune application de cet ordinateur ne l'ouvre." edited="false" />

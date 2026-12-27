@@ -183,7 +183,9 @@ public static class ShotGroupTab
 
     /// <summary>GMP 1.1.45 (ShotGroupView.Keep / Fit): the page's view of the tab's picture, "zoom:x:y:width:height"
     /// (screen pixels per picture pixel, the picture's top left in the field, the field's size), into the view model;
-    /// anything else (Fit) clears it. A display setting: a locked load keeps it too, and it is no undo step.</summary>
+    /// anything else (Fit) clears it. GMP 1.1.46: through ShotGroupViewModel.KeepView as the user's zoom, pan or
+    /// Fit, so ShotGroupTabViewModel saves it with the load (no undo step, the load marked changed; a locked load keeps
+    /// it on screen only) and the tab opens with it after the load is saved, closed and opened again.</summary>
     static void SetView(ShotGroupViewModel vm, string? text)
     {
         var a = (text ?? "").Split(':');
@@ -192,7 +194,7 @@ public static class ShotGroupTab
         for (var i = 0; ok && i < 5; i++) ok = double.TryParse(a[i], NumberStyles.Float, Inv, out d[i]);
         ShotGroupFieldView? v = ok && vm.Sheet.Picture is { } p
             ? new(Math.Clamp(d[0], 0.01, 40), d[1], d[2], d[3], d[4], p.Width, p.Height) : null;
-        vm.FieldView = v != null && v.Fits(vm.Sheet.Picture) ? v : null;
+        vm.KeepView(v != null && v.Fits(vm.Sheet.Picture) ? v : null, byUser: true);
     }
 
     /// <summary>GMP's error box of a failed save, taken off the notices so it answers the request instead.</summary>

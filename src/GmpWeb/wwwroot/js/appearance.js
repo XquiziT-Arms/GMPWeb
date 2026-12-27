@@ -43,7 +43,8 @@
   }
 
   // the colours in use changed (another preset applied, the applied one edited): a user preset brings its own
-  // lightness, the shipped ones follow the page's theme; the server-drawn pictures are fetched again
+  // lightness (a.user: also the shipped themes past Default / Default Dark), those two follow the page's theme; the
+  // server-drawn pictures are fetched again
   let lastLook = null;
   function applied(a) {
     if (a.look === lastLook) return;

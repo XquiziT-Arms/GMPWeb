@@ -230,14 +230,20 @@ public sealed class AppState : IDisposable
         Prefs.Save();
     }
 
-    /// <summary>The colours the server's pictures paint with: the active user preset, or for a shipped one the page's own
-    /// light / dark choice (<paramref name="theme"/> is "dark" or anything else).</summary>
+    /// <summary>The colours the server's pictures paint with: the active preset's own (a user preset or one of GMP 1.1.47's
+    /// extra shipped themes, Gordon's Classic and Amber Dark, as GMP's PresetColours.Of), or for Default / DefaultDark the
+    /// page's own light / dark choice (<paramref name="theme"/> is "dark" or anything else).</summary>
     public PresetColours Colours(string? theme)
     {
         var p = Presets.Current;
-        if (!Presets.IsShipped(p.Id)) return PresetColours.Of(p);
+        if (!FollowsPageTheme(p)) return PresetColours.Of(p);
         return theme == "dark" ? PresetColours.DefaultDark : PresetColours.Default;
     }
+
+    /// <summary>Default and DefaultDark: the shipped pair the page's own light / dark switch chooses between. Every other
+    /// preset (the user's, the extra shipped themes) brings its own colours and lightness.</summary>
+    public bool FollowsPageTheme(ColorPreset p) =>
+        Presets.IsShipped(p.Id) && (p.Name == PresetColours.DefaultName || p.Name == PresetColours.DefaultDarkName);
 
     /// <summary>What GMP keeps in its session file: the Extras tools' last inputs and the chosen result values.</summary>
     public WebPrefs Prefs { get; }

@@ -1,3 +1,3 @@
-GRTMultiPlatform 1.1.46 build 4549
+GRTMultiPlatform 1.1.48 build 4553
 ======
-- Fixed: a load's **Shot group** tab now opens as you left it after you save, close and open the load again: the same zoom and position, so the pictures, the statistics box and notes keep their size on screen instead of growing and moving off the edge. Your zoom is saved with the load; a picture you never zoomed, or a load from Gordon's Reloading Tool, still opens fitted (#24, reported by Charlie)
+- Fixed: the **Gordon's Classic** colour theme now looks like Gordon's Reloading Tool: dark slate panels and lists, its soft red, violet and teal diagram lines, its Pmax bands, and its salmon and green labels (it was a light theme) (#25)

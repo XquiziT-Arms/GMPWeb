@@ -27,11 +27,12 @@ public static class Appearance
         api.MapPost("/appearance/upload", (IFormFile file, [FromForm] string? name) => editor.UploadAsync(file, name)).DisableAntiforgery();
     }
 
-    /// <summary>The preset in use: the page's theme follows a user preset's lightness.</summary>
+    /// <summary>The preset in use: the page's theme follows the lightness of a preset with its own colours (a user preset,
+    /// or a shipped theme past Default / DefaultDark: Gordon's Classic, Amber Dark, GMP 1.1.47).</summary>
     internal static object Active(AppState st)
     {
         var p = st.Presets.Current;
-        return new { name = p.Name, user = !st.Presets.IsShipped(p.Id), light = PresetColours.IsLight(p), look = st.Look };
+        return new { name = p.Name, user = !st.FollowsPageTheme(p), light = PresetColours.IsLight(p), look = st.Look };
     }
 
     /// <summary>GMP's AppLook brushes the page's own stylesheet stands for: PresetChrome's key, the page's CSS variable.</summary>

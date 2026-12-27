@@ -687,6 +687,7 @@ dialog.tool.wide:has(.tgroup.csynth) { width: min(1200px, calc(100vw - 32px)); }
 .tnote.warn { color: var(--orange-text); }
 .tnote.dim { color: var(--muted); }
 .tnote.good { color: var(--good); }
+.tnote.strong { font-weight: 600; }   /* GMP 1.1.55: the Ballistic calculator's load header (SemiBold) */
 .tnote.verdict { font-weight: 600; }   /* the OBT Auto Fit's verdict: SemiBold in GrtGood / GrtDanger */
 /* GMP 0.1.292's Edit database bar (#193): GrtDanger (#F07272) with bold black text, in the main window under the toolbar
    (#dbedit, its Turn off button at the right) and in the database windows over the tabs (.tnote.dbedit) */

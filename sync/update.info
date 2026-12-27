@@ -1,3 +1,4 @@
-GRTMultiPlatform 1.1.50 build 4559
+GRTMultiPlatform 1.1.51 build 4561
 ======
-- New: two more dark colour themes in **View ▸ Appearance**: **macOS Modern** (the warm greys of a Mac with its blue accent) and **Winter is Coming** (deep winter navy with icy blue, green and violet). Pick one, press Apply; both colour the window, tabs and scroll bars. A preset of your own that already had one of these names keeps its colours as "Name (2)"
+- Fixed: **Save as** can save a load as **.gmpload** as well as .grtload. The file type list now has one entry for each (on a Mac, the File format menu), and the load's own extension comes first (#26, reported by George (ZA))
+- Fixed: opening the **Gun Database** from a load whose gun name is already saved, but with other values, asked "No exact match" and then refused the name when you added it. It now says which values differ (for example Barrel length) and offers **Update the saved gun**, which opens the gun's editor with the load's values and saves over it; Add to database and Choose from database… are still there (#27, reported by George (ZA))

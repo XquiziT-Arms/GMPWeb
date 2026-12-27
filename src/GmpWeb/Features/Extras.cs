@@ -682,6 +682,9 @@ sealed class BallisticTool : ITool
     {
         const string bullet = "bullet", rifle = "rifle", cond = "cond", corr = "corr";
         var rows = new List<ToolRow>();
+        // GMP 1.1.55: which load this is for (name: cartridge · bullet · powder (lot) charge), SemiBold at the top;
+        // Copy table and Export CSV put it above the table through GMP's own TableText
+        rows.Add(ToolRow.Note(_vm.LoadHeader, "strong"));
         if (_vm.HasModelLabel) rows.Add(ToolRow.Note(_vm.ModelLabel, "dim"));
         rows.Add(ToolRow.Note(_vm.FileName, "dim"));
         rows.Add(ToolRow.Heading(Extras.S("Ballistic_Bullet")));

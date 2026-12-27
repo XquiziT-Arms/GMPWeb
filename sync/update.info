@@ -1,3 +1,3 @@
-GRTMultiPlatform 1.1.54 build 4578
+GRTMultiPlatform 1.1.55 build 4583
 ======
-- Fixed: with several **Shot Group** tabs in a load whose pictures are the same size, zooming or moving the picture on one tab zoomed and moved it on the others too. Each tab now keeps its own zoom and position (#34, reported by Scotty-B)
+- New: the **Ballistic calculator** now shows which load it is for at the top: the load's name, cartridge, bullet, powder (lot) and charge (the ladder box's charge when opened on one). **Copy table** and **Export CSV** put the same line and the summary above the table, so tables and screenshots of several loads can be told apart (FR-28, suggested by Buck Silverado)

@@ -351,7 +351,7 @@
   };
   const icon = kind => sv("svg", { viewBox: "0 0 24 24", class: "ticon", "aria-hidden": "true" }, sv("path", { d: ICONS[kind] || ICONS.placeholder, "fill-rule": "evenodd" }));
   // actions that leave the results as they are: no dimmed "working" look while they are out
-  const QUIET = new Set(["select", "move", "add", "close", "title", "report", "note", "toggle", "showshots", "showsummary", "toggleall", "collapseall", "expandall", "chartmode", "chartfocus"]);
+  const QUIET = new Set(["select", "move", "add", "close", "title", "report", "note", "toggle", "showshots", "showsummary", "toggleall", "collapseall", "expandall", "chartmode", "chartfocus", "sgview"]);
   const tab = (action, body, predict) => change("tab", { action, ...body }, { recalc: !QUIET.has(action), predict });
 
   // The strip's guesses (GMP.change's predict), drawn at once and over each render until the answer is shown: they change
@@ -868,6 +868,7 @@
     const onDo = (action, data) => {
       if (action === "undo") return;   // Ctrl+Z on the page is the load's undo already (app.js)
       if (action === "loadpic") return upload(data);
+      if (action === "view") return sg("sgview", { text: data }).catch(() => {});   // GMP 1.1.45: the kept zoom / pan (js/shotgroups.js)
       if (action === "editnoteat") return sg("sgdo", { field: action, text: String(data) });
       return sg("sgdo", { field: action });
     };

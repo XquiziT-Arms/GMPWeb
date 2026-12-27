@@ -154,7 +154,45 @@ public static class ShotGroupTab
     {
         if (id is not (>= 1 and var tabId) || Find(s, tabId) is not { } sg || sg.Calc.Sheet.Picture is not { Width: >= 1, Height: >= 1 } pic) return null;
         var href = $"/api/s/{s.Id}/shotgroup/{sg.Id}/picture?v={PictureBytes.Stamp(pic.Data)}";
-        return ShotGroupsTool.Svg(sg.Calc, href);
+        // GMP 1.1.45 (ShotGroupPrint.Native): the tab's view as last shown (its zoom and position, the field's size),
+        // else the whole picture
+        return WithView(ShotGroupsTool.Svg(sg.Calc, href), sg.Calc, report: true);
+    }
+
+    /// <summary>GMP 1.1.45: the field's kept view (ShotGroupViewModel.FieldView) as the part of the picture it
+    /// showed, in picture pixels, and the field's size; null when there is none for this picture (fitted).</summary>
+    static (double X, double Y, double W, double H, double FieldW, double FieldH)? ViewBox(ShotGroupViewModel vm) =>
+        vm.FieldView is { } v && v.Fits(vm.Sheet.Picture)
+            ? (-v.X / v.Zoom, -v.Y / v.Zoom, v.Width / v.Zoom, v.Height / v.Zoom, v.Width, v.Height) : null;
+
+    /// <summary>The target SVG with the kept view: on the tab a data-view="x y w h" the page opens the picture at
+    /// (js/shotgroups.js); in the report the SVG's own view box and size, so it prints the part of the picture the
+    /// field showed at the field's size (GMP's ShotGroupPrint clips to the field).</summary>
+    static string WithView(string svg, ShotGroupViewModel vm, bool report)
+    {
+        if (ViewBox(vm) is not { } b || vm.Sheet.Picture is not { } pic) return svg;
+        string G(double v) => v.ToString("0.###", Inv);
+        var whole = $"viewBox=\"0 0 {pic.Width} {pic.Height}\" width=\"{pic.Width}\" height=\"{pic.Height}\"";
+        var at = svg.IndexOf(whole, StringComparison.Ordinal);
+        if (at < 0) return svg;
+        var repl = report
+            ? $"viewBox=\"{G(b.X)} {G(b.Y)} {G(b.W)} {G(b.H)}\" width=\"{G(b.FieldW)}\" height=\"{G(b.FieldH)}\""
+            : $"{whole} data-view=\"{G(b.X)} {G(b.Y)} {G(b.W)} {G(b.H)}\"";
+        return svg[..at] + repl + svg[(at + whole.Length)..];
+    }
+
+    /// <summary>GMP 1.1.45 (ShotGroupView.Keep / Fit): the page's view of the tab's picture, "zoom:x:y:width:height"
+    /// (screen pixels per picture pixel, the picture's top left in the field, the field's size), into the view model;
+    /// anything else (Fit) clears it. A display setting: a locked load keeps it too, and it is no undo step.</summary>
+    static void SetView(ShotGroupViewModel vm, string? text)
+    {
+        var a = (text ?? "").Split(':');
+        double[] d = new double[5];
+        var ok = a.Length == 5;
+        for (var i = 0; ok && i < 5; i++) ok = double.TryParse(a[i], NumberStyles.Float, Inv, out d[i]);
+        ShotGroupFieldView? v = ok && vm.Sheet.Picture is { } p
+            ? new(Math.Clamp(d[0], 0.01, 40), d[1], d[2], d[3], d[4], p.Width, p.Height) : null;
+        vm.FieldView = v != null && v.Fits(vm.Sheet.Picture) ? v : null;
     }
 
     /// <summary>GMP's error box of a failed save, taken off the notices so it answers the request instead.</summary>
@@ -192,7 +230,7 @@ public static class ShotGroupTab
             rows = new[]
             {
                 ToolRow.Panel(ShotGroupsTool.PanelRows(vm), "shotgroups:sg"),
-                ToolRow.Panel([ToolRow.Svg(ShotGroupsTool.HintBar(vm) + ShotGroupsTool.Svg(vm, href), "pic")], "shotgroups:sg"),
+                ToolRow.Panel([ToolRow.Svg(ShotGroupsTool.HintBar(vm) + WithView(ShotGroupsTool.Svg(vm, href), vm, report: false), "pic")], "shotgroups:sg"),
             },
             note = n.Note is { } note ? new { title = S("Sg_EditNote"), rows = ShotGroupsTool.NoteRows(note, n.Pragmas, n.Pragma) } : null,
             menu = Menu(sg),
@@ -230,7 +268,7 @@ public static class ShotGroupTab
 
     /// <summary>sgset = a panel input or the target's pointer message (Field = the row's key, Text / Row = choice /
     /// On = checked); sgdo = a button or menu item by key (Field; Text = a note index, Item = a gallery picture, On =
-    /// the Delete question's answer); sgmenu = before the menu shows (Text = "width:height:zoom" of the view);
+    /// the Delete question's answer); sgmenu = before the menu shows (Text = "width:height:zoom" of the view); sgview = the page's zoom / pan (SetView);
     /// sgnset / sgndo = the Edit Note window's inputs and its OK / Cancel / Insert pragma.</summary>
     internal static IResult? Tab(LoadSession s, ShotGroupTabViewModel sg, Drawing.TabRequest r, out Task? pending)
     {
@@ -255,6 +293,9 @@ public static class ShotGroupTab
                     else sg.MenuOpening();
                     return null;
                 }
+                case "sgview":
+                    SetView(sg.Calc, r.Text);
+                    return null;
                 case "sgnset":
                     if (n.Note is not { } edited) return Api.Bad("No note is being edited.");
                     (n.Note, n.Pragma) = ShotGroupsTool.SetNote(edited, n.Pragmas, n.Pragma, r.Field ?? "", input);

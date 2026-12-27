@@ -84,7 +84,8 @@ public sealed class ShotGroupsTool : ITool
     static string S(string key) => Strings.Plain(key);
     static string F(double v) => v.ToString("0.##", Inv);
     static double Sane(double v, double lo, double hi, double fallback) => double.IsFinite(v) ? Math.Clamp(v, lo, hi) : fallback;
-    static double StatScale(ShotGroupSheet s) => Sane(s.StatisticSize, ShotGroupViewModel.MinStatisticSize, ShotGroupViewModel.MaxStatisticSize, 1);
+    // the stats text's size factor (the file's statisticSize); a group's stats box has its own (GMP 1.1.52)
+    static double StatScale(ShotGroupSheet s, ShotGroup? g = null) => Sane(s.StatisticSizeOf(g),ShotGroupViewModel.MinStatisticSize, ShotGroupViewModel.MaxStatisticSize, 1);
 
     string TempFile(string name)
     {
@@ -608,7 +609,7 @@ public sealed class ShotGroupsTool : ITool
                 sb.Append("</g>");
                 (selected ? selectedHits : hits).Append($"<circle data-point=\"{gi}:{i}\" data-at=\"{F(cx)} {F(cy)}\" cx=\"{F(cx)}\" cy=\"{F(cy)}\" r=\"{F(Math.Max(r, 6 * px))}\" fill=\"#000000\" fill-opacity=\"0\"/>");
             }
-            if (st != null && g.ShowStatsText) StatsBox(vm, sb, g, s, W, H, fs, lw, px, selected);
+            if (st != null && g.ShowStatsText) StatsBox(vm, sb, g, s, W, H, 12 * px * StatScale(s, g), lw, px, selected);
             for (var i = 0; i < g.Notes.Count; i++) Note(vm, sb, g, g.Notes[i], gi, i, W, H, px, selected);
         }
         sb.Append(hits).Append(selectedHits);
@@ -663,7 +664,7 @@ public sealed class ShotGroupsTool : ITool
         var h = rowH * (rows.Count + 1) + pad * 2;
         double x = Sane(g.StatsTextLeft, -1, 2, 0) * W, y = Sane(g.StatsTextTop, -1, 2, 0) * H;
         var color = E(g.Color);
-        sb.Append(selected ? $"<g data-stats=\"{F(x)} {F(y)} {F(w)} {F(h)} {F(StatScale(s))}\">" : "<g>");
+        sb.Append(selected ? $"<g data-stats=\"{F(x)} {F(y)} {F(w)} {F(h)} {F(StatScale(s, g))}\">" : "<g>");
         sb.Append($"<rect x=\"{F(x)}\" y=\"{F(y)}\" width=\"{F(w)}\" height=\"{F(h)}\" fill=\"#000000\" fill-opacity=\"0.65\" stroke=\"{color}\" stroke-width=\"{F(lw)}\"/>");
         sb.Append($"<text x=\"{F(x + pad)}\" y=\"{F(y + pad)}\" dominant-baseline=\"text-before-edge\" font-weight=\"bold\" fill=\"{color}\" font-size=\"{F(fs)}\">{E(g.Name)}</text>");
         for (var r = 0; r < rows.Count; r++)

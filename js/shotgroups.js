@@ -7,6 +7,16 @@
 (() => {
   let vb = null;   // the view box kept between redraws, with the picture size it belongs to
   const n = v => (Math.round(v * 1e5) / 1e5).toString();
+  // GMP 1.1.45: each Shot group tab's view as made on the page (by its picture's path), and the one send waiting
+  const tabViews = new Map();
+  let viewTimer = 0, viewOut = null;
+  const sendView = (key, onDo, text, now = false) => {
+    if (viewOut && viewOut.key !== key) viewOut.onDo("view", viewOut.text);   // another tab's waiting view goes first
+    clearTimeout(viewTimer);
+    viewOut = { key, onDo, text };
+    const go = () => { const v = viewOut; viewOut = null; if (v) v.onDo("view", v.text); };
+    if (now) go(); else viewTimer = setTimeout(go, 400);
+  };
 
   const pasteClipboard = async onDo => {
     try {
@@ -22,21 +32,46 @@
     d.classList.add("shots");
     const [W, H] = svg.dataset.shots.split(" ").map(Number);
     const fit = () => ({ W, H, x: 0, y: 0, w: W, h: H });
-    if (!vb || vb.W !== W || vb.H !== H) vb = fit();
-    const apply = () => svg.setAttribute("viewBox", `${vb.x} ${vb.y} ${vb.w} ${vb.h}`);
-    apply();
+    // GMP 1.1.45 (#23): a load's Shot group tab keeps its view. The tab's own view comes with the target (data-view, GMP's
+    // ShotGroupViewModel.FieldView: the part of the picture the field showed), so a tab shown again, or after a reload,
+    // opens as it was left; a tab without one (fitted, or a picture of another size) opens fitted. Each zoom or pan is
+    // sent back (debounced, onDo "view") so the report prints that view; Fit clears it. The window keeps the page's view.
+    // the tab's picture comes from the load (/api/s/<id>/shotgroup/<tab>/picture), the window's by a token route; d is
+    // not in the page yet here, so it can't be told by its dialog
+    const isTab = /\/shotgroup\/\d+\/picture\b/.test(svg.querySelector("image")?.getAttribute("href") ?? "");
+    // A tab's view made on the page wins over data-view until the server has it (a redraw can come in between).
+    const tabKey = isTab ? svg.querySelector("image").getAttribute("href").replace(/\?.*$/, "") : null;
+    if (isTab) {
+      const mine = tabViews.get(tabKey), kept = (svg.dataset.view ?? "").split(" ").map(Number);
+      vb = mine && mine.W === W && mine.H === H ? { ...mine }
+        : kept.length === 4 && kept.every(Number.isFinite) && kept[2] > 0 && kept[3] > 0 ? { W, H, x: kept[0], y: kept[1], w: kept[2], h: kept[3] } : fit();
+    } else if (!vb || vb.W !== W || vb.H !== H) vb = fit();
+    const viewBox = () => `${vb.x} ${vb.y} ${vb.w} ${vb.h}`;
+    const keep = () => {   // GMP's ShotGroupView.Keep: zoom, the picture's top left in the field, the field's size
+      if (!isTab) return;
+      tabViews.set(tabKey, { ...vb });
+      const r = svg.getBoundingClientRect(), f = frame();
+      if (!(r.width >= 1 && r.height >= 1 && f.k > 0)) return;
+      sendView(tabKey, onDo, [f.k, f.left - r.left - vb.x * f.k, f.top - r.top - vb.y * f.k, r.width, r.height].map(v => n(v)).join(":"));
+    };
+    const apply = () => { svg.setAttribute("viewBox", viewBox()); keep(); };
+    svg.setAttribute("viewBox", viewBox());
+    const refit = () => {   // GMP's Fit: the whole picture, and the tab's kept view cleared
+      vb = fit(); svg.setAttribute("viewBox", viewBox());
+      if (isTab) { tabViews.delete(tabKey); sendView(tabKey, onDo, "", true); }
+    };
     // GMP's Edit menu items the page runs itself (ToolAction.Page): Fit picture to window = ShotGroupView.Fit on the view box,
     // Paste picture = ShotGroupWindow.PasteAsync over the browser's clipboard (an image; a browser that refuses or an empty
     // clipboard pastes nothing, as GMP when the platform can't read it); from the Ctrl+V key the handler declines, so the
     // browser's paste event below reads the clipboard without a permission question
     d.dataset.pageActions = "";
     d.pageActions = {
-      fit: () => { vb = fit(); apply(); },
+      fit: refit,
       paste: (onDo, e) => { if (e?.type === "keydown") return false; pasteClipboard(onDo); },
     };
     // the Shot group tab keeps the ⤢ over the target (GMP's tab menu has no Fit); the window's Fit is its Edit menu's, like GMP's
     requestAnimationFrame(() => {
-      if (d.isConnected && !d.closest("dialog.tool")) d.append(GMP.el("button", { class: "sgfit flat", title: "Fit picture to window", onclick: () => { vb = fit(); apply(); } }, "⤢"));
+      if (d.isConnected && !d.closest("dialog.tool")) d.append(GMP.el("button", { class: "sgfit flat", title: "Fit picture to window", onclick: refit }, "⤢"));
     });
 
     // the drawn box (xMidYMid meet) and the pointer's place in picture pixels
@@ -55,7 +90,7 @@
       e.preventDefault();
       if (e.ctrlKey || e.metaKey) return send(`pointsize:${e.deltaY < 0 ? 1.05 : 1 / 1.05}`);
       const p = toPic(e), z = e.deltaY < 0 ? 1 / 1.15 : 1.15;
-      const w = Math.min(W * 4, Math.max(W / 40, vb.w * z)), h = w * H / W, kz = w / vb.w;
+      const w = Math.min(W * 4, Math.max(W / 40, vb.w * z)), h = w * vb.h / vb.w, kz = w / vb.w;
       vb = { W, H, x: p.x - (p.x - vb.x) * kz, y: p.y - (p.y - vb.y) * kz, w, h };
       apply();
     }, { passive: false });

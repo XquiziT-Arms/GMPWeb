@@ -61,7 +61,7 @@ echo v0.1.1 > "$W/sync/gmp-version"; rm -f "$T/published-with"
 GmpRoot="$G/" "$W/tools/package/package.sh" linux-x64 >/dev/null 2>"$T/err"; rc=$?
 check "a GmpRoot of another version is refused" '[ "$rc" = 1 ] && grep -q "is 0.1.3, not the pinned 0.1.1" "$T/err" && [ ! -e "$T/published-with" ]'
 mkdir -p "$T/pkg" && git -C "$G" archive v0.1.1 | tar -x -C "$T/pkg" && mkdir -p "$T/pkg/tools" &&
-  cp "$G/tools/dotnet-env.sh" "$T/pkg/tools/"   # as deploy_test_server makes it
+  cp "$G/tools/dotnet-env.sh" "$T/pkg/tools/"   # as a package build against an extract needs it
 zip=$(GmpRoot="$T/pkg/" "$W/tools/package/package.sh" linux-x64 2>"$T/err"); rc=$?
 check "a GmpRoot at the pin (the test server's) is packaged" '[ "$rc" = 0 ] && [ "$(cat "$T/published-with")" = "$T/pkg/" ] && [ -f "$zip" ]'
 

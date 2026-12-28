@@ -1471,6 +1471,7 @@
  <constant name="GMP_Obt.kDeviationK" value="Eltérés (k)" edited="false" />
  <constant name="GMP_Obt.kDoubtfulNode" value="A 7. csomópont utáni eredmények kétségesek: a cső rezgési energiája elhal, és a visszhangok keverednek." edited="false" />
  <constant name="GMP_Obt.kFile" value="Fájl:" edited="false" />
+ <constant name="GMP_Obt.kFittedNote" value="Az illesztett lőpor van használatban. Adja meg fent a mért sebességet, és nyomja meg a(z) „{0}” gombot a csomópontok listájához és a töltet egyikükhöz igazításához." edited="false" />
  <constant name="GMP_Obt.kGroup" value="OBT keresése &amp; a lőporadag igazítása (önkalibráló)" edited="false" />
  <constant name="GMP_Obt.kHalfNodes" value="Félcsomópontok bevonása" edited="false" />
  <constant name="GMP_Obt.kKappa" value="Izentrópikus kitevő (κ)" edited="false" />

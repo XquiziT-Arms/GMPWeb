@@ -1471,6 +1471,7 @@
  <constant name="GMP_Obt.kDeviationK" value="Odchýlka (k)" edited="false" />
  <constant name="GMP_Obt.kDoubtfulNode" value="Výsledky za uzlom 7 sú pochybné: energia kmitania hlavne zaniká a odrazy sa miešajú." edited="false" />
  <constant name="GMP_Obt.kFile" value="Súbor:" edited="false" />
+ <constant name="GMP_Obt.kFittedNote" value="Používa sa prispôsobený prach. Hore zadajte nameranú rýchlosť a stlačte „{0}“: zobrazia sa uzly a nálož môžete upraviť na jeden z nich." edited="false" />
  <constant name="GMP_Obt.kGroup" value="Nájsť OBT &amp; upraviť nálož (samokalibrácia)" edited="false" />
  <constant name="GMP_Obt.kHalfNodes" value="Zahrnúť polovičné uzly" edited="false" />
  <constant name="GMP_Obt.kKappa" value="Izentropický exponent (κ)" edited="false" />

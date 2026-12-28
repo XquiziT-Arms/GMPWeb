@@ -1471,6 +1471,7 @@
  <constant name="GMP_Obt.kDeviationK" value="Abweichung (k)" edited="false" />
  <constant name="GMP_Obt.kDoubtfulNode" value="Ergebnisse jenseits von Knoten 7 sind zweifelhaft: Die Schwingungsenergie des Laufs klingt ab und die Echos vermischen sich." edited="false" />
  <constant name="GMP_Obt.kFile" value="Datei:" edited="false" />
+ <constant name="GMP_Obt.kFittedNote" value="Angepasstes Pulver in Verwendung. Geben Sie oben die gemessene Geschwindigkeit ein und drücken Sie „{0}“, um die Knoten aufzulisten und die Ladung an einen davon anzupassen." edited="false" />
  <constant name="GMP_Obt.kGroup" value="OBT finden &amp; Ladung anpassen (kalibriert selbst)" edited="false" />
  <constant name="GMP_Obt.kHalfNodes" value="Halbknoten einbeziehen" edited="false" />
  <constant name="GMP_Obt.kKappa" value="Isentropenexponent (κ)" edited="false" />

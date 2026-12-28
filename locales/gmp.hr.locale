@@ -1471,6 +1471,7 @@
  <constant name="GMP_Obt.kDeviationK" value="Odstupanje (k)" edited="false" />
  <constant name="GMP_Obt.kDoubtfulNode" value="Rezultati iza čvora 7 su dvojbeni: energija vibracija cijevi zamire i odjeci se miješaju." edited="false" />
  <constant name="GMP_Obt.kFile" value="Datoteka:" edited="false" />
+ <constant name="GMP_Obt.kFittedNote" value="Koristi se prilagođeni barut. Gore unesite izmjerenu brzinu i pritisnite „{0}” za popis čvorova i prilagodbu punjenja jednom od njih." edited="false" />
  <constant name="GMP_Obt.kGroup" value="Pronađi OBT &amp; prilagodi punjenje (samokalibracija)" edited="false" />
  <constant name="GMP_Obt.kHalfNodes" value="Uključi polučvorove" edited="false" />
  <constant name="GMP_Obt.kKappa" value="Izentropski eksponent (κ)" edited="false" />

@@ -1471,6 +1471,7 @@
  <constant name="GMP_Obt.kDeviationK" value="偏差 (k)" edited="false" />
  <constant name="GMP_Obt.kDoubtfulNode" value="节点 7 之后的结果不可靠: 枪管的振动能量逐渐消失，回波相互混杂。" edited="false" />
  <constant name="GMP_Obt.kFile" value="文件:" edited="false" />
+ <constant name="GMP_Obt.kFittedNote" value="正在使用拟合后的火药。在上方输入实测速度并按“{0}”，即可列出节点并将装药量调整到其中一个节点。" edited="false" />
  <constant name="GMP_Obt.kGroup" value="求 OBT &amp; 调整装药量（自动校准）" edited="false" />
  <constant name="GMP_Obt.kHalfNodes" value="包含半节点" edited="false" />
  <constant name="GMP_Obt.kKappa" value="等熵指数 (κ)" edited="false" />

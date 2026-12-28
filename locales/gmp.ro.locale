@@ -1471,6 +1471,7 @@
  <constant name="GMP_Obt.kDeviationK" value="Abatere (k)" edited="false" />
  <constant name="GMP_Obt.kDoubtfulNode" value="Rezultatele de după nodul 7 sunt îndoielnice: energia de vibrație a țevii se stinge, iar ecourile se amestecă." edited="false" />
  <constant name="GMP_Obt.kFile" value="Fișier:" edited="false" />
+ <constant name="GMP_Obt.kFittedNote" value="Se folosește pulberea ajustată. Introduceți mai sus viteza măsurată și apăsați „{0}” pentru a lista nodurile și a ajusta încărcătura la unul dintre ele." edited="false" />
  <constant name="GMP_Obt.kGroup" value="Găsire OBT &amp; ajustare încărcătură (autocalibrare)" edited="false" />
  <constant name="GMP_Obt.kHalfNodes" value="Includere semi-noduri" edited="false" />
  <constant name="GMP_Obt.kKappa" value="Exponent izentropic (κ)" edited="false" />

@@ -1471,6 +1471,7 @@
  <constant name="GMP_Obt.kDeviationK" value="Odchylenie (k)" edited="false" />
  <constant name="GMP_Obt.kDoubtfulNode" value="Wyniki powyżej węzła 7 są wątpliwe: energia drgań lufy zanika, a echa się mieszają." edited="false" />
  <constant name="GMP_Obt.kFile" value="Plik:" edited="false" />
+ <constant name="GMP_Obt.kFittedNote" value="Używany jest dopasowany proch. Wpisz powyżej zmierzoną prędkość i naciśnij „{0}”, aby wyświetlić węzły i dopasować naważkę do jednego z nich." edited="false" />
  <constant name="GMP_Obt.kGroup" value="Znajdź OBT &amp; dostosuj naważkę (samokalibracja)" edited="false" />
  <constant name="GMP_Obt.kHalfNodes" value="Uwzględnij półwęzły" edited="false" />
  <constant name="GMP_Obt.kKappa" value="Wykładnik izentropy (κ)" edited="false" />

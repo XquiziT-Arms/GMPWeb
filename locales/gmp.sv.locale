@@ -1471,6 +1471,7 @@
  <constant name="GMP_Obt.kDeviationK" value="Avvikelse (k)" edited="false" />
  <constant name="GMP_Obt.kDoubtfulNode" value="Resultat efter nod 7 är tveksamma: pipans svängningsenergi klingar av och ekona blandas." edited="false" />
  <constant name="GMP_Obt.kFile" value="Arkiv:" edited="false" />
+ <constant name="GMP_Obt.kFittedNote" value="Det anpassade krutet används. Ange den uppmätta hastigheten ovan och tryck på ”{0}” för att visa noderna och anpassa laddningen till en av dem." edited="false" />
  <constant name="GMP_Obt.kGroup" value="Hitta OBT &amp; justera laddningen (självkalibrerande)" edited="false" />
  <constant name="GMP_Obt.kHalfNodes" value="Inkludera halva noder" edited="false" />
  <constant name="GMP_Obt.kKappa" value="Isentropexponent (κ)" edited="false" />

@@ -1471,6 +1471,7 @@
  <constant name="GMP_Obt.kDeviationK" value="Afvigelse (k)" edited="false" />
  <constant name="GMP_Obt.kDoubtfulNode" value="Resultater efter knude 7 er tvivlsomme: løbets svingningsenergi dør ud, og ekkoerne blandes." edited="false" />
  <constant name="GMP_Obt.kFile" value="Filer:" edited="false" />
+ <constant name="GMP_Obt.kFittedNote" value="Det tilpassede krudt er i brug. Indtast den målte hastighed ovenfor, og tryk på “{0}” for at vise knuderne og justere ladningen til en af dem." edited="false" />
  <constant name="GMP_Obt.kGroup" value="Find OBT &amp; justér ladningen (selvkalibrerende)" edited="false" />
  <constant name="GMP_Obt.kHalfNodes" value="Medtag halve knuder" edited="false" />
  <constant name="GMP_Obt.kKappa" value="Isentropisk eksponent (κ)" edited="false" />

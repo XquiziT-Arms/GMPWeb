@@ -1471,6 +1471,7 @@
  <constant name="GMP_Obt.kDeviationK" value="Odstopanje (k)" edited="false" />
  <constant name="GMP_Obt.kDoubtfulNode" value="Rezultati po vozlišču 7 so dvomljivi: energija nihanja cevi zamre in odmevi se mešajo." edited="false" />
  <constant name="GMP_Obt.kFile" value="Datoteka:" edited="false" />
+ <constant name="GMP_Obt.kFittedNote" value="Uporablja se prilagojeni smodnik. Zgoraj vnesite izmerjeno hitrost in pritisnite »{0}«, da se prikažejo vozlišča in polnitev prilagodite enemu od njih." edited="false" />
  <constant name="GMP_Obt.kGroup" value="Poišči OBT &amp; prilagodi polnitev (samodejno umerjanje)" edited="false" />
  <constant name="GMP_Obt.kHalfNodes" value="Vključi polovična vozlišča" edited="false" />
  <constant name="GMP_Obt.kKappa" value="Izentropski eksponent (κ)" edited="false" />

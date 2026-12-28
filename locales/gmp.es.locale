@@ -1471,6 +1471,7 @@
  <constant name="GMP_Obt.kDeviationK" value="Desviación (k)" edited="false" />
  <constant name="GMP_Obt.kDoubtfulNode" value="Los resultados más allá del nodo 7 son dudosos: la energía de vibración del cañón se disipa y los ecos se mezclan." edited="false" />
  <constant name="GMP_Obt.kFile" value="Archivo:" edited="false" />
+ <constant name="GMP_Obt.kFittedNote" value="Pólvora ajustada en uso. Introduzca arriba la velocidad medida y pulse «{0}» para ver los nodos y ajustar la carga a uno de ellos." edited="false" />
  <constant name="GMP_Obt.kGroup" value="Hallar OBT &amp; ajustar la carga (autocalibración)" edited="false" />
  <constant name="GMP_Obt.kHalfNodes" value="Incluir medios nodos" edited="false" />
  <constant name="GMP_Obt.kKappa" value="Exponente isentrópico (κ)" edited="false" />

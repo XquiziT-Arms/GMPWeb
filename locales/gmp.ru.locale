@@ -1471,6 +1471,7 @@
  <constant name="GMP_Obt.kDeviationK" value="Отклонение (k)" edited="false" />
  <constant name="GMP_Obt.kDoubtfulNode" value="Результаты после узла 7 сомнительны: энергия колебаний ствола затухает, а отражения смешиваются." edited="false" />
  <constant name="GMP_Obt.kFile" value="Файл:" edited="false" />
+ <constant name="GMP_Obt.kFittedNote" value="Используется подогнанный порох. Введите выше измеренную скорость и нажмите «{0}», чтобы увидеть список узлов и подогнать навеску под один из них." edited="false" />
  <constant name="GMP_Obt.kGroup" value="Найти OBT &amp; подобрать навеску (автокалибровка)" edited="false" />
  <constant name="GMP_Obt.kHalfNodes" value="Включая полуузлы" edited="false" />
  <constant name="GMP_Obt.kKappa" value="Показатель адиабаты (κ)" edited="false" />

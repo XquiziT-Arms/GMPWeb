@@ -1471,6 +1471,7 @@
  <constant name="GMP_Obt.kDeviationK" value="Poikkeama (k)" edited="false" />
  <constant name="GMP_Obt.kDoubtfulNode" value="Solmun 7 jälkeiset tulokset ovat epävarmoja: piipun värähtelyenergia vaimenee ja kaiut sekoittuvat." edited="false" />
  <constant name="GMP_Obt.kFile" value="Tiedosto:" edited="false" />
+ <constant name="GMP_Obt.kFittedNote" value="Sovitettu ruuti on käytössä. Syötä mitattu nopeus yllä ja paina ”{0}”, niin solmut listataan ja voit sovittaa latauksen yhteen niistä." edited="false" />
  <constant name="GMP_Obt.kGroup" value="Etsi OBT &amp; säädä panos (itsekalibroiva)" edited="false" />
  <constant name="GMP_Obt.kHalfNodes" value="Sisällytä puolisolmut" edited="false" />
  <constant name="GMP_Obt.kKappa" value="Isentrooppieksponentti (κ)" edited="false" />

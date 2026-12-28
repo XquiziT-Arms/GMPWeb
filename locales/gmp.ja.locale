@@ -1471,6 +1471,7 @@
  <constant name="GMP_Obt.kDeviationK" value="偏差 (k)" edited="false" />
  <constant name="GMP_Obt.kDoubtfulNode" value="ノード 7 以降の結果は疑わしいものです: バレルの振動エネルギーが減衰し、反響が混ざり合います。" edited="false" />
  <constant name="GMP_Obt.kFile" value="ファイル:" edited="false" />
+ <constant name="GMP_Obt.kFittedNote" value="フィットした火薬を使用中です。上で測定速度を入力して「{0}」を押すと、ノードの一覧が表示され、そのいずれかに装薬量を合わせられます。" edited="false" />
  <constant name="GMP_Obt.kGroup" value="OBT の算出 &amp; 装薬量の調整 (自動校正)" edited="false" />
  <constant name="GMP_Obt.kHalfNodes" value="半ノードを含める" edited="false" />
  <constant name="GMP_Obt.kKappa" value="等エントロピー指数 (κ)" edited="false" />

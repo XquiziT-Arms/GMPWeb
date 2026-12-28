@@ -16,6 +16,7 @@ Calibration works with the powder model of Gordon's Reloading Tool. With Kolbe's
 
 The idea of optimal barrel time (OBT): the barrel vibrates, and a bullet that leaves the muzzle at a quiet point of the vibration may group better. The vibration has nodes at fixed times. The tool shows the nodes and compares them with the bullet lead time (BLT) of your load, the time the bullet needs to leave the barrel measured from 10 % of the peak pressure.
 
+  - The second page comes after **Find OBT & adjust the charge** on the first page, also after **Auto Fit…**: its **Use this powder** brings you back to the first page, where you press that button.
   - On the second page, pick a target node in the list. Check **include half-nodes** to add the half nodes. Each line shows the node number, its time in ms and how far your current barrel time is from it, in percent.
   - Press **Adjust the charge to the node**. The tool shows the charge that moves the bullet lead time onto that node. It also shows whether the node needs more or less powder than now.
   - Nodes beyond number 7 are shown in yellow and are doubtful, because the vibration dies away. Beyond number 10 they are shown in red.

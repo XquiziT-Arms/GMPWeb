@@ -1471,6 +1471,7 @@
  <constant name="GMP_Obt.kDeviationK" value="편차 (k)" edited="false" />
  <constant name="GMP_Obt.kDoubtfulNode" value="노드 7 이후의 결과는 신뢰하기 어렵습니다: 총열의 진동 에너지가 사라지고 반향이 섞입니다." edited="false" />
  <constant name="GMP_Obt.kFile" value="파일:" edited="false" />
+ <constant name="GMP_Obt.kFittedNote" value="맞춘 화약을 사용 중입니다. 위에 측정 속도를 입력하고 “{0}”을(를) 누르면 노드 목록이 표시되고 그중 하나에 장약을 맞출 수 있습니다." edited="false" />
  <constant name="GMP_Obt.kGroup" value="OBT 찾기 &amp; 장약 조정 (자동 보정)" edited="false" />
  <constant name="GMP_Obt.kHalfNodes" value="반 노드 포함" edited="false" />
  <constant name="GMP_Obt.kKappa" value="등엔트로피 지수 (κ)" edited="false" />

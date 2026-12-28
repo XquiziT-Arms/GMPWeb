@@ -1471,6 +1471,7 @@
  <constant name="GMP_Obt.kDeviationK" value="Απόκλιση (k)" edited="false" />
  <constant name="GMP_Obt.kDoubtfulNode" value="Τα αποτελέσματα μετά τον κόμβο 7 είναι αμφίβολα: η ενέργεια ταλάντωσης της κάννης εξασθενεί και οι αντηχήσεις αναμειγνύονται." edited="false" />
  <constant name="GMP_Obt.kFile" value="Αρχείο:" edited="false" />
+ <constant name="GMP_Obt.kFittedNote" value="Χρησιμοποιείται η προσαρμοσμένη πυρίτιδα. Εισαγάγετε παραπάνω τη μετρημένη ταχύτητα και πατήστε «{0}» για να εμφανιστούν οι κόμβοι και να προσαρμόσετε τη γόμωση σε έναν από αυτούς." edited="false" />
  <constant name="GMP_Obt.kGroup" value="Εύρεση OBT &amp; προσαρμογή γόμωσης (αυτοβαθμονόμηση)" edited="false" />
  <constant name="GMP_Obt.kHalfNodes" value="Συμπερίληψη μισών κόμβων" edited="false" />
  <constant name="GMP_Obt.kKappa" value="Ισεντροπικός εκθέτης (κ)" edited="false" />

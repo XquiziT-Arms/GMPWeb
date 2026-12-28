@@ -1471,6 +1471,7 @@
  <constant name="GMP_Obt.kDeviationK" value="Écart (k)" edited="false" />
  <constant name="GMP_Obt.kDoubtfulNode" value="Les résultats au-delà du nœud 7 sont douteux : l'énergie de vibration du canon s'amortit et les échos se mélangent." edited="false" />
  <constant name="GMP_Obt.kFile" value="Fichier :" edited="false" />
+ <constant name="GMP_Obt.kFittedNote" value="Poudre ajustée utilisée. Saisissez ci-dessus la vitesse mesurée et appuyez sur « {0} » pour lister les nœuds et ajuster la charge sur l’un d’eux." edited="false" />
  <constant name="GMP_Obt.kGroup" value="Trouver l'OBT &amp; ajuster la charge (auto-étalonnage)" edited="false" />
  <constant name="GMP_Obt.kHalfNodes" value="Inclure les demi-nœuds" edited="false" />
  <constant name="GMP_Obt.kKappa" value="Exposant isentropique (κ)" edited="false" />

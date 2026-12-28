@@ -1471,6 +1471,7 @@
  <constant name="GMP_Obt.kDeviationK" value="Afwyking (k)" edited="false" />
  <constant name="GMP_Obt.kDoubtfulNode" value="Resultate verby nodus 7 is twyfelagtig: die loop se vibrasie-energie sterf weg en die eggo's meng." edited="false" />
  <constant name="GMP_Obt.kFile" value="Lêer:" edited="false" />
+ <constant name="GMP_Obt.kFittedNote" value="Gepaste kruit in gebruik. Voer die gemete snelheid hierbo in en druk “{0}” om die knope te lys en die lading na een daarvan aan te pas." edited="false" />
  <constant name="GMP_Obt.kGroup" value="Vind OBT &amp; pas die lading aan (kalibreer self)" edited="false" />
  <constant name="GMP_Obt.kHalfNodes" value="Sluit halfknope in" edited="false" />
  <constant name="GMP_Obt.kKappa" value="Isentropiese eksponent (κ)" edited="false" />

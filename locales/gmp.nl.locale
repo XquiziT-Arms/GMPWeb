@@ -1471,6 +1471,7 @@
  <constant name="GMP_Obt.kDeviationK" value="Afwijking (k)" edited="false" />
  <constant name="GMP_Obt.kDoubtfulNode" value="Resultaten voorbij knoop 7 zijn twijfelachtig: de trillingsenergie van de loop dooft uit en de echo's vermengen zich." edited="false" />
  <constant name="GMP_Obt.kFile" value="Bestand:" edited="false" />
+ <constant name="GMP_Obt.kFittedNote" value="Aangepast kruit in gebruik. Vul hierboven de gemeten snelheid in en druk op ‘{0}’ om de knopen te tonen en de lading op een ervan af te stemmen." edited="false" />
  <constant name="GMP_Obt.kGroup" value="OBT zoeken &amp; lading aanpassen (kalibreert zelf)" edited="false" />
  <constant name="GMP_Obt.kHalfNodes" value="Halve knopen meenemen" edited="false" />
  <constant name="GMP_Obt.kKappa" value="Isentropische exponent (κ)" edited="false" />

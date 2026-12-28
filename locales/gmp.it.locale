@@ -1471,6 +1471,7 @@
  <constant name="GMP_Obt.kDeviationK" value="Deviazione (k)" edited="false" />
  <constant name="GMP_Obt.kDoubtfulNode" value="I risultati oltre il nodo 7 sono dubbi: l'energia di vibrazione della canna si smorza e gli echi si mescolano." edited="false" />
  <constant name="GMP_Obt.kFile" value="File:" edited="false" />
+ <constant name="GMP_Obt.kFittedNote" value="Polvere adattata in uso. Inserisci sopra la velocità misurata e premi «{0}» per elencare i nodi e adattare il carico a uno di essi." edited="false" />
  <constant name="GMP_Obt.kGroup" value="Trova OBT &amp; regola la carica (autocalibrazione)" edited="false" />
  <constant name="GMP_Obt.kHalfNodes" value="Includi i semi-nodi" edited="false" />
  <constant name="GMP_Obt.kKappa" value="Esponente isentropico (κ)" edited="false" />

@@ -1471,6 +1471,7 @@
  <constant name="GMP_Obt.kDeviationK" value="Avvik (k)" edited="false" />
  <constant name="GMP_Obt.kDoubtfulNode" value="Resultater etter node 7 er tvilsomme: løpets vibrasjonsenergi dør ut og ekkoene blandes." edited="false" />
  <constant name="GMP_Obt.kFile" value="Fil:" edited="false" />
+ <constant name="GMP_Obt.kFittedNote" value="Det tilpassede kruttet er i bruk. Skriv inn den målte hastigheten ovenfor og trykk «{0}» for å vise nodene og justere ladingen til én av dem." edited="false" />
  <constant name="GMP_Obt.kGroup" value="Finn OBT &amp; juster ladningen (selvkalibrerende)" edited="false" />
  <constant name="GMP_Obt.kHalfNodes" value="Ta med halvnoder" edited="false" />
  <constant name="GMP_Obt.kKappa" value="Isentropisk eksponent (κ)" edited="false" />

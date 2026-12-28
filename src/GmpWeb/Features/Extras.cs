@@ -486,6 +486,8 @@ sealed class ObtTool : ITool
             rows.Add(ToolRow.Input("g7", Extras.S("Obt_BcG7"), _vm.G7Text, null, Bad(_vm.G7Valid, _vm.G7Text)));
             rows.Add(ToolRow.Info(Extras.S("Obt_MuzzleVelocity"), _vm.MuzzleVelocityText, _vm.VelocityUnit));
             rows.Add(ToolRow.Check("halfNodes", Extras.S("Obt_HalfNodes"), _vm.HalfNodes));
+            // GMP 1.1.56: after Auto Fit's Use this powder, a bold line under page 1 says where the node list is
+            if (_vm.HasFittedNote) rows.Add(ToolRow.Note(_vm.FittedNote, "strong"));
             return rows;
         }
         foreach (var m in _vm.Messages) rows.Add(ToolRow.Note(m.Text, m.IsError ? "err" : "dim"));

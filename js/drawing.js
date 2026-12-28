@@ -308,18 +308,25 @@
     inp.click();
   }
   // GMP reads only the LabRadar reports and their tracks from a picked folder (LabradarImport.FindReports = the *.csv
-  // files of the folder and its direct subfolders whose base name's second space-separated word is "Report",
-  // MeasurementImport.TrackTexts = the report's folder's TRK/*.csv); a folder pick uploads those files and leaves the
-  // rest (the .lbr, pictures, other folders) at home. Pure over the relative paths, so the check can call it.
+  // files of the folder and its direct subfolders whose base name's second space-separated word is "Report", or since
+  // GMP 1.1.57 a Labradar LX series file "Series9.csv"; MeasurementImport.TrackTexts = the report's folder's TRK/*.csv,
+  // or for an LX series file in a folder without TRK the Shot<n>.csv beside it); a folder pick uploads those files and
+  // leaves the rest (the .lbr, pictures, other folders) at home. Pure over the relative paths, so the check can call it.
   function labradarPick(paths) {
     const split = paths.map(p => p.split("/").filter(Boolean));
     const top = split.every(s => s.length > 1) ? 1 : 0;
     const csv = s => /\.csv$/i.test(s[s.length - 1] || "");
-    const second = s => s[s.length - 1].replace(/\.[^.]*$/, "").split(" ")[1];
-    const isReport = s => csv(s) && s.length - top >= 1 && s.length - top <= 2 && /^report$/i.test(second(s) || "");
-    const dirs = new Set(split.filter(isReport).map(s => s.slice(0, -1).join("/")));
+    const base = s => s[s.length - 1].replace(/\.[^.]*$/, "");
+    const lx = s => csv(s) && /^series ?\d+$/i.test(base(s));
+    const isReport = s => csv(s) && s.length - top >= 1 && s.length - top <= 2 && (/^report$/i.test(base(s).split(" ")[1] || "") || lx(s));
+    const dir = s => s.slice(0, -1).join("/");
+    const reports = split.filter(isReport);
+    const dirs = new Set(reports.map(dir));
+    const withTrk = new Set(split.filter(s => s.length >= 2 && /^trk$/i.test(s[s.length - 2])).map(s => s.slice(0, -2).join("/")));
+    const lxDirs = new Set(reports.filter(lx).map(dir).filter(d => !withTrk.has(d)));
     const isTrack = s => csv(s) && s.length >= 2 && /^trk$/i.test(s[s.length - 2]) && dirs.has(s.slice(0, -2).join("/"));
-    return paths.filter((p, i) => isReport(split[i]) || isTrack(split[i]));
+    const isShot = s => csv(s) && /^shot ?\d+$/i.test(base(s)) && lxDirs.has(dir(s));
+    return paths.filter((p, i) => isReport(split[i]) || isTrack(split[i]) || isShot(split[i]));
   }
   GMP.importFilter = labradarPick;
   // gallery = [index, name]: a file of the load's gallery (GMP's Open a file from the gallery ▸, #220) instead of an upload

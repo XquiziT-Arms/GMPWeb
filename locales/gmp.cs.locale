@@ -1607,6 +1607,8 @@
  <constant name="GMP_Rd.kNeedsName" value="Souhrn musí mít název." edited="false" />
  <constant name="GMP_Rd.kNew" value="Nový" edited="false" />
  <constant name="GMP_Rd.kNewName" value="Nový souhrn" edited="false" />
+ <constant name="GMP_Rd.kNewPage" value="Začít na nové stránce" edited="false" />
+ <constant name="GMP_Rd.kNewPageTip" value="Při tisku nebo uložení do PDF začne tento oddíl na nové stránce. Zpráva na obrazovce se nezmění." edited="false" />
  <constant name="GMP_Rd.kNewSection" value="Nová sekce" edited="false" />
  <constant name="GMP_Rd.kNoLoad" value="Otevřete náboj, aby se zobrazil souhrn." edited="false" />
  <constant name="GMP_Rd.kNotes" value="Poznámky" edited="false" />

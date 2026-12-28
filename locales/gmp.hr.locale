@@ -1607,6 +1607,8 @@
  <constant name="GMP_Rd.kNeedsName" value="Izvješće treba naziv." edited="false" />
  <constant name="GMP_Rd.kNew" value="Novo" edited="false" />
  <constant name="GMP_Rd.kNewName" value="Novo izvješće" edited="false" />
+ <constant name="GMP_Rd.kNewPage" value="Počni na novoj stranici" edited="false" />
+ <constant name="GMP_Rd.kNewPageTip" value="Pri ispisu ili spremanju u PDF ovaj odjeljak počinje na novoj stranici. Izvješće na zaslonu se ne mijenja." edited="false" />
  <constant name="GMP_Rd.kNewSection" value="Novi odjeljak" edited="false" />
  <constant name="GMP_Rd.kNoLoad" value="Otvorite punjenje da biste prikazali izvješće." edited="false" />
  <constant name="GMP_Rd.kNotes" value="Napomene" edited="false" />

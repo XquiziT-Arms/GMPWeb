@@ -1607,6 +1607,8 @@
  <constant name="GMP_Rd.kNeedsName" value="Le rapport doit avoir un nom." edited="false" />
  <constant name="GMP_Rd.kNew" value="Nouveau" edited="false" />
  <constant name="GMP_Rd.kNewName" value="Nouveau rapport" edited="false" />
+ <constant name="GMP_Rd.kNewPage" value="Commencer sur une nouvelle page" edited="false" />
+ <constant name="GMP_Rd.kNewPageTip" value="À l'impression ou en PDF, cette section commence sur une nouvelle page. Le rapport à l'écran ne change pas." edited="false" />
  <constant name="GMP_Rd.kNewSection" value="Nouvelle section" edited="false" />
  <constant name="GMP_Rd.kNoLoad" value="Ouvrez une charge pour afficher le rapport." edited="false" />
  <constant name="GMP_Rd.kNotes" value="Notes" edited="false" />

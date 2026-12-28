@@ -928,6 +928,9 @@ img.rep-pic { height: auto; }
 .rep-prop { display: inline-block; } .rep-prop svg { display: block; width: 100%; height: 100%; }
 .rep-shot svg { max-width: 100%; height: auto; display: block; } .rep-shot svg .grab { display: none; }
 .rep-body .pagebreak { break-after: page; border-top: 1px dashed var(--line); margin: 12px 0; }
+/* GMP's Pagination drops empty pages: a break first or last in the report, or right after another, adds none
+   (GMP 1.1.60's "Start on a new page" on the first section, or an empty section) */
+.rep-body .pagebreak:first-child, .rep-body .pagebreak:last-child, .rep-body .pagebreak + .pagebreak { display: none; }
 dialog.about { width: min(640px, calc(100vw - 32px)); }
 dialog.about .about-name { font-size: 1.5em; }
 dialog.about .tbody > p { margin: 6px 0; }

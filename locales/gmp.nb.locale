@@ -1607,6 +1607,8 @@
  <constant name="GMP_Rd.kNeedsName" value="Rapporten trenger et navn." edited="false" />
  <constant name="GMP_Rd.kNew" value="Ny" edited="false" />
  <constant name="GMP_Rd.kNewName" value="Ny rapport" edited="false" />
+ <constant name="GMP_Rd.kNewPage" value="Start på en ny side" edited="false" />
+ <constant name="GMP_Rd.kNewPageTip" value="Ved utskrift eller lagring som PDF starter denne delen på en ny side. Rapporten på skjermen endres ikke." edited="false" />
  <constant name="GMP_Rd.kNewSection" value="Ny seksjon" edited="false" />
  <constant name="GMP_Rd.kNoLoad" value="Åpne en lading for å vise rapporten." edited="false" />
  <constant name="GMP_Rd.kNotes" value="Notater" edited="false" />

@@ -1607,6 +1607,8 @@
  <constant name="GMP_Rd.kNeedsName" value="Il rapporto deve avere un nome." edited="false" />
  <constant name="GMP_Rd.kNew" value="Nuovo" edited="false" />
  <constant name="GMP_Rd.kNewName" value="Nuovo rapporto" edited="false" />
+ <constant name="GMP_Rd.kNewPage" value="Inizia su una nuova pagina" edited="false" />
+ <constant name="GMP_Rd.kNewPageTip" value="Quando si stampa o si salva in PDF, questa sezione inizia su una nuova pagina. Il report sullo schermo non cambia." edited="false" />
  <constant name="GMP_Rd.kNewSection" value="Nuova sezione" edited="false" />
  <constant name="GMP_Rd.kNoLoad" value="Apri un carico per mostrare il rapporto." edited="false" />
  <constant name="GMP_Rd.kNotes" value="Note" edited="false" />

@@ -1607,6 +1607,8 @@
  <constant name="GMP_Rd.kNeedsName" value="A jelentésnek nevet kell adni." edited="false" />
  <constant name="GMP_Rd.kNew" value="Új" edited="false" />
  <constant name="GMP_Rd.kNewName" value="Új jelentés" edited="false" />
+ <constant name="GMP_Rd.kNewPage" value="Kezdés új oldalon" edited="false" />
+ <constant name="GMP_Rd.kNewPageTip" value="Nyomtatáskor vagy PDF-be mentéskor ez a szakasz új oldalon kezdődik. A képernyőn látható jelentés nem változik." edited="false" />
  <constant name="GMP_Rd.kNewSection" value="Új szakasz" edited="false" />
  <constant name="GMP_Rd.kNoLoad" value="Nyisson meg egy töltetet a jelentés megjelenítéséhez." edited="false" />
  <constant name="GMP_Rd.kNotes" value="Megjegyzések" edited="false" />

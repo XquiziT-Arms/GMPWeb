@@ -21,11 +21,12 @@ The print preview has these controls: Text size, Zoom, Fit width, Fit page and P
 
 ===== Report designs =====
 
-A design says which sections the standard report has, what their headings are, how many label and value pairs sit in one row, and how wide the label and value columns are in percent.
+A design says which sections the standard report has, what their headings are, how many label and value pairs sit in one row, how wide the label and value columns are in percent, and which sections start on a new printed page.
 
   * The built-in design "GMP standard" cannot be changed. Duplicate it to start your own.
   * Your own designs are saved as files with the ending ''.gmpreport'' in the ''reports'' folder of your user data.
   * The Report Designer is opened from the report window.
+  * Tick "Start on a new page" on a section to start it on a new page when the report is printed or saved as a PDF. The report on screen does not change.
 
 ===== Pages =====
 

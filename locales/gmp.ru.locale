@@ -1607,6 +1607,8 @@
  <constant name="GMP_Rd.kNeedsName" value="Отчёту нужно имя." edited="false" />
  <constant name="GMP_Rd.kNew" value="Создать" edited="false" />
  <constant name="GMP_Rd.kNewName" value="Новый отчёт" edited="false" />
+ <constant name="GMP_Rd.kNewPage" value="Начинать с новой страницы" edited="false" />
+ <constant name="GMP_Rd.kNewPageTip" value="При печати или сохранении в PDF этот раздел начинается с новой страницы. Отчёт на экране не меняется." edited="false" />
  <constant name="GMP_Rd.kNewSection" value="Новый раздел" edited="false" />
  <constant name="GMP_Rd.kNoLoad" value="Откройте снаряжение, чтобы показать отчёт." edited="false" />
  <constant name="GMP_Rd.kNotes" value="Заметки" edited="false" />

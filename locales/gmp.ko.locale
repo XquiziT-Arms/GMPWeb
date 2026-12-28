@@ -1607,6 +1607,8 @@
  <constant name="GMP_Rd.kNeedsName" value="보고서에는 이름이 필요합니다." edited="false" />
  <constant name="GMP_Rd.kNew" value="새로 만들기" edited="false" />
  <constant name="GMP_Rd.kNewName" value="새 보고서" edited="false" />
+ <constant name="GMP_Rd.kNewPage" value="새 페이지에서 시작" edited="false" />
+ <constant name="GMP_Rd.kNewPageTip" value="인쇄하거나 PDF로 저장할 때 이 섹션은 새 페이지에서 시작합니다. 화면의 보고서는 바뀌지 않습니다." edited="false" />
  <constant name="GMP_Rd.kNewSection" value="새 구역" edited="false" />
  <constant name="GMP_Rd.kNoLoad" value="보고서를 표시하려면 로드를 여십시오." edited="false" />
  <constant name="GMP_Rd.kNotes" value="메모" edited="false" />

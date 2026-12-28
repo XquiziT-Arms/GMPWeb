@@ -1607,6 +1607,8 @@
  <constant name="GMP_Rd.kNeedsName" value="Raportul are nevoie de un nume." edited="false" />
  <constant name="GMP_Rd.kNew" value="Nou" edited="false" />
  <constant name="GMP_Rd.kNewName" value="Raport nou" edited="false" />
+ <constant name="GMP_Rd.kNewPage" value="Începe pe o pagină nouă" edited="false" />
+ <constant name="GMP_Rd.kNewPageTip" value="La tipărire sau la salvarea ca PDF, această secțiune începe pe o pagină nouă. Raportul de pe ecran nu se schimbă." edited="false" />
  <constant name="GMP_Rd.kNewSection" value="Secțiune nouă" edited="false" />
  <constant name="GMP_Rd.kNoLoad" value="Deschideți o încărcătură pentru a afișa raportul." edited="false" />
  <constant name="GMP_Rd.kNotes" value="Note" edited="false" />

@@ -1607,6 +1607,8 @@
  <constant name="GMP_Rd.kNeedsName" value="Správa potrebuje názov." edited="false" />
  <constant name="GMP_Rd.kNew" value="Nový" edited="false" />
  <constant name="GMP_Rd.kNewName" value="Nová správa" edited="false" />
+ <constant name="GMP_Rd.kNewPage" value="Začať na novej strane" edited="false" />
+ <constant name="GMP_Rd.kNewPageTip" value="Pri tlači alebo uložení do PDF sa táto časť začne na novej strane. Správa na obrazovke sa nezmení." edited="false" />
  <constant name="GMP_Rd.kNewSection" value="Nová sekcia" edited="false" />
  <constant name="GMP_Rd.kNoLoad" value="Ak chcete zobraziť správu, otvorte nálož." edited="false" />
  <constant name="GMP_Rd.kNotes" value="Poznámky" edited="false" />

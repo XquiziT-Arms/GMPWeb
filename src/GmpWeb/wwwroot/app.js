@@ -3244,7 +3244,7 @@ const tool = {
         el("select", { "data-key": key, id, disabled: !!r.readOnly, onchange: e => onSet(key, { choice: +e.target.value }) },
           r.choices.map((c, i) => el("option", { value: String(i), selected: i === r.choice }, c))),
         r.action ? el("span", { class: "unit tassist" }, ...rowButtons(r, onDo)) : el("span", { class: "unit" }));
-      case "check": return el("label", { class: "trow tcheck" }, el("span", { class: "label" }, r.label),
+      case "check": return el("label", { class: "trow tcheck", title: r.tip || null }, el("span", { class: "label" }, r.label),
         el("input", { type: "checkbox", checked: !!r.checked, disabled: !!r.readOnly, "data-key": key, onchange: e => onSet(key, { checked: e.target.checked }) }), el("span"));
       // A pickable table is a grid of rows, the selected row its active descendant
       // a table to read only is a named, focusable region, so the keyboard scrolls it (a wide one on a phone)

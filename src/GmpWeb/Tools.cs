@@ -148,8 +148,8 @@ public sealed class ToolRow
     /// a pressure mark at the right; picked, keyed and menued like a <see cref="Table"/>.</summary>
     public static ToolRow List(string key, IReadOnlyList<ToolItem> items, int? selected = null, IReadOnlyList<ToolAction>? menu = null, string? delete = null, string? group = null)
         => new() { Kind = "list", Key = key, Items = items, Pick = true, Choice = selected, Menu = menu, Delete = delete, Group = group };
-    public static ToolRow Check(string key, string label, bool on, string? group = null, bool readOnly = false) =>
-        new() { Kind = "check", Key = key, Label = label, Checked = on, Group = group, ReadOnly = readOnly ? true : null };
+    public static ToolRow Check(string key, string label, bool on, string? group = null, bool readOnly = false, string? tip = null) =>
+        new() { Kind = "check", Key = key, Label = label, Checked = on, Group = group, ReadOnly = readOnly ? true : null, Tip = tip };
     /// <summary><paramref name="sort"/>: a name per column (null for an unsortable one); a click on the header sends it as
     /// the row's Text, like GMP's sort buttons over the database lists. <paramref name="action"/>: a double-click on a row
     /// sends it as a Do with the row's index (GMP's double-tap on a list).</summary>

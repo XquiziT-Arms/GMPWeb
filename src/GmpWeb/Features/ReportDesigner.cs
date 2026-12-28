@@ -100,6 +100,8 @@ public sealed class ReportDesignerTool : ITool
             mid.Add(ToolRow.Select("columns", S("Rd_Columns"), choices.Select(x => x.ToString()).ToList(), Math.Max(0, choices.ToList().IndexOf(sec.Columns)), readOnly: ro));
             mid.Add(ToolRow.Input("labelWidth", S("Rd_LabelWidth"), sec.LabelWidth, error: sec.LabelWidthInvalid ? S("Rd_WidthTip") : null, tip: S("Rd_Auto"), readOnly: ro));
             mid.Add(ToolRow.Input("valueWidth", S("Rd_ValueWidth"), sec.ValueWidth, error: sec.ValueWidthInvalid ? S("Rd_WidthTip") : null, tip: S("Rd_Auto"), readOnly: ro));
+            // GMP 1.1.60's NewPageBox: the section starts a new printed (PDF) page
+            mid.Add(ToolRow.Check("newPage", S("Rd_NewPage"), sec.NewPage, readOnly: ro, tip: S("Rd_NewPageTip")));
         }
         mid.Add(ToolRow.Button(S("Rd_AddSection"), ro ? "" : "add-section", "mb:mb"));
         mid.Add(ToolRow.Button(S("Rd_RemoveSection"), ro || si < 0 ? "" : "remove-section", "mb:mb"));
@@ -183,6 +185,7 @@ public sealed class ReportDesignerTool : ITool
                 break;
             case "labelWidth": if (_vm.SelectedSection is { } lw && input.Text != null) lw.LabelWidth = text; break;
             case "valueWidth": if (_vm.SelectedSection is { } vw && input.Text != null) vw.ValueWidth = text; break;
+            case "newPage": if (_vm.SelectedSection is { } np && input.Checked is { } on) np.NewPage = on; break;
             case "label": if (_vm.SelectedItem is { } l && input.Text != null) l.Label = text; break;
             case "decimals": if (_vm.SelectedItem is { } d && input.Text != null) d.Decimals = text; break;
             case "text": if (_vm.SelectedItem is { IsText: true } t && input.Text != null) t.Text = text; break;

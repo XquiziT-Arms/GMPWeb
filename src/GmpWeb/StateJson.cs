@@ -138,11 +138,21 @@ public static class StateJson
             }).ToList(),
             // the pointer readout's unit symbols (ChartSeries.ReadoutAt: v, p, e, t, x)
             units = new { v = vm.Units.Result(Quantity.Velocity).Symbol, p = vm.Units.Result(Quantity.Pressure).Symbol, e = vm.Units.Result(Quantity.Energy).Symbol, x = vm.Units.Result(Quantity.Length).Symbol },
-            markers = vm.Markers.Select(m => new { label = m.Label, x = m.X, value = m.Value }).ToList(),
+            // kind (GMP 1.1.61): z1, z2 and 95 % have their own line colours (ChartPainter.Palette.MarkerColor), the rest none
+            markers = vm.Markers.Select(m => new { label = m.Label, x = m.X, value = m.Value, kind = MarkKind(m.Kind) }).ToList(),
             bands = vm.Bands.Select(b => new { label = b.Label, p = b.Pressure }).ToList(),
             layout = Layout(l, l.EnergySquaresCurve >= 0 && l.EnergySquaresCurve < keep.Length ? keep[l.EnergySquaresCurve] : null),
         };
     }
+
+    /// <summary>A marker's colour name for the page's CSS variable (--mark-z1, --mark-z2, --mark-95), null for the gray ones.</summary>
+    static string? MarkKind(Grt.App.ViewModels.ChartMarkerKind k) => k switch
+    {
+        Grt.App.ViewModels.ChartMarkerKind.Z1 => "z1",
+        Grt.App.ViewModels.ChartMarkerKind.Z2 => "z2",
+        Grt.App.ViewModels.ChartMarkerKind.Burned95 => "95",
+        _ => null,
+    };
 
     /// <summary>The kept samples of one of a curve's arrays (all of an array of another length, such as no energy).</summary>
     static double[] Pick(double[] a, int[] keep) => a.Length == 0 || keep.Length == a.Length ? a : [.. keep.Select(j => j < a.Length ? a[j] : double.NaN)];

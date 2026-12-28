@@ -1062,13 +1062,14 @@ function chart(c, size, opts) {   // opts.readout: a dialog chart's readout line
   }));
   inner.append(bands);
   // Markers: dotted vertical lines, the label above the plot in its row (ChartView.LabelRows); the value (Burnout's) just
-  // inside the top edge
+  // inside the top edge. GMP 1.1.61: z1, z2 and 95 % (m.kind) have their own line colour and their label in it
   const rowPx = 18 * f;
   const marks = sv("g", {}, c.markers.map((m, i) => {
     const x = X(num(m.x));
     if (!Number.isFinite(x)) return null;
-    return sv("g", {}, sv("line", { x1: x, x2: x, y1: fr.t, y2: fr.b, stroke: "var(--muted)", "stroke-dasharray": "1.5 3", "clip-path": `url(#${clip})` }),
-      sv("text", { class: "mark", x, y: fr.t - 4 - (lay.rows[i] ?? 0) * rowPx, "text-anchor": "middle", style: font(fr.mark) }, m.label),
+    const ink = m.kind ? `var(--mark-${m.kind})` : null;
+    return sv("g", {}, sv("line", { x1: x, x2: x, y1: fr.t, y2: fr.b, stroke: ink ?? "var(--muted)", "stroke-dasharray": "1.5 3", "clip-path": `url(#${clip})` }),
+      sv("text", { class: "mark", x, y: fr.t - 4 - (lay.rows[i] ?? 0) * rowPx, "text-anchor": "middle", style: font(fr.mark) + (ink ? `;fill:${ink}` : "") }, m.label),
       m.value ? sv("text", { class: "mark", x, y: fr.t + 3, "text-anchor": "middle", "dominant-baseline": "hanging", style: font(fr.mark) }, m.value) : null);
   }));
   // The legend appears only for the GRT curves and BNP1's heat loss note ("HL 75%", a text line without a line
@@ -1097,13 +1098,18 @@ function chart(c, size, opts) {   // opts.readout: a dialog chart's readout line
 
   // GMP's pointer readout in the toolbar line: v, p, e, t and x of the sample under the cursor (ChartSeries.ReadoutAt);
   // the crosshair rides the nearer of the pressure and velocity curves.
+  // GMP 1.1.61 (ChartView.ReadoutRuns): v, p and e in their curve's colour (the .k-* text colours), t and x plain
   const readout = (k, i, u) => {
     const e = k.e[i], t = num(k.t?.[i]), x = num(k.s?.[i]);
-    const parts = [`v = ${Number.isFinite(k.v[i]) ? k.v[i].toFixed(1) : "–"} ${u.v}`, `p = ${Number.isFinite(k.p[i]) ? k.p[i].toFixed(0) : "–"} ${u.p}`];
-    if (Number.isFinite(e)) parts.push(`e = ${e.toFixed(0)} ${u.e}`);
-    if (Number.isFinite(t)) parts.push(`t = ${+t.toFixed(3)} ms`);
-    if (Number.isFinite(x)) parts.push(`x = ${+x.toFixed(2)} ${u.x}`);
-    return parts.join("   ");
+    const parts = [["Velocity", `v = ${Number.isFinite(k.v[i]) ? k.v[i].toFixed(1) : "–"} ${u.v}`], ["Pressure", `p = ${Number.isFinite(k.p[i]) ? k.p[i].toFixed(0) : "–"} ${u.p}`]];
+    if (Number.isFinite(e)) parts.push(["Energy", `e = ${e.toFixed(0)} ${u.e}`]);
+    if (Number.isFinite(t)) parts.push([null, `t = ${+t.toFixed(3)} ms`]);
+    if (Number.isFinite(x)) parts.push([null, `x = ${+x.toFixed(2)} ${u.x}`]);
+    return parts;
+  };
+  const showReadout = parts => {
+    if (!readoutBox.replaceChildren) { readoutBox.textContent = parts.map(p => p[1]).join("   "); return; }
+    readoutBox.replaceChildren(...parts.flatMap(([q, text], j) => [...(j ? ["   "] : []), q ? el("span", { class: "k-" + q }, text) : text]));
   };
   let at = -1;
   const show = (i, sy) => {
@@ -1115,7 +1121,7 @@ function chart(c, size, opts) {   // opts.readout: a dialog chart's readout line
     cross.setAttribute("visibility", "visible");
     crossH.setAttribute("visibility", Number.isFinite(y) ? "visible" : "hidden");
     if (Number.isFinite(y)) { crossH.setAttribute("y1", y); crossH.setAttribute("y2", y); }
-    readoutBox.textContent = readout(main, i, c.units);
+    showReadout(readout(main, i, c.units));
   };
   // opts.hover false: a picture (the report's results diagram), no crosshair, as GMP's ReportImages
   if (opts?.hover !== false) hit.addEventListener("pointermove", ev => {

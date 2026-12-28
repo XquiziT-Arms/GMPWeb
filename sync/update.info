@@ -1,3 +1,5 @@
-GRTMultiPlatform 1.1.60 build 4622
+GRTMultiPlatform 1.1.61 build 4625
 ======
-- New: in the **Report Designer**, a section can **Start on a new page**. Tick it and the section starts on a new page when the report is printed or saved as a PDF, for example one page per part in a binder. The report on screen does not change, and a design without the tick is saved as before (FR-32, suggested by Scotty-B)
+- New: on the results chart, the readout above the graph shows **v**, **p** and **e** in their curve's colour (velocity blue, pressure red, energy green, in each colour theme's own shades), so it is plain which number goes with which curve; t and x stay in the text colour. The **z1**, **z2** and **95 %** marker lines and their labels now have their own colours (orange, purple and yellow), so they stand apart from the gray Pmax line they often sit next to (FR-31, suggested by Scotty-B, decided by Charlie)
+- New: in the **Measurements** tab, a LabRadar shot's open tracking points get a heading line, **Velocity | Distance | Time**, as their distance sits in the Pressure column and their time in the Note column. Other chronographs have no tracking points, so they never show it (suggested by Shainus)
+- Fixed: a **Labradar LX** series file in its "sep=;" form (a "Shot ID" table with V0 and V9.15m columns, as in a multiple-series export) imported nothing ("No measurements found"). It is now read like the other LX files, in metres, and the seriesNShots.csv files beside it are left out (reported by Shainus)

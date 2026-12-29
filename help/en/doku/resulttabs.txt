@@ -26,3 +26,4 @@ You can add the same kind of tab more than once. If a load is locked, the menu e
 
   * Click a tab to see it. Its content is saved with the load file when you save.
   * Measurement tabs let you compare your real velocities with the simulation, to judge how well the model fits your gun (see [[en:faq:faq-calibration|Simulation and chronograph differ]]).
+  * In a measurement tab, the small button left of each charge's name picks what that charge shows. Each click moves on to the next choice: **shots and summary** (a table icon, the start), **shots only** (a shot mark), **summary only** (Σ), then back to shots and summary. The icon changes its shape and colour so you can see which one is on, and its tooltip says what the next click shows. This button is the only place for it: the right-click menu has no Show shots / Show summary items.

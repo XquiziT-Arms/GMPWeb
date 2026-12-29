@@ -584,6 +584,21 @@ async function chrome() {
       const got = steps.map(x => `${x.shots} ${x.stats} ${x.on}`).join("; ");
       check(got === "1 true true,true; 0 true false,true; 1 true true,true; 1 false true,false; 0 false false,false; 0 true false,true",
         "chrome: a charge's Shots and Summary chips show and hide each on its own", got);
+      // a right-click on the charge's name box opens GMP's row menu, not the browser's (Chrome showed saved passwords there);
+      // while the box is being edited the browser's menu stays, for copy and paste; no autofill on the table's boxes
+      const rclick = (focus = false) => `const box = [...document.querySelectorAll(".measure tr.m-charge input[type=text]")].find(b => b.getClientRects().length); ${focus ? "box.focus();" : ""} const r = box.getBoundingClientRect(), at = { bubbles: true, cancelable: true, button: 2, clientX: r.left + 4, clientY: r.top + 4 };
+        const down = new MouseEvent("mousedown", at); box.dispatchEvent(down);
+        const menu = new MouseEvent("contextmenu", at); box.dispatchEvent(menu);
+        return { focused: document.activeElement === box, downStopped: down.defaultPrevented, menuStopped: menu.defaultPrevented, auto: [...document.querySelectorAll(".measure input[type=text]")].every(i => i.autocomplete === "off") };`;
+      const r1 = await tab.eval(rclick());
+      const shown = await tab.until(`const p = document.querySelector(".popup:not(.sub)"); return p && [...p.querySelectorAll(":scope > button")].map(b => b.textContent).join("|");`, 10, "GMP's row menu");
+      await tab.eval(`document.body.click(); await GMP.idle(); return true;`);
+      // the start-up arrangement question (modal, answered later on) keeps the box from taking the focus: out of the way meanwhile
+      const r2 = await tab.eval(`const arr = document.querySelector("dialog.arrangement[open]"); arr?.close();
+        try { return await (async () => { ${rclick(true)} })(); } finally { arr?.showModal(); }`);
+      await tab.eval(`document.activeElement?.blur?.(); return true;`);
+      check(!r1.focused && r1.downStopped && r1.menuStopped && r1.auto && /Show shots/i.test(shown) && r2.focused && !r2.downStopped && !r2.menuStopped,
+        "chrome: a right-click on a charge's name opens GMP's row menu; while it's being edited, the browser's", JSON.stringify({ r1, shown, r2 }));
       await tab.eval(`document.querySelector(".measure button.tog").click(); await GMP.idle(); return true;`);
       check(await tab.eval(`return document.querySelector(".measure button.tog").textContent === "▾" && !document.querySelector(".measure button.chip");`),
         "chrome: a collapsed charge shows ▾ and no chips");

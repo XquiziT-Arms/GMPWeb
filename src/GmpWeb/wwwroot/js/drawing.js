@@ -541,6 +541,16 @@
   // The Chart sub-tab is GMP's MeasurementChart (js/measurement-chart.js).
   let subTab = "table";
   let rangeFrom = null;   // { tab, row }: the line a plain click opened without telling the server (Shift+click's start)
+  // a right-click on a measurement text box that isn't being edited opens GMP's menu, as GMP's cells do (Chrome showed
+  // its own menu and saved passwords on a charge name); the box keeps the browser's menu (copy, paste) only while it is
+  // being edited. Read before the press moves the focus; the press doesn't focus the box.
+  let focusedAtPress = null;
+  document.addEventListener("mousedown", e => {
+    if (e.button !== 2) return;
+    focusedAtPress = document.activeElement;
+    const box = e.target.closest?.(".measure input[type=text]");
+    if (box && box !== focusedAtPress) e.preventDefault();
+  }, true);
   const guessCell = (id, row, field, v) => {
     const inp = app.querySelector(`.tabpage[data-tab="${id}"] input[data-cell="${row}:${field}"]`);
     if (!inp) return;
@@ -558,7 +568,8 @@
     // (MenuFor(null)); a text box keeps the browser's own menu
     const context = row => e => {
       if (e.ctrlKey && e.button === 0) { e.preventDefault(); return; }   // a Mac's Ctrl+click: the selection's (pick), not the menu
-      if (e.target.closest("input, select, textarea")) return;
+      const box = e.target.closest("input, select, textarea");
+      if (box && (box.tagName !== "INPUT" || box === focusedAtPress)) return;   // being edited: the browser's menu
       e.preventDefault(); e.stopPropagation();
       rowMenu(s, t, e.clientX, e.clientY, row, row == null ? d.menu : d.rows[row]?.menu);
     };
@@ -568,7 +579,7 @@
       const kids = [...before];
       // shown with its unit as GMP's cell; the bare edit text appears while the cell is being edited
       // a sent edit (data-sent) keeps the typed text shown, not the old cell text, until the answer draws the table again
-      if (editable) kids.push(pen(), el("input", { type: "text", value: text ?? "", "data-orig": r.editText[field] ?? "", "data-cell": `${r.i}:${field}`, spellcheck: "false", title: text || null,
+      if (editable) kids.push(pen(), el("input", { type: "text", value: text ?? "", "data-orig": r.editText[field] ?? "", "data-cell": `${r.i}:${field}`, spellcheck: "false", autocomplete: "off", title: text || null,
         onfocus: e => { e.target.value = e.target.dataset.orig; e.target.select(); },
         onblur: e => { if (e.target.dataset.sent == null) e.target.value = text ?? ""; },
         onchange: e => { const v = e.target.value; tab("cell", { tab: t.id, row: r.i, field, text: v }, () => guessCell(t.id, r.i, field, v)); },
@@ -631,7 +642,7 @@
         kind === "shot" && el("i", { class: "shotmark", title: r.excluded ? "Excluded shot" : "Shot" }),
         r.menuItems ? el("select", { onchange: e => tab("column", { tab: t.id, row: r.i, column: e.target.value }) },
             r.menuItems.map(m => el("option", { value: m, selected: m === r.menuValue }, m)))
-          : r.editable.includes("Name") ? [pen(), el("input", { type: "text", value: r.editText.Name ?? r.property, spellcheck: "false", title: r.property || null,
+          : r.editable.includes("Name") ? [pen(), el("input", { type: "text", value: r.editText.Name ?? r.property, spellcheck: "false", autocomplete: "off", title: r.property || null,
               onchange: e => tab("cell", { tab: t.id, row: r.i, field: "Name", text: e.target.value }) })]
           : el("span", { class: "txt", title: r.property || null }, r.property)), chips);
       // GMP: "+ Shot" sits at the left of the charge row's pressure column

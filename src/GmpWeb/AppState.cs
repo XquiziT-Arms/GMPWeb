@@ -8,6 +8,7 @@ using Grt.Engine;
 using Grt.PluginHost;
 using System.Text.Json;
 using System.Text.Json.Serialization;
+using System.Xml.Linq;
 
 namespace GmpWeb;
 
@@ -702,6 +703,19 @@ public sealed class AppState : IDisposable
 
     public LoadSession Start(LoadDocument doc, string? loadsFile) => Sessions.Add(id => Build(id, doc, loadsFile));
 
+    /// <summary>A load from the browser's computer (/upload): it has no file in the loads folder for the session to open
+    /// again, so the session keeps its content as opened (<see cref="UploadsFile"/>) and the next start opens it under
+    /// the same name, as GMP opens its session's files. Unsaved changes come back as recovery copies, as a file's do.
+    /// Saved to the loads folder, it is an ordinary file of the session.</summary>
+    public LoadSession StartUpload(LoadDocument doc) => StartUpload(doc, doc.Snapshot().ToString(SaveOptions.DisableFormatting));
+
+    LoadSession StartUpload(LoadDocument doc, string xml) => Sessions.Add(id =>
+    {
+        var s = Build(id, doc, null);
+        s.Uploaded = xml;   // before Add's SessionChanged writes the session
+        return s;
+    });
+
     readonly object _openGate = new();
 
     /// <summary>GMP's Workspace.Open: a file that is open already is not read again, its tab is the answer (GRT's
@@ -900,6 +914,10 @@ public sealed class AppState : IDisposable
     /// <summary>GMP's session (LastOpen in session.json): the open loads that have a file, the one used last on top,
     /// the project; written when a load opens, closes or is saved and when the server stops, read at the next start.</summary>
     string SessionFile => Path.Combine(Opts.Loads, "gmp-web-session.json");
+    /// <summary>The session's uploaded loads (<see cref="StartUpload"/>), in tab order, written with the session file.</summary>
+    internal string UploadsFile => Path.Combine(Opts.Loads, "gmp-web-uploads.json");
+
+    sealed record UploadEntry(string Xml, string Caption, bool OnTop);
     bool _started;
     readonly List<string> _startNotices = [];
     /// <summary>The folder an old import was moved to at this start (AppArgs.MoveOldImport, or
@@ -933,6 +951,15 @@ public sealed class AppState : IDisposable
                 _startNotices.Add(Strings.Format("Error_OpenFailed", name, Guard.Scrub(e.Message, path, name)));
             }
         }
+        // the uploaded loads after the files, under the names they had; one that can't be read is left out
+        foreach (var u in ReadUploads())
+            try
+            {
+                var s = StartUpload(new LoadDocument(XDocument.Parse(u.Xml, LoadOptions.PreserveWhitespace)) { Name = u.Caption }, u.Xml);
+                if (u.OnTop) OnTopId = s.Id;
+            }
+            catch (SessionStore.FullException) { break; }
+            catch (Exception e) when (e is System.Xml.XmlException or InvalidDataException or FormatException or InvalidOperationException or ArgumentException) { }
         if (session.Project is { } project && File.Exists(project))
             try
             {
@@ -1008,8 +1035,30 @@ public sealed class AppState : IDisposable
                 var onTop = saved.Count == 0 ? 0 : saved.IndexOf(saved.MaxBy(s => s.LastUsed)!);
                 var paths = saved.Select(s => s.LoadsFile!).ToList();
                 LastOpen.Write(SessionFile, new LastOpen(paths, onTop, Windows: [new WindowSession(paths, onTop, _project?.Path)]));
+                WriteUploads();
             }
             catch (Exception e) when (e is IOException or UnauthorizedAccessException) { }
+    }
+
+    /// <summary>The open uploaded loads (never saved to the loads folder) in <see cref="UploadsFile"/>, the one used
+    /// last marked; the file is removed when none is open. Called under the session lock.</summary>
+    void WriteUploads()
+    {
+        var all = Sessions.All;
+        var last = all.Count == 0 ? null : all.MaxBy(s => s.LastUsed);
+        var uploads = all.Where(s => s.LoadsFile == null && s.Uploaded != null)
+            .Select(s => new UploadEntry(s.Uploaded!, s.Document.Caption, s == last)).ToList();
+        if (uploads.Count == 0) { File.Delete(UploadsFile); return; }
+        Directory.CreateDirectory(Opts.Loads);
+        File.WriteAllText(UploadsFile + ".tmp", JsonSerializer.Serialize(uploads));
+        File.Move(UploadsFile + ".tmp", UploadsFile, overwrite: true);
+    }
+
+    /// <summary>The last session's uploaded loads; none when the file is missing or can't be read.</summary>
+    List<UploadEntry> ReadUploads()
+    {
+        try { return File.Exists(UploadsFile) ? JsonSerializer.Deserialize<List<UploadEntry>>(File.ReadAllText(UploadsFile)) ?? [] : []; }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException or JsonException) { return []; }
     }
 
     public void Dispose()

@@ -123,7 +123,8 @@ public static class LoadApi
             catch (FormatException) when (quickLoad) { return Api.Bad(string.Format(Strings.Plain("Error_NotALoad"), name)); }
             catch (Exception e) { return Api.Bad($"Can't open {name}: {e.Message}"); }
             finally { try { dir.Delete(true); } catch (Exception e) when (e is IOException or UnauthorizedAccessException) { } }
-            var s = TellRestored(st.Start(doc, null));
+            // kept with the session, so a restart (a language change, a reload of the page) opens it again
+            var s = TellRestored(st.StartUpload(doc));
             s.TellOpened();
             if (ql != null) s.Dialogs.Notice(Strings.Plain("QlImport_Title") + ": " + QuickLoadNote(ql));
             return await Api.Show(s);

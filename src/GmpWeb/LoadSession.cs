@@ -116,6 +116,9 @@ public sealed class LoadSession : IDisposable
     public ChartSize ChartSize { get; set; } = ChartSize.Default;
     /// <summary>The file in the loads folder this load was opened from or last saved to; null for a new or uploaded load.</summary>
     public string? LoadsFile { get; set; }
+    /// <summary>A load from the browser's computer (/upload, a QuickLOAD load too): its content as it was opened, which
+    /// the session keeps for the next start in place of a file (<see cref="AppState.StartUpload"/>); null for any other load.</summary>
+    public string? Uploaded { get; internal set; }
 
     /// <summary>Set by the app: a loads-folder file as the page names it ("sub/name.grtload").</summary>
     public Func<string, string> LoadsName { get; set; } = Path.GetFileName!;

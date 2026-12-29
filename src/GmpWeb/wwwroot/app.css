@@ -859,6 +859,11 @@ html.busy { cursor: progress; }
 .measure button.chip { font: inherit; min-height: 24px; padding: 0 8px; border: 1.5px solid var(--seg-on); border-radius: 12px; background: none; color: var(--ink2); }
 .measure button.chip[aria-pressed="true"] { background: var(--seg-on); color: var(--seg-on-text); }
 .measure .shotmark { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--shot); margin: 0 4px 0 2px; flex: none; }
+/* GMP 1.1.62's content button left of a charge's name (a 16 px picture, 1 px padding); Σ bold in GrtDerived, neither faint */
+.measure button.content { flex: none; min-width: 20px; padding: 1px; margin: 0 1px; text-align: center; color: var(--ink); line-height: 1; }
+.measure button.content .shotmark { margin: 0; }
+.measure button.content.summaryonly { font-weight: bold; color: var(--derived); }
+.measure button.content.neither { opacity: .35; }
 .measure .ruler { padding: 0 3px; color: var(--muted); flex: none; }
 .measure button.add { font: inherit; padding: 0 8px 0 3px; margin: 1px 0; height: 18px; line-height: 16px; flex: none; }
 .measure button.add:disabled { opacity: .5; }

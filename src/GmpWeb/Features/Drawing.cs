@@ -189,6 +189,9 @@ public static class Drawing
             case "showsummary":
                 m.ToggleSummaryCommand.Execute(row);
                 return null;
+            case "content":   // GMP 1.1.62: the button left of a charge's name, Both → Shots only → Summary only → Both
+                m.CycleContentCommand.Execute(row);
+                return null;
             case "pick":   // Ctrl/Cmd+click = CellEditor's ToggleInSelection (On true); a plain click = SelectOnly
                 if (row == null) { m.SelectOnly(null); return null; }
                 // GMP 1.1.30: Shift+click (Kind "range") = SelectRange; without a line of its kind clicked before, a plain click
@@ -342,6 +345,8 @@ public static class Drawing
             indented = r.IsIndented, odd = r.IsOdd, toggle = r.HasToggle, toggleTip = r.HasToggle ? r.ToggleTip : null, track = r.HasTrack, canAddShot = r.CanAddShot,
             menuItems = r.HasMenu ? r.MenuItems : null, menuValue = r.MenuValue,
             chips = Chips(m, r),
+            // GMP 1.1.62's content button (CycleContent): what the charge shows; its tip says what a click shows next
+            content = r.IsCharge ? r.Content.ToString() : null, contentTip = r.IsCharge ? r.ContentTip : null,
             diagram = r.Diagram is { } dg ? new { highlight = dg.Highlight, shots = dg.Tracks.Count, hasPoints = dg.Tracks.Any(t => t.Count > 0) } : null,
             editable = fields.Where(f => m.CanEditCell(r, f)).Select(f => f.ToString()),
             editText = fields.Where(f => m.CanEditCell(r, f)).ToDictionary(f => f.ToString(), f => MeasurementTabViewModel.EditText(r, f)),

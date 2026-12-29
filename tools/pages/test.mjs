@@ -597,7 +597,7 @@ async function chrome() {
       const r2 = await tab.eval(`const arr = document.querySelector("dialog.arrangement[open]"); arr?.close();
         try { return await (async () => { ${rclick(true)} })(); } finally { arr?.showModal(); }`);
       await tab.eval(`document.activeElement?.blur?.(); return true;`);
-      check(!r1.focused && r1.downStopped && r1.menuStopped && r1.auto && /Show shots/i.test(shown) && r2.focused && !r2.downStopped && !r2.menuStopped,
+      check(!r1.focused && r1.downStopped && r1.menuStopped && r1.auto && /Chrono vs\. simulation/i.test(shown) && !/Show shots/i.test(shown) && r2.focused && !r2.downStopped && !r2.menuStopped,
         "chrome: a right-click on a charge's name opens GMP's row menu; while it's being edited, the browser's", JSON.stringify({ r1, shown, r2 }));
       await tab.eval(`document.querySelector(".measure button.tog").click(); await GMP.idle(); return true;`);
       check(await tab.eval(`return document.querySelector(".measure button.tog").textContent === "▾" && !document.querySelector(".measure button.chip");`),

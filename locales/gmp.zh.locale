@@ -1372,6 +1372,10 @@
  <constant name="GMP_Meas.kChronoVsSim" value="测速仪与模拟对比(_V)…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="折叠" edited="false" />
  <constant name="GMP_Meas.kCollapseAll" value="折叠所有装药" edited="false" />
+ <constant name="GMP_Meas.kContentBoth" value="显示射击和摘要。单击: 仅射击" edited="false" />
+ <constant name="GMP_Meas.kContentNeither" value="射击和摘要已隐藏。单击: 射击和摘要" edited="false" />
+ <constant name="GMP_Meas.kContentShots" value="仅射击。单击: 仅摘要" edited="false" />
+ <constant name="GMP_Meas.kContentSummary" value="仅摘要。单击: 射击和摘要" edited="false" />
  <constant name="GMP_Meas.kCopy" value="复制(_O)" edited="false" />
  <constant name="GMP_Meas.kCut" value="剪切(_C)" edited="false" />
  <constant name="GMP_Meas.kDelete" value="删除(_D)" edited="false" />

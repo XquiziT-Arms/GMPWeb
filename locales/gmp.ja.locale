@@ -1372,6 +1372,10 @@
  <constant name="GMP_Meas.kChronoVsSim" value="クロノ vs. シミュレーション(_V)…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="折りたたむ" edited="false" />
  <constant name="GMP_Meas.kCollapseAll" value="すべての装薬を折りたたむ" edited="false" />
+ <constant name="GMP_Meas.kContentBoth" value="発射とサマリーを表示中。クリック: 発射のみ" edited="false" />
+ <constant name="GMP_Meas.kContentNeither" value="発射とサマリーは非表示。クリック: 発射とサマリー" edited="false" />
+ <constant name="GMP_Meas.kContentShots" value="発射のみ。クリック: サマリーのみ" edited="false" />
+ <constant name="GMP_Meas.kContentSummary" value="サマリーのみ。クリック: 発射とサマリー" edited="false" />
  <constant name="GMP_Meas.kCopy" value="コピー(_O)" edited="false" />
  <constant name="GMP_Meas.kCut" value="切り取り(_C)" edited="false" />
  <constant name="GMP_Meas.kDelete" value="削除(_D)" edited="false" />

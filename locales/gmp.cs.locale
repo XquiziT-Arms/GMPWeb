@@ -1372,6 +1372,10 @@
  <constant name="GMP_Meas.kChronoVsSim" value="_Chrono vs. simulace…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="Sbalit" edited="false" />
  <constant name="GMP_Meas.kCollapseAll" value="Sbalit všechny navážky" edited="false" />
+ <constant name="GMP_Meas.kContentBoth" value="Zobrazeny rány i souhrn. Klik: jen rány" edited="false" />
+ <constant name="GMP_Meas.kContentNeither" value="Rány i souhrn skryty. Klik: rány i souhrn" edited="false" />
+ <constant name="GMP_Meas.kContentShots" value="Jen rány. Klik: jen souhrn" edited="false" />
+ <constant name="GMP_Meas.kContentSummary" value="Jen souhrn. Klik: rány i souhrn" edited="false" />
  <constant name="GMP_Meas.kCopy" value="K_opírovat" edited="false" />
  <constant name="GMP_Meas.kCut" value="_Vyjmout" edited="false" />
  <constant name="GMP_Meas.kDelete" value="_Smazat" edited="false" />

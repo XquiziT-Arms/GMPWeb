@@ -1372,6 +1372,10 @@
  <constant name="GMP_Meas.kChronoVsSim" value="_Хронограф і моделювання…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="Згорнути" edited="false" />
  <constant name="GMP_Meas.kCollapseAll" value="Згорнути всі заряди" edited="false" />
+ <constant name="GMP_Meas.kContentBoth" value="Показано постріли й підсумок. Клацання: лише постріли" edited="false" />
+ <constant name="GMP_Meas.kContentNeither" value="Постріли й підсумок приховано. Клацання: постріли й підсумок" edited="false" />
+ <constant name="GMP_Meas.kContentShots" value="Лише постріли. Клацання: лише підсумок" edited="false" />
+ <constant name="GMP_Meas.kContentSummary" value="Лише підсумок. Клацання: постріли й підсумок" edited="false" />
  <constant name="GMP_Meas.kCopy" value="К_опіювати" edited="false" />
  <constant name="GMP_Meas.kCut" value="Вир_ізати" edited="false" />
  <constant name="GMP_Meas.kDelete" value="Вид_алити" edited="false" />

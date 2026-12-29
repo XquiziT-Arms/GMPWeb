@@ -1372,6 +1372,10 @@
  <constant name="GMP_Meas.kChronoVsSim" value="_Хронограф и симуляция…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="Свернуть" edited="false" />
  <constant name="GMP_Meas.kCollapseAll" value="Свернуть все заряды" edited="false" />
+ <constant name="GMP_Meas.kContentBoth" value="Показаны выстрелы и сводка. Щелчок: только выстрелы" edited="false" />
+ <constant name="GMP_Meas.kContentNeither" value="Выстрелы и сводка скрыты. Щелчок: выстрелы и сводка" edited="false" />
+ <constant name="GMP_Meas.kContentShots" value="Только выстрелы. Щелчок: только сводка" edited="false" />
+ <constant name="GMP_Meas.kContentSummary" value="Только сводка. Щелчок: выстрелы и сводка" edited="false" />
  <constant name="GMP_Meas.kCopy" value="К_опировать" edited="false" />
  <constant name="GMP_Meas.kCut" value="_Вырезать" edited="false" />
  <constant name="GMP_Meas.kDelete" value="_Удалить" edited="false" />

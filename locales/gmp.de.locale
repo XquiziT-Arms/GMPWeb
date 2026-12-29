@@ -1372,6 +1372,10 @@
  <constant name="GMP_Meas.kChronoVsSim" value="_Chrono vs. Simulation…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="Zuklappen" edited="false" />
  <constant name="GMP_Meas.kCollapseAll" value="Alle Ladungen zuklappen" edited="false" />
+ <constant name="GMP_Meas.kContentBoth" value="Schüsse und Zusammenfassung sichtbar. Klick: nur Schüsse" edited="false" />
+ <constant name="GMP_Meas.kContentNeither" value="Schüsse und Zusammenfassung ausgeblendet. Klick: Schüsse und Zusammenfassung" edited="false" />
+ <constant name="GMP_Meas.kContentShots" value="Nur Schüsse. Klick: nur Zusammenfassung" edited="false" />
+ <constant name="GMP_Meas.kContentSummary" value="Nur Zusammenfassung. Klick: Schüsse und Zusammenfassung" edited="false" />
  <constant name="GMP_Meas.kCopy" value="_Kopieren" edited="false" />
  <constant name="GMP_Meas.kCut" value="_Ausschneiden" edited="false" />
  <constant name="GMP_Meas.kDelete" value="_Löschen" edited="false" />

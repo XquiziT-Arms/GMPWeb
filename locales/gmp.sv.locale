@@ -1372,6 +1372,10 @@
  <constant name="GMP_Meas.kChronoVsSim" value="Kronograf _mot simulering…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="Komprimera" edited="false" />
  <constant name="GMP_Meas.kCollapseAll" value="Komprimera alla laddningar" edited="false" />
+ <constant name="GMP_Meas.kContentBoth" value="Skott och sammanfattning visas. Klick: bara skott" edited="false" />
+ <constant name="GMP_Meas.kContentNeither" value="Skott och sammanfattning dolda. Klick: skott och sammanfattning" edited="false" />
+ <constant name="GMP_Meas.kContentShots" value="Bara skott. Klick: bara sammanfattning" edited="false" />
+ <constant name="GMP_Meas.kContentSummary" value="Bara sammanfattning. Klick: skott och sammanfattning" edited="false" />
  <constant name="GMP_Meas.kCopy" value="Kopier_a" edited="false" />
  <constant name="GMP_Meas.kCut" value="_Klipp ut" edited="false" />
  <constant name="GMP_Meas.kDelete" value="Ta _bort" edited="false" />

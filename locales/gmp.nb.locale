@@ -1372,6 +1372,10 @@
  <constant name="GMP_Meas.kChronoVsSim" value="Kronograf _mot simulering…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="Skjul" edited="false" />
  <constant name="GMP_Meas.kCollapseAll" value="Skjul alle ladninger" edited="false" />
+ <constant name="GMP_Meas.kContentBoth" value="Skudd og sammendrag vises. Klikk: bare skudd" edited="false" />
+ <constant name="GMP_Meas.kContentNeither" value="Skudd og sammendrag skjult. Klikk: skudd og sammendrag" edited="false" />
+ <constant name="GMP_Meas.kContentShots" value="Bare skudd. Klikk: bare sammendrag" edited="false" />
+ <constant name="GMP_Meas.kContentSummary" value="Bare sammendrag. Klikk: skudd og sammendrag" edited="false" />
  <constant name="GMP_Meas.kCopy" value="Kop_ier" edited="false" />
  <constant name="GMP_Meas.kCut" value="_Klipp ut" edited="false" />
  <constant name="GMP_Meas.kDelete" value="Sl_ett" edited="false" />

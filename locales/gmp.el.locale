@@ -1372,6 +1372,10 @@
  <constant name="GMP_Meas.kChronoVsSim" value="_Χρονογράφος έναντι προσομοίωσης…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="Σύμπτυξη" edited="false" />
  <constant name="GMP_Meas.kCollapseAll" value="Σύμπτυξη όλων των γομώσεων" edited="false" />
+ <constant name="GMP_Meas.kContentBoth" value="Εμφανίζονται βολές και περίληψη. Κλικ: μόνο βολές" edited="false" />
+ <constant name="GMP_Meas.kContentNeither" value="Βολές και περίληψη κρυμμένες. Κλικ: βολές και περίληψη" edited="false" />
+ <constant name="GMP_Meas.kContentShots" value="Μόνο βολές. Κλικ: μόνο περίληψη" edited="false" />
+ <constant name="GMP_Meas.kContentSummary" value="Μόνο περίληψη. Κλικ: βολές και περίληψη" edited="false" />
  <constant name="GMP_Meas.kCopy" value="Α_ντιγραφή" edited="false" />
  <constant name="GMP_Meas.kCut" value="_Απόκοπή" edited="false" />
  <constant name="GMP_Meas.kDelete" value="_Διαγραφή" edited="false" />

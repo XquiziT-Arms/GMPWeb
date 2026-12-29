@@ -1372,6 +1372,10 @@
  <constant name="GMP_Meas.kChronoVsSim" value="크로노 대 시뮬레이션(_V)…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="접기" edited="false" />
  <constant name="GMP_Meas.kCollapseAll" value="모든 장약 접기" edited="false" />
+ <constant name="GMP_Meas.kContentBoth" value="발사와 요약 표시 중. 클릭: 발사만" edited="false" />
+ <constant name="GMP_Meas.kContentNeither" value="발사와 요약 숨김. 클릭: 발사와 요약" edited="false" />
+ <constant name="GMP_Meas.kContentShots" value="발사만. 클릭: 요약만" edited="false" />
+ <constant name="GMP_Meas.kContentSummary" value="요약만. 클릭: 발사와 요약" edited="false" />
  <constant name="GMP_Meas.kCopy" value="복사(_O)" edited="false" />
  <constant name="GMP_Meas.kCut" value="잘라내기(_C)" edited="false" />
  <constant name="GMP_Meas.kDelete" value="삭제(_D)" edited="false" />

@@ -358,7 +358,7 @@
   };
   const icon = kind => sv("svg", { viewBox: "0 0 24 24", class: "ticon", "aria-hidden": "true" }, sv("path", { d: ICONS[kind] || ICONS.placeholder, "fill-rule": "evenodd" }));
   // actions that leave the results as they are: no dimmed "working" look while they are out
-  const QUIET = new Set(["select", "move", "add", "close", "title", "report", "note", "toggle", "showshots", "showsummary", "toggleall", "collapseall", "expandall", "chartmode", "chartfocus", "sgview"]);
+  const QUIET = new Set(["select", "move", "add", "close", "title", "report", "note", "toggle", "showshots", "showsummary", "content", "toggleall", "collapseall", "expandall", "chartmode", "chartfocus", "sgview"]);
   const tab = (action, body, predict) => change("tab", { action, ...body }, { recalc: !QUIET.has(action), predict });
 
   // The strip's guesses (GMP.change's predict), drawn at once and over each render until the answer is shown: they change
@@ -639,6 +639,11 @@
       const chips = c && el("div", { class: "chips" }, chip("showshots", c.shots, GMP.T("Sg_Shots", "Shots"), c.shotsTip), chip("showsummary", c.summary, GMP.T("Web_Summary", "Summary"), c.summaryTip));
       const name = el("td", { class: "prop" }, el("div", { class: "cell" },
         r.toggle ? el("button", { class: "flat tog", title: r.toggleTip || null, "aria-label": r.toggleTip || null, onclick: () => tab("toggle", { tab: t.id, row: r.i }) }, r.expanded ? "▴" : "▾")   /* GMP 1.1.37: the way the lines will go */ : el("span", { class: "tog" }),
+        // GMP 1.1.62: the charge's content button (the desktop's table icon made a button): a table = shots and summary,
+        // a shot mark = shots only, Σ = summary only, a faint table = neither (a file saved so); a click shows the next
+        r.content && el("button", { class: "flat content " + r.content.toLowerCase(), title: r.contentTip, "aria-label": r.contentTip,
+          onclick: () => tab("content", { tab: t.id, row: r.i }) }, el("span", { "aria-hidden": "true" },
+          r.content === "ShotsOnly" ? el("i", { class: "shotmark" }) : r.content === "SummaryOnly" ? "Σ" : "▦")),
         kind === "shot" && el("i", { class: "shotmark", title: r.excluded ? "Excluded shot" : "Shot" }),
         r.menuItems ? el("select", { onchange: e => tab("column", { tab: t.id, row: r.i, column: e.target.value }) },
             r.menuItems.map(m => el("option", { value: m, selected: m === r.menuValue }, m)))

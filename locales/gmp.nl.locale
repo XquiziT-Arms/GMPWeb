@@ -1372,6 +1372,10 @@
  <constant name="GMP_Meas.kChronoVsSim" value="_Chrono vs. simulatie…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="Samenvouwen" edited="false" />
  <constant name="GMP_Meas.kCollapseAll" value="Alle ladingen samenvouwen" edited="false" />
+ <constant name="GMP_Meas.kContentBoth" value="Schoten en samenvatting zichtbaar. Klik: alleen schoten" edited="false" />
+ <constant name="GMP_Meas.kContentNeither" value="Schoten en samenvatting verborgen. Klik: schoten en samenvatting" edited="false" />
+ <constant name="GMP_Meas.kContentShots" value="Alleen schoten. Klik: alleen samenvatting" edited="false" />
+ <constant name="GMP_Meas.kContentSummary" value="Alleen samenvatting. Klik: schoten en samenvatting" edited="false" />
  <constant name="GMP_Meas.kCopy" value="_Kopiëren" edited="false" />
  <constant name="GMP_Meas.kCut" value="K_nippen" edited="false" />
  <constant name="GMP_Meas.kDelete" value="Verwij_deren" edited="false" />

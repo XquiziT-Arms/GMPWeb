@@ -1372,6 +1372,10 @@
  <constant name="GMP_Meas.kChronoVsSim" value="Cronografo _vs. simulazione…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="Comprimi" edited="false" />
  <constant name="GMP_Meas.kCollapseAll" value="Comprimi tutte le cariche" edited="false" />
+ <constant name="GMP_Meas.kContentBoth" value="Colpi e riepilogo visibili. Clic: solo colpi" edited="false" />
+ <constant name="GMP_Meas.kContentNeither" value="Colpi e riepilogo nascosti. Clic: colpi e riepilogo" edited="false" />
+ <constant name="GMP_Meas.kContentShots" value="Solo colpi. Clic: solo riepilogo" edited="false" />
+ <constant name="GMP_Meas.kContentSummary" value="Solo riepilogo. Clic: colpi e riepilogo" edited="false" />
  <constant name="GMP_Meas.kCopy" value="_Copia" edited="false" />
  <constant name="GMP_Meas.kCut" value="_Taglia" edited="false" />
  <constant name="GMP_Meas.kDelete" value="_Elimina" edited="false" />

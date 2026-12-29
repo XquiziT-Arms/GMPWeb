@@ -1372,6 +1372,10 @@
  <constant name="GMP_Meas.kChronoVsSim" value="Cronograf _vs. simulare…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="Restrânge" edited="false" />
  <constant name="GMP_Meas.kCollapseAll" value="Restrânge toate încărcăturile" edited="false" />
+ <constant name="GMP_Meas.kContentBoth" value="Focuri și rezumat afișate. Clic: doar focuri" edited="false" />
+ <constant name="GMP_Meas.kContentNeither" value="Focuri și rezumat ascunse. Clic: focuri și rezumat" edited="false" />
+ <constant name="GMP_Meas.kContentShots" value="Doar focuri. Clic: doar rezumat" edited="false" />
+ <constant name="GMP_Meas.kContentSummary" value="Doar rezumat. Clic: focuri și rezumat" edited="false" />
  <constant name="GMP_Meas.kCopy" value="_Copiere" edited="false" />
  <constant name="GMP_Meas.kCut" value="_Decupare" edited="false" />
  <constant name="GMP_Meas.kDelete" value="_Ștergere" edited="false" />

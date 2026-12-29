@@ -1372,6 +1372,10 @@
  <constant name="GMP_Meas.kChronoVsSim" value="_Chrono vs. simulácia…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="Zbaliť" edited="false" />
  <constant name="GMP_Meas.kCollapseAll" value="Zbaliť všetky nálože" edited="false" />
+ <constant name="GMP_Meas.kContentBoth" value="Zobrazené výstrely aj súhrn. Klik: len výstrely" edited="false" />
+ <constant name="GMP_Meas.kContentNeither" value="Výstrely aj súhrn skryté. Klik: výstrely aj súhrn" edited="false" />
+ <constant name="GMP_Meas.kContentShots" value="Len výstrely. Klik: len súhrn" edited="false" />
+ <constant name="GMP_Meas.kContentSummary" value="Len súhrn. Klik: výstrely aj súhrn" edited="false" />
  <constant name="GMP_Meas.kCopy" value="_Kopírovať" edited="false" />
  <constant name="GMP_Meas.kCut" value="_Vystrihnúť" edited="false" />
  <constant name="GMP_Meas.kDelete" value="_Odstrániť" edited="false" />

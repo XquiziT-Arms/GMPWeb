@@ -1372,6 +1372,10 @@
  <constant name="GMP_Meas.kChronoVsSim" value="_Chrono vs symulacja…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="Zwiń" edited="false" />
  <constant name="GMP_Meas.kCollapseAll" value="Zwiń wszystkie naważki" edited="false" />
+ <constant name="GMP_Meas.kContentBoth" value="Widoczne strzały i podsumowanie. Kliknij: tylko strzały" edited="false" />
+ <constant name="GMP_Meas.kContentNeither" value="Strzały i podsumowanie ukryte. Kliknij: strzały i podsumowanie" edited="false" />
+ <constant name="GMP_Meas.kContentShots" value="Tylko strzały. Kliknij: tylko podsumowanie" edited="false" />
+ <constant name="GMP_Meas.kContentSummary" value="Tylko podsumowanie. Kliknij: strzały i podsumowanie" edited="false" />
  <constant name="GMP_Meas.kCopy" value="_Kopiuj" edited="false" />
  <constant name="GMP_Meas.kCut" value="_Wytnij" edited="false" />
  <constant name="GMP_Meas.kDelete" value="U_suń" edited="false" />

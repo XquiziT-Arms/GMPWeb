@@ -1372,6 +1372,10 @@
  <constant name="GMP_Meas.kChronoVsSim" value="Kronograf in simula_cija…" edited="false" />
  <constant name="GMP_Meas.kCollapse" value="Strni" edited="false" />
  <constant name="GMP_Meas.kCollapseAll" value="Strni vse polnitve" edited="false" />
+ <constant name="GMP_Meas.kContentBoth" value="Prikazani streli in povzetek. Klik: samo streli" edited="false" />
+ <constant name="GMP_Meas.kContentNeither" value="Streli in povzetek skriti. Klik: streli in povzetek" edited="false" />
+ <constant name="GMP_Meas.kContentShots" value="Samo streli. Klik: samo povzetek" edited="false" />
+ <constant name="GMP_Meas.kContentSummary" value="Samo povzetek. Klik: streli in povzetek" edited="false" />
  <constant name="GMP_Meas.kCopy" value="_Kopiraj" edited="false" />
  <constant name="GMP_Meas.kCut" value="_Izreži" edited="false" />
  <constant name="GMP_Meas.kDelete" value="Iz_briši" edited="false" />

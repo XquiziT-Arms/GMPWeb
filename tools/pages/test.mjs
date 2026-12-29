@@ -554,8 +554,8 @@ async function chrome() {
       await tab.eval(`document.querySelectorAll("#notices .notice").forEach(n => n.remove()); return true;`);
     } catch (e) { bad(`chrome: instant feedback: ${e.message}`); }
 
-    // the Measurement tab's charge row: big Expand / Collapse arrows in the text colour, and the Shots and
-    // Summary chips (GMP's "Show shots" / "Show summary"), each on its own, in both themes; on a new load, closed unsaved
+    // the Measurement tab's charge row: big Expand / Collapse arrows in the text colour, in both themes, and GMP's
+    // content button (Both → Shots only → Summary only), the only shots/summary control (no chips); on a new load, closed unsaved
     try {
       const was = await tab.eval(`return GMP.state().id;`);
       await tab.eval(MENU("Menu_File", "New"));
@@ -566,7 +566,7 @@ async function chrome() {
       const row = kind => `GMP.state().tabs.tab.rows.find(r => r.kind === ${JSON.stringify(kind)}).i`;
       await tab.eval(`await GMP.change("tab", { action: "addshot", tab: ${tid}, row: ${row("Charge")} }); return true;`);
       await tab.eval(`await GMP.change("tab", { action: "cell", tab: ${tid}, row: ${row("Shot")}, field: "Value", text: "800" }); return true;`);
-      await tab.until(`return !!document.querySelector(".measure tr.m-stat") && !!document.querySelector(".measure button.chip");`, 10, "the charge with its shot and summary");
+      await tab.until(`return !!document.querySelector(".measure tr.m-stat") && !!document.querySelector(".measure button.content");`, 10, "the charge with its shot and summary");
       const arrows = `return ["light", "dark"].map(theme => {
           const root = document.documentElement, old = root.dataset.theme; root.dataset.theme = theme;
           const text = getComputedStyle(document.querySelector(".measure thead th")).color, cell = parseFloat(getComputedStyle(document.querySelector(".measure table")).fontSize);
@@ -578,12 +578,12 @@ async function chrome() {
       check(a.length === 4 && a.every(x => x.glyph === "▴" && x.size >= 1.5 && x.full && x.w >= 28 && x.h >= 28),
         "chrome: the Expand / Collapse arrows are big, in the text colour and 28 px to tap, light and dark", JSON.stringify(a));
       const seen = () => tab.eval(`return { shots: document.querySelectorAll(".measure tr.m-shot").length, stats: document.querySelectorAll(".measure tr.m-stat").length > 0,
-        on: [...document.querySelectorAll(".measure button.chip")].map(b => b.getAttribute("aria-pressed")).join() };`);
-      const press = async what => { await tab.eval(`document.querySelector('.measure button.chip[data-chip="${what}"]').click(); await GMP.idle(); return true;`); return seen(); };
-      const steps = [await seen(), await press("showshots"), await press("showshots"), await press("showsummary"), await press("showshots"), await press("showsummary")];
-      const got = steps.map(x => `${x.shots} ${x.stats} ${x.on}`).join("; ");
-      check(got === "1 true true,true; 0 true false,true; 1 true true,true; 1 false true,false; 0 false false,false; 0 true false,true",
-        "chrome: a charge's Shots and Summary chips show and hide each on its own", got);
+        chips: document.querySelectorAll(".measure button.chip, .measure .chips").length };`);
+      const press = async () => { await tab.eval(`document.querySelector(".measure tr.m-charge button.content").click(); await GMP.idle(); return true;`); return seen(); };
+      const steps = [await seen(), await press(), await press(), await press()];
+      const got = steps.map(x => `${x.shots} ${x.stats} ${x.chips}`).join("; ");
+      check(got === "1 true 0; 1 false 0; 0 true 0; 1 true 0",
+        "chrome: a charge's content button cycles Both → Shots only → Summary only → Both, and there are no Shots / Summary chips", got);
       // a right-click on the charge's name box opens GMP's row menu, not the browser's (Chrome showed saved passwords there);
       // while the box is being edited the browser's menu stays, for copy and paste; no autofill on the table's boxes
       const rclick = (focus = false) => `const box = [...document.querySelectorAll(".measure tr.m-charge input[type=text]")].find(b => b.getClientRects().length); ${focus ? "box.focus();" : ""} const r = box.getBoundingClientRect(), at = { bubbles: true, cancelable: true, button: 2, clientX: r.left + 4, clientY: r.top + 4 };
@@ -601,12 +601,12 @@ async function chrome() {
         "chrome: a right-click on a charge's name opens GMP's row menu; while it's being edited, the browser's", JSON.stringify({ r1, shown, r2 }));
       await tab.eval(`document.querySelector(".measure button.tog").click(); await GMP.idle(); return true;`);
       check(await tab.eval(`return document.querySelector(".measure button.tog").textContent === "▾" && !document.querySelector(".measure button.chip");`),
-        "chrome: a collapsed charge shows ▾ and no chips");
+        "chrome: a collapsed charge shows ▾");
       await tab.eval(`document.querySelector("#tabs .tab.on .x").click(); return true;`);
       const asked = await tab.until(ASKED, 10, "the question on closing the new load");
       await tab.eval(PRESS(asked.buttons[1]));
       await tab.until(`return GMP.state()?.id === ${JSON.stringify(was)};`, 30, "the first load on top again");
-    } catch (e) { bad(`chrome: the charge row's arrows and chips: ${e.message}`); }
+    } catch (e) { bad(`chrome: the charge row's arrows and content button: ${e.message}`); }
 
     // a load file to and from the device: File's items, the picker's name check, Share where the browser takes a file
     const FILE_ITEMS = `document.body.click(); document.querySelector('#menus > button[data-menu="Menu_File"]').click();

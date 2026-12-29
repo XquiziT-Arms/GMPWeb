@@ -183,12 +183,6 @@ public static class Drawing
             case "toggle":
                 m.ToggleCommand.Execute(row);
                 return null;
-            case "showshots":   // GMP's "Show shots" / "Show summary" of the row menu, behind the charge row's two chips
-                m.ToggleShotsCommand.Execute(row);
-                return null;
-            case "showsummary":
-                m.ToggleSummaryCommand.Execute(row);
-                return null;
             case "content":   // GMP 1.1.62: the button left of a charge's name, Both → Shots only → Summary only → Both
                 m.CycleContentCommand.Execute(row);
                 return null;
@@ -344,7 +338,6 @@ public static class Drawing
             charge = r.ChargeIndex, shot = r.ShotIndex, expanded = r.IsExpanded, excluded = r.IsExcluded, massMissing = r.MassMissing,
             indented = r.IsIndented, odd = r.IsOdd, toggle = r.HasToggle, toggleTip = r.HasToggle ? r.ToggleTip : null, track = r.HasTrack, canAddShot = r.CanAddShot,
             menuItems = r.HasMenu ? r.MenuItems : null, menuValue = r.MenuValue,
-            chips = Chips(m, r),
             // GMP 1.1.62's content button (CycleContent): what the charge shows; its tip says what a click shows next
             content = r.IsCharge ? r.Content.ToString() : null, contentTip = r.IsCharge ? r.ContentTip : null,
             diagram = r.Diagram is { } dg ? new { highlight = dg.Highlight, shots = dg.Tracks.Count, hasPoints = dg.Tracks.Any(t => t.Count > 0) } : null,
@@ -356,26 +349,6 @@ public static class Drawing
             // true: the row has GMP's menu, which the page reads as it opens (GET …/menu, MenuFor at that moment). Not sent
             // here: MenuFor reads the whole appendix for its Import ▸ (~1.4 ms a row, 115 rows ~160 ms of each state, perf-lag)
             menu = r.IsHeader ? null : (bool?)true,
-        };
-    }
-
-    // the menu's check marks without building the menu (MenuFor reads the whole appendix, perf-lag): GMP's view state
-    [UnsafeAccessor(UnsafeAccessorKind.Field, Name = "_shots")]
-    static extern ref readonly List<bool> ShownShots(MeasurementTabViewModel m);
-    [UnsafeAccessor(UnsafeAccessorKind.Field, Name = "_summary")]
-    static extern ref readonly List<bool> ShownSummary(MeasurementTabViewModel m);
-
-    /// <summary>The charge row's two chips, the row menu's "Show shots" and "Show summary" made visible (none on a
-    /// collapsed charge, which shows neither); the tips are GMP's menu texts.</summary>
-    static object? Chips(MeasurementTabViewModel m, MeasurementRow r)
-    {
-        if (r.Kind != MeasurementRowKind.Charge || !r.IsExpanded || r.ChargeIndex < 0 || r.ChargeIndex >= ShownShots(m).Count) return null;
-        return new
-        {
-            shots = ShownShots(m)[r.ChargeIndex],
-            summary = ShownSummary(m)[r.ChargeIndex],
-            shotsTip = Strings.WithoutAccessKey(Strings.Format("Meas_ShowShots", r.Property)),
-            summaryTip = Strings.WithoutAccessKey(Strings.Format("Meas_ShowSummary", r.Property)),
         };
     }
 

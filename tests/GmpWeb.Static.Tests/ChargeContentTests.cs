@@ -5,11 +5,12 @@ using static GmpWeb.Static.Tests.Fixture;
 
 namespace GmpWeb.Static.Tests;
 
-/// <summary>The charge row's "Shots" and "Summary" chips: GMP's "Show shots" / "Show summary", each on its own.</summary>
-public class ChargeChipsTests
+/// <summary>The charge row's content button (GMP's CycleContent), the only shots/summary control, as in GMP:
+/// Both → Shots only → Summary only → Both; no chips.</summary>
+public class ChargeContentTests
 {
     [Fact]
-    public async Task ShotsAndSummaryHideOnTheirOwn()
+    public async Task ContentButtonCyclesShotsAndSummary()
     {
         var id = await Open(Loads[0]);
         try
@@ -34,22 +35,23 @@ public class ChargeChipsTests
             t = await Do($"{{\"action\":\"cell\",\"tab\":{tabId},\"row\":{shot},\"field\":\"Value\",\"text\":\"800\"}}");
             var stats = Count(t, "Stat");
             Assert.True(Count(t, "Shot") == 1 && stats > 0);
+            Assert.Equal("Both", (string)Charge(t)["content"]!);
+            Assert.Null(Charge(t)["chips"]);
+            Assert.False(string.IsNullOrEmpty((string?)Charge(t)["contentTip"]));
 
-            async Task Check(string action, bool shots, bool summary)
+            async Task Click(string content, bool shots, bool summary)
             {
-                t = await Do($"{{\"action\":\"{action}\",\"tab\":{tabId},\"row\":{i}}}");
-                var chips = Charge(t)["chips"]!;
-                Assert.Equal((shots, summary), ((bool)chips["shots"]!, (bool)chips["summary"]!));
+                t = await Do($"{{\"action\":\"content\",\"tab\":{tabId},\"row\":{i}}}");
+                Assert.Equal(content, (string)Charge(t)["content"]!);
                 Assert.Equal((shots ? 1 : 0, summary ? stats : 0), (Count(t, "Shot"), Count(t, "Stat")));
             }
-            await Check("showshots", false, true);
-            await Check("showshots", true, true);
-            await Check("showsummary", true, false);
-            await Check("showshots", false, false);
-            await Check("showsummary", false, true);
-            // collapsed to its name line: no chips
-            t = await Do($"{{\"action\":\"toggle\",\"tab\":{tabId},\"row\":{i}}}");
-            Assert.Null(Charge(t)["chips"]);
+            await Click("ShotsOnly", true, false);
+            await Click("SummaryOnly", false, true);
+            await Click("Both", true, true);
+
+            // the chips' old actions are gone with them
+            var old = await Send("POST", e, $"{{\"action\":\"showshots\",\"tab\":{tabId},\"row\":{i}}}");
+            Assert.NotEqual(200, old.Status);
         }
         finally { await Close(id); }
     }

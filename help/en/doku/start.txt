@@ -107,21 +107,27 @@ These small helpers open from the input fields marked with a star.
 
 ==== Questions and answers ====
 
+The same questions and guides as the [[en:faq:faq|questions and answers]] page.
+
 ^ Page ^ What it covers ^
 | [[en:faq:faq-simaccuracy|How close is the simulation to a real shot?]] | What to expect from the numbers. |
 | [[en:faq:faq-calibration|The simulated and the measured velocity differ. What do I change first?]] | Bring the simulation in line with your chronograph. |
-| [[en:faq:faq-propellant-modeling|Calibrate a powder model with your own measurements]] | Fit a powder model to your own shots. |
-| [[en:faq:faq-qlpowder|Can I use powder data from QuickLOAD?]] | Why QuickLOAD powder data cannot be used. |
-| [[en:faq:faq-powderavailable|Why is my powder not in the database?]] | When new powders appear. |
 | [[en:faq:faq-casevolume|Why must I measure the case volume of a fired case?]] | Why to measure a fired case. |
-| [[en:faq:faq-cbto|Where do I enter CBTO?]] | Seating depth by CBTO. |
 | [[en:faq:faq-primer|Is there an input for the primer?]] | How the primer is taken into account. |
-| [[en:faq:faq-createbullet|Add a new bullet to your own database]] | Make your own bullet entry. |
-| [[en:faq:faq-createwildcat|Make a wildcat cartridge from an existing one]] | Copy a cartridge and change the copy. |
-| [[en:faq:faq-obt-tool|Work with the OBT tool (optimal barrel time)]] | A step-by-step walk-through. |
+| [[en:faq:faq-cbto|Where do I enter CBTO?]] | Seating depth by CBTO. |
+| [[en:faq:faq-powderavailable|Why is my powder not in the database?]] | When new powders appear. |
+| [[en:faq:faq-qlpowder|Can I use powder data from QuickLOAD?]] | Why QuickLOAD powder data cannot be used. |
 | [[en:faq:faq-another-os|Which operating systems does GRTMultiPlatform run on?]] | Which systems are supported. |
+| [[en:faq:faq-portable|How do I switch to portable mode after the first run?]] | Move your data into a UserData folder next to the program. |
+| [[en:faq:faq-gmpweb-storage|Where does GMP Web keep my loads?]] | What stays in the browser and how to keep a copy. |
+| [[en:doku:gmpweb|GMP Web says it is already open in another tab. What do I do?]] | GMP Web in one tab at a time. |
+| [[en:doku:legend|What do V₀, Pmax, Ba, OBT, CBTO and the other short names mean?]] | The short names used in the program. |
 | [[en:faq:faq-grt-update|Update GRTMultiPlatform to a newer version]] | Install a newer version. |
 | [[en:faq:faq-grtlab|Plugins, and how to share your measurements]] | Plugins, and sharing your measurements. |
+| [[en:faq:faq-propellant-modeling|Calibrate a powder model with your own measurements]] | Fit a powder model to your own shots. |
+| [[en:faq:faq-obt-tool|Work with the OBT tool (optimal barrel time)]] | A step-by-step walk-through. |
+| [[en:faq:faq-createwildcat|Make a wildcat cartridge from an existing one]] | Copy a cartridge and change the copy. |
+| [[en:faq:faq-createbullet|Add a new bullet to your own database]] | Make your own bullet entry. |
 
 ===== Getting help =====
 

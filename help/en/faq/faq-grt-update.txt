@@ -8,8 +8,9 @@ An update is a new zip file. GMP does not replace itself.
 
 ==== Install the new version ====
 
-  - Download the new zip and unzip it. Do not unzip it over the old folder.
-  - **Windows and macOS:** start the new program from its own folder.
+  - Close GRTMultiPlatform and download the new zip.
+  - **Windows:** unzip it over the old folder and choose to replace the files (simplest), or unzip it into a new folder. Your data is not in the zip, so unzipping over the old folder keeps the ''UserData'' folder, your loads and a copied ''GordonsReloadingTool.db'' as they are, in Local and in Portable mode. Start the program as before.
+  - **macOS:** unzip it, then drag the new ''GRTMultiPlatform.app'' onto the old one and choose **Replace**. Don't merge the two apps file by file: macOS may then refuse to open it. The ''UserData'' folder next to the app stays.
   - **Linux:** open a terminal in the new folder and run ''./install.sh'' (or ''./install-docker.sh'' if you use Docker). The menu entry keeps working, and your loads and settings stay. A file you changed yourself, for example a saved template load or plugin settings, is kept; the new version's copy is put next to it with the ending ''.new''.
 
 ==== What carries over ====
@@ -18,9 +19,11 @@ The answer depends on where GMP keeps your data. At the very first start it asks
 
 ^ Mode ^ Where your data is ^ What to do for a new version ^
 | Local | In your user profile on this computer (user database, report designs, settings). | Nothing. The new version finds them. |
-| Portable | In a ''UserData'' folder next to the program. | Unzip the new version next to the old folder (or one folder away). At its first start it offers to copy the ''UserData'' folder (your user database, settings, the datasheets) and your loads from the old copy, and the database if the new folder has none. The old copy is only read, never changed. |
+| Portable | In a ''UserData'' folder next to the program. | Unzipped over the old folder (macOS: the app replaced), nothing: the ''UserData'' folder stays where it is. Unzipped next to the old folder (or one folder away), its first start offers to copy the ''UserData'' folder (your user database, settings, the datasheets) and your loads from the old copy, and the database if the new folder has none. The old copy is only read, never changed. |
 
 You can also copy the ''UserData'' folder and your load files by hand.
+
+Unzipping over the old folder leaves behind any file the old version had and the new one no longer ships. If something acts oddly after an update, unzip the new version into a new, empty folder instead.
 
 Started Local and want to go portable? See [[en:faq:faq-portable|How do I switch to portable mode after the first run?]]
 

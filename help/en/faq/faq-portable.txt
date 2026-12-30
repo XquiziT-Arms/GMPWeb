@@ -18,6 +18,6 @@ Close GRTMultiPlatform and move or rename the ''UserData'' folder. At the next s
 
 ===== New versions =====
 
-When you unzip a new version next to a portable copy, its first start offers to copy the ''UserData'' folder over. More: [[en:faq:faq-grt-update|Update GRTMultiPlatform to a newer version]].
+Unzip a new version over the portable copy and the ''UserData'' folder simply stays. Unzip it next to the portable copy instead and its first start offers to copy the ''UserData'' folder over. More: [[en:faq:faq-grt-update|Update GRTMultiPlatform to a newer version]].
 
 See also the [[en:faq:faq|questions and answers]].

@@ -1,3 +1,3 @@
-GRTMultiPlatform 1.1.65 build 4682
+GRTMultiPlatform 1.1.66 build 4684
 ======
-- Help: new question in **Questions and answers**: **How do I switch to portable mode after the first run?** Close the program, make an empty UserData folder next to it, start it and choose **Copy** to bring your data over; how to go back to Local, and what happens with new versions. Asked for by Charlie.
+- Help: **Update GRTMultiPlatform to a newer version** no longer says not to unzip over the old folder. On Windows that is now the simplest way: close the program, unzip the new zip over the old folder and replace the files; your data is not in the zip, so the UserData folder, your loads and a copied database stay, in Local and Portable mode. On macOS, drag the new app onto the old one and choose Replace. Unzipping into a new folder still works, and the portable copy offer is unchanged. Pointed out by Charlie.

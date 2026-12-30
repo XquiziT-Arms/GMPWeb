@@ -1,0 +1,23 @@
+====== How do I switch to portable mode after the first run? ======
+
+At its very first start GRTMultiPlatform asks where to keep your data: **Local** (in your user profile on this computer) or **Portable** (in a ''UserData'' folder next to the program, so it goes with the folder, for example on a USB stick). You can switch from Local to Portable at any time later:
+
+  - Close GRTMultiPlatform.
+  - In the folder that holds the program (on a Mac, the folder that holds ''GRTMultiPlatform.app''), make a new empty folder named exactly ''UserData''.
+  - Start GRTMultiPlatform. It sees the empty ''UserData'' folder and asks whether to copy your data from this computer into it:
+    * **Copy** brings over your user database, report designs, settings, colors and languages.
+    * **Start Empty** starts with an empty ''UserData'' folder.
+
+From then on GRTMultiPlatform keeps everything in that ''UserData'' folder. The data on this computer is only read, never changed. Your saved load files stay wherever you saved them.
+
+Keep the program in a folder you can write to (not ''Program Files'' on Windows), so the ''UserData'' folder can be made and filled.
+
+===== Back to Local =====
+
+Close GRTMultiPlatform and move or rename the ''UserData'' folder. At the next start it uses the data on this computer as it was before you switched. Anything you changed in portable mode stays in the ''UserData'' folder.
+
+===== New versions =====
+
+When you unzip a new version next to a portable copy, its first start offers to copy the ''UserData'' folder over. More: [[en:faq:faq-grt-update|Update GRTMultiPlatform to a newer version]].
+
+See also the [[en:faq:faq|questions and answers]].

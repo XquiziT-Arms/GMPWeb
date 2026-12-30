@@ -22,6 +22,8 @@ The answer depends on where GMP keeps your data. At the very first start it asks
 
 You can also copy the ''UserData'' folder and your load files by hand.
 
+Started Local and want to go portable? See [[en:faq:faq-portable|How do I switch to portable mode after the first run?]]
+
 ==== Back from the range: bring back changes ====
 
 Took a portable copy to the range on a USB stick and added or changed data there? On your computer's copy, use **Extras ▸ Bring back changes…** and choose the ''GRTMultiPlatform'' folder on the stick (or the ''UserData'' folder inside it). The app lists the new and changed calibers, bullets, powders, guns, Kolbe powders, files (report designs, datasheets) and loads, each with a check box. A row this copy changed later than the stick starts cleared. **Bring back** brings in the checked rows entry by entry: nothing is deleted, each replaced file keeps a ''.bak'' copy, and the stick is only read.

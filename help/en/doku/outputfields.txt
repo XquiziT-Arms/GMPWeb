@@ -44,7 +44,7 @@ Take every warning seriously. A load shown with the overpressure message must no
 
 ===== Charge ladder =====
 
-If **Loading ladder steps** is 2 or more (see [[en:doku:inputfields-propellant|Propellant and charge]]), the Results tab lists the main load and the lighter charges with their pressure, velocity and load ratio. The arrow button turns the order around: lowest or highest charge first. Select a step to bring its curves forward in the diagram.
+If **Loading ladder steps** is 2 or more (see [[en:doku:inputfields-propellant|Propellant and charge]]), the Results tab shows the main load and the lighter charges as a row of boxes, each with its charge and load ratio. Point at a box to see its pressure and velocity. An orange triangle marks a charge near the maximum pressure, a hazard sign one at or over it. The arrow button turns the order around: lowest or highest charge first. Select a step to bring its curves forward in the diagram.
 
 ===== Diagram =====
 

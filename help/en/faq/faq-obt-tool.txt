@@ -8,7 +8,7 @@ The tool is in the menu **Extras ▸ Optimal Barrel Time (OBT)** (also a button 
   - Press **Find OBT & adjust the charge (self-calibrating)**.
   - The tool changes the combustion coefficient (Ba) and the isentropic exponent (k) of the powder until the simulated velocity matches. The window then shows a second page with the new values and how far Ba and k moved from the original. If it cannot match, or if a value moves more than 4.5 %, it tells you. **Back** returns to the first page.
   - The measured velocity is corrected back to the muzzle using the bullet's G1 ballistic coefficient (that is why the chronograph distance and the G1 BC matter).
-  - **Create grtload file copy with the calibrated values.** saves the result as a new load file. The original stays as it was.
+  - **Save a copy of the .grtload file with the calibrated values.** saves the result as a new load file. The original stays as it was.
 
 Calibration works with the powder model of Gordon's Reloading Tool. With Kolbe's model in use, the window says so and does not calibrate; first set the model to Gordon's with the **Model** button on the toolbar.
 

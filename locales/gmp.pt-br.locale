@@ -1591,6 +1591,7 @@
  <constant name="GMP_Rd.kGroupTabs" value="Abas" edited="false" />
  <constant name="GMP_Rd.kGroupText" value="Texto" edited="false" />
  <constant name="GMP_Rd.kHeading" value="Título" edited="false" />
+ <constant name="GMP_Rd.kItemNewPageTip" value="Ao imprimir ou salvar como PDF, uma nova página começa neste item. O relatório na tela não muda." edited="false" />
  <constant name="GMP_Rd.kLabel" value="Rótulo" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="Largura do rótulo %25" edited="false" />
  <constant name="GMP_Rd.kLadderList" value="Passos da carga" edited="false" />

@@ -1591,6 +1591,7 @@
  <constant name="GMP_Rd.kGroupTabs" value="标签页" edited="false" />
  <constant name="GMP_Rd.kGroupText" value="文本" edited="false" />
  <constant name="GMP_Rd.kHeading" value="标题" edited="false" />
+ <constant name="GMP_Rd.kItemNewPageTip" value="打印或保存为 PDF 时，从此项开始新的一页。屏幕上的报告不变。" edited="false" />
  <constant name="GMP_Rd.kLabel" value="标签" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="标签宽度 %25" edited="false" />
  <constant name="GMP_Rd.kLadderList" value="装药步进" edited="false" />

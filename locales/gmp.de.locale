@@ -1591,6 +1591,7 @@
  <constant name="GMP_Rd.kGroupTabs" value="Tabs" edited="false" />
  <constant name="GMP_Rd.kGroupText" value="Text" edited="false" />
  <constant name="GMP_Rd.kHeading" value="Überschrift" edited="false" />
+ <constant name="GMP_Rd.kItemNewPageTip" value="Beim Drucken oder Speichern als PDF beginnt bei diesem Eintrag eine neue Seite. Der Report auf dem Bildschirm ändert sich nicht." edited="false" />
  <constant name="GMP_Rd.kLabel" value="Bezeichnung" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="Breite der Bezeichnung %25" edited="false" />
  <constant name="GMP_Rd.kLadderList" value="Ladeleiter-Stufen" edited="false" />

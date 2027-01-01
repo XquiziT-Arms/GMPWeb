@@ -1591,6 +1591,7 @@
  <constant name="GMP_Rd.kGroupTabs" value="Вкладки" edited="false" />
  <constant name="GMP_Rd.kGroupText" value="Текст" edited="false" />
  <constant name="GMP_Rd.kHeading" value="Заголовок" edited="false" />
+ <constant name="GMP_Rd.kItemNewPageTip" value="Під час друку або збереження в PDF з цього пункту починається нова сторінка. Звіт на екрані не змінюється." edited="false" />
  <constant name="GMP_Rd.kLabel" value="Мітка" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="Ширина мітки %25" edited="false" />
  <constant name="GMP_Rd.kLadderList" value="Кроки навіски" edited="false" />

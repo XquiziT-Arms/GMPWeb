@@ -1591,6 +1591,7 @@
  <constant name="GMP_Rd.kGroupTabs" value="File" edited="false" />
  <constant name="GMP_Rd.kGroupText" value="Text" edited="false" />
  <constant name="GMP_Rd.kHeading" value="Titlu" edited="false" />
+ <constant name="GMP_Rd.kItemNewPageTip" value="La tipărire sau la salvarea ca PDF, o pagină nouă începe la acest element. Raportul de pe ecran nu se schimbă." edited="false" />
  <constant name="GMP_Rd.kLabel" value="Etichetă" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="Lățime etichetă %25" edited="false" />
  <constant name="GMP_Rd.kLadderList" value="Pași de încărcătură" edited="false" />

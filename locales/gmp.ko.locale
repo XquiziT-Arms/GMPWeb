@@ -1591,6 +1591,7 @@
  <constant name="GMP_Rd.kGroupTabs" value="탭" edited="false" />
  <constant name="GMP_Rd.kGroupText" value="텍스트" edited="false" />
  <constant name="GMP_Rd.kHeading" value="제목" edited="false" />
+ <constant name="GMP_Rd.kItemNewPageTip" value="인쇄하거나 PDF로 저장할 때 이 항목에서 새 페이지가 시작됩니다. 화면의 보고서는 바뀌지 않습니다." edited="false" />
  <constant name="GMP_Rd.kLabel" value="레이블" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="레이블 너비 %25" edited="false" />
  <constant name="GMP_Rd.kLadderList" value="로드 단계" edited="false" />

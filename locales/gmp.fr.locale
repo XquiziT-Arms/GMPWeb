@@ -1591,6 +1591,7 @@
  <constant name="GMP_Rd.kGroupTabs" value="Onglets" edited="false" />
  <constant name="GMP_Rd.kGroupText" value="Texte" edited="false" />
  <constant name="GMP_Rd.kHeading" value="Titre" edited="false" />
+ <constant name="GMP_Rd.kItemNewPageTip" value="À l'impression ou en PDF, une nouvelle page commence à cet élément. Le rapport à l'écran ne change pas." edited="false" />
  <constant name="GMP_Rd.kLabel" value="Libellé" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="Largeur du libellé %25" edited="false" />
  <constant name="GMP_Rd.kLadderList" value="Pas de charge" edited="false" />

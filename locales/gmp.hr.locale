@@ -1591,6 +1591,7 @@
  <constant name="GMP_Rd.kGroupTabs" value="Kartice" edited="false" />
  <constant name="GMP_Rd.kGroupText" value="Tekst" edited="false" />
  <constant name="GMP_Rd.kHeading" value="Naslov" edited="false" />
+ <constant name="GMP_Rd.kItemNewPageTip" value="Pri ispisu ili spremanju u PDF nova stranica počinje na ovoj stavci. Izvješće na zaslonu se ne mijenja." edited="false" />
  <constant name="GMP_Rd.kLabel" value="Oznaka" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="Širina oznake %25" edited="false" />
  <constant name="GMP_Rd.kLadderList" value="Koraci punjenja" edited="false" />

@@ -1591,6 +1591,7 @@
  <constant name="GMP_Rd.kGroupTabs" value="Flikar" edited="false" />
  <constant name="GMP_Rd.kGroupText" value="Text" edited="false" />
  <constant name="GMP_Rd.kHeading" value="Rubrik" edited="false" />
+ <constant name="GMP_Rd.kItemNewPageTip" value="Vid utskrift eller när den sparas som PDF börjar en ny sida vid denna post. Rapporten på skärmen ändras inte." edited="false" />
  <constant name="GMP_Rd.kLabel" value="Etikett" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="Etikettbredd %25" edited="false" />
  <constant name="GMP_Rd.kLadderList" value="Laddningssteg" edited="false" />

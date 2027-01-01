@@ -27,6 +27,8 @@ A design says which sections the standard report has, what their headings are, h
   * Your own designs are saved as files with the ending ''.gmpreport'' in the ''reports'' folder of your user data.
   * The Report Designer is opened from the report window.
   * Tick "Start on a new page" on a section to start it on a new page when the report is printed or saved as a PDF. The report on screen does not change.
+  * The same tick is there for a single value: select it in the section's list and tick "Start on a new page". The values before it end that page and the rest of the section carries on from the top of the next one. The list shows the value with "· Start on a new page" after it.
+  * A printed page never ends right after a heading. The heading goes over to the next page with at least the first two lines under it.
 
 ===== Pages =====
 

@@ -1591,6 +1591,7 @@
  <constant name="GMP_Rd.kGroupTabs" value="Zakładki" edited="false" />
  <constant name="GMP_Rd.kGroupText" value="Tekst" edited="false" />
  <constant name="GMP_Rd.kHeading" value="Nagłówek" edited="false" />
+ <constant name="GMP_Rd.kItemNewPageTip" value="Przy drukowaniu lub zapisie do PDF od tej pozycji zaczyna się nowa strona. Raport na ekranie się nie zmienia." edited="false" />
  <constant name="GMP_Rd.kLabel" value="Etykieta" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="Szerokość etykiety %25" edited="false" />
  <constant name="GMP_Rd.kLadderList" value="Stopnie naważki" edited="false" />

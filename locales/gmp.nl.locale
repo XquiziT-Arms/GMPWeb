@@ -1591,6 +1591,7 @@
  <constant name="GMP_Rd.kGroupTabs" value="Tabbladen" edited="false" />
  <constant name="GMP_Rd.kGroupText" value="Tekst" edited="false" />
  <constant name="GMP_Rd.kHeading" value="Kop" edited="false" />
+ <constant name="GMP_Rd.kItemNewPageTip" value="Bij afdrukken of opslaan als pdf begint bij dit item een nieuwe pagina. Het rapport op het scherm verandert niet." edited="false" />
  <constant name="GMP_Rd.kLabel" value="Label" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="Labelbreedte %25" edited="false" />
  <constant name="GMP_Rd.kLadderList" value="Ladingtreden" edited="false" />

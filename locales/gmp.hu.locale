@@ -1591,6 +1591,7 @@
  <constant name="GMP_Rd.kGroupTabs" value="Lapok" edited="false" />
  <constant name="GMP_Rd.kGroupText" value="Szöveg" edited="false" />
  <constant name="GMP_Rd.kHeading" value="Címsor" edited="false" />
+ <constant name="GMP_Rd.kItemNewPageTip" value="Nyomtatáskor vagy PDF-be mentéskor ennél az elemnél új oldal kezdődik. A képernyőn látható jelentés nem változik." edited="false" />
  <constant name="GMP_Rd.kLabel" value="Felirat" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="Felirat szélessége %25" edited="false" />
  <constant name="GMP_Rd.kLadderList" value="Töltési lépések" edited="false" />

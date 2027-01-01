@@ -1591,6 +1591,7 @@
  <constant name="GMP_Rd.kGroupTabs" value="Faner" edited="false" />
  <constant name="GMP_Rd.kGroupText" value="Tekst" edited="false" />
  <constant name="GMP_Rd.kHeading" value="Overskrift" edited="false" />
+ <constant name="GMP_Rd.kItemNewPageTip" value="Ved udskrift eller gemt som PDF starter en ny side ved dette punkt. Rapporten på skærmen ændres ikke." edited="false" />
  <constant name="GMP_Rd.kLabel" value="Etiket" edited="false" />
  <constant name="GMP_Rd.kLabelWidth" value="Etiketbredde %25" edited="false" />
  <constant name="GMP_Rd.kLadderList" value="Ladetrin" edited="false" />

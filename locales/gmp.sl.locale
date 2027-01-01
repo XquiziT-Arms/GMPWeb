@@ -1420,7 +1420,7 @@
  <constant name="GMP_Model.kAppliesTo" value="Model velja za" edited="false" />
  <constant name="GMP_Model.kButtonGordons" value="Model: Gordon's" edited="false" />
  <constant name="GMP_Model.kButtonKolbe" value="Model: Kolbe" edited="false" />
- <constant name="GMP_Model.kCompareNote" value="Nariše isto polnitev v modelu Gordon's Reloading Tool kot pikčasto krivuljo ob Kolbejevi." edited="false" />
+ <constant name="GMP_Model.kCompareNote" value="Nariše isto polnitev v modelu Gordon's Reloading Tool kot črtkano krivuljo ob Kolbejevi." edited="false" />
  <constant name="GMP_Model.kCovolumeNote" value="Prostor, ki ga zavzema sam smodniški plin. Vklopljeno je model, kot je zapisan." edited="false" />
  <constant name="GMP_Model.kFootnote" value="Kakorkoli že, to je simulacija, ne podatki za polnjenje." edited="false" />
  <constant name="GMP_Model.kGordons" value="Model Gordon" edited="false" />
@@ -1716,6 +1716,7 @@
  <constant name="GMP_Rv.kTabLists" value="Seznami rezultatov" edited="false" />
  <constant name="GMP_Rv.kTabSummary" value="Naslov &amp; povzetek" edited="false" />
  <constant name="GMP_Rv.kTitle" value="Izberi, kateri rezultati so prikazani" edited="false" />
+ <constant name="GMP_SaveAs.kReplace" value="»{0}« že obstaja. Ga želite zamenjati?" edited="false" />
  <constant name="GMP_Session.kMissing" value="Teh polnitev iz prejšnjič ni bilo mogoče najti (premaknjene ali izbrisane), zato niso bile odprte:&#10;&#10;{0}" edited="false" />
  <constant name="GMP_Sg.kAddGroup" value="(+) skupina" edited="false" />
  <constant name="GMP_Sg.kAddNote" value="(+) opomba" edited="false" />

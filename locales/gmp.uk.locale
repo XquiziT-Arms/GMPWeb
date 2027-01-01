@@ -1420,7 +1420,7 @@
  <constant name="GMP_Model.kAppliesTo" value="Модель застосовується до" edited="false" />
  <constant name="GMP_Model.kButtonGordons" value="Модель: Gordon's" edited="false" />
  <constant name="GMP_Model.kButtonKolbe" value="Модель: Кольбе" edited="false" />
- <constant name="GMP_Model.kCompareNote" value="Малює ту саму навіску за моделлю Gordon's Reloading Tool пунктирною кривою поруч із кривою Кольбе." edited="false" />
+ <constant name="GMP_Model.kCompareNote" value="Малює ту саму навіску за моделлю Gordon's Reloading Tool штриховою кривою поруч із кривою Кольбе." edited="false" />
  <constant name="GMP_Model.kCovolumeNote" value="Об'єм, який займає сам пороховий газ. Увімк. — модель у написаному вигляді." edited="false" />
  <constant name="GMP_Model.kFootnote" value="У будь-якому разі це моделювання, а не дані для спорядження." edited="false" />
  <constant name="GMP_Model.kGordons" value="Модель Гордона" edited="false" />
@@ -1716,6 +1716,7 @@
  <constant name="GMP_Rv.kTabLists" value="Списки результатів" edited="false" />
  <constant name="GMP_Rv.kTabSummary" value="Заголовок &amp; підсумок" edited="false" />
  <constant name="GMP_Rv.kTitle" value="Вибір результатів для показу" edited="false" />
+ <constant name="GMP_SaveAs.kReplace" value="«{0}» уже існує. Замінити?" edited="false" />
  <constant name="GMP_Session.kMissing" value="Ці навіски з минулого разу не знайдено (переміщені або видалені), тому їх не відкрито:&#10;&#10;{0}" edited="false" />
  <constant name="GMP_Sg.kAddGroup" value="(+) Група" edited="false" />
  <constant name="GMP_Sg.kAddNote" value="(+) примітка" edited="false" />

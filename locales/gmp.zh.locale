@@ -1420,7 +1420,7 @@
  <constant name="GMP_Model.kAppliesTo" value="模型适用于" edited="false" />
  <constant name="GMP_Model.kButtonGordons" value="模型: Gordon's" edited="false" />
  <constant name="GMP_Model.kButtonKolbe" value="模型: Kolbe" edited="false" />
- <constant name="GMP_Model.kCompareNote" value="以 Gordon's Reloading Tool 的模型将同一装药绘制为点线曲线，与 Kolbe 的曲线并列。" edited="false" />
+ <constant name="GMP_Model.kCompareNote" value="以 Gordon's Reloading Tool 的模型将同一装药绘制为虚线曲线，与 Kolbe 的曲线并列。" edited="false" />
  <constant name="GMP_Model.kCovolumeNote" value="火药燃气本身所占的空间。开启即按原文的模型。" edited="false" />
  <constant name="GMP_Model.kFootnote" value="无论哪种，这都是模拟，而不是装药数据。" edited="false" />
  <constant name="GMP_Model.kGordons" value="Gordon 模型" edited="false" />
@@ -1716,6 +1716,7 @@
  <constant name="GMP_Rv.kTabLists" value="结果列表" edited="false" />
  <constant name="GMP_Rv.kTabSummary" value="标题 &amp; 摘要" edited="false" />
  <constant name="GMP_Rv.kTitle" value="选择要显示的结果" edited="false" />
+ <constant name="GMP_SaveAs.kReplace" value="“{0}”已存在。是否替换?" edited="false" />
  <constant name="GMP_Session.kMissing" value="上次的这些装药未找到（已被移动或删除），因此未打开:&#10;&#10;{0}" edited="false" />
  <constant name="GMP_Sg.kAddGroup" value="(+) 组" edited="false" />
  <constant name="GMP_Sg.kAddNote" value="(+) 备注" edited="false" />

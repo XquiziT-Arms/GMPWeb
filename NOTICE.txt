@@ -137,8 +137,8 @@ GRTMultiPlatform ships with these components, each under its own licence
     bundles Skia and other libraries, see the package's
     THIRD-PARTY-NOTICES.txt
   HarfBuzzSharp 8.3.1.3 (+ native assets) - MIT, Microsoft
-  Microsoft.Data.Sqlite 10.0.9 - MIT, Microsoft
-  SQLitePCLRaw 2.1.11 (bundle_e_sqlite3, core, lib.e_sqlite3,
+  Microsoft.Data.Sqlite 10.0.16 - MIT, Microsoft
+  SQLitePCLRaw 2.1.14 (bundle_e_sqlite3, core, lib.e_sqlite3,
     provider.e_sqlite3) - Apache-2.0, SourceGear, LLC; SQLite itself is in
     the public domain
   MicroCom.Runtime 0.11.6 - MIT, Nikita Tsukanov

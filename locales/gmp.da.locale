@@ -1420,7 +1420,7 @@
  <constant name="GMP_Model.kAppliesTo" value="Modellen gælder for" edited="false" />
  <constant name="GMP_Model.kButtonGordons" value="Model: Gordon's" edited="false" />
  <constant name="GMP_Model.kButtonKolbe" value="Model: Kolbe" edited="false" />
- <constant name="GMP_Model.kCompareNote" value="Tegner samme ladning i Gordon's Reloading Tools model som en prikket kurve ved siden af Kolbes." edited="false" />
+ <constant name="GMP_Model.kCompareNote" value="Tegner samme ladning i Gordon's Reloading Tools model som en stiplet kurve ved siden af Kolbes." edited="false" />
  <constant name="GMP_Model.kCovolumeNote" value="Den plads, krudtgassen selv fylder. Til er modellen som skrevet." edited="false" />
  <constant name="GMP_Model.kFootnote" value="Uanset hvad er dette en simulering, ikke ladedata." edited="false" />
  <constant name="GMP_Model.kGordons" value="Gordon-model" edited="false" />
@@ -1716,6 +1716,7 @@
  <constant name="GMP_Rv.kTabLists" value="Resultatlister" edited="false" />
  <constant name="GMP_Rv.kTabSummary" value="Titel &amp; oversigt" edited="false" />
  <constant name="GMP_Rv.kTitle" value="Vælg, hvilke resultater der vises" edited="false" />
+ <constant name="GMP_SaveAs.kReplace" value="&quot;{0}&quot; findes allerede. Vil du erstatte den?" edited="false" />
  <constant name="GMP_Session.kMissing" value="Disse ladninger fra sidste gang blev ikke fundet (flyttet eller slettet), så de blev ikke åbnet:&#10;&#10;{0}" edited="false" />
  <constant name="GMP_Sg.kAddGroup" value="(+) Gruppe" edited="false" />
  <constant name="GMP_Sg.kAddNote" value="(+) note" edited="false" />

@@ -1420,7 +1420,7 @@
  <constant name="GMP_Model.kAppliesTo" value="Modell gilt für" edited="false" />
  <constant name="GMP_Model.kButtonGordons" value="Modell: Gordon's" edited="false" />
  <constant name="GMP_Model.kButtonKolbe" value="Modell: Kolbe" edited="false" />
- <constant name="GMP_Model.kCompareNote" value="Zeichnet dieselbe Ladung im Modell von Gordon's Reloading Tool als gepunktete Kurve neben Kolbes." edited="false" />
+ <constant name="GMP_Model.kCompareNote" value="Zeichnet dieselbe Ladung im Modell von Gordon's Reloading Tool als gestrichelte Kurve neben Kolbes." edited="false" />
  <constant name="GMP_Model.kCovolumeNote" value="Der Raum, den das Pulvergas selbst einnimmt. Ein ist das Modell wie beschrieben." edited="false" />
  <constant name="GMP_Model.kFootnote" value="So oder so ist dies eine Simulation, keine Ladedaten." edited="false" />
  <constant name="GMP_Model.kGordons" value="Gordon-Modell" edited="false" />
@@ -1716,6 +1716,7 @@
  <constant name="GMP_Rv.kTabLists" value="Ergebnislisten" edited="false" />
  <constant name="GMP_Rv.kTabSummary" value="Titel &amp; Zusammenfassung" edited="false" />
  <constant name="GMP_Rv.kTitle" value="Angezeigte Ergebnisse wählen" edited="false" />
+ <constant name="GMP_SaveAs.kReplace" value="&quot;{0}&quot; existiert bereits. Ersetzen?" edited="false" />
  <constant name="GMP_Session.kMissing" value="Diese Ladungen vom letzten Mal wurden nicht gefunden (verschoben oder gelöscht) und deshalb nicht geöffnet:&#10;&#10;{0}" edited="false" />
  <constant name="GMP_Sg.kAddGroup" value="(+) Gruppe" edited="false" />
  <constant name="GMP_Sg.kAddNote" value="(+) Notiz" edited="false" />

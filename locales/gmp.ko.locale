@@ -1420,7 +1420,7 @@
  <constant name="GMP_Model.kAppliesTo" value="모델 적용 대상" edited="false" />
  <constant name="GMP_Model.kButtonGordons" value="모델: Gordon's" edited="false" />
  <constant name="GMP_Model.kButtonKolbe" value="모델: Kolbe" edited="false" />
- <constant name="GMP_Model.kCompareNote" value="같은 로드를 Gordon's Reloading Tool 모델로 Kolbe 곡선 옆에 점선 곡선으로 그립니다." edited="false" />
+ <constant name="GMP_Model.kCompareNote" value="같은 로드를 Gordon's Reloading Tool 모델로 Kolbe 곡선 옆에 파선 곡선으로 그립니다." edited="false" />
  <constant name="GMP_Model.kCovolumeNote" value="화약 가스 자체가 차지하는 공간입니다. 켜기는 원래 쓰인 그대로의 모델입니다." edited="false" />
  <constant name="GMP_Model.kFootnote" value="어느 쪽이든 이것은 시뮬레이션이며 로드 데이터가 아닙니다." edited="false" />
  <constant name="GMP_Model.kGordons" value="Gordon 모델" edited="false" />
@@ -1716,6 +1716,7 @@
  <constant name="GMP_Rv.kTabLists" value="결과 목록" edited="false" />
  <constant name="GMP_Rv.kTabSummary" value="제목 &amp; 요약" edited="false" />
  <constant name="GMP_Rv.kTitle" value="표시할 결과 선택" edited="false" />
+ <constant name="GMP_SaveAs.kReplace" value="&quot;{0}&quot;이(가) 이미 있습니다. 바꾸시겠습니까?" edited="false" />
  <constant name="GMP_Session.kMissing" value="지난번의 다음 로드를 찾을 수 없어(이동되었거나 삭제됨) 열지 않았습니다:&#10;&#10;{0}" edited="false" />
  <constant name="GMP_Sg.kAddGroup" value="(+) 그룹" edited="false" />
  <constant name="GMP_Sg.kAddNote" value="(+) 메모" edited="false" />

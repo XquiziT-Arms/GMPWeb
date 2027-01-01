@@ -17,12 +17,12 @@ More: [[en:faq:faq-gmpweb-storage|Where does GMP Web keep my loads?]]
 Most of the File menu works as on the desktop: **Open…** lists the loads saved in this browser, and **Save** and **Save as…** save to the browser. GMP Web adds these items:
 
 ^ Item ^ What it does ^
-| **Open from this device…** | Opens a ''.grtload'' or ''.gmpload'' file from the computer, phone or tablet, for example one saved by GRTMultiPlatform on the desktop or sent to you by e-mail. Its place in the menu is right after **Open…**. |
+| **Open from this device…** | Opens a ''.grtload'' or ''.gmpload'' file from the computer, phone or tablet, for example one saved by GRTMultiPlatform on the desktop or sent to you by e-mail. It also opens a QuickLOAD ''.dat'' load, as a new load. Its place in the menu is right after **Open…**. |
 | **Save a copy to this device** | Saves the open load as a ''.grtload'' file in the device's downloads. Use it to keep a safe copy, or to move the load to another device or to the desktop app. |
 | **Share…** | Hands the load file to the device's share sheet (mail, messages, a cloud drive). Shown only where the browser can share files, mostly on phones and tablets. Where sharing is refused, GMP Web saves the file instead, as **Save a copy to this device** does. |
 | **Loads folder…** | Chooses the folder GMP Web uses for your loads. Only in GMP Web running on your own computer, not in the browser version from the web. |
 
-You can also drag a ''.grtload'' or ''.gmpload'' file onto the page to open it.
+You can also drag a ''.grtload'', ''.gmpload'' or QuickLOAD ''.dat'' file onto the page to open it.
 
 ===== One tab at a time =====
 

@@ -39,7 +39,7 @@ When you open a load that still has values to verify, a message explains these m
 
 The first row of the caliber, projectile and propellant groups reads "Choose from database...". Click it to search the database and apply an entry to your load. After you have chosen, the row shows the name of the entry. More on this in the database pages: [[en:doku:dbcaliber|Cartridge database]], [[en:doku:dbprojectile|Projectile database]], [[en:doku:dbpropellant|Propellant database]].
 
-If you typed a name that the database does not know, the menu of that row offers **Add to DB**. It opens the entry editor with your values, and when you save, the entry is stored in your user database.
+If you typed a name that the database does not know, the menu of that row offers **Add to database**. It opens the entry editor with your values, and when you save, the entry is stored in your user database.
 
 ===== Assistants =====
 

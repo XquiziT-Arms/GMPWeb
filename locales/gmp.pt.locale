@@ -1420,7 +1420,7 @@
  <constant name="GMP_Model.kAppliesTo" value="O modelo aplica-se a" edited="false" />
  <constant name="GMP_Model.kButtonGordons" value="Modelo: Gordon's" edited="false" />
  <constant name="GMP_Model.kButtonKolbe" value="Modelo: Kolbe" edited="false" />
- <constant name="GMP_Model.kCompareNote" value="Desenha a mesma carga no modelo do Gordon's Reloading Tool como curva pontilhada, ao lado da de Kolbe." edited="false" />
+ <constant name="GMP_Model.kCompareNote" value="Desenha a mesma carga no modelo do Gordon's Reloading Tool como curva tracejada, ao lado da de Kolbe." edited="false" />
  <constant name="GMP_Model.kCovolumeNote" value="O espaço que o próprio gás da pólvora ocupa. Ligado é o modelo tal como escrito." edited="false" />
  <constant name="GMP_Model.kFootnote" value="De qualquer forma, isto é uma simulação, não dados de recarga." edited="false" />
  <constant name="GMP_Model.kGordons" value="Modelo Gordon" edited="false" />
@@ -1716,6 +1716,7 @@
  <constant name="GMP_Rv.kTabLists" value="Listas de resultados" edited="false" />
  <constant name="GMP_Rv.kTabSummary" value="Título &amp; resumo" edited="false" />
  <constant name="GMP_Rv.kTitle" value="Escolher os resultados apresentados" edited="false" />
+ <constant name="GMP_SaveAs.kReplace" value="&quot;{0}&quot; já existe. Substituir?" edited="false" />
  <constant name="GMP_Session.kMissing" value="Estas cargas da última vez não foram encontradas (movidas ou eliminadas), por isso não foram abertas:&#10;&#10;{0}" edited="false" />
  <constant name="GMP_Sg.kAddGroup" value="(+) Grupo" edited="false" />
  <constant name="GMP_Sg.kAddNote" value="(+) nota" edited="false" />

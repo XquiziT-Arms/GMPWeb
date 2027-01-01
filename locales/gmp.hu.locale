@@ -1420,7 +1420,7 @@
  <constant name="GMP_Model.kAppliesTo" value="A modell érvényes" edited="false" />
  <constant name="GMP_Model.kButtonGordons" value="Modell: Gordon's" edited="false" />
  <constant name="GMP_Model.kButtonKolbe" value="Modell: Kolbe" edited="false" />
- <constant name="GMP_Model.kCompareNote" value="Ugyanazt a töltényt a Gordon's Reloading Tool modelljével pontozott görbeként rajzolja Kolbe görbéje mellé." edited="false" />
+ <constant name="GMP_Model.kCompareNote" value="Ugyanazt a töltényt a Gordon's Reloading Tool modelljével szaggatott görbeként rajzolja Kolbe görbéje mellé." edited="false" />
  <constant name="GMP_Model.kCovolumeNote" value="A lőporgáz által elfoglalt tér. A Be a modell, ahogy írva van." edited="false" />
  <constant name="GMP_Model.kFootnote" value="Akárhogy is, ez szimuláció, nem töltési adat." edited="false" />
  <constant name="GMP_Model.kGordons" value="Gordon modell" edited="false" />
@@ -1716,6 +1716,7 @@
  <constant name="GMP_Rv.kTabLists" value="Eredménylisták" edited="false" />
  <constant name="GMP_Rv.kTabSummary" value="Cím &amp; összegzés" edited="false" />
  <constant name="GMP_Rv.kTitle" value="A megjelenített eredmények kiválasztása" edited="false" />
+ <constant name="GMP_SaveAs.kReplace" value="„{0}” már létezik. Lecseréli?" edited="false" />
  <constant name="GMP_Session.kMissing" value="Ezek a legutóbbi töltetek nem találhatók (áthelyezték vagy törölték), ezért nem lettek megnyitva:&#10;&#10;{0}" edited="false" />
  <constant name="GMP_Sg.kAddGroup" value="(+) Csoport" edited="false" />
  <constant name="GMP_Sg.kAddNote" value="(+) megjegyzés" edited="false" />

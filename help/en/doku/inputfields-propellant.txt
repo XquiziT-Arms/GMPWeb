@@ -5,7 +5,7 @@ This group describes the powder and how much of it you load. The powder constant
 ===== Rows =====
 
 ^ Row ^ Meaning ^ Unit ^ Tips ^
-| Choose from database... | Picks the powder. The row shows maker, product name and lot. | | Use **Add to DB** for a powder that is missing. |
+| Choose from database... | Picks the powder. The row shows maker, product name and lot. | | Use **Add to database** for a powder that is missing. |
 | Heat of explosion per mass (Qex) | Heat released per kilogram of powder. | kJ/kg | |
 | Isentropic exponent (k) | Property of the powder gas; it describes how the gas cools while it expands. | | |
 | Combustion coefficient (Ba) | How fast the powder burns (its vivacity). A larger value means faster burning. | | The main value to fit to measured velocities. |

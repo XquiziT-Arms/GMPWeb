@@ -5,7 +5,7 @@ The projectile group holds the bullet's size, mass and shape and the resistance 
 ===== Main rows =====
 
 ^ Row ^ Meaning ^ Tips ^
-| Choose from database... | Picks the bullet. The row shows the maker and name. | If the database has no match, use **Add to DB**. |
+| Choose from database... | Picks the bullet. The row shows the maker and name. | If the database has no match, use **Add to database**. |
 | Projectile diameter | Bullet diameter. | |
 | Projectile mass | Mass of the bullet (grain, gram). | Weigh a few bullets. |
 | Projectile length | Total length of the bullet. | Measure it. It decides how deep the bullet sits in the case. |

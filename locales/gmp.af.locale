@@ -1420,7 +1420,7 @@
  <constant name="GMP_Model.kAppliesTo" value="Model geld vir" edited="false" />
  <constant name="GMP_Model.kButtonGordons" value="Model: Gordon's" edited="false" />
  <constant name="GMP_Model.kButtonKolbe" value="Model: Kolbe" edited="false" />
- <constant name="GMP_Model.kCompareNote" value="Teken dieselfde lading in die model van Gordon's Reloading Tool as 'n stippelkurwe, langs Kolbe s'n." edited="false" />
+ <constant name="GMP_Model.kCompareNote" value="Teken dieselfde lading in die model van Gordon's Reloading Tool as 'n streeplynkurwe, langs Kolbe s'n." edited="false" />
  <constant name="GMP_Model.kCovolumeNote" value="Die ruimte wat die kruitgas self inneem. Aan is die model soos geskryf." edited="false" />
  <constant name="GMP_Model.kFootnote" value="Hoe ook al, dit is 'n simulasie, nie laaidata nie." edited="false" />
  <constant name="GMP_Model.kGordons" value="Gordon model" edited="false" />
@@ -1716,6 +1716,7 @@
  <constant name="GMP_Rv.kTabLists" value="Resultaatlyste" edited="false" />
  <constant name="GMP_Rv.kTabSummary" value="Titel &amp; Opsomming" edited="false" />
  <constant name="GMP_Rv.kTitle" value="Kies watter resultate gewys word" edited="false" />
+ <constant name="GMP_SaveAs.kReplace" value="&quot;{0}&quot; bestaan reeds. Vervang dit?" edited="false" />
  <constant name="GMP_Session.kMissing" value="Hierdie ladings van die vorige keer is nie gevind nie (verskuif of uitgevee), so hulle is nie oopgemaak nie:&#10;&#10;{0}" edited="false" />
  <constant name="GMP_Sg.kAddGroup" value="(+) Groep" edited="false" />
  <constant name="GMP_Sg.kAddNote" value="(+) nota" edited="false" />

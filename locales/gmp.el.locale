@@ -1420,7 +1420,7 @@
  <constant name="GMP_Model.kAppliesTo" value="Το μοντέλο ισχύει για" edited="false" />
  <constant name="GMP_Model.kButtonGordons" value="Μοντέλο: Gordon's" edited="false" />
  <constant name="GMP_Model.kButtonKolbe" value="Μοντέλο: Kolbe" edited="false" />
- <constant name="GMP_Model.kCompareNote" value="Σχεδιάζει την ίδια γόμωση στο μοντέλο του Gordon's Reloading Tool ως διάστικτη καμπύλη, δίπλα σε αυτή του Kolbe." edited="false" />
+ <constant name="GMP_Model.kCompareNote" value="Σχεδιάζει την ίδια γόμωση στο μοντέλο του Gordon's Reloading Tool ως διακεκομμένη καμπύλη, δίπλα σε αυτή του Kolbe." edited="false" />
  <constant name="GMP_Model.kCovolumeNote" value="Ο χώρος που καταλαμβάνει το ίδιο το αέριο της πυρίτιδας. Ενεργό είναι το μοντέλο όπως γράφτηκε." edited="false" />
  <constant name="GMP_Model.kFootnote" value="Σε κάθε περίπτωση πρόκειται για προσομοίωση, όχι για δεδομένα γόμωσης." edited="false" />
  <constant name="GMP_Model.kGordons" value="Μοντέλο Gordon" edited="false" />
@@ -1716,6 +1716,7 @@
  <constant name="GMP_Rv.kTabLists" value="Λίστες αποτελεσμάτων" edited="false" />
  <constant name="GMP_Rv.kTabSummary" value="Τίτλος &amp; περίληψη" edited="false" />
  <constant name="GMP_Rv.kTitle" value="Επιλογή των αποτελεσμάτων που εμφανίζονται" edited="false" />
+ <constant name="GMP_SaveAs.kReplace" value="Το &quot;{0}&quot; υπάρχει ήδη. Να αντικατασταθεί?" edited="false" />
  <constant name="GMP_Session.kMissing" value="Αυτές οι γομώσεις από την προηγούμενη φορά δεν βρέθηκαν (μετακινήθηκαν ή διαγράφηκαν), γι' αυτό δεν άνοιξαν:&#10;&#10;{0}" edited="false" />
  <constant name="GMP_Sg.kAddGroup" value="(+) Ομάδα" edited="false" />
  <constant name="GMP_Sg.kAddNote" value="(+) σημείωση" edited="false" />

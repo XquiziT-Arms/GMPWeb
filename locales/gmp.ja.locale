@@ -1420,7 +1420,7 @@
  <constant name="GMP_Model.kAppliesTo" value="モデルの適用先" edited="false" />
  <constant name="GMP_Model.kButtonGordons" value="モデル: Gordon's" edited="false" />
  <constant name="GMP_Model.kButtonKolbe" value="モデル: Kolbe" edited="false" />
- <constant name="GMP_Model.kCompareNote" value="同じロードを Gordon's Reloading Tool のモデルで点線の曲線として Kolbe の曲線の横に描きます。" edited="false" />
+ <constant name="GMP_Model.kCompareNote" value="同じロードを Gordon's Reloading Tool のモデルで破線の曲線として Kolbe の曲線の横に描きます。" edited="false" />
  <constant name="GMP_Model.kCovolumeNote" value="火薬ガス自体が占める空間です。オンは記述どおりのモデルです。" edited="false" />
  <constant name="GMP_Model.kFootnote" value="いずれにしても、これはシミュレーションであり、ロードデータではありません。" edited="false" />
  <constant name="GMP_Model.kGordons" value="Gordon モデル" edited="false" />
@@ -1716,6 +1716,7 @@
  <constant name="GMP_Rv.kTabLists" value="結果リスト" edited="false" />
  <constant name="GMP_Rv.kTabSummary" value="タイトル &amp; サマリー" edited="false" />
  <constant name="GMP_Rv.kTitle" value="表示する結果を選択" edited="false" />
+ <constant name="GMP_SaveAs.kReplace" value="「{0}」は既に存在します。置き換えますか?" edited="false" />
  <constant name="GMP_Session.kMissing" value="前回のこれらのロードは見つからなかった (移動または削除された) ため、開かれませんでした:&#10;&#10;{0}" edited="false" />
  <constant name="GMP_Sg.kAddGroup" value="(+) グループ" edited="false" />
  <constant name="GMP_Sg.kAddNote" value="(+) メモ" edited="false" />

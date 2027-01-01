@@ -1420,7 +1420,7 @@
  <constant name="GMP_Model.kAppliesTo" value="Modelul se aplică la" edited="false" />
  <constant name="GMP_Model.kButtonGordons" value="Model: Gordon's" edited="false" />
  <constant name="GMP_Model.kButtonKolbe" value="Model: Kolbe" edited="false" />
- <constant name="GMP_Model.kCompareNote" value="Desenează aceeași încărcătură în modelul Gordon's Reloading Tool ca o curbă punctată, lângă cea a lui Kolbe." edited="false" />
+ <constant name="GMP_Model.kCompareNote" value="Desenează aceeași încărcătură în modelul Gordon's Reloading Tool ca o curbă întreruptă, lângă cea a lui Kolbe." edited="false" />
  <constant name="GMP_Model.kCovolumeNote" value="Spațiul ocupat de gazul de pulbere însuși. Pornit este modelul așa cum este scris." edited="false" />
  <constant name="GMP_Model.kFootnote" value="Oricum, aceasta este o simulare, nu date de reîncărcare." edited="false" />
  <constant name="GMP_Model.kGordons" value="Model Gordon" edited="false" />
@@ -1716,6 +1716,7 @@
  <constant name="GMP_Rv.kTabLists" value="Liste de rezultate" edited="false" />
  <constant name="GMP_Rv.kTabSummary" value="Titlu &amp; Rezumat" edited="false" />
  <constant name="GMP_Rv.kTitle" value="Alegere rezultate afișate" edited="false" />
+ <constant name="GMP_SaveAs.kReplace" value="„{0}” există deja. Îl înlocuiți?" edited="false" />
  <constant name="GMP_Session.kMissing" value="Aceste încărcături de data trecută nu au fost găsite (mutate sau șterse), deci nu au fost deschise:&#10;&#10;{0}" edited="false" />
  <constant name="GMP_Sg.kAddGroup" value="(+) Grup" edited="false" />
  <constant name="GMP_Sg.kAddNote" value="(+) notă" edited="false" />

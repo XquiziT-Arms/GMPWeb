@@ -1420,7 +1420,7 @@
  <constant name="GMP_Model.kAppliesTo" value="Model platí pro" edited="false" />
  <constant name="GMP_Model.kButtonGordons" value="Model: Gordon's" edited="false" />
  <constant name="GMP_Model.kButtonKolbe" value="Model: Kolbe" edited="false" />
- <constant name="GMP_Model.kCompareNote" value="Vykreslí stejnou náplň v modelu Gordon's Reloading Tool jako tečkovanou křivku vedle Kolbeho." edited="false" />
+ <constant name="GMP_Model.kCompareNote" value="Vykreslí stejnou náplň v modelu Gordon's Reloading Tool jako čárkovanou křivku vedle Kolbeho." edited="false" />
  <constant name="GMP_Model.kCovolumeNote" value="Prostor, který zabírá samotný prachový plyn. Zapnuto je model tak, jak je napsán." edited="false" />
  <constant name="GMP_Model.kFootnote" value="Tak či onak je to simulace, ne data pro přebíjení." edited="false" />
  <constant name="GMP_Model.kGordons" value="Model Gordon" edited="false" />
@@ -1716,6 +1716,7 @@
  <constant name="GMP_Rv.kTabLists" value="Seznamy výsledků" edited="false" />
  <constant name="GMP_Rv.kTabSummary" value="Název &amp; souhrn" edited="false" />
  <constant name="GMP_Rv.kTitle" value="Vyberte, které výsledky se zobrazí" edited="false" />
+ <constant name="GMP_SaveAs.kReplace" value="„{0}“ již existuje. Nahradit?" edited="false" />
  <constant name="GMP_Session.kMissing" value="Tyto náboje z minula nebyly nalezeny (přesunuty nebo smazány), a proto nebyly otevřeny:&#10;&#10;{0}" edited="false" />
  <constant name="GMP_Sg.kAddGroup" value="(+) Skupina" edited="false" />
  <constant name="GMP_Sg.kAddNote" value="(+) poznámka" edited="false" />

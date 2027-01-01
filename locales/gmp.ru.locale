@@ -1420,7 +1420,7 @@
  <constant name="GMP_Model.kAppliesTo" value="Модель применяется к" edited="false" />
  <constant name="GMP_Model.kButtonGordons" value="Модель: Gordon's" edited="false" />
  <constant name="GMP_Model.kButtonKolbe" value="Модель: Колбе" edited="false" />
- <constant name="GMP_Model.kCompareNote" value="Рисует ту же навеску по модели Gordon's Reloading Tool пунктирной кривой рядом с кривой Колбе." edited="false" />
+ <constant name="GMP_Model.kCompareNote" value="Рисует ту же навеску по модели Gordon's Reloading Tool штриховой кривой рядом с кривой Колбе." edited="false" />
  <constant name="GMP_Model.kCovolumeNote" value="Объём, который занимает сам пороховой газ. Вкл. — модель в написанном виде." edited="false" />
  <constant name="GMP_Model.kFootnote" value="В любом случае это моделирование, а не данные для снаряжения." edited="false" />
  <constant name="GMP_Model.kGordons" value="Модель Гордона" edited="false" />
@@ -1716,6 +1716,7 @@
  <constant name="GMP_Rv.kTabLists" value="Списки результатов" edited="false" />
  <constant name="GMP_Rv.kTabSummary" value="Заголовок &amp; сводка" edited="false" />
  <constant name="GMP_Rv.kTitle" value="Выбор отображаемых результатов" edited="false" />
+ <constant name="GMP_SaveAs.kReplace" value="«{0}» уже существует. Заменить?" edited="false" />
  <constant name="GMP_Session.kMissing" value="Эти снаряжения с прошлого раза не найдены (перемещены или удалены), поэтому не были открыты:&#10;&#10;{0}" edited="false" />
  <constant name="GMP_Sg.kAddGroup" value="(+) Группа" edited="false" />
  <constant name="GMP_Sg.kAddNote" value="(+) заметка" edited="false" />

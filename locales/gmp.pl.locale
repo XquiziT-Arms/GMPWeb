@@ -1420,7 +1420,7 @@
  <constant name="GMP_Model.kAppliesTo" value="Model dotyczy" edited="false" />
  <constant name="GMP_Model.kButtonGordons" value="Model: Gordon's" edited="false" />
  <constant name="GMP_Model.kButtonKolbe" value="Model: Kolbe" edited="false" />
- <constant name="GMP_Model.kCompareNote" value="Rysuje tę samą naważkę w modelu Gordon's Reloading Tool jako krzywą kropkowaną obok krzywej Kolbego." edited="false" />
+ <constant name="GMP_Model.kCompareNote" value="Rysuje tę samą naważkę w modelu Gordon's Reloading Tool jako krzywą przerywaną obok krzywej Kolbego." edited="false" />
  <constant name="GMP_Model.kCovolumeNote" value="Miejsce zajmowane przez sam gaz prochowy. Włączone to model tak, jak został zapisany." edited="false" />
  <constant name="GMP_Model.kFootnote" value="Tak czy inaczej to symulacja, a nie dane elaboracyjne." edited="false" />
  <constant name="GMP_Model.kGordons" value="Model Gordon" edited="false" />
@@ -1716,6 +1716,7 @@
  <constant name="GMP_Rv.kTabLists" value="Listy wyników" edited="false" />
  <constant name="GMP_Rv.kTabSummary" value="Tytuł &amp; podsumowanie" edited="false" />
  <constant name="GMP_Rv.kTitle" value="Wybierz, które wyniki są pokazywane" edited="false" />
+ <constant name="GMP_SaveAs.kReplace" value="„{0}” już istnieje. Zastąpić?" edited="false" />
  <constant name="GMP_Session.kMissing" value="Nie znaleziono tych naważek z poprzedniej sesji (przeniesione lub usunięte), więc nie zostały otwarte:&#10;&#10;{0}" edited="false" />
  <constant name="GMP_Sg.kAddGroup" value="(+) Grupa" edited="false" />
  <constant name="GMP_Sg.kAddNote" value="(+) notatka" edited="false" />

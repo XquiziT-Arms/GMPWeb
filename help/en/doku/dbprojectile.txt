@@ -35,4 +35,4 @@ The editor shows the same rows as the load grid ([[en:doku:inputfields-projectil
 
 Maker, name and lot together must be unique in the whole database. If they match another entry, change the name or the lot.
 
-You can also create an entry straight from a load: type the maker and name, open the menu of the projectile row and choose **Add to DB**.
+You can also create an entry straight from a load: type the maker and name, open the menu of the projectile row and choose **Add to database**.

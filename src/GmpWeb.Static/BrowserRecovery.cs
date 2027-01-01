@@ -3,6 +3,7 @@
 using System.Text.Json;
 using System.Xml.Linq;
 using Grt.App;
+using Grt.Core;
 
 namespace GmpWeb.Static;
 
@@ -55,7 +56,7 @@ public sealed class BrowserRecovery(string file)
             var entries = JsonSerializer.Deserialize<List<Entry>>(File.ReadAllText(file)) ?? [];
             var copies = new List<CrashRecovery.Copy>();
             foreach (var e in entries)
-                try { copies.Add(new CrashRecovery.Copy(XDocument.Parse(e.Xml, LoadOptions.PreserveWhitespace), e.LoadsFile, e.Caption)); }
+                try { copies.Add(new CrashRecovery.Copy(GrtXml.Parse(e.Xml, LoadOptions.PreserveWhitespace), e.LoadsFile, e.Caption)); }
                 catch { }
             var written = CrashRecovery.Write(copies, folder, copies.Where(c => c.LoadFile != null).Select(c => c.LoadFile!));
             File.Delete(file);

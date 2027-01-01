@@ -446,7 +446,7 @@ public sealed class ToolTests
         var vm = gmp.Window<BallisticViewModel>();
         await using var web = await WebTool.Open("ballistic", id);
         var actions = web.View["tool"]!["actions"]!.AsArray().Select(a => (string?)a!["label"]).ToArray();
-        Assert.Equal(new[] { "Ballistic_CopyTable", "Ballistic_ExportCsv", "Obt_Close" }.Select(Strings.Plain), actions);
+        Assert.Equal(new[] { "Ballistic_Columns", "Ballistic_CopyTable", "Ballistic_ExportCsv", "Obt_Close" }.Select(Strings.Plain), actions);
         Assert.Equal(vm.CopyTableCommand.CanExecute(null), web.Enabled("copy-table"));
         Assert.Equal(vm.ExportCsvCommand.CanExecute(null), web.Enabled("export-csv"));
         Assert.True(vm.Rows.Count > 0, $"{load}: GMP has no ballistic table ({vm.Message})");
@@ -512,6 +512,7 @@ public sealed class ToolTests
 
     static JsonNode Ballistic(BallisticViewModel vm) => Node(new
     {
+        header = vm.LoadHeader,
         model = vm.HasModelLabel ? vm.ModelLabel : null, file = vm.FileName,
         sources = vm.Sources.Select(s => s.Text), source = vm.Sources.ToList().IndexOf(vm.SelectedSource),
         useG7 = vm.UseG7, useAltitude = vm.UseAltitude,
@@ -528,11 +529,14 @@ public sealed class ToolTests
 
     static JsonNode BallisticWeb(WebTool w)
     {
-        var notes = w.Rows.Where(r => (string?)r["kind"] == "note").ToList();
+        var all = w.Rows.Where(r => (string?)r["kind"] == "note").ToList();
+        var header = all.FirstOrDefault(r => (string?)r["tone"] == "strong");   // GMP's load header, above the model and file
+        var notes = all.Where(r => r != header).ToList();
         var model = notes.Count > 1 && (string?)notes[0]["tone"] == "dim" && (string?)notes[1]["tone"] == "dim" ? (string?)notes[0]["text"] : null;
         var cells = w.Row("table")?["cells"]?.AsArray().Select(c => c!.AsArray().Select(x => (string)x!).ToArray()).ToList() ?? [];
         return Node(new
         {
+            header = (string?)header?["text"],
             model, file = (string?)notes[model != null ? 1 : 0]["text"],
             sources = w.Row("source")!["choices"], source = (int?)w.Row("source")!["choice"],
             useG7 = (int?)w.Row("drag")!["choice"] == 1, useAltitude = (int?)w.Row("airMode")!["choice"] == 1,

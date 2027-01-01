@@ -918,6 +918,11 @@ public sealed class AppState : IDisposable
     internal string UploadsFile => Path.Combine(Opts.Loads, "gmp-web-uploads.json");
 
     sealed record UploadEntry(string Xml, string Caption, bool OnTop);
+    /// <summary>A larger <see cref="UploadsFile"/> is not read. Above what <see cref="SessionStore.MaxOpen"/> uploads of the
+    /// upload's size limit take with JSON's escapes in ordinary loads.</summary>
+    internal long UploadsLimit { get; set; } = 512L * 1024 * 1024;
+    /// <summary>What <see cref="UploadsFile"/> holds, once written: the same uploads are not written again.</summary>
+    List<UploadEntry>? _uploadsWritten;
     bool _started;
     readonly List<string> _startNotices = [];
     /// <summary>The folder an old import was moved to at this start (AppArgs.MoveOldImport, or
@@ -955,7 +960,7 @@ public sealed class AppState : IDisposable
         foreach (var u in ReadUploads())
             try
             {
-                var s = StartUpload(new LoadDocument(XDocument.Parse(u.Xml, LoadOptions.PreserveWhitespace)) { Name = u.Caption }, u.Xml);
+                var s = StartUpload(new LoadDocument(GrtXml.Parse(u.Xml, LoadOptions.PreserveWhitespace)) { Name = u.Caption }, u.Xml);
                 if (u.OnTop) OnTopId = s.Id;
             }
             catch (SessionStore.FullException) { break; }
@@ -1048,16 +1053,18 @@ public sealed class AppState : IDisposable
         var last = all.Count == 0 ? null : all.MaxBy(s => s.LastUsed);
         var uploads = all.Where(s => s.LoadsFile == null && s.Uploaded != null)
             .Select(s => new UploadEntry(s.Uploaded!, s.Document.Caption, s == last)).ToList();
-        if (uploads.Count == 0) { File.Delete(UploadsFile); return; }
+        if (uploads.Count == 0) { File.Delete(UploadsFile); _uploadsWritten = null; return; }
+        if (_uploadsWritten != null && uploads.SequenceEqual(_uploadsWritten) && File.Exists(UploadsFile)) return;
         Directory.CreateDirectory(Opts.Loads);
         File.WriteAllText(UploadsFile + ".tmp", JsonSerializer.Serialize(uploads));
         File.Move(UploadsFile + ".tmp", UploadsFile, overwrite: true);
+        _uploadsWritten = uploads;
     }
 
     /// <summary>The last session's uploaded loads; none when the file is missing or can't be read.</summary>
     List<UploadEntry> ReadUploads()
     {
-        try { return File.Exists(UploadsFile) ? JsonSerializer.Deserialize<List<UploadEntry>>(File.ReadAllText(UploadsFile)) ?? [] : []; }
+        try { return File.Exists(UploadsFile) && new FileInfo(UploadsFile).Length <= UploadsLimit ? JsonSerializer.Deserialize<List<UploadEntry>>(File.ReadAllText(UploadsFile)) ?? [] : []; }
         catch (Exception e) when (e is IOException or UnauthorizedAccessException or JsonException) { return []; }
     }
 

@@ -1,3 +1,10 @@
-GRTMultiPlatform 1.1.69 build 4700
+GRTMultiPlatform 1.1.70 build 4714
 ======
-- Help: the pages on **Auto Fit**, the **OBT** tool, **Powder model analysis & calibration**, **Chrono vs. simulation** and the **ladder** now match the program. Auto Fit is found on page 1 next to **Find OBT & adjust the charge (self-calibrating)**, starts from the powder's original entry (Gordon's database, or the user database for your own powders), and fits Gordon's, Kolbe's or both (**Models to fit**, **Table and chart show**); button and window names are the ones the program shows (**Save a copy of the .grtload file with the calibrated values.**, **Save to user database**, **Save to Pictures/Files**, **Kolbe base**); the ladder is described as the row of boxes it is (charge and load ratio in each box, pressure and velocity when you point at one, an orange triangle near the maximum and a hazard sign at or over it). No change to the program itself.
+- Fixed: **Save as** could replace a file without asking. When you type a name without its ending, GMP adds it (.grtload, .gmpload, …), and if a file with that full name was already there it was overwritten silently. GMP now asks before replacing it (No saves nothing), and the file type chosen in the save window decides the ending, so a .gmpload stays a .gmpload.
+- Fixed: **Import ▸ LabRadar** kept only the muzzle speed of LabRadar LX files with downrange columns such as V9.14 (metres); the downrange speeds are in the Measurements tab and statistics again. LX files saved with tabs between the columns import too.
+- Fixed: **Import ▸ Garmin Xero** reads files that use ";" between columns and "." as the thousands point (such as "2.835,8").
+- Fixed: **Paste** in a picture gallery refuses files that are too large, with the same message as Add and drop, instead of reading them.
+- Fixed: closing a load's tab while its **Cartridge Designer** has unsaved changes now asks Save / Don't save / Cancel first (Cancel keeps the tab), and the designer closes with the tab.
+- Fixed: quitting while a report page is being edited asks about the unsaved page text first.
+- Help and texts: "Add to DB" is "Add to database" on the help pages; the Kolbe model's compare note says the Gordon's curve is **dashed**, as drawn (all languages); the GMP Web page says it opens QuickLOAD .dat files.
+- Security: Microsoft.Data.Sqlite 10.0.16, with SQLite's published security fix.

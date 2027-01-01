@@ -63,6 +63,43 @@ public class UploadsKeptTests
     }
 
     [Fact]
+    public void TheSameUploadsAreNotWrittenAgain()
+    {
+        var loads = Directory.CreateTempSubdirectory("gmpweb-uploads-same-").FullName;
+        try
+        {
+            using var st = new AppState(Options.Parse(["--loads", loads, "--db", Db]));
+            st.StartUp();
+            st.StartUpload(GrtLoadFile.Open(Path.Combine(Validation, "loads", Loads[0] + ".grtload")));
+            var old = new DateTime(2000, 1, 1, 0, 0, 0, DateTimeKind.Utc);
+            File.SetLastWriteTimeUtc(st.UploadsFile, old);
+            st.SessionChanged();
+            Assert.Equal(old, File.GetLastWriteTimeUtc(st.UploadsFile));
+        }
+        finally { Directory.Delete(loads, true); }
+    }
+
+    [Theory]
+    [InlineData(false, 1L << 20)]   // loads with a DTD are refused, as GMP's own reader refuses them
+    [InlineData(true, 10)]          // a file over the limit is not read
+    public void AnUnsafeOrOversizedUploadsFileOpensNothing(bool oversized, long limit)
+    {
+        var loads = Directory.CreateTempSubdirectory("gmpweb-uploads-bad-").FullName;
+        try
+        {
+            var xml = GrtLoadFile.Open(Path.Combine(Validation, "loads", Loads[0] + ".grtload")).Snapshot().ToString();
+            if (!oversized) xml = "<!DOCTYPE x [<!ENTITY a \"b\">]>" + xml;
+            File.WriteAllText(Path.Combine(loads, "gmp-web-uploads.json"),
+                System.Text.Json.JsonSerializer.Serialize(new[] { new { Xml = xml, Caption = "bad", OnTop = true } }));
+            using var st = new AppState(Options.Parse(["--loads", loads, "--db", Db]));
+            st.UploadsLimit = limit;
+            st.StartUp();
+            Assert.All(st.Sessions.All, s => Assert.Null(s.Uploaded));
+        }
+        finally { Directory.Delete(loads, true); }
+    }
+
+    [Fact]
     public void AClosedUploadIsNotKept()
     {
         var loads = Directory.CreateTempSubdirectory("gmpweb-uploads-closed-").FullName;

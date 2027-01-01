@@ -8,7 +8,7 @@ namespace GmpWeb;
 /// <summary>Which of a curve's samples the page gets (the curves were 177 of a state's 239 kB).
 /// The engine gives ~2000 per curve, more than the diagram has pixels. Kept: every sample whose leaving out would move a
 /// drawn line (the curve's pressure, velocity and energy lines at the layout's pixel scale) by more than
-/// <see cref="TolerancePx"/>, the first and last, every sample next to a missing value, the energy squares' samples, and
+/// <see cref="TolerancePx"/>, the peak pressure's sample, the first and last, every sample next to a missing value, the energy squares' samples, and
 /// on the main curve at least one sample per pixel across, so the pointer readout (the nearest sample's own values)
 /// and the arrow keys still find one under every pixel. The values sent are the engine's, unchanged.</summary>
 public static class ChartThinning
@@ -49,6 +49,10 @@ public static class ChartThinning
 
         var keep = new bool[n];
         keep[0] = keep[n - 1] = true;
+        int peak = -1;   // the readout at the peak shows GMP's Pmax, not a neighbour's
+        for (int i = 0; i < c.Pressure.Length && i < n; i++)
+            if (double.IsFinite(c.Pressure[i]) && (peak < 0 || c.Pressure[i] > c.Pressure[peak])) peak = i;
+        if (peak >= 0) keep[peak] = true;
         for (int i = 0; i < n; i++)
             if (!Finite(i)) { keep[i] = true; if (i > 0) keep[i - 1] = true; if (i + 1 < n) keep[i + 1] = true; }
         if (squares != null) foreach (var j in squares) if (j >= 0 && j < n) keep[j] = true;

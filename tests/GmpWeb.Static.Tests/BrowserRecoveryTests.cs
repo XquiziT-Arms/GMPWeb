@@ -50,6 +50,20 @@ public class BrowserRecoveryTests
     }
 
     [Fact]
+    public void AKeptLoadWithADtdIsNotRecovered()
+    {
+        var dir = Directory.CreateTempSubdirectory("gmpweb-recovery-").FullName;
+        try
+        {
+            var kept = Path.Combine(dir, BrowserRecovery.FileName);
+            File.WriteAllText(kept, System.Text.Json.JsonSerializer.Serialize(new[]
+                { new { Xml = "<!DOCTYPE x [<!ENTITY a \"b\">]><x>&a;</x>", LoadsFile = (string?)null, Caption = "bad" } }));
+            Assert.Empty(BrowserRecovery.Recover(kept, Recovery.Folder(dir)));
+        }
+        finally { Directory.Delete(dir, true); }
+    }
+
+    [Fact]
     public void NothingKept_NothingRecovered()
     {
         var dir = Directory.CreateTempSubdirectory("gmpweb-recovery-").FullName;

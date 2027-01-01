@@ -258,7 +258,7 @@ public static class StateJson
                     list.Add(new { type = "search", group = r.Group.Def.Section, table = r.Group.Def.DbTable, text = r.Text, reason = r.Reason, kolbe = ReferenceEquals(r.Pick, kolbeList) ? true : (bool?)null });
                     break;
                 case InfoRow r:
-                    list.Add(new { type = "info", id = $"{grid}/{i}", label = r.Label, text = r.Text, unit = r.Unit, info = r.Info, ruler = r.HasRuler, span = r.UnitInText, tool = r.HasAssist || r.HasEdit ? "leakage" : null });   // the only info row with a button is the gas-leakage row
+                    list.Add(new { type = "info", id = $"{grid}/{i}", label = r.Label, text = r.Text, unit = r.Unit, info = r.Info, ruler = r.HasRuler, span = r.UnitInText, tool = r.HasAssist || r.HasEdit ? "leakage" : null, warn = r.IsWarn ? true : (bool?)null });   // the only info row with a button is the gas-leakage row
                     break;
                 case Bnp1PowderViewModel b when b.IsVisible:   // GMP's two BNP1 rows: the base choice and the Ba box with its source note
                     list.Add(new { type = "bnp1", name = "base", label = b.BaseLabel, choices = b.BaseChoices, choice = b.BaseIndex, tip = b.BaseProblem });
@@ -308,6 +308,7 @@ public static class StateJson
         tip = f.Tip,
         placeholder = f.Placeholder,
         tone = f.Def.Tone.ToString(),
+        warn = f.Warning != null ? true : (bool?)null,   // GMP 1.1.73: a red label with its reason as the tip (a running jump)
         child = f.IsChild,
         shown = f.IsShown,
         hasChildren = f.HasChildren,

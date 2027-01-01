@@ -1,3 +1,4 @@
-GRTMultiPlatform 1.1.72 build 4733
+GRTMultiPlatform 1.1.73 build 4742
 ======
-- Fixed: **File ▸ Open** and **Save as** remember the folder you last opened a load from or saved it to, also after closing every load and after a restart. Before, with no load open, they always started in GMP's own Loads folder. A load that is open still starts the dialog in its own folder, and if the remembered folder is gone, the Loads folder is used as before. Reported by MarcoB (#52).
+- Changed: with a **Primer Impulse Jump** that runs, the ladder tabs under Results show the load ratio over the case volume the jump runs to, as Gordon's Reloading Tool does (Charlie's 30-30 LEVERevolution load: 85.8 / 88.4 / 90.8 % in place of 93.4 / 96.0 / 98.7 %). The Load ratio in the Results text stays as loaded; pressure, velocity and warnings are unchanged. Asked for by Charlie.
+- Changed: while the jump runs, the Cartridge pane's **Effective case volume** adds the jump and is shown in red, and the Primer Impulse Jump label turns red with a tip that explains it (all languages). Asked for by Charlie.

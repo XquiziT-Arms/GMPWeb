@@ -2,8 +2,8 @@
   <!-- Golden view-model tests: GMP's own view models driven directly and GMP Web's HTTP API hosted
        in-process (WebApplicationFactory), the same steps on both, the numbers and texts compared. -->
   <PropertyGroup>
-    <!-- GmpWeb's framework (the server is a net8.0 web project) -->
-    <TargetFramework>net8.0</TargetFramework>
+    <!-- GmpWeb's framework (the server is a net10.0 web project) -->
+    <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <LangVersion>12</LangVersion>
@@ -30,7 +30,7 @@
     <ProjectReference Include="../../src/GmpWeb/GmpWeb.csproj" AdditionalProperties="GmpRoot=$(GmpRoot)" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" Version="8.0.11" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" Version="10.0.16" />
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
     <PackageReference Include="xunit" Version="2.9.2" />
     <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />

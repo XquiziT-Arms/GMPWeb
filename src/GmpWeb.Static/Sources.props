@@ -7,7 +7,7 @@
     <GmpTag Condition="'$(GmpTag)' == ''">$([System.IO.File]::ReadAllText('$(MSBuildThisFileDirectory)../../sync/gmp-version').Trim())</GmpTag>
     <GmpRoot Condition="'$(GmpRoot)' == ''">$(MSBuildThisFileDirectory)../../dist/gmp-src/$(GmpTag)/</GmpRoot>
     <GmpRoot>$([MSBuild]::EnsureTrailingSlash('$(GmpRoot)'))</GmpRoot>
-    <!-- the audit GMP and the server get as net8.0 projects: GMP's own packages, not what they bring along (SQLitePCLRaw's
+    <!-- the audit GMP and the server get as net10.0 projects: GMP's own packages, not what they bring along (SQLitePCLRaw's
          e_sqlite3 has an advisory GMP answers; the browser build compiles a newer SQLite in its place) -->
     <NuGetAuditMode>direct</NuGetAuditMode>
   </PropertyGroup>

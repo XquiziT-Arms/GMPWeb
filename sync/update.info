@@ -1,10 +1,5 @@
-GRTMultiPlatform 1.1.70 build 4714
+GRTMultiPlatform 1.1.71 build 4728
 ======
-- Fixed: **Save as** could replace a file without asking. When you type a name without its ending, GMP adds it (.grtload, .gmpload, …), and if a file with that full name was already there it was overwritten silently. GMP now asks before replacing it (No saves nothing), and the file type chosen in the save window decides the ending, so a .gmpload stays a .gmpload.
-- Fixed: **Import ▸ LabRadar** kept only the muzzle speed of LabRadar LX files with downrange columns such as V9.14 (metres); the downrange speeds are in the Measurements tab and statistics again. LX files saved with tabs between the columns import too.
-- Fixed: **Import ▸ Garmin Xero** reads files that use ";" between columns and "." as the thousands point (such as "2.835,8").
-- Fixed: **Paste** in a picture gallery refuses files that are too large, with the same message as Add and drop, instead of reading them.
-- Fixed: closing a load's tab while its **Cartridge Designer** has unsaved changes now asks Save / Don't save / Cancel first (Cancel keeps the tab), and the designer closes with the tab.
-- Fixed: quitting while a report page is being edited asks about the unsaved page text first.
-- Help and texts: "Add to DB" is "Add to database" on the help pages; the Kolbe model's compare note says the Gordon's curve is **dashed**, as drawn (all languages); the GMP Web page says it opens QuickLOAD .dat files.
-- Security: Microsoft.Data.Sqlite 10.0.16, with SQLite's published security fix.
+- Changed: GMP now runs on **.NET 10** (was .NET 8, whose support ended in November 2026); the zips carry .NET 10.0.16. Results are unchanged: every validation load gives the same numbers as 1.1.70. Reported by Heppie (#47).
+- Changed: on a Mac, GMP now needs **macOS 12 (Monterey) or later**; macOS 11 (Big Sur) is no longer supported. Windows and Linux need nothing new.
+- Changed: the bundled **ShotMarker import plugin** is 0.3.0, also on .NET 10. On Windows it now needs Microsoft's .NET 10 Runtime in place of .NET 8 (Windows offers the download the first time you start it). It also no longer deletes export files you renamed to keep them, and skips export entries over 64 MB.

@@ -15,7 +15,7 @@ WEB=${1:-$(cd "$here/../.." && pwd)}
 GMP=${GMP:-$(find_gmp "$(cd "$here/../.." && pwd -P)")}
 GMPDIR=${2:-${GmpRoot:-$GMP}}
 DB=${GMP_DB:-$(gmp_database "$GMP")}
-DLL=$WEB/src/GmpWeb/bin/Debug/net8.0/GmpWeb.dll
+DLL=$WEB/src/GmpWeb/bin/Debug/net10.0/GmpWeb.dll
 LOADS=()
 [ -z "${SMOKE_LOADS:-}" ] || IFS=';' read -r -a LOADS <<< "$SMOKE_LOADS"
 

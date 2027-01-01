@@ -1,4 +1,3 @@
-GRTMultiPlatform 1.1.73 build 4742
+GRTMultiPlatform 1.1.75 build 4755
 ======
-- Changed: with a **Primer Impulse Jump** that runs, the ladder tabs under Results show the load ratio over the case volume the jump runs to, as Gordon's Reloading Tool does (Charlie's 30-30 LEVERevolution load: 85.8 / 88.4 / 90.8 % in place of 93.4 / 96.0 / 98.7 %). The Load ratio in the Results text stays as loaded; pressure, velocity and warnings are unchanged. Asked for by Charlie.
-- Changed: while the jump runs, the Cartridge pane's **Effective case volume** adds the jump and is shown in red, and the Primer Impulse Jump label turns red with a tip that explains it (all languages). Asked for by Charlie.
+- Added: the macOS zips have an **Unblock GRTMultiPlatform.command** script. Open Terminal, drag the script onto it and press Return: it clears the download block from that GRTMultiPlatform folder only (no password, no other macOS setting), so you no longer type the xattr command. README.txt keeps the typed command as a fallback. Suggested by MarcoB.

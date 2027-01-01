@@ -37,9 +37,9 @@ When you give no format, GMP picks one from the unit of the value:
 
 ^ Unit ^ Default mask ^
 | m/s, ft/s, mm3 | one decimal |
-| mm, grain, grain H2O, lb/ft3 | two decimals |
-| g, mm2 | three decimals |
-| in, in2, in3, cm3, g H2O, kg, lb | four decimals |
+| mm, grain, grain H2O, lb/ft3, gr/in3 | two decimals |
+| g, mm2, g/cm3 | three decimals |
+| in, in2, in3, cm3, g H2O, kg, lb, cm2 | four decimals |
 | any other unit | no decimals |
 
 The mask in every case starts with ''-'', so a negative value shows its sign.

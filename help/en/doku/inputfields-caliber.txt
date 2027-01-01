@@ -8,7 +8,7 @@ This group describes the cartridge case, the chamber and the barrel. Choose a ca
 | Choose from database... | Picks the caliber from the [[en:doku:dbcaliber|Cartridge database]]. | The caliber tables follow the official proof-house standards. |
 | Barrel diameter (grooves) | Diameter of the bore measured across the grooves, in mm or inch. | If your barrel is not standard, enter the measured value. |
 | Max. allowed pressure | The highest working pressure the standard allows for this caliber. | Do not change it. The pressure bands and warnings in the results diagram are taken from it. |
-| eff. cross section | The area the gas pressure really pushes on, in mm2. It depends on number and shape of the grooves. | Use the star assistant ([[en:doku:assist-aeffcalculator|Aeff calculator]]) for unusual rifling. |
+| eff. cross section | The area the gas pressure really pushes on, in mm2 (or cm2, in2; 1 cm2 is 100 mm2). It depends on number and shape of the grooves. | Use the star assistant ([[en:doku:assist-aeffcalculator|Aeff calculator]]) for unusual rifling. |
 | Case length | Length of your trimmed case. | The database holds the maximum length. Measure your own. |
 | Case volume | Inner volume of a **fired** case, up to the case mouth. | Measure it (for example by filling with water and weighing). It has a large effect on the result. Also see [[en:faq:faq-casevolume|Case volume]]. |
 | Cartridge length | Overall length of the loaded round (OAL), from case base to bullet tip. With CBTO and BBTO entered, GMP works it out from CBTO, BBTO and the projectile length and shows it green (verified); an OAL you type that does not match is shown red and changes nothing else. | Check it against the length your magazine accepts. |

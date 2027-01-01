@@ -6,13 +6,13 @@ This group describes the powder and how much of it you load. The powder constant
 
 ^ Row ^ Meaning ^ Unit ^ Tips ^
 | Choose from database... | Picks the powder. The row shows maker, product name and lot. | | Use **Add to database** for a powder that is missing. |
-| Heat of explosion per mass (Qex) | Heat released per kilogram of powder. | kJ/kg | |
+| Heat of explosion per mass (Qex) | Heat released per kilogram of powder. | kJ/kg, J/g | 1 J/g is 1 kJ/kg, so the number is the same in both. |
 | Isentropic exponent (k) | Property of the powder gas; it describes how the gas cools while it expands. | | |
 | Combustion coefficient (Ba) | How fast the powder burns (its vivacity). A larger value means faster burning. | 1/(s·at) | The main value to fit to measured velocities. |
 | Burn progression factor (a0) | Shape of the burn: whether the burning surface grows (progressive) or shrinks (degressive). | | |
 | Transition limit (z1), (z2) | The burnt fractions where the burn behavior changes. | | z1 is smaller than z2. |
-| Material density (Pc) | Density of a single powder grain. | kg/m3 | |
-| Bulk density (Pcd) | Density of the loose powder, as it lies in the case. | kg/m3 | Used for the load ratio. |
+| Material density (Pc) | Density of a single powder grain. | kg/m3, g/cm3, lb/ft3, gr/in3 | 1 g/cm3 is 1000 kg/m3. |
+| Bulk density (Pcd) | Density of the loose powder, as it lies in the case. | kg/m3, g/cm3, lb/ft3, gr/in3 | Used for the load ratio. |
 | Powder temperature (Pt) | Temperature of the powder at the shot. | deg C | Powder burns faster when warm. |
 | Cold temp. coefficient (tcc), Hot temp. coefficient (tch) | How strongly the burn rate reacts to temperature below and above the reference temperature. | | A value of 0 means the standard value is used. Use the star ([[en:doku:assist-powdertempcoeff|Powder temperature coefficients]]) to find your own. |
 | Powder mass (mc) | The powder charge. | grain, gram | The star opens the [[en:doku:assist-powdermass|Powder mass assistant]]. |

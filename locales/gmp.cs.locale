@@ -530,7 +530,6 @@
  <constant name="GMP_Calibration.kFit" value="Fit" edited="false" />
  <constant name="GMP_Calibration.kFitDropped" value="Fit {0} zahozen: během běhu byl zvolen jiný prach." edited="false" />
  <constant name="GMP_Calibration.kFitted" value="Fit dokončen po {0} během: skóre {1}." edited="false" />
- <constant name="GMP_Calibration.kFitting" value="Fit: běh {0} z {1}, nejlepší skóre {2}." edited="false" />
  <constant name="GMP_Calibration.kHint" value="Táhněte úchyty Ba, z1 a z2, nebo zadejte hodnoty. Shift-tažení z1 zachová a0." edited="false" />
  <constant name="GMP_Calibration.kLocked" value="Zamknout" edited="false" />
  <constant name="GMP_Calibration.kModelLog" value="{0}: {1}" edited="false" />
@@ -687,13 +686,10 @@
  <constant name="GMP_Cmd.kBallisticCalculator" value="_Balistická kalkulačka…" edited="false" />
  <constant name="GMP_Cmd.kBlackPowder" value="Kalkulačka _černého prachu" edited="false" />
  <constant name="GMP_Cmd.kBnp1Covolume" value="Kovolum Kolb_e" edited="false" />
- <constant name="GMP_Cmd.kBnp1HeatLoss25" value="_25 %25" edited="false" />
- <constant name="GMP_Cmd.kBnp1HeatLoss50" value="_50 %25" edited="false" />
  <constant name="GMP_Cmd.kBnp1HeatLoss75" value="_75 %25" edited="false" />
  <constant name="GMP_Cmd.kBnp1HeatLossFull" value="_100 %25 (Kolbe)" edited="false" />
  <constant name="GMP_Cmd.kBnp1HeatLossNone" value="_0 %25 (bez tepelné ztráty)" edited="false" />
  <constant name="GMP_Cmd.kBnp1Model" value="_Model Kolbe" edited="false" />
- <constant name="GMP_Cmd.kBnp1Powders" value="Kolbeho Ba všech prach_ů…" edited="false" />
  <constant name="GMP_Cmd.kBringBack" value="_Přenést změny zpět…" edited="false" />
  <constant name="GMP_Cmd.kBurnRateChart" value="_Tabulka rychlosti hoření prachů" edited="false" />
  <constant name="GMP_Cmd.kCaliberDb" value="Databáze _ráží" edited="false" />
@@ -1261,7 +1257,6 @@
  <constant name="GMP_Label.kBnp1Gas" value="Kolbe γ / n" edited="false" />
  <constant name="GMP_Label.kBnp1Model" value="Model Kolbe" edited="false" />
  <constant name="GMP_Label.kBnp1Qex" value="Odpovídající Qex" edited="false" />
- <constant name="GMP_Label.kBnp1Seeded" value="Ba převzato z Gordon's Reloading Tool" edited="false" />
  <constant name="GMP_Label.kBnp1SeededLoad" value="Ba převzato z Gordon's Reloading Tool pro tuto náplň" edited="false" />
  <constant name="GMP_Label.kBnp1Single" value="Jednobázový" edited="false" />
  <constant name="GMP_Label.kBnp1SourceAdi" value="(laborační data ADI)" edited="false" />
@@ -1277,7 +1272,6 @@
  <constant name="GMP_Label.kBnp1SourceLyman" value="(laborační data Lyman)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceReloadSwiss" value="(laborační data Reload Swiss)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceRws" value="(laborační data RWS)" edited="false" />
- <constant name="GMP_Label.kBnp1SourceSeeded" value="(převzato z Gordon's Reloading Tool)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceSeededLoad" value="(převzato z Gordon's Reloading Tool pro tuto náplň)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceShootersWorld" value="(laborační data Shooters World)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceSomchem" value="(laborační data Somchem)" edited="false" />
@@ -1285,13 +1279,9 @@
  <constant name="GMP_Label.kBnp1SourceVihtavuori" value="(laborační data Vihtavuori)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceWestern" value="(laborační data Western)" edited="false" />
  <constant name="GMP_Label.kGrtColumn" value="Gordon's" edited="false" />
- <constant name="GMP_Ladder.kCharge" value="Navážka" edited="false" />
  <constant name="GMP_Ladder.kInvalid" value="neplatné" edited="false" />
  <constant name="GMP_Ladder.kLoad" value="Náboj" edited="false" />
- <constant name="GMP_Ladder.kLoadRatio" value="Poměr náplně" edited="false" />
  <constant name="GMP_Ladder.kOrderToggle" value="Nejprve nejnižší / nejvyšší navážka" edited="false" />
- <constant name="GMP_Ladder.kStep" value="Krok" edited="false" />
- <constant name="GMP_Ladder.kTitle" value="Žebřík navážek" edited="false" />
  <constant name="GMP_LadderSteps.kAutomatically" value="Automaticky" edited="false" />
  <constant name="GMP_LadderSteps.kCharge" value="Navážka" edited="false" />
  <constant name="GMP_LadderSteps.kCustom" value="Vlastní" edited="false" />
@@ -1398,8 +1388,6 @@
  <constant name="GMP_Meas.kPaste" value="Vlož_it" edited="false" />
  <constant name="GMP_Meas.kPasteMerge" value="Vložit a slo_učit rány do „{0}“" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="Vložit _graf do zprávy" edited="false" />
- <constant name="GMP_Meas.kShowShots" value="&quot;{0}&quot;: Zobrazit _rány" edited="false" />
- <constant name="GMP_Meas.kShowSummary" value="&quot;{0}&quot;: Zo_brazit souhrn" edited="false" />
  <constant name="GMP_Meas.kShowTrackingDiagram" value="&quot;{0}&quot;: Zobrazit _diagram sledování" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="Seř_adit vzestupně" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="S_eřadit sestupně" edited="false" />
@@ -1818,7 +1806,6 @@
  <constant name="GMP_Synth.kCellBurnt" value="spáleno" edited="false" />
  <constant name="GMP_Synth.kCellEff" value="úč." edited="false" />
  <constant name="GMP_Synth.kCellFill" value="plnění" edited="false" />
- <constant name="GMP_Synth.kCharge" value="Navážka" edited="false" />
  <constant name="GMP_Synth.kConfigError" value="Při načítání souboru došlo k chybám XML:&#10;&quot;{0}&quot;.&#10;&#10;{1}" edited="false" />
  <constant name="GMP_Synth.kContinue" value="Pokračovat" edited="false" />
  <constant name="GMP_Synth.kDelete" value="_Smazat záznam" edited="false" />

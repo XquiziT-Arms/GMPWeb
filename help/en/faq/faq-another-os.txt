@@ -31,4 +31,4 @@ GMP comes with the database of Gordon's Reloading Tool, kept up to date by Charl
 
 ==== Other systems ====
 
-There is no version for Android, iOS or BSD.
+GMP needs Windows 10 or 11 (64-bit), macOS 12 (Monterey) or later, or 64-bit Linux. There is no version for macOS 11 (Big Sur) or older, Android, iOS or BSD.

@@ -530,7 +530,6 @@
  <constant name="GMP_Calibration.kFit" value="拟合" edited="false" />
  <constant name="GMP_Calibration.kFitDropped" value="{0} 的拟合已取消: 运行期间选择了另一种火药。" edited="false" />
  <constant name="GMP_Calibration.kFitted" value="拟合在 {0} 次运行后完成: 得分 {1}。" edited="false" />
- <constant name="GMP_Calibration.kFitting" value="拟合: 第 {0} 次运行，共 {1} 次，最佳得分 {2}。" edited="false" />
  <constant name="GMP_Calibration.kHint" value="拖动 Ba、z1 和 z2 手柄，或输入数值。按住 Shift 拖动 z1 可保持 a0 不变。" edited="false" />
  <constant name="GMP_Calibration.kLocked" value="锁定" edited="false" />
  <constant name="GMP_Calibration.kModelLog" value="{0}: {1}" edited="false" />
@@ -687,13 +686,10 @@
  <constant name="GMP_Cmd.kBallisticCalculator" value="弹道计算器(_B)…" edited="false" />
  <constant name="GMP_Cmd.kBlackPowder" value="黑火药计算器(_K)" edited="false" />
  <constant name="GMP_Cmd.kBnp1Covolume" value="Kolbe 余容(_V)" edited="false" />
- <constant name="GMP_Cmd.kBnp1HeatLoss25" value="25%25(_2)" edited="false" />
- <constant name="GMP_Cmd.kBnp1HeatLoss50" value="50%25(_5)" edited="false" />
  <constant name="GMP_Cmd.kBnp1HeatLoss75" value="75%25(_7)" edited="false" />
  <constant name="GMP_Cmd.kBnp1HeatLossFull" value="100%25（Kolbe）(_1)" edited="false" />
  <constant name="GMP_Cmd.kBnp1HeatLossNone" value="0%25（无热损失）(_0)" edited="false" />
  <constant name="GMP_Cmd.kBnp1Model" value="Kolbe 模型(_M)" edited="false" />
- <constant name="GMP_Cmd.kBnp1Powders" value="所有火药的 Kolbe Ba(_Y)…" edited="false" />
  <constant name="GMP_Cmd.kBringBack" value="带回更改(_H)…" edited="false" />
  <constant name="GMP_Cmd.kBurnRateChart" value="火药燃速图表(_R)" edited="false" />
  <constant name="GMP_Cmd.kCaliberDb" value="口径数据库(_L)" edited="false" />
@@ -1261,7 +1257,6 @@
  <constant name="GMP_Label.kBnp1Gas" value="Kolbe γ / n" edited="false" />
  <constant name="GMP_Label.kBnp1Model" value="Kolbe 模型" edited="false" />
  <constant name="GMP_Label.kBnp1Qex" value="匹配的 Qex" edited="false" />
- <constant name="GMP_Label.kBnp1Seeded" value="Ba 取自 Gordon's Reloading Tool" edited="false" />
  <constant name="GMP_Label.kBnp1SeededLoad" value="Ba 取自 Gordon's Reloading Tool（针对此装填）" edited="false" />
  <constant name="GMP_Label.kBnp1Single" value="单基" edited="false" />
  <constant name="GMP_Label.kBnp1SourceAdi" value="(ADI 装药数据)" edited="false" />
@@ -1277,7 +1272,6 @@
  <constant name="GMP_Label.kBnp1SourceLyman" value="(Lyman 装药数据)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceReloadSwiss" value="(Reload Swiss 装药数据)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceRws" value="(RWS 装药数据)" edited="false" />
- <constant name="GMP_Label.kBnp1SourceSeeded" value="（取自 Gordon's Reloading Tool）" edited="false" />
  <constant name="GMP_Label.kBnp1SourceSeededLoad" value="（针对此装填取自 Gordon's Reloading Tool）" edited="false" />
  <constant name="GMP_Label.kBnp1SourceShootersWorld" value="(Shooters World 装药数据)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceSomchem" value="(Somchem 装药数据)" edited="false" />
@@ -1285,13 +1279,9 @@
  <constant name="GMP_Label.kBnp1SourceVihtavuori" value="(Vihtavuori 装药数据)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceWestern" value="(Western 装药数据)" edited="false" />
  <constant name="GMP_Label.kGrtColumn" value="Gordon's" edited="false" />
- <constant name="GMP_Ladder.kCharge" value="装药量" edited="false" />
  <constant name="GMP_Ladder.kInvalid" value="无效" edited="false" />
  <constant name="GMP_Ladder.kLoad" value="装药" edited="false" />
- <constant name="GMP_Ladder.kLoadRatio" value="装填比" edited="false" />
  <constant name="GMP_Ladder.kOrderToggle" value="先显示最低 / 最高装药量" edited="false" />
- <constant name="GMP_Ladder.kStep" value="步进" edited="false" />
- <constant name="GMP_Ladder.kTitle" value="装药阶梯" edited="false" />
  <constant name="GMP_LadderSteps.kAutomatically" value="自动" edited="false" />
  <constant name="GMP_LadderSteps.kCharge" value="装药量" edited="false" />
  <constant name="GMP_LadderSteps.kCustom" value="自定义" edited="false" />
@@ -1398,8 +1388,6 @@
  <constant name="GMP_Meas.kPaste" value="粘贴(_P)" edited="false" />
  <constant name="GMP_Meas.kPasteMerge" value="粘贴并将射击合并到“{0}”(_N)" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="在报告中包含图表(_I)" edited="false" />
- <constant name="GMP_Meas.kShowShots" value="&quot;{0}&quot;: 显示射击(_H)" edited="false" />
- <constant name="GMP_Meas.kShowSummary" value="&quot;{0}&quot;: 显示摘要(_R)" edited="false" />
  <constant name="GMP_Meas.kShowTrackingDiagram" value="&quot;{0}&quot;: 显示跟踪图(_T)" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="升序排序(_A)" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="降序排序(_S)" edited="false" />
@@ -1818,7 +1806,6 @@
  <constant name="GMP_Synth.kCellBurnt" value="已燃" edited="false" />
  <constant name="GMP_Synth.kCellEff" value="效率" edited="false" />
  <constant name="GMP_Synth.kCellFill" value="填充" edited="false" />
- <constant name="GMP_Synth.kCharge" value="装药量" edited="false" />
  <constant name="GMP_Synth.kConfigError" value="加载文件时出现 XML 错误:&#10;&quot;{0}&quot;。&#10;&#10;{1}" edited="false" />
  <constant name="GMP_Synth.kContinue" value="继续" edited="false" />
  <constant name="GMP_Synth.kDelete" value="删除条目(_D)" edited="false" />

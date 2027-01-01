@@ -530,7 +530,6 @@
  <constant name="GMP_Calibration.kFit" value="Fit" edited="false" />
  <constant name="GMP_Calibration.kFitDropped" value="Fit di {0} scartato: è stata scelta un'altra polvere durante l'esecuzione." edited="false" />
  <constant name="GMP_Calibration.kFitted" value="Fit completato dopo {0} esecuzioni: punteggio {1}." edited="false" />
- <constant name="GMP_Calibration.kFitting" value="Fit: esecuzione {0} di {1}, miglior punteggio {2}." edited="false" />
  <constant name="GMP_Calibration.kHint" value="Trascina le maniglie Ba, z1 e z2, oppure digita i valori. Maiusc-trascina z1 mantiene a0." edited="false" />
  <constant name="GMP_Calibration.kLocked" value="Blocca" edited="false" />
  <constant name="GMP_Calibration.kModelLog" value="{0}: {1}" edited="false" />
@@ -687,13 +686,10 @@
  <constant name="GMP_Cmd.kBallisticCalculator" value="Calcolatore _balistico…" edited="false" />
  <constant name="GMP_Cmd.kBlackPowder" value="Calcolatore per polvere _nera" edited="false" />
  <constant name="GMP_Cmd.kBnp1Covolume" value="Covolume Kolbe (P-Ma_x)" edited="false" />
- <constant name="GMP_Cmd.kBnp1HeatLoss25" value="_25%25" edited="false" />
- <constant name="GMP_Cmd.kBnp1HeatLoss50" value="_50%25" edited="false" />
  <constant name="GMP_Cmd.kBnp1HeatLoss75" value="_75%25" edited="false" />
  <constant name="GMP_Cmd.kBnp1HeatLossFull" value="_100%25 (Kolbe)" edited="false" />
  <constant name="GMP_Cmd.kBnp1HeatLossNone" value="_0%25 (nessuna perdita di calore)" edited="false" />
  <constant name="GMP_Cmd.kBnp1Model" value="Modello _Kolbe" edited="false" />
- <constant name="GMP_Cmd.kBnp1Powders" value="Ba di Kolbe di _qualsiasi polvere…" edited="false" />
  <constant name="GMP_Cmd.kBringBack" value="Riporta le modific_he…" edited="false" />
  <constant name="GMP_Cmd.kBurnRateChart" value="_Tabella della velocità di combustione delle polveri" edited="false" />
  <constant name="GMP_Cmd.kCaliberDb" value="Databa_se dei calibri" edited="false" />
@@ -1261,7 +1257,6 @@
  <constant name="GMP_Label.kBnp1Gas" value="Kolbe γ / n" edited="false" />
  <constant name="GMP_Label.kBnp1Model" value="Modello Kolbe" edited="false" />
  <constant name="GMP_Label.kBnp1Qex" value="Qex corrispondente" edited="false" />
- <constant name="GMP_Label.kBnp1Seeded" value="Ba ricavato da Gordon's Reloading Tool" edited="false" />
  <constant name="GMP_Label.kBnp1SeededLoad" value="Ba ricavato da Gordon's Reloading Tool per questa carica" edited="false" />
  <constant name="GMP_Label.kBnp1Single" value="Monobase" edited="false" />
  <constant name="GMP_Label.kBnp1SourceAdi" value="(dati di carica ADI)" edited="false" />
@@ -1277,7 +1272,6 @@
  <constant name="GMP_Label.kBnp1SourceLyman" value="(dati di carica Lyman)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceReloadSwiss" value="(dati di carica Reload Swiss)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceRws" value="(dati di carica RWS)" edited="false" />
- <constant name="GMP_Label.kBnp1SourceSeeded" value="(ricavato da Gordon's Reloading Tool)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceSeededLoad" value="(ricavato da Gordon's Reloading Tool per questa carica)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceShootersWorld" value="(dati di carica Shooters World)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceSomchem" value="(dati di carica Somchem)" edited="false" />
@@ -1285,13 +1279,9 @@
  <constant name="GMP_Label.kBnp1SourceVihtavuori" value="(dati di carica Vihtavuori)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceWestern" value="(dati di carica Western)" edited="false" />
  <constant name="GMP_Label.kGrtColumn" value="Gordon's" edited="false" />
- <constant name="GMP_Ladder.kCharge" value="Carica" edited="false" />
  <constant name="GMP_Ladder.kInvalid" value="non valido" edited="false" />
  <constant name="GMP_Ladder.kLoad" value="Carico" edited="false" />
- <constant name="GMP_Ladder.kLoadRatio" value="Rapporto di carico" edited="false" />
  <constant name="GMP_Ladder.kOrderToggle" value="Prima la carica più bassa / più alta" edited="false" />
- <constant name="GMP_Ladder.kStep" value="Gradino" edited="false" />
- <constant name="GMP_Ladder.kTitle" value="Scala di carico" edited="false" />
  <constant name="GMP_LadderSteps.kAutomatically" value="Automaticamente" edited="false" />
  <constant name="GMP_LadderSteps.kCharge" value="Carica" edited="false" />
  <constant name="GMP_LadderSteps.kCustom" value="Personalizzato" edited="false" />
@@ -1398,8 +1388,6 @@
  <constant name="GMP_Meas.kPaste" value="_Incolla" edited="false" />
  <constant name="GMP_Meas.kPasteMerge" value="Incolla e unisci i col_pi in &quot;{0}&quot;" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="Inserisci il grafico _nel rapporto" edited="false" />
- <constant name="GMP_Meas.kShowShots" value="&quot;{0}&quot;: _mostra colpi" edited="false" />
- <constant name="GMP_Meas.kShowSummary" value="&quot;{0}&quot;: mostra _riepilogo" edited="false" />
  <constant name="GMP_Meas.kShowTrackingDiagram" value="&quot;{0}&quot;: mostr_a diagramma di tracciamento" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="_Ordine crescente" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="Ordine _decrescente" edited="false" />
@@ -1818,7 +1806,6 @@
  <constant name="GMP_Synth.kCellBurnt" value="bruciata" edited="false" />
  <constant name="GMP_Synth.kCellEff" value="eff." edited="false" />
  <constant name="GMP_Synth.kCellFill" value="riempimento" edited="false" />
- <constant name="GMP_Synth.kCharge" value="Carica" edited="false" />
  <constant name="GMP_Synth.kConfigError" value="Si sono verificati errori XML durante il caricamento del file:&#10;&quot;{0}&quot;.&#10;&#10;{1}" edited="false" />
  <constant name="GMP_Synth.kContinue" value="Continua" edited="false" />
  <constant name="GMP_Synth.kDelete" value="_Elimina la voce" edited="false" />

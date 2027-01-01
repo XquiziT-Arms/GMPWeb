@@ -530,7 +530,6 @@
  <constant name="GMP_Calibration.kFit" value="Tilpass" edited="false" />
  <constant name="GMP_Calibration.kFitDropped" value="Tilpasning av {0} ble forkastet: et annet krutt ble valgt mens den kjørte." edited="false" />
  <constant name="GMP_Calibration.kFitted" value="Tilpasning ferdig etter {0} kjøringer: poengsum {1}." edited="false" />
- <constant name="GMP_Calibration.kFitting" value="Tilpasning: kjøring {0} av {1}, beste poengsum {2}." edited="false" />
  <constant name="GMP_Calibration.kHint" value="Dra i håndtakene for Ba, z1 og z2, eller skriv inn verdiene. Skift-dra z1 beholder a0." edited="false" />
  <constant name="GMP_Calibration.kLocked" value="Lås" edited="false" />
  <constant name="GMP_Calibration.kModelLog" value="{0}: {1}" edited="false" />
@@ -687,13 +686,10 @@
  <constant name="GMP_Cmd.kBallisticCalculator" value="Ba_llistikkalkulator…" edited="false" />
  <constant name="GMP_Cmd.kBlackPowder" value="_Svartkrutt-kalkulator" edited="false" />
  <constant name="GMP_Cmd.kBnp1Covolume" value="Kolbe-kovol_um" edited="false" />
- <constant name="GMP_Cmd.kBnp1HeatLoss25" value="_25 %25" edited="false" />
- <constant name="GMP_Cmd.kBnp1HeatLoss50" value="_50 %25" edited="false" />
  <constant name="GMP_Cmd.kBnp1HeatLoss75" value="_75 %25" edited="false" />
  <constant name="GMP_Cmd.kBnp1HeatLossFull" value="_100 %25 (Kolbe)" edited="false" />
  <constant name="GMP_Cmd.kBnp1HeatLossNone" value="_0 %25 (ikke noe varmetap)" edited="false" />
  <constant name="GMP_Cmd.kBnp1Model" value="Kolbe-_modell" edited="false" />
- <constant name="GMP_Cmd.kBnp1Powders" value="Kolbe-Ba for alle kruttt_yper…" edited="false" />
  <constant name="GMP_Cmd.kBringBack" value="_Hent endringer tilbake…" edited="false" />
  <constant name="GMP_Cmd.kBurnRateChart" value="_Diagram over kruttets brennhastighet" edited="false" />
  <constant name="GMP_Cmd.kCaliberDb" value="_Kaliberdatabase" edited="false" />
@@ -1261,7 +1257,6 @@
  <constant name="GMP_Label.kBnp1Gas" value="Kolbe γ / n" edited="false" />
  <constant name="GMP_Label.kBnp1Model" value="Kolbe-modell" edited="false" />
  <constant name="GMP_Label.kBnp1Qex" value="Passende Qex" edited="false" />
- <constant name="GMP_Label.kBnp1Seeded" value="Ba hentet fra Gordon's Reloading Tool" edited="false" />
  <constant name="GMP_Label.kBnp1SeededLoad" value="Ba hentet fra Gordon's Reloading Tool for denne ladningen" edited="false" />
  <constant name="GMP_Label.kBnp1Single" value="Enkeltbasert" edited="false" />
  <constant name="GMP_Label.kBnp1SourceAdi" value="(ADIs ladedata)" edited="false" />
@@ -1277,7 +1272,6 @@
  <constant name="GMP_Label.kBnp1SourceLyman" value="(Lymans ladedata)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceReloadSwiss" value="(Reload Swiss' ladedata)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceRws" value="(RWS' ladedata)" edited="false" />
- <constant name="GMP_Label.kBnp1SourceSeeded" value="(hentet fra Gordon's Reloading Tool)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceSeededLoad" value="(hentet fra Gordon's Reloading Tool for denne ladningen)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceShootersWorld" value="(Shooters Worlds ladedata)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceSomchem" value="(Somchems ladedata)" edited="false" />
@@ -1285,13 +1279,9 @@
  <constant name="GMP_Label.kBnp1SourceVihtavuori" value="(Vihtavuoris ladedata)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceWestern" value="(Westerns ladedata)" edited="false" />
  <constant name="GMP_Label.kGrtColumn" value="Gordon's" edited="false" />
- <constant name="GMP_Ladder.kCharge" value="Ladning" edited="false" />
  <constant name="GMP_Ladder.kInvalid" value="ugyldig" edited="false" />
  <constant name="GMP_Ladder.kLoad" value="Lading" edited="false" />
- <constant name="GMP_Ladder.kLoadRatio" value="Ladeforhold" edited="false" />
  <constant name="GMP_Ladder.kOrderToggle" value="Laveste / høyeste ladning først" edited="false" />
- <constant name="GMP_Ladder.kStep" value="Trinn" edited="false" />
- <constant name="GMP_Ladder.kTitle" value="Ladestige" edited="false" />
  <constant name="GMP_LadderSteps.kAutomatically" value="Automatisk" edited="false" />
  <constant name="GMP_LadderSteps.kCharge" value="Ladning" edited="false" />
  <constant name="GMP_LadderSteps.kCustom" value="Egendefinert" edited="false" />
@@ -1398,8 +1388,6 @@
  <constant name="GMP_Meas.kPaste" value="_Lim inn" edited="false" />
  <constant name="GMP_Meas.kPasteMerge" value="Lim inn _og slå sammen skudd i «{0}»" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="_Ta med diagrammet i rapporten" edited="false" />
- <constant name="GMP_Meas.kShowShots" value="«{0}»: _Vis skudd" edited="false" />
- <constant name="GMP_Meas.kShowSummary" value="«{0}»: Vis sammendra_g" edited="false" />
  <constant name="GMP_Meas.kShowTrackingDiagram" value="«{0}»: Vis sporingsdi_agram" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="_Sorter stigende" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="Sorter synken_de" edited="false" />
@@ -1818,7 +1806,6 @@
  <constant name="GMP_Synth.kCellBurnt" value="brent" edited="false" />
  <constant name="GMP_Synth.kCellEff" value="eff." edited="false" />
  <constant name="GMP_Synth.kCellFill" value="fylling" edited="false" />
- <constant name="GMP_Synth.kCharge" value="Ladning" edited="false" />
  <constant name="GMP_Synth.kConfigError" value="Det oppstod XML-feil under innlasting av filen:&#10;«{0}».&#10;&#10;{1}" edited="false" />
  <constant name="GMP_Synth.kContinue" value="Fortsett" edited="false" />
  <constant name="GMP_Synth.kDelete" value="_Slett oppføring" edited="false" />

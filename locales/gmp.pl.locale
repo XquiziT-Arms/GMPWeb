@@ -530,7 +530,6 @@
  <constant name="GMP_Calibration.kFit" value="Dopasuj" edited="false" />
  <constant name="GMP_Calibration.kFitDropped" value="Dopasowanie {0} odrzucone: w trakcie jego trwania wybrano inny proch." edited="false" />
  <constant name="GMP_Calibration.kFitted" value="Dopasowanie zakończone po {0} przebiegach: wynik {1}." edited="false" />
- <constant name="GMP_Calibration.kFitting" value="Dopasowanie: przebieg {0} z {1}, najlepszy wynik {2}." edited="false" />
  <constant name="GMP_Calibration.kHint" value="Przeciągnij uchwyty Ba, z1 i z2 lub wpisz wartości. Shift+przeciągnięcie z1 zachowuje a0." edited="false" />
  <constant name="GMP_Calibration.kLocked" value="Zablokuj" edited="false" />
  <constant name="GMP_Calibration.kModelLog" value="{0}: {1}" edited="false" />
@@ -687,13 +686,10 @@
  <constant name="GMP_Cmd.kBallisticCalculator" value="_Kalkulator balistyczny…" edited="false" />
  <constant name="GMP_Cmd.kBlackPowder" value="Kalkulator prochu _czarnego" edited="false" />
  <constant name="GMP_Cmd.kBnp1Covolume" value="Kowol_umen Kolbe" edited="false" />
- <constant name="GMP_Cmd.kBnp1HeatLoss25" value="_25%25" edited="false" />
- <constant name="GMP_Cmd.kBnp1HeatLoss50" value="_50%25" edited="false" />
  <constant name="GMP_Cmd.kBnp1HeatLoss75" value="_75%25" edited="false" />
  <constant name="GMP_Cmd.kBnp1HeatLossFull" value="_100%25 (Kolbe)" edited="false" />
  <constant name="GMP_Cmd.kBnp1HeatLossNone" value="_0%25 (bez straty ciepła)" edited="false" />
  <constant name="GMP_Cmd.kBnp1Model" value="_Model Kolbe" edited="false" />
- <constant name="GMP_Cmd.kBnp1Powders" value="Ba Kolbego ka_żdego prochu…" edited="false" />
  <constant name="GMP_Cmd.kBringBack" value="Przenieś _zmiany z powrotem…" edited="false" />
  <constant name="GMP_Cmd.kBurnRateChart" value="_Tabela szybkości spalania prochów" edited="false" />
  <constant name="GMP_Cmd.kCaliberDb" value="B_aza kalibrów" edited="false" />
@@ -1261,7 +1257,6 @@
  <constant name="GMP_Label.kBnp1Gas" value="Kolbe γ / n" edited="false" />
  <constant name="GMP_Label.kBnp1Model" value="Model Kolbe" edited="false" />
  <constant name="GMP_Label.kBnp1Qex" value="Pasujące Qex" edited="false" />
- <constant name="GMP_Label.kBnp1Seeded" value="Ba przejęte z Gordon's Reloading Tool" edited="false" />
  <constant name="GMP_Label.kBnp1SeededLoad" value="Ba przejęte z Gordon's Reloading Tool dla tego elaboratu" edited="false" />
  <constant name="GMP_Label.kBnp1Single" value="Jednobazowy" edited="false" />
  <constant name="GMP_Label.kBnp1SourceAdi" value="(dane elaboracji ADI)" edited="false" />
@@ -1277,7 +1272,6 @@
  <constant name="GMP_Label.kBnp1SourceLyman" value="(dane elaboracji Lyman)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceReloadSwiss" value="(dane elaboracji Reload Swiss)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceRws" value="(dane elaboracji RWS)" edited="false" />
- <constant name="GMP_Label.kBnp1SourceSeeded" value="(przejęte z Gordon's Reloading Tool)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceSeededLoad" value="(przejęte z Gordon's Reloading Tool dla tego elaboratu)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceShootersWorld" value="(dane elaboracji Shooters World)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceSomchem" value="(dane elaboracji Somchem)" edited="false" />
@@ -1285,13 +1279,9 @@
  <constant name="GMP_Label.kBnp1SourceVihtavuori" value="(dane elaboracji Vihtavuori)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceWestern" value="(dane elaboracji Western)" edited="false" />
  <constant name="GMP_Label.kGrtColumn" value="Gordon's" edited="false" />
- <constant name="GMP_Ladder.kCharge" value="Naważka" edited="false" />
  <constant name="GMP_Ladder.kInvalid" value="nieprawidłowe" edited="false" />
  <constant name="GMP_Ladder.kLoad" value="Naważka" edited="false" />
- <constant name="GMP_Ladder.kLoadRatio" value="Współczynnik wypełnienia" edited="false" />
  <constant name="GMP_Ladder.kOrderToggle" value="Najpierw najmniejsza / największa naważka" edited="false" />
- <constant name="GMP_Ladder.kStep" value="Stopień" edited="false" />
- <constant name="GMP_Ladder.kTitle" value="Drabinka naważek" edited="false" />
  <constant name="GMP_LadderSteps.kAutomatically" value="Automatycznie" edited="false" />
  <constant name="GMP_LadderSteps.kCharge" value="Naważka" edited="false" />
  <constant name="GMP_LadderSteps.kCustom" value="Własne" edited="false" />
@@ -1398,8 +1388,6 @@
  <constant name="GMP_Meas.kPaste" value="Wkl_ej" edited="false" />
  <constant name="GMP_Meas.kPasteMerge" value="Wklej i połącz strzały w „{0}” (_N)" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="_Umieść wykres w raporcie" edited="false" />
- <constant name="GMP_Meas.kShowShots" value="„{0}”: Pok_aż strzały" edited="false" />
- <constant name="GMP_Meas.kShowSummary" value="„{0}”: Pokaż podsumowan_ie" edited="false" />
  <constant name="GMP_Meas.kShowTrackingDiagram" value="„{0}”: Pokaż wykres _śledzenia" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="Sortuj _rosnąco" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="Sortuj _malejąco" edited="false" />
@@ -1818,7 +1806,6 @@
  <constant name="GMP_Synth.kCellBurnt" value="spalono" edited="false" />
  <constant name="GMP_Synth.kCellEff" value="spr." edited="false" />
  <constant name="GMP_Synth.kCellFill" value="wypełnienie" edited="false" />
- <constant name="GMP_Synth.kCharge" value="Naważka" edited="false" />
  <constant name="GMP_Synth.kConfigError" value="Podczas wczytywania pliku wystąpiły błędy XML:&#10;&quot;{0}&quot;.&#10;&#10;{1}" edited="false" />
  <constant name="GMP_Synth.kContinue" value="Kontynuuj" edited="false" />
  <constant name="GMP_Synth.kDelete" value="_Usuń wpis" edited="false" />

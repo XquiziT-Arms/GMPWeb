@@ -530,7 +530,6 @@
  <constant name="GMP_Calibration.kFit" value="Ajustare" edited="false" />
  <constant name="GMP_Calibration.kFitDropped" value="Ajustarea pentru {0} a fost abandonată: a fost aleasă altă pulbere în timpul rulării." edited="false" />
  <constant name="GMP_Calibration.kFitted" value="Ajustare finalizată după {0} rulări: scor {1}." edited="false" />
- <constant name="GMP_Calibration.kFitting" value="Ajustare: rularea {0} din {1}, cel mai bun scor {2}." edited="false" />
  <constant name="GMP_Calibration.kHint" value="Trageți mânerele Ba, z1 și z2 sau introduceți valorile. Tragerea z1 cu Shift păstrează a0." edited="false" />
  <constant name="GMP_Calibration.kLocked" value="Blocare" edited="false" />
  <constant name="GMP_Calibration.kModelLog" value="{0}: {1}" edited="false" />
@@ -687,13 +686,10 @@
  <constant name="GMP_Cmd.kBallisticCalculator" value="Calculat_or balistic…" edited="false" />
  <constant name="GMP_Cmd.kBlackPowder" value="Calculator pentru pulbere _neagră" edited="false" />
  <constant name="GMP_Cmd.kBnp1Covolume" value="Covolum Kolbe (P-Ma_x)" edited="false" />
- <constant name="GMP_Cmd.kBnp1HeatLoss25" value="_25 %25" edited="false" />
- <constant name="GMP_Cmd.kBnp1HeatLoss50" value="_50 %25" edited="false" />
  <constant name="GMP_Cmd.kBnp1HeatLoss75" value="_75 %25" edited="false" />
  <constant name="GMP_Cmd.kBnp1HeatLossFull" value="_100 %25 (Kolbe)" edited="false" />
  <constant name="GMP_Cmd.kBnp1HeatLossNone" value="_0 %25 (fără pierdere de căldură)" edited="false" />
  <constant name="GMP_Cmd.kBnp1Model" value="Model _Kolbe" edited="false" />
- <constant name="GMP_Cmd.kBnp1Powders" value="Ba Kolbe pentru _fiecare pulbere…" edited="false" />
  <constant name="GMP_Cmd.kBringBack" value="Adu _modificările înapoi…" edited="false" />
  <constant name="GMP_Cmd.kBurnRateChart" value="Grafic _viteză de ardere a pulberilor" edited="false" />
  <constant name="GMP_Cmd.kCaliberDb" value="_Baza de date de calibre" edited="false" />
@@ -1261,7 +1257,6 @@
  <constant name="GMP_Label.kBnp1Gas" value="Kolbe γ / n" edited="false" />
  <constant name="GMP_Label.kBnp1Model" value="Model Kolbe" edited="false" />
  <constant name="GMP_Label.kBnp1Qex" value="Qex corespunzător" edited="false" />
- <constant name="GMP_Label.kBnp1Seeded" value="Ba preluat din Gordon's Reloading Tool" edited="false" />
  <constant name="GMP_Label.kBnp1SeededLoad" value="Ba preluat din Gordon's Reloading Tool pentru această încărcătură" edited="false" />
  <constant name="GMP_Label.kBnp1Single" value="Simplă bază" edited="false" />
  <constant name="GMP_Label.kBnp1SourceAdi" value="(datele de încărcare ADI)" edited="false" />
@@ -1277,7 +1272,6 @@
  <constant name="GMP_Label.kBnp1SourceLyman" value="(datele de încărcare Lyman)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceReloadSwiss" value="(datele de încărcare Reload Swiss)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceRws" value="(datele de încărcare RWS)" edited="false" />
- <constant name="GMP_Label.kBnp1SourceSeeded" value="(preluat din Gordon's Reloading Tool)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceSeededLoad" value="(preluat din Gordon's Reloading Tool pentru această încărcătură)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceShootersWorld" value="(datele de încărcare Shooters World)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceSomchem" value="(datele de încărcare Somchem)" edited="false" />
@@ -1285,13 +1279,9 @@
  <constant name="GMP_Label.kBnp1SourceVihtavuori" value="(datele de încărcare Vihtavuori)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceWestern" value="(datele de încărcare Western)" edited="false" />
  <constant name="GMP_Label.kGrtColumn" value="Gordon's" edited="false" />
- <constant name="GMP_Ladder.kCharge" value="Încărcătură" edited="false" />
  <constant name="GMP_Ladder.kInvalid" value="nevalid" edited="false" />
  <constant name="GMP_Ladder.kLoad" value="Încărcătură" edited="false" />
- <constant name="GMP_Ladder.kLoadRatio" value="Raport de încărcare" edited="false" />
  <constant name="GMP_Ladder.kOrderToggle" value="Încărcătura cea mai mică / cea mai mare mai întâi" edited="false" />
- <constant name="GMP_Ladder.kStep" value="Pas" edited="false" />
- <constant name="GMP_Ladder.kTitle" value="Scară de încărcături" edited="false" />
  <constant name="GMP_LadderSteps.kAutomatically" value="Automat" edited="false" />
  <constant name="GMP_LadderSteps.kCharge" value="Încărcătură" edited="false" />
  <constant name="GMP_LadderSteps.kCustom" value="Personalizat" edited="false" />
@@ -1398,8 +1388,6 @@
  <constant name="GMP_Meas.kPaste" value="_Lipire" edited="false" />
  <constant name="GMP_Meas.kPasteMerge" value="Lipire și u_nire focuri în „{0}”" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="_Includere grafic în raport" edited="false" />
- <constant name="GMP_Meas.kShowShots" value="„{0}”: Afișare _focuri" edited="false" />
- <constant name="GMP_Meas.kShowSummary" value="„{0}”: Afișare _rezumat" edited="false" />
  <constant name="GMP_Meas.kShowTrackingDiagram" value="„{0}”: _Afișare diagramă de urmărire" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="S_ortare crescătoare" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="_Sortare descrescătoare" edited="false" />
@@ -1818,7 +1806,6 @@
  <constant name="GMP_Synth.kCellBurnt" value="arsă" edited="false" />
  <constant name="GMP_Synth.kCellEff" value="ef." edited="false" />
  <constant name="GMP_Synth.kCellFill" value="umplere" edited="false" />
- <constant name="GMP_Synth.kCharge" value="Încărcătură" edited="false" />
  <constant name="GMP_Synth.kConfigError" value="Au apărut erori XML la încărcarea fișierului:&#10;„{0}”.&#10;&#10;{1}" edited="false" />
  <constant name="GMP_Synth.kContinue" value="Continuare" edited="false" />
  <constant name="GMP_Synth.kDelete" value="Ștergere _intrare" edited="false" />

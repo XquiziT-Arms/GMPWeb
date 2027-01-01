@@ -530,7 +530,6 @@
  <constant name="GMP_Calibration.kFit" value="Prilagodi" edited="false" />
  <constant name="GMP_Calibration.kFitDropped" value="Prilagodba za {0} odbačena: dok je trajala odabran je drugi barut." edited="false" />
  <constant name="GMP_Calibration.kFitted" value="Prilagodba gotova nakon {0} pokretanja: rezultat {1}." edited="false" />
- <constant name="GMP_Calibration.kFitting" value="Prilagodba: pokretanje {0} od {1}, najbolji rezultat {2}." edited="false" />
  <constant name="GMP_Calibration.kHint" value="Povucite ručke Ba, z1 i z2 ili upišite vrijednosti. Shift-povlačenje z1 zadržava a0." edited="false" />
  <constant name="GMP_Calibration.kLocked" value="Zaključaj" edited="false" />
  <constant name="GMP_Calibration.kModelLog" value="{0}: {1}" edited="false" />
@@ -687,13 +686,10 @@
  <constant name="GMP_Cmd.kBallisticCalculator" value="Ba_listički kalkulator…" edited="false" />
  <constant name="GMP_Cmd.kBlackPowder" value="Kalkulator _crnog baruta" edited="false" />
  <constant name="GMP_Cmd.kBnp1Covolume" value="Kovolumen Kolbe (_H)" edited="false" />
- <constant name="GMP_Cmd.kBnp1HeatLoss25" value="_25 %25" edited="false" />
- <constant name="GMP_Cmd.kBnp1HeatLoss50" value="_50 %25" edited="false" />
  <constant name="GMP_Cmd.kBnp1HeatLoss75" value="_75 %25" edited="false" />
  <constant name="GMP_Cmd.kBnp1HeatLossFull" value="_100 %25 (Kolbe)" edited="false" />
  <constant name="GMP_Cmd.kBnp1HeatLossNone" value="_0 %25 (bez toplinskih gubitaka)" edited="false" />
  <constant name="GMP_Cmd.kBnp1Model" value="Kolbe _model" edited="false" />
- <constant name="GMP_Cmd.kBnp1Powders" value="Kolbeov Ba svakog baruta (_F)…" edited="false" />
  <constant name="GMP_Cmd.kBringBack" value="_Vrati promjene…" edited="false" />
  <constant name="GMP_Cmd.kBurnRateChart" value="_Tablica brzine gorenja baruta" edited="false" />
  <constant name="GMP_Cmd.kCaliberDb" value="Baza podataka kaliba_ra" edited="false" />
@@ -1261,7 +1257,6 @@
  <constant name="GMP_Label.kBnp1Gas" value="Kolbe γ / n" edited="false" />
  <constant name="GMP_Label.kBnp1Model" value="Kolbe model" edited="false" />
  <constant name="GMP_Label.kBnp1Qex" value="Odgovarajući Qex" edited="false" />
- <constant name="GMP_Label.kBnp1Seeded" value="Ba preuzet iz programa Gordon's Reloading Tool" edited="false" />
  <constant name="GMP_Label.kBnp1SeededLoad" value="Ba preuzet iz programa Gordon's Reloading Tool za ovo punjenje" edited="false" />
  <constant name="GMP_Label.kBnp1Single" value="Jednobazni" edited="false" />
  <constant name="GMP_Label.kBnp1SourceAdi" value="(podaci o punjenju tvrtke ADI)" edited="false" />
@@ -1277,7 +1272,6 @@
  <constant name="GMP_Label.kBnp1SourceLyman" value="(Lymanovi podaci o punjenju)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceReloadSwiss" value="(podaci o punjenju tvrtke Reload Swiss)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceRws" value="(podaci o punjenju tvrtke RWS)" edited="false" />
- <constant name="GMP_Label.kBnp1SourceSeeded" value="(preuzeto iz programa Gordon's Reloading Tool)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceSeededLoad" value="(preuzeto iz programa Gordon's Reloading Tool za ovo punjenje)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceShootersWorld" value="(podaci o punjenju tvrtke Shooters World)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceSomchem" value="(Somchemovi podaci o punjenju)" edited="false" />
@@ -1285,13 +1279,9 @@
  <constant name="GMP_Label.kBnp1SourceVihtavuori" value="(Vihtavuorijevi podaci o punjenju)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceWestern" value="(Westernovi podaci o punjenju)" edited="false" />
  <constant name="GMP_Label.kGrtColumn" value="Gordon's" edited="false" />
- <constant name="GMP_Ladder.kCharge" value="Punjenje" edited="false" />
  <constant name="GMP_Ladder.kInvalid" value="nevažeće" edited="false" />
  <constant name="GMP_Ladder.kLoad" value="Punjenje" edited="false" />
- <constant name="GMP_Ladder.kLoadRatio" value="Omjer punjenja" edited="false" />
  <constant name="GMP_Ladder.kOrderToggle" value="Najprije najmanje / najveće punjenje" edited="false" />
- <constant name="GMP_Ladder.kStep" value="Korak" edited="false" />
- <constant name="GMP_Ladder.kTitle" value="Ljestvica punjenja" edited="false" />
  <constant name="GMP_LadderSteps.kAutomatically" value="Automatski" edited="false" />
  <constant name="GMP_LadderSteps.kCharge" value="Punjenje" edited="false" />
  <constant name="GMP_LadderSteps.kCustom" value="Prilagođeno" edited="false" />
@@ -1398,8 +1388,6 @@
  <constant name="GMP_Meas.kPaste" value="_Zalijepi" edited="false" />
  <constant name="GMP_Meas.kPasteMerge" value="Za_lijepi i spoji hice u „{0}“" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="_Umetni grafikon u izvješće" edited="false" />
- <constant name="GMP_Meas.kShowShots" value="&quot;{0}&quot;: prikaži _hice" edited="false" />
- <constant name="GMP_Meas.kShowSummary" value="&quot;{0}&quot;: prik_aži sažetak" edited="false" />
  <constant name="GMP_Meas.kShowTrackingDiagram" value="&quot;{0}&quot;: prikaži _dijagram praćenja" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="_Razvrstaj uzlazno" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="Razvrstaj _silazno" edited="false" />
@@ -1818,7 +1806,6 @@
  <constant name="GMP_Synth.kCellBurnt" value="izgorjelo" edited="false" />
  <constant name="GMP_Synth.kCellEff" value="učink." edited="false" />
  <constant name="GMP_Synth.kCellFill" value="popunjenost" edited="false" />
- <constant name="GMP_Synth.kCharge" value="Punjenje" edited="false" />
  <constant name="GMP_Synth.kConfigError" value="Pri učitavanju datoteke došlo je do XML pogrešaka:&#10;&quot;{0}&quot;.&#10;&#10;{1}" edited="false" />
  <constant name="GMP_Synth.kContinue" value="Nastavi" edited="false" />
  <constant name="GMP_Synth.kDelete" value="_Izbriši unos" edited="false" />

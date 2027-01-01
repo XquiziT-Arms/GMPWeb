@@ -530,7 +530,6 @@
  <constant name="GMP_Calibration.kFit" value="Підігнати" edited="false" />
  <constant name="GMP_Calibration.kFitDropped" value="Підгонку {0} відкинуто: під час її виконання обрано інший порох." edited="false" />
  <constant name="GMP_Calibration.kFitted" value="Підгонку завершено після {0} запусків: оцінка {1}." edited="false" />
- <constant name="GMP_Calibration.kFitting" value="Підгонка: запуск {0} з {1}, найкраща оцінка {2}." edited="false" />
  <constant name="GMP_Calibration.kHint" value="Перетягуйте маркери Ba, z1 і z2 або вводьте значення. Shift-перетягування z1 зберігає a0." edited="false" />
  <constant name="GMP_Calibration.kLocked" value="Блок." edited="false" />
  <constant name="GMP_Calibration.kModelLog" value="{0}: {1}" edited="false" />
@@ -687,13 +686,10 @@
  <constant name="GMP_Cmd.kBallisticCalculator" value="Баліст_ичний калькулятор…" edited="false" />
  <constant name="GMP_Cmd.kBlackPowder" value="Калькулятор _димного пороху" edited="false" />
  <constant name="GMP_Cmd.kBnp1Covolume" value="Ковол_юм Кольбе" edited="false" />
- <constant name="GMP_Cmd.kBnp1HeatLoss25" value="_25 %25" edited="false" />
- <constant name="GMP_Cmd.kBnp1HeatLoss50" value="_50 %25" edited="false" />
  <constant name="GMP_Cmd.kBnp1HeatLoss75" value="_75 %25" edited="false" />
  <constant name="GMP_Cmd.kBnp1HeatLossFull" value="_100 %25 (Kolbe)" edited="false" />
  <constant name="GMP_Cmd.kBnp1HeatLossNone" value="_0 %25 (без тепловтрат)" edited="false" />
  <constant name="GMP_Cmd.kBnp1Model" value="_Модель Кольбе" edited="false" />
- <constant name="GMP_Cmd.kBnp1Powders" value="Ba Колба для всі_х порохів…" edited="false" />
  <constant name="GMP_Cmd.kBringBack" value="Перенести зміни _назад…" edited="false" />
  <constant name="GMP_Cmd.kBurnRateChart" value="_Таблиця швидкості горіння порохів" edited="false" />
  <constant name="GMP_Cmd.kCaliberDb" value="_База калібрів" edited="false" />
@@ -1261,7 +1257,6 @@
  <constant name="GMP_Label.kBnp1Gas" value="Kolbe γ / n" edited="false" />
  <constant name="GMP_Label.kBnp1Model" value="Модель Кольбе" edited="false" />
  <constant name="GMP_Label.kBnp1Qex" value="Відповідне Qex" edited="false" />
- <constant name="GMP_Label.kBnp1Seeded" value="Ba взято з Gordon's Reloading Tool" edited="false" />
  <constant name="GMP_Label.kBnp1SeededLoad" value="Ba взято з Gordon's Reloading Tool для цього спорядження" edited="false" />
  <constant name="GMP_Label.kBnp1Single" value="Однобазний" edited="false" />
  <constant name="GMP_Label.kBnp1SourceAdi" value="(дані ADI зі спорядження)" edited="false" />
@@ -1277,7 +1272,6 @@
  <constant name="GMP_Label.kBnp1SourceLyman" value="(дані Lyman зі спорядження)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceReloadSwiss" value="(дані Reload Swiss зі спорядження)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceRws" value="(дані RWS зі спорядження)" edited="false" />
- <constant name="GMP_Label.kBnp1SourceSeeded" value="(взято з Gordon's Reloading Tool)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceSeededLoad" value="(взято з Gordon's Reloading Tool для цього спорядження)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceShootersWorld" value="(дані Shooters World зі спорядження)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceSomchem" value="(дані Somchem зі спорядження)" edited="false" />
@@ -1285,13 +1279,9 @@
  <constant name="GMP_Label.kBnp1SourceVihtavuori" value="(дані Vihtavuori зі спорядження)" edited="false" />
  <constant name="GMP_Label.kBnp1SourceWestern" value="(дані Western зі спорядження)" edited="false" />
  <constant name="GMP_Label.kGrtColumn" value="Gordon's" edited="false" />
- <constant name="GMP_Ladder.kCharge" value="Заряд" edited="false" />
  <constant name="GMP_Ladder.kInvalid" value="недопустимо" edited="false" />
  <constant name="GMP_Ladder.kLoad" value="Навіска" edited="false" />
- <constant name="GMP_Ladder.kLoadRatio" value="Коеф. заповнення" edited="false" />
  <constant name="GMP_Ladder.kOrderToggle" value="Спочатку найменший / найбільший заряд" edited="false" />
- <constant name="GMP_Ladder.kStep" value="Крок" edited="false" />
- <constant name="GMP_Ladder.kTitle" value="Драбина зарядів" edited="false" />
  <constant name="GMP_LadderSteps.kAutomatically" value="Автоматично" edited="false" />
  <constant name="GMP_LadderSteps.kCharge" value="Заряд" edited="false" />
  <constant name="GMP_LadderSteps.kCustom" value="Власні" edited="false" />
@@ -1398,8 +1388,6 @@
  <constant name="GMP_Meas.kPaste" value="_Вставити" edited="false" />
  <constant name="GMP_Meas.kPasteMerge" value="Вставити та об’єднати постріли в «{0}» (_N)" edited="false" />
  <constant name="GMP_Meas.kShowDiagramInReport" value="Додати _графік до звіту" edited="false" />
- <constant name="GMP_Meas.kShowShots" value="&quot;{0}&quot;: _Показати постріли" edited="false" />
- <constant name="GMP_Meas.kShowSummary" value="&quot;{0}&quot;: По_казати підсумок" edited="false" />
  <constant name="GMP_Meas.kShowTrackingDiagram" value="&quot;{0}&quot;: Показати _діаграму супроводу" edited="false" />
  <constant name="GMP_Meas.kSortAsc" value="_Сортувати за зростанням" edited="false" />
  <constant name="GMP_Meas.kSortDesc" value="Сортувати _за спаданням" edited="false" />
@@ -1818,7 +1806,6 @@
  <constant name="GMP_Synth.kCellBurnt" value="згоріло" edited="false" />
  <constant name="GMP_Synth.kCellEff" value="еф." edited="false" />
  <constant name="GMP_Synth.kCellFill" value="заповнення" edited="false" />
- <constant name="GMP_Synth.kCharge" value="Заряд" edited="false" />
  <constant name="GMP_Synth.kConfigError" value="Під час завантаження файлу виникли помилки XML:&#10;&quot;{0}&quot;.&#10;&#10;{1}" edited="false" />
  <constant name="GMP_Synth.kContinue" value="Продовжити" edited="false" />
  <constant name="GMP_Synth.kDelete" value="_Видалити запис" edited="false" />

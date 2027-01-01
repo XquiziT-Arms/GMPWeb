@@ -143,7 +143,6 @@ GRTMultiPlatform ships with these components, each under its own licence
     the public domain
   MicroCom.Runtime 0.11.6 - MIT, Nikita Tsukanov
   Tmds.DBus.Protocol 0.94.1 - MIT, Tom Deseyn
-  System.IO.Pipelines 8.0.0, System.Memory 4.5.3 - MIT, Microsoft
 
   Lucide 1.70.0 (lucide-static) - ISC, Lucide Icons and Contributors; arrow-up and
     arrow-down derive from Feather - MIT, Cole Bemis. The toolbar pictures drawn
@@ -211,4 +210,3 @@ Other programs in this repository (not shipped with GRTMultiPlatform) also use:
   Anthropic 13.3.0 - Apache-2.0, Anthropic
   Octokit 14.0.0 - MIT, GitHub
   Newtonsoft.Json 13.0.4 - MIT, James Newton-King
-  System.Linq.AsyncEnumerable 10.0.0 - MIT, Microsoft

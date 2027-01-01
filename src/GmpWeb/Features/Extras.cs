@@ -25,6 +25,7 @@ public static class Extras
         st.Tools.Register("obt", c => new ObtTool(c.App, c.Load));
         ObtAutoFitTool.Map(st);
         st.Tools.Register("ballistic", c => new BallisticTool(c.App, c.Load));
+        BcTruingTool.Map(st);
     }
 
     internal static string S(string key) => Strings.Plain(key);
@@ -694,6 +695,12 @@ sealed class BallisticTool : ITool
         rows.Add(In("velocity", bullet));
         rows.Add(ToolRow.Select("drag", Extras.S("Ballistic_DragModel"), [Extras.S("Ballistic_G1"), Extras.S("Ballistic_G7")], _vm.UseG7 ? 1 : 0, bullet));
         rows.Add(In(_vm.UseG7 ? "g7" : "g1", bullet));
+        // GMP 1.1.79: under the BC box, the load's trued BC (which, how, when, in use or not), True the BC… and, with a
+        // trued BC, Use database BC / Use trued BC
+        if (_vm.HasTrued) rows.Add(ToolRow.Note(_vm.TruedNote, "dim", bullet));
+        rows.Add(ToolRow.ButtonRow(_vm.HasTrued
+            ? [new("true-bc", Extras.S("Ballistic_TrueBc"), Tip: Extras.S("Ballistic_TrueBcTip")), new("switch-bc", _vm.SwitchBcText)]
+            : [new("true-bc", Extras.S("Ballistic_TrueBc"), Tip: Extras.S("Ballistic_TrueBcTip"))], bullet));
         rows.Add(In("weight", bullet)); rows.Add(In("diameter", bullet)); rows.Add(In("length", bullet)); rows.Add(In("twist", bullet));
         rows.Add(ToolRow.Check("twistRightHand", Extras.S("Ballistic_RightHand"), _vm.TwistRightHand, bullet));
         rows.Add(In("powderTemp", bullet));
@@ -773,6 +780,11 @@ sealed class BallisticTool : ITool
         }
         switch (action)
         {
+            case "true-bc":
+                return await TrueBcAsync();
+            case "switch-bc":   // GMP 1.1.79: back to the database BC, or to the trued one
+                _vm.SwitchBcCommand.Execute(null);
+                return ToolResult.Stay;
             case "copy-table":   // GMP's CopyTableAsync: TableText('\t') through CopyText
                 _copied = null;
                 if (_vm.CopyTableCommand.CanExecute(null)) await _vm.CopyTableCommand.ExecuteAsync(null);
@@ -802,7 +814,70 @@ sealed class BallisticTool : ITool
         }
     }
 
-    public void Close() => _app.Prefs.Save();   // BallisticPrefs.State is kept current by the view model
+    // GMP 1.1.79's True the BC…: TrueBcCommand asks the dialog proxy for BcTruingWindow; the answer opens the "bc-truing"
+    // dialog over this one and the command waits on it. Keep in load goes on in GMP's command: SaveTrued keeps the BC in the
+    // load (and may add the bullet to the user's projectiles, whose taken names are looked up in the database: DbGate), then
+    // the calculator flies it
+    BcTruingViewModel? _truing;
+    TaskCompletionSource<bool>? _truingDone;
+    Task? _truingRun;
+
+    public string? Help => "doku:ballisticcalculator";   // GMP 1.1.79's Help.Topic for BallisticWindow and BcTruingWindow
+
+    /// <summary>The truing view model GMP asked to show, taken by the bc-truing dialog as it opens.</summary>
+    internal BcTruingViewModel? Truing => _truing;
+
+    /// <summary>The bc-truing dialog closed (<paramref name="keep"/>: Keep in load): GMP's ShowBcTruingAsync returns.</summary>
+    internal void TruingClosed(BcTruingViewModel vm, bool keep)
+    {
+        if (!ReferenceEquals(vm, _truing)) return;
+        _truing = null;
+        _truingDone?.TrySetResult(keep);
+    }
+
+    /// <summary>GMP's TrueBcCommand after its dialog closed (Keep in load's save): done when it is.</summary>
+    internal async Task TruingRunAsync()
+    {
+        if (_truing != null || _truingRun is not { } run) return;
+        _truingRun = null;
+        try { await run; }
+        catch (InvalidOperationException) { }   // a fault was GMP's; the window shows the values it has
+    }
+
+    public Task SettleAsync() => TruingRunAsync();
+
+    /// <summary>Starts GMP's TrueBcCommand (call it under the load's gate): GMP asks for the window before its first await, so
+    /// <see cref="Truing"/> is set when this returns; the command's task.</summary>
+    internal Task BeginTruing()
+    {
+        var keep = _s.Dialogs.BcTruing;
+        _s.Dialogs.BcTruing = vm =>
+        {
+            _truing = vm;
+            _truingDone = new(TaskCreationOptions.RunContinuationsAsynchronously);
+            return _truingDone.Task;
+        };
+        Task run;
+        try { lock (_app.DbGate) run = _s.StartUnderGates(_app.DbGate, () => _vm.TrueBcCommand.ExecuteAsync(null)); }
+        finally { _s.Dialogs.BcTruing = keep; }
+        if (_truing != null) _truingRun = run;
+        return run;
+    }
+
+    async Task<ToolResult> TrueBcAsync()
+    {
+        if (_truing != null) return new ToolResult(Open: "bc-truing");   // already open (a second click)
+        var run = BeginTruing();
+        if (_truing != null) return new ToolResult(Open: "bc-truing");
+        await run;
+        return Extras.WithNotices(_s, ToolResult.Stay);
+    }
+
+    public void Close()
+    {
+        _app.Prefs.Save();   // BallisticPrefs.State is kept current by the view model
+        if (_truing is { } open) TruingClosed(open, false);   // a truing dialog over it goes with it, keeping nothing
+    }
 }
 
 /// <summary>Extras → Parametric powder search (GMP's powder synthesis): pick powders, set the targets, run. GMP's File ▸ Open

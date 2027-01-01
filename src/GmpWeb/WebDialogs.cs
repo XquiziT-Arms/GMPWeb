@@ -96,6 +96,9 @@ public class WebDialogs : DispatchProxy
     public Func<LeakageViewModel, Task>? Leakage { get; set; }
     /// <summary>GMP's ObtAutoFitWindow over the OBT window: the OBT tool opens the "obt-auto-fit" dialog.</summary>
     public Func<ObtAutoFitViewModel, Task>? ObtAutoFit { get; set; }
+    /// <summary>GMP 1.1.79's BcTruingWindow over the Ballistic calculator (True the BC…): the calculator opens the "bc-truing"
+    /// dialog (true = Keep in load); null = GMP's default, nothing kept.</summary>
+    public Func<BcTruingViewModel, Task<bool>>? BcTruing { get; set; }
     /// <summary>GMP's ImportUserLinesWindow over the Kolbe powders list: the list opens the "import-user-lines" dialog
     /// (true = Import); null = cancelled.</summary>
     public Func<ImportUserLinesViewModel, Task<bool>>? ImportUserLines { get; set; }
@@ -331,6 +334,8 @@ public class WebDialogs : DispatchProxy
                 return Leakage?.Invoke((LeakageViewModel)args![0]!) ?? Task.CompletedTask;
             case nameof(IDialogs.ShowObtAutoFitAsync):
                 return ObtAutoFit?.Invoke((ObtAutoFitViewModel)args![0]!) ?? Task.CompletedTask;
+            case nameof(IDialogs.ShowBcTruingAsync):
+                return BcTruing?.Invoke((BcTruingViewModel)args![0]!) ?? Task.FromResult(false);
             case nameof(IDialogs.ShowImportUserLinesAsync):
                 return ImportUserLines?.Invoke((ImportUserLinesViewModel)args![0]!) ?? Task.FromResult(false);
             case nameof(IDialogs.ShowImportBulletListAsync):

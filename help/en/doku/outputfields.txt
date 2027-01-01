@@ -10,6 +10,8 @@ The heading names the caliber, bullet and powder and repeats the key measures: c
 
 Which values appear is up to you. The same dialog has a text box with the value names, one per line, and a blank line starts a new column. Press Reset to get the standard list back. The units can be switched with **Change Units** in that menu.
 
+Maximum pressure and muzzle velocity are shown in large type on the line above the lists. Move the mouse over one of them and a ruler appears next to it; click the ruler to switch that value's unit. The standard list leaves these two values out, so they aren't shown twice. You can put them back with the Add menu. When the lists don't hold both, a saved or copied picture of the Results shows the large line too.
+
 ^ Value ^ Meaning ^
 | maximum pressure | Highest gas pressure in the simulation. Compare it to the max. allowed pressure of the caliber. |
 | Muzzle pressure | Gas pressure at the moment the bullet leaves the barrel. |

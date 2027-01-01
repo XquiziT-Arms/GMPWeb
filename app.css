@@ -329,6 +329,11 @@ dialog header button, dialog header input, dialog header select, dialog header a
 /* GMP 0.1.306 (Charlie): equal-width digits (GMP's FontFeatures="+tnum") keep the line's width the same on every ladder step,
    so the muzzle velocity no longer jumps between beside the pressure and the next line */
 .headline .big b { font-weight: 600; }
+/* GMP 1.1.77 (Charlie): the big line's values have their ruler too (GrtDerived, shown while the mouse is over the value) */
+.headline .big .uval { font: inherit; color: inherit; background: none; border: none; margin: 0 -2px; padding: 0 2px; border-radius: 2px; cursor: pointer; white-space: nowrap; }
+.headline .big .uval .ruler { font-style: normal; margin-left: 4px; color: var(--derived); visibility: hidden; }
+.headline .big .uval:hover .ruler, .headline .big .uval:focus-visible .ruler { visibility: visible; }
+.headline .big .uval:hover, .headline .big .uval:focus-visible { background: color-mix(in srgb, var(--accent) 14%, transparent); }
 .summary { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 16px; margin-bottom: 8px; }
 /* beside the propellant chart the summary narrows: GMP's text wraps there, here the two columns become one */
 .rhead .rtext { container-type: inline-size; }

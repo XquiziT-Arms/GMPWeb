@@ -13,9 +13,10 @@ The program is not notarised by Apple, so macOS blocks a fresh download. Do this
 
   - Put the ''GRTMultiPlatform'' folder where you want to keep it.
   - Open Terminal (press Cmd+Space, type Terminal, press Return).
-  - Type ''xattr -dr com.apple.quarantine'' and a space, and don't press Return yet.
-  - Drag the ''GRTMultiPlatform'' folder from Finder onto the Terminal window, then press Return. If it worked, Terminal shows no message.
+  - Drag the file ''Unblock GRTMultiPlatform.command'' from that folder onto the Terminal window, then press Return. Terminal says "Done: GRTMultiPlatform is unblocked." (Double-clicking that file doesn't work: macOS blocks it too.)
   - Double-click ''GRTMultiPlatform.app''.
+
+Or by hand, in place of the drag: type ''xattr -dr com.apple.quarantine'' and a space, don't press Return yet, drag the ''GRTMultiPlatform'' folder onto the Terminal window, then press Return. If it worked, Terminal shows no message.
 
 If you skip this, macOS may say that it can't check the program or that it is damaged. If you see that message, choose Cancel or Done, not Move to Trash, and do the steps above. Don't use "Open Anyway" in System Settings: macOS may then run the program from a temporary copy that can't see the database or plugins.
 

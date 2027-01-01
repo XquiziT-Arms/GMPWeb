@@ -1205,7 +1205,7 @@
  <constant name="GMP_Info.kprojectile_gpressure" value="Počáteční tlak plynů (ps) je tlak potřebný k tomu, aby se střela dala do pohybu. Závisí hlavně na zápalce, na síle potřebné k vytažení střely z nábojnice a na síle, kterou se střela vtlačuje do drážkování." edited="false" />
  <constant name="GMP_Info.kprojectile_gtailh" value="U střely s tvarovaným dnem (vnějším nebo vnitřním) zadejte vzdálenost ode dna střely k začátku kužele (vnější tvar) nebo hloubku dutiny (vnitřní tvar)." edited="false" />
  <constant name="GMP_Info.kprojectile_mp" value="Váha střely je vše, co musí hlaveň urychlit, včetně doplňků, jako je sabot nebo ucpávky." edited="false" />
- <constant name="GMP_Info.kpropellant_Ba" value="Ba, koeficient hoření, je naměřená živost prachu při zažehnutí (začátek funkce hoření, část 1)." edited="false" />
+ <constant name="GMP_Info.kpropellant_Ba" value="Ba, koeficient hoření, je naměřená živost prachu při zažehnutí (začátek funkce hoření, část 1). Jednotkou je 1/(s·at): rychlost za sekundu na každou technickou atmosféru tlaku (1 at = 1 kgf/cm2 = 0,980665 bar)." edited="false" />
  <constant name="GMP_Info.kpropellant_Qex" value="Výbuchové teplo na hmotnost (Qex) je celková energie obsažená v prachu, měřená kalorimetrem." edited="false" />
  <constant name="GMP_Info.kpropellant_a0" value="Činitele průběhu hoření (a0/a1) určují, zda prach při odhořívání hoří rychleji (progresivně), nebo pomaleji (degresivně). Tato funkce hoření napodobuje, jak skutečný prach hoří." edited="false" />
  <constant name="GMP_Info.kpropellant_a1" value="Činitele průběhu hoření (a0/a1) určují, zda prach při odhořívání hoří rychleji (progresivně), nebo pomaleji (degresivně). Tato funkce hoření napodobuje, jak skutečný prach hoří." edited="false" />

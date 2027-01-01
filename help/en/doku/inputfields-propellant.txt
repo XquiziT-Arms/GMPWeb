@@ -8,7 +8,7 @@ This group describes the powder and how much of it you load. The powder constant
 | Choose from database... | Picks the powder. The row shows maker, product name and lot. | | Use **Add to database** for a powder that is missing. |
 | Heat of explosion per mass (Qex) | Heat released per kilogram of powder. | kJ/kg | |
 | Isentropic exponent (k) | Property of the powder gas; it describes how the gas cools while it expands. | | |
-| Combustion coefficient (Ba) | How fast the powder burns (its vivacity). A larger value means faster burning. | | The main value to fit to measured velocities. |
+| Combustion coefficient (Ba) | How fast the powder burns (its vivacity). A larger value means faster burning. | 1/(s·at) | The main value to fit to measured velocities. |
 | Burn progression factor (a0) | Shape of the burn: whether the burning surface grows (progressive) or shrinks (degressive). | | |
 | Transition limit (z1), (z2) | The burnt fractions where the burn behavior changes. | | z1 is smaller than z2. |
 | Material density (Pc) | Density of a single powder grain. | kg/m3 | |
@@ -18,6 +18,8 @@ This group describes the powder and how much of it you load. The powder constant
 | Powder mass (mc) | The powder charge. | grain, gram | The star opens the [[en:doku:assist-powdermass|Powder mass assistant]]. |
 | Loading ladder steps | Number of charges in a ladder: 1 means off, 2 or more adds lighter charges. | | See the ladder in [[en:doku:outputfields|Results]]. |
 | Step size | Powder mass removed from the charge at each step of the ladder. | grain, gram | The star opens the ladder dialog, where the steps can be set automatically or by hand. |
+
+Ba is a rate per second for each technical atmosphere (at) of pressure: 1 at = 1 kgf/cm2 = 0.980665 bar. It is not per bar, and not per standard atmosphere (1.01325 bar). Kolbe's Ba uses the same unit.
 
 The database also stores two more constants that the grid does not list: the covolume of the powder gas (eta, in cm3/kg) and the second burn coefficient a1. They are filled in with the database entry and can be changed in the entry editor.
 

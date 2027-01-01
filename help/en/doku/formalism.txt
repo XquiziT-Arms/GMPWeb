@@ -23,7 +23,7 @@ The calculation steps along the bore in dimensionless travel, ξ = x / l0, where
 | Aeff | Effective cross section of the bore. |
 | Vb | Case volume that is free for the gas when the load is seated. |
 | Qex | Specific explosive heat of the powder. |
-| Ba | Burn-up coefficient (vivacity) of the powder. |
+| Ba | Burn-up coefficient (vivacity) of the powder, in 1/(s·at) (1 at = 1 kgf/cm2 = 0.980665 bar). |
 | k | Isentropic exponent of the powder gas. |
 | η | Covolume of the powder gas. |
 | pc | Material density of the powder. |

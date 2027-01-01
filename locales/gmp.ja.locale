@@ -1205,7 +1205,7 @@
  <constant name="GMP_Info.kprojectile_gpressure" value="初期ガス圧 (ps) は、弾頭を動かし始めるのに必要な圧力です。主にプライマー、弾頭をケースから引き抜く力、弾頭をライフリングに押し込む力によって決まります。" edited="false" />
  <constant name="GMP_Info.kprojectile_gtailh" value="後部が成形された弾頭 (外側または内側) の場合は、弾頭底部からコーンが始まる位置までの距離 (外側の後部)、またはくぼみの深さ (内側の後部) を入力してください。" edited="false" />
  <constant name="GMP_Info.kprojectile_mp" value="弾頭質量は、バレルが加速しなければならないすべての質量で、サボやワッドなどの付属物も含みます。" edited="false" />
- <constant name="GMP_Info.kpropellant_Ba" value="燃焼係数 Ba は、着火時 (燃焼関数の第 1 部の開始) に測定された火薬の活発さです。" edited="false" />
+ <constant name="GMP_Info.kpropellant_Ba" value="燃焼係数 Ba は、着火時 (燃焼関数の第 1 部の開始) に測定された火薬の活発さです。単位は 1/(s·at) です。圧力 1 工学気圧あたりの毎秒の速度です (1 at = 1 kgf/cm2 = 0.980665 bar)。" edited="false" />
  <constant name="GMP_Info.kpropellant_Qex" value="単位質量あたりの爆発熱 (Qex) は、火薬が持つ総エネルギーで、熱量計で測定します。" edited="false" />
  <constant name="GMP_Info.kpropellant_a0" value="燃焼漸進係数 (a0/a1) は、火薬が燃え進むにつれて燃焼が速くなる (漸進性) か遅くなる (減進性) かを決めます。この燃焼関数は、実際の火薬の燃え方をモデル化したものです。" edited="false" />
  <constant name="GMP_Info.kpropellant_a1" value="燃焼漸進係数 (a0/a1) は、火薬が燃え進むにつれて燃焼が速くなる (漸進性) か遅くなる (減進性) かを決めます。この燃焼関数は、実際の火薬の燃え方をモデル化したものです。" edited="false" />

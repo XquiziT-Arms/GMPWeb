@@ -1205,7 +1205,7 @@
  <constant name="GMP_Info.kprojectile_gpressure" value="초기 가스 압력(ps)은 탄두를 움직이기 시작하는 데 필요한 압력입니다. 주로 뇌관, 탄피에서 탄두를 빼내기 어려운 정도, 강선에 탄두가 압입되기 어려운 정도에 따라 달라집니다." edited="false" />
  <constant name="GMP_Info.kprojectile_gtailh" value="후미가 성형된 탄두(바깥쪽 또는 안쪽)의 경우 탄두 바닥부터 원뿔이 시작되는 곳까지의 거리(바깥쪽 후미) 또는 오목한 부분의 깊이(안쪽 후미)를 입력하십시오." edited="false" />
  <constant name="GMP_Info.kprojectile_mp" value="탄두 질량은 총열이 가속해야 하는 모든 것으로, 사보나 웨드 같은 부속물도 포함합니다." edited="false" />
- <constant name="GMP_Info.kpropellant_Ba" value="연소 계수 Ba는 점화 시(연소 함수 1부의 시작)에 측정한 화약의 활성도입니다." edited="false" />
+ <constant name="GMP_Info.kpropellant_Ba" value="연소 계수 Ba는 점화 시(연소 함수 1부의 시작)에 측정한 화약의 활성도입니다. 단위는 1/(s·at)입니다. 압력 1 공학기압당 초당 비율입니다 (1 at = 1 kgf/cm2 = 0.980665 bar)." edited="false" />
  <constant name="GMP_Info.kpropellant_Qex" value="단위 질량당 폭발열(Qex)은 화약이 지닌 총 에너지로, 열량계로 측정합니다." edited="false" />
  <constant name="GMP_Info.kpropellant_a0" value="연소 점진 계수(a0/a1)는 화약이 타 들어가면서 더 빨리 타는지(점진성) 더 느리게 타는지(감소성)를 정합니다. 이 연소 함수는 실제 화약이 타는 방식을 모델링합니다." edited="false" />
  <constant name="GMP_Info.kpropellant_a1" value="연소 점진 계수(a0/a1)는 화약이 타 들어가면서 더 빨리 타는지(점진성) 더 느리게 타는지(감소성)를 정합니다. 이 연소 함수는 실제 화약이 타는 방식을 모델링합니다." edited="false" />

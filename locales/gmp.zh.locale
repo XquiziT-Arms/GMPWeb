@@ -1205,7 +1205,7 @@
  <constant name="GMP_Info.kprojectile_gpressure" value="初始气体压力 (ps) 是使弹头开始运动所需的压力。它主要取决于底火、将弹头从弹壳中拔出的难易程度，以及弹头压入膛线的难易程度。" edited="false" />
  <constant name="GMP_Info.kprojectile_gtailh" value="对于尾部经过成形（外侧或内侧）的弹头，请输入从弹头底部到锥体起点的距离（外侧尾部），或凹腔的深度（内侧尾部）。" edited="false" />
  <constant name="GMP_Info.kprojectile_mp" value="弹头质量是枪管需要加速的全部质量，包括弹托或卡瓣等附加件。" edited="false" />
- <constant name="GMP_Info.kpropellant_Ba" value="燃烧系数 Ba 是在点火时（燃烧函数第 1 部分的起点）测得的火药活度。" edited="false" />
+ <constant name="GMP_Info.kpropellant_Ba" value="燃烧系数 Ba 是在点火时（燃烧函数第 1 部分的起点）测得的火药活度。单位为 1/(s·at)：每工程大气压压力每秒的速率 (1 at = 1 kgf/cm2 = 0.980665 bar)。" edited="false" />
  <constant name="GMP_Info.kpropellant_Qex" value="单位质量爆热 (Qex) 是火药所含的总能量，用量热计测定。" edited="false" />
  <constant name="GMP_Info.kpropellant_a0" value="燃烧渐增系数 (a0/a1) 决定火药在燃烧过程中是越烧越快（渐增性）还是越烧越慢（渐减性）。该燃烧函数模拟真实火药的燃烧方式。" edited="false" />
  <constant name="GMP_Info.kpropellant_a1" value="燃烧渐增系数 (a0/a1) 决定火药在燃烧过程中是越烧越快（渐增性）还是越烧越慢（渐减性）。该燃烧函数模拟真实火药的燃烧方式。" edited="false" />

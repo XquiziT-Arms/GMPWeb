@@ -62,7 +62,7 @@ One button switches all units between **Metric** and **Imperial**, projectile an
 
 ==== Further buttons ====
 
-  * **Ballistic calculator…** (also in Extras): flight path calculations for the current load.
+  * **Ballistic calculator…** (also in Extras): flight path calculations for the current load, see [[en:doku:ballisticcalculator|Ballistic calculator]].
   * **Powder Calibration…** (also in Extras): fits powder data to your own measurements.
   * **Plugin buttons:** each installed plugin may add its own icon at the end.
   * When a new version is available, a button with the version number appears.

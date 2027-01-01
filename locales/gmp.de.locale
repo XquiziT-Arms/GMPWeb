@@ -274,15 +274,58 @@
  <constant name="GMP_Ballistic.kTemperature" value="Lufttemperatur" edited="false" />
  <constant name="GMP_Ballistic.kTitle" value="Ballistikrechner" edited="false" />
  <constant name="GMP_Ballistic.kTooManyRows" value="Zu viele Zeilen: die Schrittweite vergrößern oder den Bereich verkürzen (höchstens 1000 Zeilen)." edited="false" />
+ <constant name="GMP_Ballistic.kTrueBc" value="BC anpassen…" edited="false" />
+ <constant name="GMP_Ballistic.kTrueBcTip" value="Den BC finden, der zu Ihren gemessenen Geschwindigkeiten oder Geschossabfällen passt; der BC der Datenbank wird nicht geändert" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromDrops" value="aus Geschossabfällen" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromSpeeds" value="aus Geschwindigkeiten" edited="false" />
+ <constant name="GMP_Ballistic.kTruedInUse" value="Angepasster {0}-BC in Verwendung: {1} ({2}, {3})." edited="false" />
+ <constant name="GMP_Ballistic.kTruedNotInUse" value="Diese Ladung hat einen angepassten {0}-BC: {1} ({2}, {3}). Er wird zurzeit nicht verwendet." edited="false" />
  <constant name="GMP_Ballistic.kTwist" value="Lauf-Drall" edited="false" />
  <constant name="GMP_Ballistic.kUseAltitude" value="Höhe über Meer" edited="false" />
+ <constant name="GMP_Ballistic.kUseDatabaseBc" value="BC der Datenbank verwenden" edited="false" />
  <constant name="GMP_Ballistic.kUsePressure" value="Stationsluftdruck" edited="false" />
+ <constant name="GMP_Ballistic.kUseTruedBc" value="Angepassten BC verwenden" edited="false" />
  <constant name="GMP_Ballistic.kWeight" value="Geschossgewicht" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Wind aus als Uhrzeit (12 = Gegenwind, 3 = von rechts); abwählen für Grad" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Wind aus" edited="false" />
  <constant name="GMP_Ballistic.kWindNote" value="Windabdrift und Seitenkorrektur enthalten die Drall-Drift, solange sie angehakt ist, und Coriolis, wenn eingeschaltet, daher sind sie auch bei Windstille nicht null. Der aerodynamische Sprung verschiebt den Fall, und nur bei Seitenwind. Linksdrall kehrt beides um." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Windgeschwindigkeit" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Einschießentfernung" edited="false" />
+ <constant name="GMP_BcTruing.kAddUser" value="Auch eine Kopie des Geschosses mit diesem BC zu meinen Geschossen hinzufügen" edited="false" />
+ <constant name="GMP_BcTruing.kBadPoint" value="Zeile {0}: Eine Zahl liegt außerhalb des Bereichs." edited="false" />
+ <constant name="GMP_BcTruing.kCalculate" value="Berechnen" edited="false" />
+ <constant name="GMP_BcTruing.kCalculated" value="Berechnet" edited="false" />
+ <constant name="GMP_BcTruing.kDatabase" value="{0}-BC der Datenbank: {1} (angepasst {2})" edited="false" />
+ <constant name="GMP_BcTruing.kDistance" value="Entfernung ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDistanceName" value="Entfernung" edited="false" />
+ <constant name="GMP_BcTruing.kDrop" value="Abfall ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDropCm" value="cm unter der Visierlinie" edited="false" />
+ <constant name="GMP_BcTruing.kDropInch" value="Zoll unter der Visierlinie" edited="false" />
+ <constant name="GMP_BcTruing.kDropMil" value="mil (Höhenverstellung am Zielfernrohr)" edited="false" />
+ <constant name="GMP_BcTruing.kDropMoa" value="MOA (Höhenverstellung am Zielfernrohr)" edited="false" />
+ <constant name="GMP_BcTruing.kDropUnit" value="Abfall in" edited="false" />
+ <constant name="GMP_BcTruing.kDrops" value="Geschossabfälle jenseits der Einschießentfernung" edited="false" />
+ <constant name="GMP_BcTruing.kEntryDescr" value="{0}-BC {1}, angepasst {2} am {3} (BC der Datenbank: {4})." edited="false" />
+ <constant name="GMP_BcTruing.kEntryName" value="{0} (angepasster BC)" edited="false" />
+ <constant name="GMP_BcTruing.kHintDrops" value="Geben Sie in einer oder mehreren Zeilen jenseits der Einschießentfernung eine Entfernung und den dort gemessenen Abfall ein. Mündungsgeschwindigkeit und Einschießentfernung des Rechners werden verwendet. Ein aus Geschossabfällen angepasster BC nimmt auch jeden Fehler in Mündungsgeschwindigkeit, Nullpunkt und Klickwerten des Zielfernrohrs auf. Passen Sie deshalb zuerst die Mündungsgeschwindigkeit auf mittlerer Entfernung an und danach den BC auf große Entfernung." edited="false" />
+ <constant name="GMP_BcTruing.kHintSpeeds" value="Geben Sie in zwei oder mehr Zeilen eine Entfernung und die dort gemessene Geschwindigkeit ein (Radar oder Chronographen auf zwei Entfernungen). Eine Entfernung von 0 ist eine Geschwindigkeit an der Mündung. Die Mündungsgeschwindigkeit des Rechners wird nicht verwendet." edited="false" />
+ <constant name="GMP_BcTruing.kIncomplete" value="Zeile {0}: Geben Sie sowohl eine Entfernung als auch eine Zahl ein." edited="false" />
+ <constant name="GMP_BcTruing.kInsideZero" value="Zeile {0}: Die Entfernung muss jenseits der Einschießentfernung liegen ({1})." edited="false" />
+ <constant name="GMP_BcTruing.kIntro" value="Findet den BC, bei dem die Flugbahn des Rechners zu Ihren Messungen passt. Verwendet werden Büchse, Luft und Wind des Rechners, wie sie jetzt sind. Der BC der Datenbank wird nicht geändert: Der angepasste BC wird in der Ladung gespeichert und als angepasst gekennzeichnet." edited="false" />
+ <constant name="GMP_BcTruing.kKeep" value="_In der Ladung speichern" edited="false" />
+ <constant name="GMP_BcTruing.kNoSolution" value="Zeile {0}: Kein BC von {1} bis {2} passt dazu. Prüfen Sie die Zahlen und die Eingaben des Rechners." edited="false" />
+ <constant name="GMP_BcTruing.kNotBelow" value="Zeile {0}: Der Abfall muss unter der Visierlinie liegen (eine Zahl größer als 0)." edited="false" />
+ <constant name="GMP_BcTruing.kNotSlower" value="Zeile {0}: Die Geschwindigkeit muss niedriger sein als auf der kürzeren Entfernung." edited="false" />
+ <constant name="GMP_BcTruing.kResult" value="Angepasster {0}-BC: {1}" edited="false" />
+ <constant name="GMP_BcTruing.kRms" value="Mittlere Abweichung der Anpassung: {0}" edited="false" />
+ <constant name="GMP_BcTruing.kSameRange" value="Zeile {0}: Diese Entfernung steht bereits in einer anderen Zeile." edited="false" />
+ <constant name="GMP_BcTruing.kShotInvalid" value="Die Eingaben des Rechners können nicht verwendet werden: Prüfen Sie dort die roten Felder." edited="false" />
+ <constant name="GMP_BcTruing.kSpeed" value="Geschwindigkeit ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kSpeeds" value="Geschwindigkeiten auf zwei oder mehr Entfernungen" edited="false" />
+ <constant name="GMP_BcTruing.kTitle" value="BC anpassen" edited="false" />
+ <constant name="GMP_BcTruing.kTooFewDrops" value="Geben Sie einen Abfall auf einer oder mehreren Entfernungen ein." edited="false" />
+ <constant name="GMP_BcTruing.kTooFewSpeeds" value="Geben Sie Geschwindigkeiten auf zwei oder mehr Entfernungen ein." edited="false" />
+ <constant name="GMP_BcTruing.kValueName" value="Messwert" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Lauflänge" edited="false" />
  <constant name="GMP_BlackPowder.kBoreDiameter" value="Bohrungsdurchmesser" edited="false" />
  <constant name="GMP_BlackPowder.kBulletType" value="Geschosstyp" edited="false" />

@@ -67,6 +67,7 @@ What you can do with it:
 | [[en:doku:shotgroup|Shot group analysis]] | Measure group size from a picture. |
 | [[en:doku:obtconcept|Optimal Barrel Time]] | The OBT idea and the OBT tool. |
 | [[en:doku:cartridgedesigner|Cartridge designer]] | Draw and check a cartridge. |
+| [[en:doku:ballisticcalculator|Ballistic calculator]] | The bullet's flight, and truing its BC. |
 
 ==== Input assistants ====
 

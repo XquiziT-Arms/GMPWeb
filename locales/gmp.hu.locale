@@ -274,15 +274,58 @@
  <constant name="GMP_Ballistic.kTemperature" value="Levegő hőmérséklete" edited="false" />
  <constant name="GMP_Ballistic.kTitle" value="Ballisztikai számoló" edited="false" />
  <constant name="GMP_Ballistic.kTooManyRows" value="Túl sok sor: növelje a lépésközt, vagy rövidítse a távolságot (legfeljebb 1000 sor)." edited="false" />
+ <constant name="GMP_Ballistic.kTrueBc" value="BC pontosítása…" edited="false" />
+ <constant name="GMP_Ballistic.kTrueBcTip" value="A mért sebességekhez vagy esésekhez illő BC megkeresése; az adatbázis BC-je nem változik" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromDrops" value="esésekből" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromSpeeds" value="sebességekből" edited="false" />
+ <constant name="GMP_Ballistic.kTruedInUse" value="Pontosított {0} BC van használatban: {1} ({2}, {3})." edited="false" />
+ <constant name="GMP_Ballistic.kTruedNotInUse" value="Ennek a töltetnek van pontosított {0} BC-je: {1} ({2}, {3}). Jelenleg nincs használatban." edited="false" />
  <constant name="GMP_Ballistic.kTwist" value="Csőhuzagolás" edited="false" />
  <constant name="GMP_Ballistic.kUseAltitude" value="Tengerszint feletti magasság" edited="false" />
+ <constant name="GMP_Ballistic.kUseDatabaseBc" value="Adatbázis BC használata" edited="false" />
  <constant name="GMP_Ballistic.kUsePressure" value="Légnyomás a helyszínen" edited="false" />
+ <constant name="GMP_Ballistic.kUseTruedBc" value="Pontosított BC használata" edited="false" />
  <constant name="GMP_Ballistic.kWeight" value="Lövedéktömeg" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Szél iránya óraállásként (12 = szembeszél, 3 = jobbról); törölje a jelölést fokokhoz" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Szél iránya" edited="false" />
  <constant name="GMP_Ballistic.kWindNote" value="A szélsodrás és az oldalirányú korrekció tartalmazza a forgásból eredő sodródást, amíg be van jelölve, és a Coriolist, ha be van kapcsolva, így szélcsendben sem nulla. Az aerodinamikai ugrás az esést mozdítja el, és csak oldalszélben. A balos csavarulat megfordítja őket." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Szélsebesség" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Belövési távolság" edited="false" />
+ <constant name="GMP_BcTruing.kAddUser" value="A lövedék másolatának hozzáadása ezzel a BC-vel a saját lövedékeimhez is" edited="false" />
+ <constant name="GMP_BcTruing.kBadPoint" value="{0}. sor: egy szám a tartományon kívül esik." edited="false" />
+ <constant name="GMP_BcTruing.kCalculate" value="Számítás" edited="false" />
+ <constant name="GMP_BcTruing.kCalculated" value="Számított" edited="false" />
+ <constant name="GMP_BcTruing.kDatabase" value="Adatbázis {0} BC: {1} (pontosított {2})" edited="false" />
+ <constant name="GMP_BcTruing.kDistance" value="Távolság ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDistanceName" value="Távolság" edited="false" />
+ <constant name="GMP_BcTruing.kDrop" value="Esés ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDropCm" value="cm az irányzóvonal alatt" edited="false" />
+ <constant name="GMP_BcTruing.kDropInch" value="hüvelyk az irányzóvonal alatt" edited="false" />
+ <constant name="GMP_BcTruing.kDropMil" value="mil (céltávcső emelése)" edited="false" />
+ <constant name="GMP_BcTruing.kDropMoa" value="MOA (céltávcső emelése)" edited="false" />
+ <constant name="GMP_BcTruing.kDropUnit" value="Esés egysége" edited="false" />
+ <constant name="GMP_BcTruing.kDrops" value="Esések a belövési távolságon túl" edited="false" />
+ <constant name="GMP_BcTruing.kEntryDescr" value="{0} BC {1}, pontosítva {2}, dátum: {3} (adatbázis BC: {4})." edited="false" />
+ <constant name="GMP_BcTruing.kEntryName" value="{0} (pontosított BC)" edited="false" />
+ <constant name="GMP_BcTruing.kHintDrops" value="A belövési távolságon túl egy vagy több sorba írjon be egy távolságot és az ott mért esést. A számoló torkolati sebességét és belövési távolságát használja. Az esésekből pontosított BC a torkolati sebesség, a belövés és a céltávcső kattanásainak hibáit is magába veszi, ezért először közepes távolságon pontosítsa a torkolati sebességet, majd nagy távolságon a BC-t." edited="false" />
+ <constant name="GMP_BcTruing.kHintSpeeds" value="Legalább két sorba írjon be egy távolságot és az ott mért sebességet (radar, vagy kronográfok két távolságon). A 0 távolság torkolati sebességet jelent. A számoló torkolati sebességét nem használja." edited="false" />
+ <constant name="GMP_BcTruing.kIncomplete" value="{0}. sor: írjon be távolságot és számot is." edited="false" />
+ <constant name="GMP_BcTruing.kInsideZero" value="{0}. sor: a távolságnak a belövési távolságon ({1}) túl kell lennie." edited="false" />
+ <constant name="GMP_BcTruing.kIntro" value="Megkeresi azt a BC-t, amellyel a számoló röppályája megegyezik a mérésekkel. A számolóban most beállított puskát, levegőt és szelet használja. Az adatbázis BC-je nem változik: a pontosított BC a töltetben marad, pontosítottként megjelölve." edited="false" />
+ <constant name="GMP_BcTruing.kKeep" value="_Megtartás a töltetben" edited="false" />
+ <constant name="GMP_BcTruing.kNoSolution" value="{0}. sor: {1} és {2} között egyetlen BC sem illik ehhez. Ellenőrizze a számokat és a számoló bemenő adatait." edited="false" />
+ <constant name="GMP_BcTruing.kNotBelow" value="{0}. sor: az esésnek az irányzóvonal alatt kell lennie (0-nál nagyobb szám)." edited="false" />
+ <constant name="GMP_BcTruing.kNotSlower" value="{0}. sor: a sebességnek kisebbnek kell lennie, mint a rövidebb távolságon." edited="false" />
+ <constant name="GMP_BcTruing.kResult" value="Pontosított {0} BC: {1}" edited="false" />
+ <constant name="GMP_BcTruing.kRms" value="Az illesztés átlagos eltérése: {0}" edited="false" />
+ <constant name="GMP_BcTruing.kSameRange" value="{0}. sor: ez a távolság már szerepel egy másik sorban." edited="false" />
+ <constant name="GMP_BcTruing.kShotInvalid" value="A számoló bemenő adatai nem használhatók: ellenőrizze ott a piros mezőket." edited="false" />
+ <constant name="GMP_BcTruing.kSpeed" value="Sebesség ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kSpeeds" value="Sebességek két vagy több távolságon" edited="false" />
+ <constant name="GMP_BcTruing.kTitle" value="A BC pontosítása" edited="false" />
+ <constant name="GMP_BcTruing.kTooFewDrops" value="Írjon be esést egy vagy több távolságon." edited="false" />
+ <constant name="GMP_BcTruing.kTooFewSpeeds" value="Írjon be sebességeket két vagy több távolságon." edited="false" />
+ <constant name="GMP_BcTruing.kValueName" value="Mért érték" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Csőhossz" edited="false" />
  <constant name="GMP_BlackPowder.kBoreDiameter" value="Furatátmérő" edited="false" />
  <constant name="GMP_BlackPowder.kBulletType" value="Lövedéktípus" edited="false" />

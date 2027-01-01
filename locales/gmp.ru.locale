@@ -274,15 +274,58 @@
  <constant name="GMP_Ballistic.kTemperature" value="Температура воздуха" edited="false" />
  <constant name="GMP_Ballistic.kTitle" value="Баллистический калькулятор" edited="false" />
  <constant name="GMP_Ballistic.kTooManyRows" value="Слишком много строк: увеличьте шаг или сократите диапазон (не более 1000 строк)." edited="false" />
+ <constant name="GMP_Ballistic.kTrueBc" value="Уточнить BC…" edited="false" />
+ <constant name="GMP_Ballistic.kTrueBcTip" value="Найти BC, соответствующий измеренным вами скоростям или понижениям; BC в базе данных не меняется" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromDrops" value="по понижениям" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromSpeeds" value="по скоростям" edited="false" />
+ <constant name="GMP_Ballistic.kTruedInUse" value="Используется уточнённый {0} BC: {1} ({2}, {3})." edited="false" />
+ <constant name="GMP_Ballistic.kTruedNotInUse" value="В этом снаряжении есть уточнённый {0} BC: {1} ({2}, {3}). Сейчас он не используется." edited="false" />
  <constant name="GMP_Ballistic.kTwist" value="Твист ствола" edited="false" />
  <constant name="GMP_Ballistic.kUseAltitude" value="Высота над уровнем моря" edited="false" />
+ <constant name="GMP_Ballistic.kUseDatabaseBc" value="Использовать BC из базы" edited="false" />
  <constant name="GMP_Ballistic.kUsePressure" value="Давление на станции" edited="false" />
+ <constant name="GMP_Ballistic.kUseTruedBc" value="Использовать уточнённый BC" edited="false" />
  <constant name="GMP_Ballistic.kWeight" value="Масса пули" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Ветер от как на часах (12 = встречный, 3 = справа); снимите флажок для градусов" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Ветер от" edited="false" />
  <constant name="GMP_Ballistic.kWindNote" value="Снос ветром и боковая поправка включают деривацию, пока она отмечена, и Кориолис, когда он включён, поэтому они не равны нулю в безветрие. Аэродинамический джамп смещает понижение, и только при боковом ветре. Левый шаг нарезов меняет их направление." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Скорость ветра" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Дистанция пристрелки" edited="false" />
+ <constant name="GMP_BcTruing.kAddUser" value="Также добавить в мои пули копию пули с этим BC" edited="false" />
+ <constant name="GMP_BcTruing.kBadPoint" value="Строка {0}: число вне допустимого диапазона." edited="false" />
+ <constant name="GMP_BcTruing.kCalculate" value="Рассчитать" edited="false" />
+ <constant name="GMP_BcTruing.kCalculated" value="Расчёт" edited="false" />
+ <constant name="GMP_BcTruing.kDatabase" value="{0} BC из базы: {1} (уточнённый {2})" edited="false" />
+ <constant name="GMP_BcTruing.kDistance" value="Дистанция ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDistanceName" value="Дистанция" edited="false" />
+ <constant name="GMP_BcTruing.kDrop" value="Понижение ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDropCm" value="cm ниже линии прицеливания" edited="false" />
+ <constant name="GMP_BcTruing.kDropInch" value="дюймах ниже линии прицеливания" edited="false" />
+ <constant name="GMP_BcTruing.kDropMil" value="mil (поправка на прицеле)" edited="false" />
+ <constant name="GMP_BcTruing.kDropMoa" value="MOA (поправка на прицеле)" edited="false" />
+ <constant name="GMP_BcTruing.kDropUnit" value="Понижения в" edited="false" />
+ <constant name="GMP_BcTruing.kDrops" value="Понижения дальше дистанции пристрелки" edited="false" />
+ <constant name="GMP_BcTruing.kEntryDescr" value="{0} BC {1}, уточнён {2}, {3} (BC из базы: {4})." edited="false" />
+ <constant name="GMP_BcTruing.kEntryName" value="{0} (уточнённый BC)" edited="false" />
+ <constant name="GMP_BcTruing.kHintDrops" value="В одной или нескольких строках дальше дистанции пристрелки введите дистанцию и измеренное на ней понижение. Используются дульная скорость и дистанция пристрелки из калькулятора. BC, уточнённый по понижениям, вбирает в себя и любые ошибки дульной скорости, пристрелки и кликов прицела, поэтому сначала уточните дульную скорость на средней дистанции, а затем BC на дальней." edited="false" />
+ <constant name="GMP_BcTruing.kHintSpeeds" value="В двух или более строках введите дистанцию и измеренную на ней скорость (радар или хронографы на двух дистанциях). Дистанция 0 — это скорость у дула. Дульная скорость из калькулятора не используется." edited="false" />
+ <constant name="GMP_BcTruing.kIncomplete" value="Строка {0}: введите и дистанцию, и число." edited="false" />
+ <constant name="GMP_BcTruing.kInsideZero" value="Строка {0}: дистанция должна быть дальше дистанции пристрелки ({1})." edited="false" />
+ <constant name="GMP_BcTruing.kIntro" value="Находит BC, при котором расчётный полёт совпадает с тем, что вы измерили. Используются винтовка, воздух и ветер калькулятора в их текущем виде. BC в базе данных не меняется: уточнённый BC сохраняется в снаряжении с пометкой «уточнённый»." edited="false" />
+ <constant name="GMP_BcTruing.kKeep" value="_Сохранить в снаряжении" edited="false" />
+ <constant name="GMP_BcTruing.kNoSolution" value="Строка {0}: ни один BC от {1} до {2} этому не соответствует. Проверьте числа и данные калькулятора." edited="false" />
+ <constant name="GMP_BcTruing.kNotBelow" value="Строка {0}: понижение должно быть ниже линии прицеливания (число больше 0)." edited="false" />
+ <constant name="GMP_BcTruing.kNotSlower" value="Строка {0}: скорость должна быть меньше, чем на более короткой дистанции." edited="false" />
+ <constant name="GMP_BcTruing.kResult" value="Уточнённый {0} BC: {1}" edited="false" />
+ <constant name="GMP_BcTruing.kRms" value="Среднее отклонение подгонки: {0}" edited="false" />
+ <constant name="GMP_BcTruing.kSameRange" value="Строка {0}: эта дистанция уже есть в другой строке." edited="false" />
+ <constant name="GMP_BcTruing.kShotInvalid" value="Данные калькулятора нельзя использовать: проверьте там красные поля." edited="false" />
+ <constant name="GMP_BcTruing.kSpeed" value="Скорость ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kSpeeds" value="Скорости на двух или более дистанциях" edited="false" />
+ <constant name="GMP_BcTruing.kTitle" value="Уточнение BC" edited="false" />
+ <constant name="GMP_BcTruing.kTooFewDrops" value="Введите понижение на одной или нескольких дистанциях." edited="false" />
+ <constant name="GMP_BcTruing.kTooFewSpeeds" value="Введите скорости на двух или более дистанциях." edited="false" />
+ <constant name="GMP_BcTruing.kValueName" value="Измеренное значение" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Длина ствола" edited="false" />
  <constant name="GMP_BlackPowder.kBoreDiameter" value="Диаметр канала ствола" edited="false" />
  <constant name="GMP_BlackPowder.kBulletType" value="Тип пули" edited="false" />

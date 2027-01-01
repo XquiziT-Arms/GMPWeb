@@ -274,15 +274,58 @@
  <constant name="GMP_Ballistic.kTemperature" value="Temperatura zraka" edited="false" />
  <constant name="GMP_Ballistic.kTitle" value="Balistički kalkulator" edited="false" />
  <constant name="GMP_Ballistic.kTooManyRows" value="Previše redaka: povećajte korak ili skratite domet (najviše 1000 redaka)." edited="false" />
+ <constant name="GMP_Ballistic.kTrueBc" value="Uskladi BC…" edited="false" />
+ <constant name="GMP_Ballistic.kTrueBcTip" value="Pronađi BC koji odgovara izmjerenim brzinama ili padovima; BC u bazi podataka se ne mijenja" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromDrops" value="prema padovima" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromSpeeds" value="prema brzinama" edited="false" />
+ <constant name="GMP_Ballistic.kTruedInUse" value="Koristi se usklađeni {0} BC: {1} ({2}, {3})." edited="false" />
+ <constant name="GMP_Ballistic.kTruedNotInUse" value="Ovo punjenje ima usklađeni {0} BC: {1} ({2}, {3}). Trenutačno se ne koristi." edited="false" />
  <constant name="GMP_Ballistic.kTwist" value="Uvoj cijevi" edited="false" />
  <constant name="GMP_Ballistic.kUseAltitude" value="Nadmorska visina" edited="false" />
+ <constant name="GMP_Ballistic.kUseDatabaseBc" value="Koristi BC iz baze" edited="false" />
  <constant name="GMP_Ballistic.kUsePressure" value="Tlak na postaji" edited="false" />
+ <constant name="GMP_Ballistic.kUseTruedBc" value="Koristi usklađeni BC" edited="false" />
  <constant name="GMP_Ballistic.kWeight" value="Masa zrna" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Vjetar iz smjera kao sat (12 = čeoni vjetar, 3 = s desne strane); poništite odabir za stupnjeve" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Vjetar iz smjera" edited="false" />
  <constant name="GMP_Ballistic.kWindNote" value="Zanošenje vjetrom i bočna korekcija uključuju zanošenje zbog rotacije dok je označeno te Coriolis kad je uključen, pa nisu nula ni bez vjetra. Aerodinamički skok pomiče pad, i to samo pri bočnom vjetru. Lijevi uvoj ih okreće na drugu stranu." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Brzina vjetra" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Domet nuliranja" edited="false" />
+ <constant name="GMP_BcTruing.kAddUser" value="Dodaj i kopiju zrna s ovim BC-om u moja zrna" edited="false" />
+ <constant name="GMP_BcTruing.kBadPoint" value="Redak {0}: broj je izvan dopuštenog raspona." edited="false" />
+ <constant name="GMP_BcTruing.kCalculate" value="Izračunaj" edited="false" />
+ <constant name="GMP_BcTruing.kCalculated" value="Izračunato" edited="false" />
+ <constant name="GMP_BcTruing.kDatabase" value="{0} BC iz baze: {1} (usklađeni {2})" edited="false" />
+ <constant name="GMP_BcTruing.kDistance" value="Udaljenost ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDistanceName" value="Udaljenost" edited="false" />
+ <constant name="GMP_BcTruing.kDrop" value="Pad ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDropCm" value="cm ispod linije ciljanja" edited="false" />
+ <constant name="GMP_BcTruing.kDropInch" value="inčima ispod linije ciljanja" edited="false" />
+ <constant name="GMP_BcTruing.kDropMil" value="mil (korekcija optike prema gore)" edited="false" />
+ <constant name="GMP_BcTruing.kDropMoa" value="MOA (korekcija optike prema gore)" edited="false" />
+ <constant name="GMP_BcTruing.kDropUnit" value="Padovi u" edited="false" />
+ <constant name="GMP_BcTruing.kDrops" value="Padovi iza dometa nuliranja" edited="false" />
+ <constant name="GMP_BcTruing.kEntryDescr" value="{0} BC {1} usklađen {2} dana {3} (BC iz baze: {4})." edited="false" />
+ <constant name="GMP_BcTruing.kEntryName" value="{0} (usklađeni BC)" edited="false" />
+ <constant name="GMP_BcTruing.kHintDrops" value="U jedan ili više redaka iza dometa nuliranja upišite udaljenost i pad izmjeren na njoj. Koriste se početna brzina i domet nuliranja iz kalkulatora. BC usklađen prema padovima preuzima i svaku pogrešku početne brzine, nuliranja i klikova optike, zato najprije uskladite početnu brzinu na srednjoj udaljenosti, a zatim BC na velikoj udaljenosti." edited="false" />
+ <constant name="GMP_BcTruing.kHintSpeeds" value="U dva ili više redaka upišite udaljenost i brzinu izmjerenu na njoj (radar ili kronografi na dvije udaljenosti). Udaljenost 0 znači brzinu na ustima cijevi. Početna brzina iz kalkulatora se ne koristi." edited="false" />
+ <constant name="GMP_BcTruing.kIncomplete" value="Redak {0}: upišite i udaljenost i broj." edited="false" />
+ <constant name="GMP_BcTruing.kInsideZero" value="Redak {0}: udaljenost mora biti iza dometa nuliranja ({1})." edited="false" />
+ <constant name="GMP_BcTruing.kIntro" value="Pronalazi BC s kojim se let koji izračuna kalkulator podudara s vašim mjerenjima. Koristi pušku, zrak i vjetar iz kalkulatora kakvi su sada. BC u bazi podataka se ne mijenja: usklađeni BC sprema se u punjenje i označava kao usklađen." edited="false" />
+ <constant name="GMP_BcTruing.kKeep" value="_Zadrži u punjenju" edited="false" />
+ <constant name="GMP_BcTruing.kNoSolution" value="Redak {0}: nijedan BC od {1} do {2} ne odgovara ovome. Provjerite brojeve i ulazne podatke kalkulatora." edited="false" />
+ <constant name="GMP_BcTruing.kNotBelow" value="Redak {0}: pad mora biti ispod linije ciljanja (broj veći od 0)." edited="false" />
+ <constant name="GMP_BcTruing.kNotSlower" value="Redak {0}: brzina mora biti manja nego na kraćoj udaljenosti." edited="false" />
+ <constant name="GMP_BcTruing.kResult" value="Usklađeni {0} BC: {1}" edited="false" />
+ <constant name="GMP_BcTruing.kRms" value="Prosječno odstupanje prilagodbe: {0}" edited="false" />
+ <constant name="GMP_BcTruing.kSameRange" value="Redak {0}: ta je udaljenost već u drugom retku." edited="false" />
+ <constant name="GMP_BcTruing.kShotInvalid" value="Ulazni podaci kalkulatora ne mogu se koristiti: provjerite crvena polja ondje." edited="false" />
+ <constant name="GMP_BcTruing.kSpeed" value="Brzina ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kSpeeds" value="Brzine na dvije ili više udaljenosti" edited="false" />
+ <constant name="GMP_BcTruing.kTitle" value="Usklađivanje BC-a" edited="false" />
+ <constant name="GMP_BcTruing.kTooFewDrops" value="Upišite pad na jednoj ili više udaljenosti." edited="false" />
+ <constant name="GMP_BcTruing.kTooFewSpeeds" value="Upišite brzine na dvije ili više udaljenosti." edited="false" />
+ <constant name="GMP_BcTruing.kValueName" value="Izmjerena vrijednost" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Duljina cijevi" edited="false" />
  <constant name="GMP_BlackPowder.kBoreDiameter" value="Promjer provrta" edited="false" />
  <constant name="GMP_BlackPowder.kBulletType" value="Vrsta zrna" edited="false" />

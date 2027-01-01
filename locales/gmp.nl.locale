@@ -274,15 +274,58 @@
  <constant name="GMP_Ballistic.kTemperature" value="Luchttemperatuur" edited="false" />
  <constant name="GMP_Ballistic.kTitle" value="Ballistische rekenmachine" edited="false" />
  <constant name="GMP_Ballistic.kTooManyRows" value="Te veel rijen: maak de stap groter of het bereik korter (maximaal 1000 rijen)." edited="false" />
+ <constant name="GMP_Ballistic.kTrueBc" value="BC ijken…" edited="false" />
+ <constant name="GMP_Ballistic.kTrueBcTip" value="Zoek de BC die past bij gemeten snelheden of valhoogtes; de BC in de database wordt niet gewijzigd" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromDrops" value="uit valhoogtes" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromSpeeds" value="uit snelheden" edited="false" />
+ <constant name="GMP_Ballistic.kTruedInUse" value="Geijkte {0} BC in gebruik: {1} ({2}, {3})." edited="false" />
+ <constant name="GMP_Ballistic.kTruedNotInUse" value="Deze lading heeft een geijkte {0} BC: {1} ({2}, {3}). Die is nu niet in gebruik." edited="false" />
  <constant name="GMP_Ballistic.kTwist" value="Looptwist" edited="false" />
  <constant name="GMP_Ballistic.kUseAltitude" value="Hoogte" edited="false" />
+ <constant name="GMP_Ballistic.kUseDatabaseBc" value="BC uit database gebruiken" edited="false" />
  <constant name="GMP_Ballistic.kUsePressure" value="Stationsdruk" edited="false" />
+ <constant name="GMP_Ballistic.kUseTruedBc" value="Geijkte BC gebruiken" edited="false" />
  <constant name="GMP_Ballistic.kWeight" value="Kogelgewicht" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Wind uit als klokuur (12 = tegenwind, 3 = van rechts); uitvinken voor graden" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Wind uit" edited="false" />
  <constant name="GMP_Ballistic.kWindNote" value="Winddrift en zijcorrectie bevatten spindrift zolang die is aangevinkt, en Coriolis als die aan staat, dus ze zijn niet nul bij windstilte. De aerodynamische sprong verschuift de val, en alleen bij zijwind. Linksdraaiende trekken keren ze om." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Windsnelheid" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Nulafstand" edited="false" />
+ <constant name="GMP_BcTruing.kAddUser" value="Ook een kopie van de kogel met deze BC aan mijn kogels toevoegen" edited="false" />
+ <constant name="GMP_BcTruing.kBadPoint" value="Regel {0}: een getal valt buiten het bereik." edited="false" />
+ <constant name="GMP_BcTruing.kCalculate" value="Berekenen" edited="false" />
+ <constant name="GMP_BcTruing.kCalculated" value="Berekend" edited="false" />
+ <constant name="GMP_BcTruing.kDatabase" value="{0} BC uit database: {1} (geijkt {2})" edited="false" />
+ <constant name="GMP_BcTruing.kDistance" value="Afstand ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDistanceName" value="Afstand" edited="false" />
+ <constant name="GMP_BcTruing.kDrop" value="Valhoogte ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDropCm" value="cm onder de zichtlijn" edited="false" />
+ <constant name="GMP_BcTruing.kDropInch" value="inches onder de zichtlijn" edited="false" />
+ <constant name="GMP_BcTruing.kDropMil" value="mil (kijkercorrectie omhoog)" edited="false" />
+ <constant name="GMP_BcTruing.kDropMoa" value="MOA (kijkercorrectie omhoog)" edited="false" />
+ <constant name="GMP_BcTruing.kDropUnit" value="Valhoogtes in" edited="false" />
+ <constant name="GMP_BcTruing.kDrops" value="Valhoogtes voorbij de nulafstand" edited="false" />
+ <constant name="GMP_BcTruing.kEntryDescr" value="{0} BC {1} geijkt {2} op {3} (BC uit database: {4})." edited="false" />
+ <constant name="GMP_BcTruing.kEntryName" value="{0} (geijkte BC)" edited="false" />
+ <constant name="GMP_BcTruing.kHintDrops" value="Typ op een of meer regels voorbij de nulafstand een afstand en de daar gemeten valhoogte. De mondingssnelheid en nulafstand van de rekenmachine worden gebruikt. Een uit valhoogtes geijkte BC vangt ook elke fout in de mondingssnelheid, de nulling en de klikken van de kijker op, dus ijk eerst de mondingssnelheid op een middelgrote afstand en daarna de BC op lange afstand." edited="false" />
+ <constant name="GMP_BcTruing.kHintSpeeds" value="Typ op twee of meer regels een afstand en de daar gemeten snelheid (radar, of chronografen op twee afstanden). Afstand 0 is een snelheid bij de monding. De mondingssnelheid van de rekenmachine wordt niet gebruikt." edited="false" />
+ <constant name="GMP_BcTruing.kIncomplete" value="Regel {0}: typ zowel een afstand als een getal." edited="false" />
+ <constant name="GMP_BcTruing.kInsideZero" value="Regel {0}: de afstand moet voorbij de nulafstand ({1}) liggen." edited="false" />
+ <constant name="GMP_BcTruing.kIntro" value="Zoekt de BC waarmee de kogelbaan van de rekenmachine overeenkomt met uw metingen. Gebruikt het geweer, de lucht en de wind zoals ze nu in de rekenmachine staan. De BC in de database wordt niet gewijzigd: de geijkte BC wordt in de lading bewaard, gemarkeerd als geijkt." edited="false" />
+ <constant name="GMP_BcTruing.kKeep" value="_Bewaren in lading" edited="false" />
+ <constant name="GMP_BcTruing.kNoSolution" value="Regel {0}: geen BC van {1} tot {2} past hierbij. Controleer de getallen en de invoer van de rekenmachine." edited="false" />
+ <constant name="GMP_BcTruing.kNotBelow" value="Regel {0}: de valhoogte moet onder de zichtlijn liggen (een getal groter dan 0)." edited="false" />
+ <constant name="GMP_BcTruing.kNotSlower" value="Regel {0}: de snelheid moet lager zijn dan op de kortere afstand." edited="false" />
+ <constant name="GMP_BcTruing.kResult" value="Geijkte {0} BC: {1}" edited="false" />
+ <constant name="GMP_BcTruing.kRms" value="Gemiddelde afwijking van de fit: {0}" edited="false" />
+ <constant name="GMP_BcTruing.kSameRange" value="Regel {0}: deze afstand staat al op een andere regel." edited="false" />
+ <constant name="GMP_BcTruing.kShotInvalid" value="De invoer van de rekenmachine is niet bruikbaar: controleer de rode velden daar." edited="false" />
+ <constant name="GMP_BcTruing.kSpeed" value="Snelheid ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kSpeeds" value="Snelheden op twee of meer afstanden" edited="false" />
+ <constant name="GMP_BcTruing.kTitle" value="De BC ijken" edited="false" />
+ <constant name="GMP_BcTruing.kTooFewDrops" value="Typ een valhoogte op een of meer afstanden." edited="false" />
+ <constant name="GMP_BcTruing.kTooFewSpeeds" value="Typ snelheden op twee of meer afstanden." edited="false" />
+ <constant name="GMP_BcTruing.kValueName" value="Gemeten waarde" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Looplengte" edited="false" />
  <constant name="GMP_BlackPowder.kBoreDiameter" value="Boringdiameter" edited="false" />
  <constant name="GMP_BlackPowder.kBulletType" value="Kogeltype" edited="false" />

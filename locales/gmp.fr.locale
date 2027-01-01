@@ -274,15 +274,58 @@
  <constant name="GMP_Ballistic.kTemperature" value="Température de l'air" edited="false" />
  <constant name="GMP_Ballistic.kTitle" value="Calculateur balistique" edited="false" />
  <constant name="GMP_Ballistic.kTooManyRows" value="Trop de lignes : augmentez le pas ou raccourcissez la distance (1000 lignes au maximum)." edited="false" />
+ <constant name="GMP_Ballistic.kTrueBc" value="Ajuster le BC…" edited="false" />
+ <constant name="GMP_Ballistic.kTrueBcTip" value="Trouver le BC qui correspond aux vitesses ou aux chutes mesurées ; le BC de la base de données n'est pas modifié" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromDrops" value="d'après les chutes" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromSpeeds" value="d'après les vitesses" edited="false" />
+ <constant name="GMP_Ballistic.kTruedInUse" value="BC {0} ajusté utilisé : {1} ({2}, {3})." edited="false" />
+ <constant name="GMP_Ballistic.kTruedNotInUse" value="Cette charge a un BC {0} ajusté : {1} ({2}, {3}). Il n'est pas utilisé actuellement." edited="false" />
  <constant name="GMP_Ballistic.kTwist" value="Pas de rayure du canon" edited="false" />
  <constant name="GMP_Ballistic.kUseAltitude" value="Altitude" edited="false" />
+ <constant name="GMP_Ballistic.kUseDatabaseBc" value="Utiliser le BC de la base" edited="false" />
  <constant name="GMP_Ballistic.kUsePressure" value="Pression Baro de la station" edited="false" />
+ <constant name="GMP_Ballistic.kUseTruedBc" value="Utiliser le BC ajusté" edited="false" />
  <constant name="GMP_Ballistic.kWeight" value="Poids de la balle" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Vent venant de, en heures d'horloge (12 = vent de face, 3 = de droite) ; décochez pour des degrés" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Vent venant de" edited="false" />
  <constant name="GMP_Ballistic.kWindNote" value="La dérive due au vent et la correction latérale incluent la dérive gyroscopique tant qu'elle est cochée, et Coriolis lorsqu'il est activé : elles ne sont donc pas nulles sans vent. Le saut aérodynamique déplace la chute, et seulement par vent de travers. Un pas à gauche les inverse." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Vitesse du vent" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Distance de réglage du zero" edited="false" />
+ <constant name="GMP_BcTruing.kAddUser" value="Ajouter aussi à mes projectiles une copie de la balle avec ce BC" edited="false" />
+ <constant name="GMP_BcTruing.kBadPoint" value="Ligne {0} : un nombre est hors limites." edited="false" />
+ <constant name="GMP_BcTruing.kCalculate" value="Calculer" edited="false" />
+ <constant name="GMP_BcTruing.kCalculated" value="Calculé" edited="false" />
+ <constant name="GMP_BcTruing.kDatabase" value="BC {0} de la base : {1} (ajusté {2})" edited="false" />
+ <constant name="GMP_BcTruing.kDistance" value="Distance ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDistanceName" value="Distance" edited="false" />
+ <constant name="GMP_BcTruing.kDrop" value="Chute ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDropCm" value="cm sous la ligne de visée" edited="false" />
+ <constant name="GMP_BcTruing.kDropInch" value="pouces sous la ligne de visée" edited="false" />
+ <constant name="GMP_BcTruing.kDropMil" value="mil (correction en hausse de la lunette)" edited="false" />
+ <constant name="GMP_BcTruing.kDropMoa" value="MOA (correction en hausse de la lunette)" edited="false" />
+ <constant name="GMP_BcTruing.kDropUnit" value="Chutes en" edited="false" />
+ <constant name="GMP_BcTruing.kDrops" value="Chutes au-delà de la distance de réglage du zéro" edited="false" />
+ <constant name="GMP_BcTruing.kEntryDescr" value="BC {0} {1} ajusté {2} le {3} (BC de la base : {4})." edited="false" />
+ <constant name="GMP_BcTruing.kEntryName" value="{0} (BC ajusté)" edited="false" />
+ <constant name="GMP_BcTruing.kHintDrops" value="Sur une ou plusieurs lignes au-delà de la distance de réglage du zéro, saisissez une distance et la chute qui y a été mesurée. La vitesse initiale et la distance de réglage du zéro du calculateur sont utilisées. Un BC ajusté d'après les chutes absorbe aussi toute erreur sur la vitesse initiale, le zéro et les clics de la lunette : ajustez donc d'abord la vitesse initiale à moyenne distance, puis le BC à longue distance." edited="false" />
+ <constant name="GMP_BcTruing.kHintSpeeds" value="Sur deux lignes ou plus, saisissez une distance et la vitesse qui y a été mesurée (radar, ou chronographes à deux distances). Une distance de 0 correspond à une vitesse à la bouche. La vitesse initiale du calculateur n'est pas utilisée." edited="false" />
+ <constant name="GMP_BcTruing.kIncomplete" value="Ligne {0} : saisissez à la fois une distance et un nombre." edited="false" />
+ <constant name="GMP_BcTruing.kInsideZero" value="Ligne {0} : la distance doit dépasser la distance de réglage du zéro ({1})." edited="false" />
+ <constant name="GMP_BcTruing.kIntro" value="Trouve le BC pour lequel la trajectoire du calculateur correspond à vos mesures. Il utilise l'arme, l'air et le vent du calculateur tels qu'ils sont actuellement. Le BC de la base de données n'est pas modifié : le BC ajusté est conservé dans la charge, signalé comme ajusté." edited="false" />
+ <constant name="GMP_BcTruing.kKeep" value="_Conserver dans la charge" edited="false" />
+ <constant name="GMP_BcTruing.kNoSolution" value="Ligne {0} : aucun BC de {1} à {2} ne correspond. Vérifiez les nombres et les données du calculateur." edited="false" />
+ <constant name="GMP_BcTruing.kNotBelow" value="Ligne {0} : la chute doit être sous la ligne de visée (un nombre supérieur à 0)." edited="false" />
+ <constant name="GMP_BcTruing.kNotSlower" value="Ligne {0} : la vitesse doit être inférieure à celle de la distance plus courte." edited="false" />
+ <constant name="GMP_BcTruing.kResult" value="BC {0} ajusté : {1}" edited="false" />
+ <constant name="GMP_BcTruing.kRms" value="Écart moyen de l'ajustement : {0}" edited="false" />
+ <constant name="GMP_BcTruing.kSameRange" value="Ligne {0} : cette distance figure déjà sur une autre ligne." edited="false" />
+ <constant name="GMP_BcTruing.kShotInvalid" value="Les données du calculateur sont inutilisables : vérifiez-y les champs en rouge." edited="false" />
+ <constant name="GMP_BcTruing.kSpeed" value="Vitesse ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kSpeeds" value="Vitesses à deux distances ou plus" edited="false" />
+ <constant name="GMP_BcTruing.kTitle" value="Ajuster le BC" edited="false" />
+ <constant name="GMP_BcTruing.kTooFewDrops" value="Saisissez une chute à une ou plusieurs distances." edited="false" />
+ <constant name="GMP_BcTruing.kTooFewSpeeds" value="Saisissez des vitesses à deux distances ou plus." edited="false" />
+ <constant name="GMP_BcTruing.kValueName" value="Valeur mesurée" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Longueur du canon" edited="false" />
  <constant name="GMP_BlackPowder.kBoreDiameter" value="Diamètre de l'âme du canon" edited="false" />
  <constant name="GMP_BlackPowder.kBulletType" value="Type de balle" edited="false" />

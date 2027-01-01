@@ -274,15 +274,58 @@
  <constant name="GMP_Ballistic.kTemperature" value="Teplota vzduchu" edited="false" />
  <constant name="GMP_Ballistic.kTitle" value="Balistická kalkulačka" edited="false" />
  <constant name="GMP_Ballistic.kTooManyRows" value="Príliš veľa riadkov: zväčšite krok alebo skráťte vzdialenosť (najviac 1000 riadkov)." edited="false" />
+ <constant name="GMP_Ballistic.kTrueBc" value="Spresniť BC…" edited="false" />
+ <constant name="GMP_Ballistic.kTrueBcTip" value="Nájde BC, ktorý zodpovedá nameraným rýchlostiam alebo poklesom; BC v databáze sa nemení" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromDrops" value="z poklesov" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromSpeeds" value="z rýchlostí" edited="false" />
+ <constant name="GMP_Ballistic.kTruedInUse" value="Používa sa spresnený {0} BC: {1} ({2}, {3})." edited="false" />
+ <constant name="GMP_Ballistic.kTruedNotInUse" value="Táto nálož má spresnený {0} BC: {1} ({2}, {3}). Teraz sa nepoužíva." edited="false" />
  <constant name="GMP_Ballistic.kTwist" value="Stúpanie drážok hlavne" edited="false" />
  <constant name="GMP_Ballistic.kUseAltitude" value="Nadmorská výška" edited="false" />
+ <constant name="GMP_Ballistic.kUseDatabaseBc" value="Použiť BC z databázy" edited="false" />
  <constant name="GMP_Ballistic.kUsePressure" value="Tlak na stanovišti" edited="false" />
+ <constant name="GMP_Ballistic.kUseTruedBc" value="Použiť spresnený BC" edited="false" />
  <constant name="GMP_Ballistic.kWeight" value="Hmotnosť strely" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Vietor od ako hodiny (12 = čelný vietor, 3 = sprava); zrušte začiarknutie pre stupne" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Vietor od" edited="false" />
  <constant name="GMP_Ballistic.kWindNote" value="Vychýlenie vetrom a bočná korekcia zahŕňajú deriváciu, kým je zaškrtnutá, a Coriolisovu silu, keď je zapnutá, preto nie sú nulové ani za bezvetria. Aerodynamický skok posúva pokles, a to len pri bočnom vetre. Ľavotočivé drážkovanie ich obracia." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Rýchlosť vetra" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Nastrelovacia vzdialenosť" edited="false" />
+ <constant name="GMP_BcTruing.kAddUser" value="Pridať tiež kópiu strely s týmto BC medzi moje strely" edited="false" />
+ <constant name="GMP_BcTruing.kBadPoint" value="Riadok {0}: číslo je mimo rozsahu." edited="false" />
+ <constant name="GMP_BcTruing.kCalculate" value="Vypočítať" edited="false" />
+ <constant name="GMP_BcTruing.kCalculated" value="Vypočítané" edited="false" />
+ <constant name="GMP_BcTruing.kDatabase" value="{0} BC z databázy: {1} (spresnený {2})" edited="false" />
+ <constant name="GMP_BcTruing.kDistance" value="Vzdialenosť ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDistanceName" value="Vzdialenosť" edited="false" />
+ <constant name="GMP_BcTruing.kDrop" value="Pokles ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDropCm" value="cm pod zámernou priamkou" edited="false" />
+ <constant name="GMP_BcTruing.kDropInch" value="palcoch pod zámernou priamkou" edited="false" />
+ <constant name="GMP_BcTruing.kDropMil" value="mil (korekcia na puškohľade)" edited="false" />
+ <constant name="GMP_BcTruing.kDropMoa" value="MOA (korekcia na puškohľade)" edited="false" />
+ <constant name="GMP_BcTruing.kDropUnit" value="Poklesy v" edited="false" />
+ <constant name="GMP_BcTruing.kDrops" value="Poklesy za nastrelovacou vzdialenosťou" edited="false" />
+ <constant name="GMP_BcTruing.kEntryDescr" value="{0} BC {1} spresnený {2} dňa {3} (BC z databázy: {4})." edited="false" />
+ <constant name="GMP_BcTruing.kEntryName" value="{0} (spresnený BC)" edited="false" />
+ <constant name="GMP_BcTruing.kHintDrops" value="Do jedného alebo viacerých riadkov za nastrelovacou vzdialenosťou zadajte vzdialenosť a pokles na nej nameraný. Používa sa úsťová rýchlosť a nastrelovacia vzdialenosť z kalkulačky. BC spresnený z poklesov pohltí aj chybu úsťovej rýchlosti, nastrelenia a klikov puškohľadu, preto najprv spresnite úsťovú rýchlosť na strednej vzdialenosti a potom BC na veľkej." edited="false" />
+ <constant name="GMP_BcTruing.kHintSpeeds" value="Do dvoch alebo viacerých riadkov zadajte vzdialenosť a rýchlosť na nej nameranú (radar alebo chronografy na dvoch vzdialenostiach). Vzdialenosť 0 znamená rýchlosť pri ústí. Úsťová rýchlosť z kalkulačky sa nepoužíva." edited="false" />
+ <constant name="GMP_BcTruing.kIncomplete" value="Riadok {0}: zadajte vzdialenosť aj číslo." edited="false" />
+ <constant name="GMP_BcTruing.kInsideZero" value="Riadok {0}: vzdialenosť musí byť za nastrelovacou vzdialenosťou ({1})." edited="false" />
+ <constant name="GMP_BcTruing.kIntro" value="Nájde BC, pri ktorom sa vypočítaný let zhoduje s tým, čo ste namerali. Používa pušku, vzduch a vietor z kalkulačky tak, ako sú teraz nastavené. BC v databáze sa nemení: spresnený BC sa uloží do nálože a označí sa ako spresnený." edited="false" />
+ <constant name="GMP_BcTruing.kKeep" value="_Ponechať v náloži" edited="false" />
+ <constant name="GMP_BcTruing.kNoSolution" value="Riadok {0}: žiadny BC od {1} do {2} tomu nezodpovedá. Skontrolujte čísla a vstupy kalkulačky." edited="false" />
+ <constant name="GMP_BcTruing.kNotBelow" value="Riadok {0}: pokles musí byť pod zámernou priamkou (číslo väčšie ako 0)." edited="false" />
+ <constant name="GMP_BcTruing.kNotSlower" value="Riadok {0}: rýchlosť musí byť nižšia ako na kratšej vzdialenosti." edited="false" />
+ <constant name="GMP_BcTruing.kResult" value="Spresnený {0} BC: {1}" edited="false" />
+ <constant name="GMP_BcTruing.kRms" value="Priemerná odchýlka zhody: {0}" edited="false" />
+ <constant name="GMP_BcTruing.kSameRange" value="Riadok {0}: táto vzdialenosť už je v inom riadku." edited="false" />
+ <constant name="GMP_BcTruing.kShotInvalid" value="Vstupy kalkulačky sa nedajú použiť: skontrolujte tam červené polia." edited="false" />
+ <constant name="GMP_BcTruing.kSpeed" value="Rýchlosť ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kSpeeds" value="Rýchlosti na dvoch alebo viacerých vzdialenostiach" edited="false" />
+ <constant name="GMP_BcTruing.kTitle" value="Spresnenie BC" edited="false" />
+ <constant name="GMP_BcTruing.kTooFewDrops" value="Zadajte pokles na jednej alebo viacerých vzdialenostiach." edited="false" />
+ <constant name="GMP_BcTruing.kTooFewSpeeds" value="Zadajte rýchlosti na dvoch alebo viacerých vzdialenostiach." edited="false" />
+ <constant name="GMP_BcTruing.kValueName" value="Nameraná hodnota" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Dĺžka hlavne" edited="false" />
  <constant name="GMP_BlackPowder.kBoreDiameter" value="Priemer vývrtu" edited="false" />
  <constant name="GMP_BlackPowder.kBulletType" value="Typ strely" edited="false" />

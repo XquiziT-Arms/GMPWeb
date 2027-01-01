@@ -274,15 +274,58 @@
  <constant name="GMP_Ballistic.kTemperature" value="Temperatura powietrza" edited="false" />
  <constant name="GMP_Ballistic.kTitle" value="Kalkulator balistyczny" edited="false" />
  <constant name="GMP_Ballistic.kTooManyRows" value="Za dużo wierszy: zwiększ krok lub skróć zakres (maksymalnie 1000 wierszy)." edited="false" />
+ <constant name="GMP_Ballistic.kTrueBc" value="Dopasuj BC…" edited="false" />
+ <constant name="GMP_Ballistic.kTrueBcTip" value="Znajdź BC zgodny ze zmierzonymi prędkościami lub opadami; BC w bazie danych nie jest zmieniany" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromDrops" value="z opadów" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromSpeeds" value="z prędkości" edited="false" />
+ <constant name="GMP_Ballistic.kTruedInUse" value="Używany dopasowany BC {0}: {1} ({2}, {3})." edited="false" />
+ <constant name="GMP_Ballistic.kTruedNotInUse" value="Ta elaboracja ma dopasowany BC {0}: {1} ({2}, {3}). Nie jest teraz używany." edited="false" />
  <constant name="GMP_Ballistic.kTwist" value="Skok gwintu lufy" edited="false" />
  <constant name="GMP_Ballistic.kUseAltitude" value="Wysokość n.p.m." edited="false" />
+ <constant name="GMP_Ballistic.kUseDatabaseBc" value="Użyj BC z bazy danych" edited="false" />
  <constant name="GMP_Ballistic.kUsePressure" value="Ciśnienie na stanowisku" edited="false" />
+ <constant name="GMP_Ballistic.kUseTruedBc" value="Użyj dopasowanego BC" edited="false" />
  <constant name="GMP_Ballistic.kWeight" value="Masa pocisku" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Wiatr z kierunku jako zegar (12 = wiatr w twarz, 3 = z prawej); odznacz dla stopni" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Wiatr z kierunku" edited="false" />
  <constant name="GMP_Ballistic.kWindNote" value="Znoszenie przez wiatr i poprawka boczna obejmują znoszenie od obrotu, gdy jest zaznaczone, oraz Coriolisa, gdy jest włączony, więc nie są zerowe przy bezwietrznej pogodzie. Skok aerodynamiczny przesuwa opad, i tylko przy bocznym wietrze. Lewoskrętny gwint je odwraca." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Prędkość wiatru" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Odległość zerowania" edited="false" />
+ <constant name="GMP_BcTruing.kAddUser" value="Dodaj też kopię pocisku z tym BC do moich pocisków" edited="false" />
+ <constant name="GMP_BcTruing.kBadPoint" value="Wiersz {0}: liczba jest poza zakresem." edited="false" />
+ <constant name="GMP_BcTruing.kCalculate" value="Oblicz" edited="false" />
+ <constant name="GMP_BcTruing.kCalculated" value="Obliczone" edited="false" />
+ <constant name="GMP_BcTruing.kDatabase" value="BC {0} z bazy danych: {1} (dopasowany {2})" edited="false" />
+ <constant name="GMP_BcTruing.kDistance" value="Odległość ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDistanceName" value="Odległość" edited="false" />
+ <constant name="GMP_BcTruing.kDrop" value="Opad ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDropCm" value="cm poniżej linii celowania" edited="false" />
+ <constant name="GMP_BcTruing.kDropInch" value="cale poniżej linii celowania" edited="false" />
+ <constant name="GMP_BcTruing.kDropMil" value="mil (poprawka lunety w górę)" edited="false" />
+ <constant name="GMP_BcTruing.kDropMoa" value="MOA (poprawka lunety w górę)" edited="false" />
+ <constant name="GMP_BcTruing.kDropUnit" value="Opady w" edited="false" />
+ <constant name="GMP_BcTruing.kDrops" value="Opady poza odległością zerowania" edited="false" />
+ <constant name="GMP_BcTruing.kEntryDescr" value="{0} BC {1} dopasowany {2} dnia {3} (BC z bazy danych: {4})." edited="false" />
+ <constant name="GMP_BcTruing.kEntryName" value="{0} (dopasowany BC)" edited="false" />
+ <constant name="GMP_BcTruing.kHintDrops" value="W co najmniej jednym wierszu poza odległością zerowania wpisz odległość i zmierzony tam opad. Używane są prędkość wylotowa i odległość zerowania z kalkulatora. BC dopasowany z opadów przejmuje też każdy błąd prędkości wylotowej, zerowania i klików lunety, dlatego najpierw dopasuj prędkość wylotową na średniej odległości, a potem BC na dużej." edited="false" />
+ <constant name="GMP_BcTruing.kHintSpeeds" value="W co najmniej dwóch wierszach wpisz odległość i zmierzoną tam prędkość (radar lub chronografy na dwóch odległościach). Odległość 0 to prędkość u wylotu lufy. Prędkość wylotowa z kalkulatora nie jest używana." edited="false" />
+ <constant name="GMP_BcTruing.kIncomplete" value="Wiersz {0}: wpisz zarówno odległość, jak i liczbę." edited="false" />
+ <constant name="GMP_BcTruing.kInsideZero" value="Wiersz {0}: odległość musi być większa niż odległość zerowania ({1})." edited="false" />
+ <constant name="GMP_BcTruing.kIntro" value="Znajduje BC, przy którym tor lotu z kalkulatora zgadza się z pomiarami. Używa karabinu, powietrza i wiatru ustawionych teraz w kalkulatorze. BC w bazie danych nie jest zmieniany: dopasowany BC jest zapisywany w elaboracji i oznaczony jako dopasowany." edited="false" />
+ <constant name="GMP_BcTruing.kKeep" value="_Zachowaj w elaboracji" edited="false" />
+ <constant name="GMP_BcTruing.kNoSolution" value="Wiersz {0}: żaden BC od {1} do {2} do tego nie pasuje. Sprawdź liczby i dane w kalkulatorze." edited="false" />
+ <constant name="GMP_BcTruing.kNotBelow" value="Wiersz {0}: opad musi być poniżej linii celowania (liczba większa od 0)." edited="false" />
+ <constant name="GMP_BcTruing.kNotSlower" value="Wiersz {0}: prędkość musi być mniejsza niż na krótszej odległości." edited="false" />
+ <constant name="GMP_BcTruing.kResult" value="Dopasowany BC {0}: {1}" edited="false" />
+ <constant name="GMP_BcTruing.kRms" value="Średni błąd dopasowania: {0}" edited="false" />
+ <constant name="GMP_BcTruing.kSameRange" value="Wiersz {0}: ta odległość jest już w innym wierszu." edited="false" />
+ <constant name="GMP_BcTruing.kShotInvalid" value="Nie można użyć danych z kalkulatora: sprawdź tam czerwone pola." edited="false" />
+ <constant name="GMP_BcTruing.kSpeed" value="Prędkość ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kSpeeds" value="Prędkości na co najmniej dwóch odległościach" edited="false" />
+ <constant name="GMP_BcTruing.kTitle" value="Dopasowanie BC" edited="false" />
+ <constant name="GMP_BcTruing.kTooFewDrops" value="Wpisz opad na co najmniej jednej odległości." edited="false" />
+ <constant name="GMP_BcTruing.kTooFewSpeeds" value="Wpisz prędkości na co najmniej dwóch odległościach." edited="false" />
+ <constant name="GMP_BcTruing.kValueName" value="Zmierzona wartość" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Długość lufy" edited="false" />
  <constant name="GMP_BlackPowder.kBoreDiameter" value="Średnica przewodu lufy" edited="false" />
  <constant name="GMP_BlackPowder.kBulletType" value="Typ pocisku" edited="false" />

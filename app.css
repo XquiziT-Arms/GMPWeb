@@ -502,11 +502,15 @@ dialog.tool.wide { width: min(980px, calc(100vw - 32px)); }
 /* GMP 0.1.326's Pcd assistant (PcdWindow's ScaledGrid 40,110,110,110,110,110): the case number, three weight boxes and the
    two net weights per line; a cell's label stays for screen readers only, a bad box shows red without its message line */
 .tgroup.c6 { grid-template-columns: calc(40px * var(--gui)) repeat(5, minmax(calc(70px * var(--gui)), calc(110px * var(--gui)))); gap: 2px 8px; align-items: center; }
-.tgroup.c6 > .tnote { margin: 0; }
-.tgroup.c6 > .tnote.pcdhead { align-self: end; text-align: right; }
-.tgroup.c6 > .tnote.pcdnum { text-align: right; white-space: nowrap; }
-.tgroup.c6 .trow.pcdcell { grid-template-columns: minmax(0, 1fr); min-height: 24px; }
-.tgroup.c6 .trow.pcdcell .text { color: var(--derived); }
+/* GMP 1.1.79's True the BC (BcTruingWindow's ScaledGrid 40,150,150,150): the line number, distance, measured value, calculated */
+.tgroup.cbct { grid-template-columns: calc(40px * var(--gui)) repeat(3, minmax(calc(70px * var(--gui)), calc(150px * var(--gui)))); gap: 2px 8px; align-items: center; }
+.tgroup.c6 > .tnote, .tgroup.cbct > .tnote { margin: 0; }
+.tgroup.c6 > .tnote.pcdhead, .tgroup.cbct > .tnote.pcdhead { align-self: end; text-align: right; }
+.tgroup.c6 > .tnote.pcdnum, .tgroup.cbct > .tnote.pcdnum { text-align: right; white-space: nowrap; }
+.tgroup.c6 .trow.pcdcell, .tgroup.cbct .trow.pcdcell { grid-template-columns: minmax(0, 1fr); min-height: 24px; }
+.tgroup.c6 .trow.pcdcell .text, .tgroup.cbct .trow.pcdcell .text { color: var(--derived); }
+.tgroup.cbct .trow.pcdcell .text { text-align: right; }
+.tgroup.cbct .trow.pcdcell > .label, .tgroup.cbct .trow.pcdcell > .unit, .tgroup.cbct .trow.pcdcell > .terror,
 .tgroup.c6 .trow.pcdcell > .label, .tgroup.c6 .trow.pcdcell > .unit, .tgroup.c6 .trow.pcdcell > .terror, .trow.pcdbig > .label {
   position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .trow.pcdbig { grid-template-columns: auto auto; justify-content: start; }

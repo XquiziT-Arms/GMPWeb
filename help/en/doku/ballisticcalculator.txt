@@ -1,0 +1,53 @@
+====== Ballistic calculator ======
+
+The ballistic calculator shows the flight of the open load's bullet: drop, sight corrections, wind drift, speed, energy and time at each range. Open it with **Extras ▸ Ballistic calculator…** or the toolbar button of the same name.
+
+===== Inputs =====
+
+  * **Muzzle velocity:** the simulated velocity of the load, a velocity you measured with the chronograph, or your own number.
+  * **Bullet:** G1 or G7 BC, weight, diameter, length and twist come from the load. Changes here are not saved to the load.
+  * **Rifle and scope:** sight height and zero range.
+  * **Conditions:** air temperature, station pressure or altitude, humidity and wind.
+  * **Corrections:** shot angle, spin drift, aerodynamic jump and Coriolis.
+
+The table runs from **Table from** to **To** in steps of **Step**. **Columns…** picks the columns; **Copy table** and **Export as CSV…** take the columns shown. See the [[en:doku:legend|Legend]] for the column names.
+
+===== True the BC =====
+
+A published BC does not always match your rifle. **True the BC…** finds the BC that makes the calculator's flight match what you measured. It uses the calculator's rifle, air and wind as they are when you open it, so set those to the day you shot first.
+
+  - Pick the method: **Speeds at two or more distances** or **Drops past the zero range**.
+  - Pick **G1** or **G7**.
+  - Type a distance and the measured number on each line. Empty lines are skipped.
+  - Click **Calculate**. The trued BC is shown with the database BC and how far apart they are. With more points than needed, GMP finds the BC that fits all of them best and shows the average miss. The **Calculated** column shows what the trued BC gives on each line.
+  - Click **Keep in load** to keep the trued BC, or **Cancel** to leave everything as it was.
+
+==== From speeds ====
+
+Type the speed measured at two or more distances, for example with a Doppler radar, or with chronographs at two distances. A distance of 0 is a speed at the muzzle. The calculator's muzzle velocity is not used for this method.
+
+==== From drops ====
+
+Type the drop measured at one or more distances past the zero range: as the scope come-up in MOA or mil, or in inches or cm below the line of sight. The calculator's muzzle velocity, sight height and zero range are used.
+
+A BC trued from drops also takes up any error in the muzzle velocity, the zero and the scope's clicks. A wrong muzzle velocity or a scope that does not move as marked gives a wrong BC that only fits that rifle and scope. So first true the muzzle velocity: at a middle distance, where the BC matters little, set a custom muzzle velocity until the calculator's drop matches yours. Then true the BC with drops at long range.
+
+==== What is kept ====
+
+The trued BC is kept in the load with its model, its method and the date. The database BC is never changed: the load's G1 BC and G7 BC stay as they were. The trued BC belongs to the load's bullet: if you pick another bullet, it is not used.
+
+When a load has a trued BC, the calculator uses it and says so under the BC boxes. **Use database BC** goes back to the database BC, and **Use trued BC** back to the trued one. Truing again replaces the load's trued BC.
+
+Tick **Also add a copy of the bullet with this BC to my projectiles** to add the bullet to your own projectile database. The copy is named with "(trued BC)" at the end, and its description says when and how it was trued. The load keeps its own bullet.
+
+===== Messages =====
+
+^ Message ^ What to do ^
+| Type both a distance and a number | A line has only one of the two. |
+| The speed must be lower than at the shorter distance | A bullet slows down: check the order of the numbers. |
+| The distance must be past the zero range | Drops before the zero range can't be used. |
+| The drop must be below the line of sight | Type the drop as a number greater than 0. |
+| No BC matches this | The numbers don't fit any BC in the range. Check the numbers, the muzzle velocity and the conditions. |
+| The calculator's inputs can't be used | A box in the calculator is red. Fix it there first. |
+
+See also the [[en:doku:start|Contents]].

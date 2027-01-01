@@ -274,15 +274,58 @@
  <constant name="GMP_Ballistic.kTemperature" value="기온" edited="false" />
  <constant name="GMP_Ballistic.kTitle" value="탄도 계산기" edited="false" />
  <constant name="GMP_Ballistic.kTooManyRows" value="행이 너무 많습니다. 간격을 늘리거나 거리를 줄이십시오(최대 1000행)." edited="false" />
+ <constant name="GMP_Ballistic.kTrueBc" value="BC 실측 보정…" edited="false" />
+ <constant name="GMP_Ballistic.kTrueBcTip" value="측정한 속도나 낙차에 맞는 BC를 찾습니다; 데이터베이스의 BC는 바뀌지 않습니다" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromDrops" value="낙차 기준" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromSpeeds" value="속도 기준" edited="false" />
+ <constant name="GMP_Ballistic.kTruedInUse" value="보정된 {0} BC 사용 중: {1} ({2}, {3})." edited="false" />
+ <constant name="GMP_Ballistic.kTruedNotInUse" value="이 로드에는 보정된 {0} BC가 있습니다: {1} ({2}, {3}). 지금은 사용하지 않습니다." edited="false" />
  <constant name="GMP_Ballistic.kTwist" value="총열 꼬임" edited="false" />
  <constant name="GMP_Ballistic.kUseAltitude" value="고도" edited="false" />
+ <constant name="GMP_Ballistic.kUseDatabaseBc" value="데이터베이스 BC 사용" edited="false" />
  <constant name="GMP_Ballistic.kUsePressure" value="관측소 기압" edited="false" />
+ <constant name="GMP_Ballistic.kUseTruedBc" value="보정 BC 사용" edited="false" />
  <constant name="GMP_Ballistic.kWeight" value="탄두 중량" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="바람 방향을 시계 방향으로 표시(12 = 정면 바람, 3 = 오른쪽에서); 해제하면 각도로 표시" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="바람 방향" edited="false" />
  <constant name="GMP_Ballistic.kWindNote" value="풍편과 좌우 보정에는 스핀 편류가 체크되어 있으면 스핀 편류가, 코리올리가 켜져 있으면 코리올리가 포함되므로 바람이 없어도 0이 아닙니다. 공력 점프는 낙차를 움직이며, 측풍이 있을 때만 생깁니다. 왼쪽 강선이면 방향이 반대가 됩니다." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="풍속" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="영점 거리" edited="false" />
+ <constant name="GMP_BcTruing.kAddUser" value="이 BC를 가진 탄두 사본을 내 탄두에도 추가" edited="false" />
+ <constant name="GMP_BcTruing.kBadPoint" value="{0}번째 줄: 숫자가 범위를 벗어났습니다." edited="false" />
+ <constant name="GMP_BcTruing.kCalculate" value="계산" edited="false" />
+ <constant name="GMP_BcTruing.kCalculated" value="계산값" edited="false" />
+ <constant name="GMP_BcTruing.kDatabase" value="데이터베이스 {0} BC: {1} (보정 {2})" edited="false" />
+ <constant name="GMP_BcTruing.kDistance" value="거리 ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDistanceName" value="거리" edited="false" />
+ <constant name="GMP_BcTruing.kDrop" value="낙차 ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDropCm" value="조준선 아래 cm" edited="false" />
+ <constant name="GMP_BcTruing.kDropInch" value="조준선 아래 인치" edited="false" />
+ <constant name="GMP_BcTruing.kDropMil" value="mil (조준경 상향 조정량)" edited="false" />
+ <constant name="GMP_BcTruing.kDropMoa" value="MOA (조준경 상향 조정량)" edited="false" />
+ <constant name="GMP_BcTruing.kDropUnit" value="낙차 단위" edited="false" />
+ <constant name="GMP_BcTruing.kDrops" value="영점 거리 너머의 낙차" edited="false" />
+ <constant name="GMP_BcTruing.kEntryDescr" value="{0} BC {1}, {2} 보정, {3} (데이터베이스 BC: {4})." edited="false" />
+ <constant name="GMP_BcTruing.kEntryName" value="{0} (보정 BC)" edited="false" />
+ <constant name="GMP_BcTruing.kHintDrops" value="영점 거리 너머의 한 줄 이상에 거리와 그 지점에서 측정한 낙차를 입력하십시오. 계산기의 초속과 영점 거리를 사용합니다. 낙차로 보정한 BC는 초속, 영점, 조준경 클릭의 오차까지 흡수하므로, 먼저 중간 거리에서 초속을 보정한 다음 장거리에서 BC를 보정하십시오." edited="false" />
+ <constant name="GMP_BcTruing.kHintSpeeds" value="두 줄 이상에 거리와 그 지점에서 측정한 속도를 입력하십시오(레이더 또는 두 거리에 놓은 크로노그래프). 거리 0은 총구 속도입니다. 계산기의 초속은 사용하지 않습니다." edited="false" />
+ <constant name="GMP_BcTruing.kIncomplete" value="{0}번째 줄: 거리와 숫자를 모두 입력하십시오." edited="false" />
+ <constant name="GMP_BcTruing.kInsideZero" value="{0}번째 줄: 거리는 영점 거리({1})보다 멀어야 합니다." edited="false" />
+ <constant name="GMP_BcTruing.kIntro" value="계산기의 비행 궤적이 측정값과 일치하는 BC를 찾습니다. 계산기의 현재 소총, 공기, 바람 설정을 사용합니다. 데이터베이스의 BC는 바뀌지 않으며, 보정한 BC는 보정값으로 표시되어 로드에 보관됩니다." edited="false" />
+ <constant name="GMP_BcTruing.kKeep" value="로드에 보관(_K)" edited="false" />
+ <constant name="GMP_BcTruing.kNoSolution" value="{0}번째 줄: {1}에서 {2} 사이에 맞는 BC가 없습니다. 숫자와 계산기의 입력값을 확인하십시오." edited="false" />
+ <constant name="GMP_BcTruing.kNotBelow" value="{0}번째 줄: 낙차는 조준선 아래여야 합니다(0보다 큰 숫자)." edited="false" />
+ <constant name="GMP_BcTruing.kNotSlower" value="{0}번째 줄: 속도는 더 짧은 거리의 속도보다 낮아야 합니다." edited="false" />
+ <constant name="GMP_BcTruing.kResult" value="보정된 {0} BC: {1}" edited="false" />
+ <constant name="GMP_BcTruing.kRms" value="맞춤의 평균 오차: {0}" edited="false" />
+ <constant name="GMP_BcTruing.kSameRange" value="{0}번째 줄: 이 거리는 이미 다른 줄에 있습니다." edited="false" />
+ <constant name="GMP_BcTruing.kShotInvalid" value="계산기의 입력값을 사용할 수 없습니다. 계산기의 빨간색 칸을 확인하십시오." edited="false" />
+ <constant name="GMP_BcTruing.kSpeed" value="속도 ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kSpeeds" value="두 곳 이상의 거리에서 잰 속도" edited="false" />
+ <constant name="GMP_BcTruing.kTitle" value="BC 실측 보정" edited="false" />
+ <constant name="GMP_BcTruing.kTooFewDrops" value="한 곳 이상의 거리에서 잰 낙차를 입력하십시오." edited="false" />
+ <constant name="GMP_BcTruing.kTooFewSpeeds" value="두 곳 이상의 거리에서 잰 속도를 입력하십시오." edited="false" />
+ <constant name="GMP_BcTruing.kValueName" value="측정값" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="총열 길이" edited="false" />
  <constant name="GMP_BlackPowder.kBoreDiameter" value="강내 지름" edited="false" />
  <constant name="GMP_BlackPowder.kBulletType" value="탄두 유형" edited="false" />

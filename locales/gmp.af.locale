@@ -274,15 +274,58 @@
  <constant name="GMP_Ballistic.kTemperature" value="Lugtemperatuur" edited="false" />
  <constant name="GMP_Ballistic.kTitle" value="Ballistiese rekenaar" edited="false" />
  <constant name="GMP_Ballistic.kTooManyRows" value="Te veel rye: maak die stap groter of die afstand korter (hoogstens 1000 rye)." edited="false" />
+ <constant name="GMP_Ballistic.kTrueBc" value="Kalibreer die BC…" edited="false" />
+ <constant name="GMP_Ballistic.kTrueBcTip" value="Vind die BC wat pas by snelhede of valle wat jy gemeet het; die databasis-BC word nie verander nie" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromDrops" value="uit valle" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromSpeeds" value="uit snelhede" edited="false" />
+ <constant name="GMP_Ballistic.kTruedInUse" value="Gekalibreerde {0} BC in gebruik: {1} ({2}, {3})." edited="false" />
+ <constant name="GMP_Ballistic.kTruedNotInUse" value="Hierdie lading het 'n gekalibreerde {0} BC: {1} ({2}, {3}). Dit is nie nou in gebruik nie." edited="false" />
  <constant name="GMP_Ballistic.kTwist" value="Loop groefdraai" edited="false" />
  <constant name="GMP_Ballistic.kUseAltitude" value="Hoogte bo seevlak" edited="false" />
+ <constant name="GMP_Ballistic.kUseDatabaseBc" value="Gebruik databasis-BC" edited="false" />
  <constant name="GMP_Ballistic.kUsePressure" value="Stasiedruk" edited="false" />
+ <constant name="GMP_Ballistic.kUseTruedBc" value="Gebruik gekalibreerde BC" edited="false" />
  <constant name="GMP_Ballistic.kWeight" value="Koeëlgewig" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Wind vanaf as 'n horlosie (12 = teenwind, 3 = van regs); verwyder die merk vir grade" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Wind vanaf" edited="false" />
  <constant name="GMP_Ballistic.kWindNote" value="Windverskuiwing en windregstelling sluit draaiverskuiwing in terwyl dit gemerk is, en Coriolis wanneer dit aan is, so hulle is nie nul in stil lug nie. Aerodinamiese sprong skuif die val, en net in 'n dwarswind. 'n Linkse draai keer hulle om." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Windspoed" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Nulstel afstand" edited="false" />
+ <constant name="GMP_BcTruing.kAddUser" value="Voeg ook 'n kopie van die koeël met hierdie BC by my projektiele" edited="false" />
+ <constant name="GMP_BcTruing.kBadPoint" value="Reël {0}: 'n getal is buite bereik." edited="false" />
+ <constant name="GMP_BcTruing.kCalculate" value="Bereken" edited="false" />
+ <constant name="GMP_BcTruing.kCalculated" value="Bereken" edited="false" />
+ <constant name="GMP_BcTruing.kDatabase" value="Databasis {0} BC: {1} (gekalibreerd {2})" edited="false" />
+ <constant name="GMP_BcTruing.kDistance" value="Afstand ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDistanceName" value="Afstand" edited="false" />
+ <constant name="GMP_BcTruing.kDrop" value="Val ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDropCm" value="cm onder die siglyn" edited="false" />
+ <constant name="GMP_BcTruing.kDropInch" value="duim onder die siglyn" edited="false" />
+ <constant name="GMP_BcTruing.kDropMil" value="mil (teleskoopverstelling op)" edited="false" />
+ <constant name="GMP_BcTruing.kDropMoa" value="MOA (teleskoopverstelling op)" edited="false" />
+ <constant name="GMP_BcTruing.kDropUnit" value="Valle in" edited="false" />
+ <constant name="GMP_BcTruing.kDrops" value="Valle verby die nulstel afstand" edited="false" />
+ <constant name="GMP_BcTruing.kEntryDescr" value="{0} BC {1} gekalibreer {2} op {3} (databasis-BC: {4})." edited="false" />
+ <constant name="GMP_BcTruing.kEntryName" value="{0} (gekalibreerde BC)" edited="false" />
+ <constant name="GMP_BcTruing.kHintDrops" value="Tik op een of meer reëls verby die nulstel afstand 'n afstand en die val wat daar gemeet is. Die rekenaar se snoetsnelheid en nulstel afstand word gebruik. 'n BC wat uit valle gekalibreer is, neem ook enige fout in die snoetsnelheid, die nulstelling en die teleskoop se klikke op, so kalibreer eers die snoetsnelheid op 'n middelafstand en kalibreer dan die BC op lang afstand." edited="false" />
+ <constant name="GMP_BcTruing.kHintSpeeds" value="Tik op twee of meer reëls 'n afstand en die snelheid wat daar gemeet is (radar, of chronograwe op twee afstande). 'n Afstand van 0 is 'n snelheid by die snoet. Die rekenaar se snoetsnelheid word nie gebruik nie." edited="false" />
+ <constant name="GMP_BcTruing.kIncomplete" value="Reël {0}: tik beide 'n afstand en 'n getal." edited="false" />
+ <constant name="GMP_BcTruing.kInsideZero" value="Reël {0}: die afstand moet verby die nulstel afstand wees ({1})." edited="false" />
+ <constant name="GMP_BcTruing.kIntro" value="Vind die BC wat die rekenaar se vlug laat ooreenstem met wat jy gemeet het. Dit gebruik die rekenaar se geweer, lug en wind soos hulle nou is. Die databasis-BC word nie verander nie: die gekalibreerde BC word in die lading gehou, gemerk as gekalibreer." edited="false" />
+ <constant name="GMP_BcTruing.kKeep" value="_Hou in lading" edited="false" />
+ <constant name="GMP_BcTruing.kNoSolution" value="Reël {0}: geen BC van {1} tot {2} pas hierby nie. Kontroleer die getalle en die rekenaar se invoere." edited="false" />
+ <constant name="GMP_BcTruing.kNotBelow" value="Reël {0}: die val moet onder die siglyn wees ('n getal groter as 0)." edited="false" />
+ <constant name="GMP_BcTruing.kNotSlower" value="Reël {0}: die snelheid moet laer wees as op die korter afstand." edited="false" />
+ <constant name="GMP_BcTruing.kResult" value="Gekalibreerde {0} BC: {1}" edited="false" />
+ <constant name="GMP_BcTruing.kRms" value="Gemiddelde afwyking van die passing: {0}" edited="false" />
+ <constant name="GMP_BcTruing.kSameRange" value="Reël {0}: hierdie afstand is reeds op 'n ander reël." edited="false" />
+ <constant name="GMP_BcTruing.kShotInvalid" value="Die rekenaar se invoere kan nie gebruik word nie: kyk na die rooi velde daar." edited="false" />
+ <constant name="GMP_BcTruing.kSpeed" value="Snelheid ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kSpeeds" value="Snelhede op twee of meer afstande" edited="false" />
+ <constant name="GMP_BcTruing.kTitle" value="Kalibreer die BC" edited="false" />
+ <constant name="GMP_BcTruing.kTooFewDrops" value="Tik 'n val op een of meer afstande." edited="false" />
+ <constant name="GMP_BcTruing.kTooFewSpeeds" value="Tik snelhede op twee of meer afstande." edited="false" />
+ <constant name="GMP_BcTruing.kValueName" value="Gemete waarde" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Looplengte" edited="false" />
  <constant name="GMP_BlackPowder.kBoreDiameter" value="Boordeursnee" edited="false" />
  <constant name="GMP_BlackPowder.kBulletType" value="Koeëltipe" edited="false" />

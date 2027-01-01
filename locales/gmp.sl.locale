@@ -274,15 +274,58 @@
  <constant name="GMP_Ballistic.kTemperature" value="Temperatura zraka" edited="false" />
  <constant name="GMP_Ballistic.kTitle" value="Balistični kalkulator" edited="false" />
  <constant name="GMP_Ballistic.kTooManyRows" value="Preveč vrstic: povečajte korak ali skrajšajte domet (največ 1000 vrstic)." edited="false" />
+ <constant name="GMP_Ballistic.kTrueBc" value="Umeri BC…" edited="false" />
+ <constant name="GMP_Ballistic.kTrueBcTip" value="Poišče BC, ki ustreza izmerjenim hitrostim ali padcem; BC v zbirki podatkov se ne spremeni" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromDrops" value="iz padcev" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromSpeeds" value="iz hitrosti" edited="false" />
+ <constant name="GMP_Ballistic.kTruedInUse" value="V uporabi je umerjeni {0} BC: {1} ({2}, {3})." edited="false" />
+ <constant name="GMP_Ballistic.kTruedNotInUse" value="Ta polnitev ima umerjeni {0} BC: {1} ({2}, {3}). Trenutno ni v uporabi." edited="false" />
  <constant name="GMP_Ballistic.kTwist" value="Zasuk cevi" edited="false" />
  <constant name="GMP_Ballistic.kUseAltitude" value="Nadmorska višina" edited="false" />
+ <constant name="GMP_Ballistic.kUseDatabaseBc" value="Uporabi BC iz zbirke" edited="false" />
  <constant name="GMP_Ballistic.kUsePressure" value="Tlak na postaji" edited="false" />
+ <constant name="GMP_Ballistic.kUseTruedBc" value="Uporabi umerjeni BC" edited="false" />
  <constant name="GMP_Ballistic.kWeight" value="Teža izstrelka" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Smer vetra kot ura (12 = čelni veter, 3 = z desne); počistite polje za stopinje" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Veter piha iz" edited="false" />
  <constant name="GMP_Ballistic.kWindNote" value="Zanos vetra in bočni popravek vključujeta zanos zaradi vrtenja, dokler je označen, in Coriolis, ko je vklopljen, zato nista nič niti v brezvetrju. Aerodinamični skok premakne padec, in to samo pri bočnem vetru. Levi navoj ju obrne." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Hitrost vetra" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Ničelna razdalja" edited="false" />
+ <constant name="GMP_BcTruing.kAddUser" value="Dodaj tudi kopijo izstrelka s tem BC med moje izstrelke" edited="false" />
+ <constant name="GMP_BcTruing.kBadPoint" value="Vrstica {0}: število je zunaj obsega." edited="false" />
+ <constant name="GMP_BcTruing.kCalculate" value="Izračunaj" edited="false" />
+ <constant name="GMP_BcTruing.kCalculated" value="Izračunano" edited="false" />
+ <constant name="GMP_BcTruing.kDatabase" value="{0} BC iz zbirke: {1} (umerjeni {2})" edited="false" />
+ <constant name="GMP_BcTruing.kDistance" value="Razdalja ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDistanceName" value="Razdalja" edited="false" />
+ <constant name="GMP_BcTruing.kDrop" value="Padec ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDropCm" value="cm pod linijo merjenja" edited="false" />
+ <constant name="GMP_BcTruing.kDropInch" value="palcih pod linijo merjenja" edited="false" />
+ <constant name="GMP_BcTruing.kDropMil" value="mil (popravek na daljnogledu)" edited="false" />
+ <constant name="GMP_BcTruing.kDropMoa" value="MOA (popravek na daljnogledu)" edited="false" />
+ <constant name="GMP_BcTruing.kDropUnit" value="Padci v" edited="false" />
+ <constant name="GMP_BcTruing.kDrops" value="Padci za ničelno razdaljo" edited="false" />
+ <constant name="GMP_BcTruing.kEntryDescr" value="{0} BC {1}, umerjen {2} dne {3} (BC iz zbirke: {4})." edited="false" />
+ <constant name="GMP_BcTruing.kEntryName" value="{0} (umerjeni BC)" edited="false" />
+ <constant name="GMP_BcTruing.kHintDrops" value="V eno ali več vrstic za ničelno razdaljo vpišite razdaljo in tam izmerjeni padec. Uporabita se začetna hitrost in ničelna razdalja iz kalkulatorja. BC, umerjen iz padcev, prevzame tudi vsako napako začetne hitrosti, pristrelitve in klikov daljnogleda, zato najprej umerite začetno hitrost na srednji razdalji, nato pa BC na veliki." edited="false" />
+ <constant name="GMP_BcTruing.kHintSpeeds" value="V dve ali več vrstic vpišite razdaljo in tam izmerjeno hitrost (radar ali kronografa na dveh razdaljah). Razdalja 0 pomeni hitrost na ustju. Začetna hitrost iz kalkulatorja se ne uporablja." edited="false" />
+ <constant name="GMP_BcTruing.kIncomplete" value="Vrstica {0}: vpišite razdaljo in število." edited="false" />
+ <constant name="GMP_BcTruing.kInsideZero" value="Vrstica {0}: razdalja mora biti za ničelno razdaljo ({1})." edited="false" />
+ <constant name="GMP_BcTruing.kIntro" value="Poišče BC, pri katerem se izračunani let ujema z vašimi meritvami. Uporabi puško, zrak in veter iz kalkulatorja, kot so nastavljeni zdaj. BC v zbirki podatkov se ne spremeni: umerjeni BC se shrani v polnitev in označi kot umerjen." edited="false" />
+ <constant name="GMP_BcTruing.kKeep" value="_Obdrži v polnitvi" edited="false" />
+ <constant name="GMP_BcTruing.kNoSolution" value="Vrstica {0}: noben BC od {1} do {2} temu ne ustreza. Preverite števila in vnose kalkulatorja." edited="false" />
+ <constant name="GMP_BcTruing.kNotBelow" value="Vrstica {0}: padec mora biti pod linijo merjenja (število, večje od 0)." edited="false" />
+ <constant name="GMP_BcTruing.kNotSlower" value="Vrstica {0}: hitrost mora biti manjša kot na krajši razdalji." edited="false" />
+ <constant name="GMP_BcTruing.kResult" value="Umerjeni {0} BC: {1}" edited="false" />
+ <constant name="GMP_BcTruing.kRms" value="Povprečno odstopanje prileganja: {0}" edited="false" />
+ <constant name="GMP_BcTruing.kSameRange" value="Vrstica {0}: ta razdalja je že v drugi vrstici." edited="false" />
+ <constant name="GMP_BcTruing.kShotInvalid" value="Vnosov kalkulatorja ni mogoče uporabiti: preverite rdeča polja v njem." edited="false" />
+ <constant name="GMP_BcTruing.kSpeed" value="Hitrost ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kSpeeds" value="Hitrosti na dveh ali več razdaljah" edited="false" />
+ <constant name="GMP_BcTruing.kTitle" value="Umerjanje BC" edited="false" />
+ <constant name="GMP_BcTruing.kTooFewDrops" value="Vpišite padec na eni ali več razdaljah." edited="false" />
+ <constant name="GMP_BcTruing.kTooFewSpeeds" value="Vpišite hitrosti na dveh ali več razdaljah." edited="false" />
+ <constant name="GMP_BcTruing.kValueName" value="Izmerjena vrednost" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Dolžina cevi" edited="false" />
  <constant name="GMP_BlackPowder.kBoreDiameter" value="Premer vrtine" edited="false" />
  <constant name="GMP_BlackPowder.kBulletType" value="Vrsta izstrelka" edited="false" />

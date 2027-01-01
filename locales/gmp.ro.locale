@@ -274,15 +274,58 @@
  <constant name="GMP_Ballistic.kTemperature" value="Temperatura aerului" edited="false" />
  <constant name="GMP_Ballistic.kTitle" value="Calculator balistic" edited="false" />
  <constant name="GMP_Ballistic.kTooManyRows" value="Prea multe rânduri: măriți pasul sau scurtați distanța (maximum 1000 de rânduri)." edited="false" />
+ <constant name="GMP_Ballistic.kTrueBc" value="Ajustare BC…" edited="false" />
+ <constant name="GMP_Ballistic.kTrueBcTip" value="Găsește BC-ul care corespunde vitezelor sau căderilor măsurate; BC-ul din baza de date nu se modifică" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromDrops" value="din căderi" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromSpeeds" value="din viteze" edited="false" />
+ <constant name="GMP_Ballistic.kTruedInUse" value="BC {0} ajustat în uz: {1} ({2}, {3})." edited="false" />
+ <constant name="GMP_Ballistic.kTruedNotInUse" value="Această încărcătură are un BC {0} ajustat: {1} ({2}, {3}). Nu este folosit acum." edited="false" />
  <constant name="GMP_Ballistic.kTwist" value="Pasul ghinturii" edited="false" />
  <constant name="GMP_Ballistic.kUseAltitude" value="Altitudine" edited="false" />
+ <constant name="GMP_Ballistic.kUseDatabaseBc" value="Folosește BC din baza de date" edited="false" />
  <constant name="GMP_Ballistic.kUsePressure" value="Presiunea la stație" edited="false" />
+ <constant name="GMP_Ballistic.kUseTruedBc" value="Folosește BC ajustat" edited="false" />
  <constant name="GMP_Ballistic.kWeight" value="Greutatea proiectilului" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Vânt dinspre, ca ceas (12 = vânt din față, 3 = din dreapta); debifați pentru grade" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Vânt dinspre" edited="false" />
  <constant name="GMP_Ballistic.kWindNote" value="Devierea la vânt și corecția laterală includ deriva de rotație cât timp este bifată, și Coriolis când este activat, deci nu sunt zero pe vreme fără vânt. Saltul aerodinamic mută căderea, și doar pe vânt lateral. Ghinturile spre stânga le inversează." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Viteza vântului" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Distanța de zero" edited="false" />
+ <constant name="GMP_BcTruing.kAddUser" value="Adaugă și o copie a proiectilului cu acest BC la proiectilele mele" edited="false" />
+ <constant name="GMP_BcTruing.kBadPoint" value="Rândul {0}: un număr este în afara intervalului." edited="false" />
+ <constant name="GMP_BcTruing.kCalculate" value="Calculare" edited="false" />
+ <constant name="GMP_BcTruing.kCalculated" value="Calculat" edited="false" />
+ <constant name="GMP_BcTruing.kDatabase" value="BC {0} din baza de date: {1} (ajustat {2})" edited="false" />
+ <constant name="GMP_BcTruing.kDistance" value="Distanță ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDistanceName" value="Distanță" edited="false" />
+ <constant name="GMP_BcTruing.kDrop" value="Cădere ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDropCm" value="cm sub linia de vizare" edited="false" />
+ <constant name="GMP_BcTruing.kDropInch" value="inci sub linia de vizare" edited="false" />
+ <constant name="GMP_BcTruing.kDropMil" value="mil (corecție pe lunetă)" edited="false" />
+ <constant name="GMP_BcTruing.kDropMoa" value="MOA (corecție pe lunetă)" edited="false" />
+ <constant name="GMP_BcTruing.kDropUnit" value="Căderi în" edited="false" />
+ <constant name="GMP_BcTruing.kDrops" value="Căderi dincolo de distanța de zero" edited="false" />
+ <constant name="GMP_BcTruing.kEntryDescr" value="{0} BC {1} ajustat {2} la {3} (BC din baza de date: {4})." edited="false" />
+ <constant name="GMP_BcTruing.kEntryName" value="{0} (BC ajustat)" edited="false" />
+ <constant name="GMP_BcTruing.kHintDrops" value="Pe unul sau mai multe rânduri dincolo de distanța de zero, introduceți o distanță și căderea măsurată acolo. Se folosesc viteza inițială și distanța de zero din calculator. Un BC ajustat din căderi preia și orice eroare a vitezei inițiale, a zeroului și a clicurilor lunetei, așa că ajustați mai întâi viteza inițială la o distanță medie, apoi BC-ul la distanță mare." edited="false" />
+ <constant name="GMP_BcTruing.kHintSpeeds" value="Pe două sau mai multe rânduri, introduceți o distanță și viteza măsurată acolo (radar sau cronografe la două distanțe). Distanța 0 înseamnă viteza la gura țevii. Viteza inițială din calculator nu este folosită." edited="false" />
+ <constant name="GMP_BcTruing.kIncomplete" value="Rândul {0}: introduceți atât o distanță, cât și un număr." edited="false" />
+ <constant name="GMP_BcTruing.kInsideZero" value="Rândul {0}: distanța trebuie să fie dincolo de distanța de zero ({1})." edited="false" />
+ <constant name="GMP_BcTruing.kIntro" value="Găsește BC-ul cu care zborul calculat corespunde cu ce ați măsurat. Folosește arma, aerul și vântul din calculator așa cum sunt acum. BC-ul din baza de date nu se modifică: BC-ul ajustat se păstrează în încărcătură, marcat ca ajustat." edited="false" />
+ <constant name="GMP_BcTruing.kKeep" value="_Păstrare în încărcătură" edited="false" />
+ <constant name="GMP_BcTruing.kNoSolution" value="Rândul {0}: niciun BC de la {1} la {2} nu corespunde. Verificați numerele și datele din calculator." edited="false" />
+ <constant name="GMP_BcTruing.kNotBelow" value="Rândul {0}: căderea trebuie să fie sub linia de vizare (un număr mai mare decât 0)." edited="false" />
+ <constant name="GMP_BcTruing.kNotSlower" value="Rândul {0}: viteza trebuie să fie mai mică decât la distanța mai scurtă." edited="false" />
+ <constant name="GMP_BcTruing.kResult" value="BC {0} ajustat: {1}" edited="false" />
+ <constant name="GMP_BcTruing.kRms" value="Abaterea medie a potrivirii: {0}" edited="false" />
+ <constant name="GMP_BcTruing.kSameRange" value="Rândul {0}: această distanță este deja pe alt rând." edited="false" />
+ <constant name="GMP_BcTruing.kShotInvalid" value="Datele din calculator nu pot fi folosite: verificați câmpurile roșii de acolo." edited="false" />
+ <constant name="GMP_BcTruing.kSpeed" value="Viteză ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kSpeeds" value="Viteze la două sau mai multe distanțe" edited="false" />
+ <constant name="GMP_BcTruing.kTitle" value="Ajustare BC" edited="false" />
+ <constant name="GMP_BcTruing.kTooFewDrops" value="Introduceți o cădere la una sau mai multe distanțe." edited="false" />
+ <constant name="GMP_BcTruing.kTooFewSpeeds" value="Introduceți viteze la două sau mai multe distanțe." edited="false" />
+ <constant name="GMP_BcTruing.kValueName" value="Valoare măsurată" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Lungimea țevii" edited="false" />
  <constant name="GMP_BlackPowder.kBoreDiameter" value="Diametrul interior al țevii" edited="false" />
  <constant name="GMP_BlackPowder.kBulletType" value="Tipul proiectilului" edited="false" />

@@ -274,15 +274,58 @@
  <constant name="GMP_Ballistic.kTemperature" value="Ilman lämpötila" edited="false" />
  <constant name="GMP_Ballistic.kTitle" value="Ballistinen laskin" edited="false" />
  <constant name="GMP_Ballistic.kTooManyRows" value="Liikaa rivejä: suurenna väliä tai lyhennä etäisyyttä (enintään 1000 riviä)." edited="false" />
+ <constant name="GMP_Ballistic.kTrueBc" value="Sovita BC…" edited="false" />
+ <constant name="GMP_Ballistic.kTrueBcTip" value="Etsi BC, joka vastaa mittaamiasi nopeuksia tai pudotuksia; tietokannan BC:tä ei muuteta" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromDrops" value="pudotuksista" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromSpeeds" value="nopeuksista" edited="false" />
+ <constant name="GMP_Ballistic.kTruedInUse" value="Sovitettu {0} BC käytössä: {1} ({2}, {3})." edited="false" />
+ <constant name="GMP_Ballistic.kTruedNotInUse" value="Tällä latauksella on sovitettu {0} BC: {1} ({2}, {3}). Se ei ole nyt käytössä." edited="false" />
  <constant name="GMP_Ballistic.kTwist" value="Piipun kierre" edited="false" />
  <constant name="GMP_Ballistic.kUseAltitude" value="Korkeus merenpinnasta" edited="false" />
+ <constant name="GMP_Ballistic.kUseDatabaseBc" value="Käytä tietokannan BC:tä" edited="false" />
  <constant name="GMP_Ballistic.kUsePressure" value="Asemapaine" edited="false" />
+ <constant name="GMP_Ballistic.kUseTruedBc" value="Käytä sovitettua BC:tä" edited="false" />
  <constant name="GMP_Ballistic.kWeight" value="Luodin paino" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Tuulen tulosuunta kellotauluna (12 = vastatuuli, 3 = oikealta); poista valinta käyttääksesi asteita" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Tuulen tulosuunta" edited="false" />
  <constant name="GMP_Ballistic.kWindNote" value="Tuulen sivusiirtymä ja sivukorjaus sisältävät pyörimisliikkeen sivusiirtymän, kun se on valittuna, ja Corioliksen, kun se on päällä, joten ne eivät ole nolla tyynessä. Aerodynaaminen hyppy siirtää pudotusta, ja vain sivutuulessa. Vasenkätinen rihlakierre kääntää ne toisin päin." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Tuulen nopeus" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Nollausetäisyys" edited="false" />
+ <constant name="GMP_BcTruing.kAddUser" value="Lisää myös kopio luodista tällä BC:llä omiin luoteihini" edited="false" />
+ <constant name="GMP_BcTruing.kBadPoint" value="Rivi {0}: luku on sallitun alueen ulkopuolella." edited="false" />
+ <constant name="GMP_BcTruing.kCalculate" value="Laske" edited="false" />
+ <constant name="GMP_BcTruing.kCalculated" value="Laskettu" edited="false" />
+ <constant name="GMP_BcTruing.kDatabase" value="Tietokannan {0} BC: {1} (sovitettu {2})" edited="false" />
+ <constant name="GMP_BcTruing.kDistance" value="Etäisyys ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDistanceName" value="Etäisyys" edited="false" />
+ <constant name="GMP_BcTruing.kDrop" value="Pudotus ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDropCm" value="cm tähtäyslinjan alapuolella" edited="false" />
+ <constant name="GMP_BcTruing.kDropInch" value="tuumaa tähtäyslinjan alapuolella" edited="false" />
+ <constant name="GMP_BcTruing.kDropMil" value="mil (tähtäimen korotus)" edited="false" />
+ <constant name="GMP_BcTruing.kDropMoa" value="MOA (tähtäimen korotus)" edited="false" />
+ <constant name="GMP_BcTruing.kDropUnit" value="Pudotusten yksikkö" edited="false" />
+ <constant name="GMP_BcTruing.kDrops" value="Pudotukset nollausetäisyyden takana" edited="false" />
+ <constant name="GMP_BcTruing.kEntryDescr" value="{0} BC {1} sovitettu {2} {3} (tietokannan BC: {4})." edited="false" />
+ <constant name="GMP_BcTruing.kEntryName" value="{0} (sovitettu BC)" edited="false" />
+ <constant name="GMP_BcTruing.kHintDrops" value="Kirjoita yhdelle tai useammalle riville nollausetäisyyden takana etäisyys ja siellä mitattu pudotus. Laskimen lähtönopeutta ja nollausetäisyyttä käytetään. Pudotuksista sovitettu BC sisältää myös lähtönopeuden, nollauksen ja tähtäimen naksujen virheet, joten sovita ensin lähtönopeus keskietäisyydellä ja sitten BC pitkällä etäisyydellä." edited="false" />
+ <constant name="GMP_BcTruing.kHintSpeeds" value="Kirjoita vähintään kahdelle riville etäisyys ja siellä mitattu nopeus (tutka tai kronografit kahdella etäisyydellä). Etäisyys 0 on nopeus suulla. Laskimen lähtönopeutta ei käytetä." edited="false" />
+ <constant name="GMP_BcTruing.kIncomplete" value="Rivi {0}: kirjoita sekä etäisyys että luku." edited="false" />
+ <constant name="GMP_BcTruing.kInsideZero" value="Rivi {0}: etäisyyden on oltava nollausetäisyyttä ({1}) pidempi." edited="false" />
+ <constant name="GMP_BcTruing.kIntro" value="Etsii BC:n, jolla laskimen lentorata vastaa mittaamiasi arvoja. Käyttää laskimen kivääriä, ilmaa ja tuulta sellaisina kuin ne nyt ovat. Tietokannan BC:tä ei muuteta: sovitettu BC tallennetaan lataukseen sovitetuksi merkittynä." edited="false" />
+ <constant name="GMP_BcTruing.kKeep" value="_Säilytä latauksessa" edited="false" />
+ <constant name="GMP_BcTruing.kNoSolution" value="Rivi {0}: mikään BC väliltä {1}–{2} ei vastaa tätä. Tarkista luvut ja laskimen syötteet." edited="false" />
+ <constant name="GMP_BcTruing.kNotBelow" value="Rivi {0}: pudotuksen on oltava tähtäyslinjan alapuolella (nollaa suurempi luku)." edited="false" />
+ <constant name="GMP_BcTruing.kNotSlower" value="Rivi {0}: nopeuden on oltava pienempi kuin lyhyemmällä etäisyydellä." edited="false" />
+ <constant name="GMP_BcTruing.kResult" value="Sovitettu {0} BC: {1}" edited="false" />
+ <constant name="GMP_BcTruing.kRms" value="Sovituksen keskimääräinen poikkeama: {0}" edited="false" />
+ <constant name="GMP_BcTruing.kSameRange" value="Rivi {0}: tämä etäisyys on jo toisella rivillä." edited="false" />
+ <constant name="GMP_BcTruing.kShotInvalid" value="Laskimen syötteitä ei voi käyttää: tarkista sen punaiset kentät." edited="false" />
+ <constant name="GMP_BcTruing.kSpeed" value="Nopeus ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kSpeeds" value="Nopeudet kahdella tai useammalla etäisyydellä" edited="false" />
+ <constant name="GMP_BcTruing.kTitle" value="Sovita BC" edited="false" />
+ <constant name="GMP_BcTruing.kTooFewDrops" value="Kirjoita pudotus yhdelle tai useammalle etäisyydelle." edited="false" />
+ <constant name="GMP_BcTruing.kTooFewSpeeds" value="Kirjoita nopeudet kahdelle tai useammalle etäisyydelle." edited="false" />
+ <constant name="GMP_BcTruing.kValueName" value="Mitattu arvo" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Piipun pituus" edited="false" />
  <constant name="GMP_BlackPowder.kBoreDiameter" value="Piipun sisähalkaisija" edited="false" />
  <constant name="GMP_BlackPowder.kBulletType" value="Luotityyppi" edited="false" />

@@ -274,15 +274,58 @@
  <constant name="GMP_Ballistic.kTemperature" value="Lufttemperatur" edited="false" />
  <constant name="GMP_Ballistic.kTitle" value="Ballistikkalkulator" edited="false" />
  <constant name="GMP_Ballistic.kTooManyRows" value="For mange rader: gjør trinnet større eller avstanden kortere (maksimalt 1000 rader)." edited="false" />
+ <constant name="GMP_Ballistic.kTrueBc" value="Juster BC etter målinger…" edited="false" />
+ <constant name="GMP_Ballistic.kTrueBcTip" value="Finn BC-en som stemmer med hastigheter eller fall du har målt; BC i databasen endres ikke" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromDrops" value="fra fall" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromSpeeds" value="fra hastigheter" edited="false" />
+ <constant name="GMP_Ballistic.kTruedInUse" value="Justert {0} BC i bruk: {1} ({2}, {3})." edited="false" />
+ <constant name="GMP_Ballistic.kTruedNotInUse" value="Denne ladingen har en justert {0} BC: {1} ({2}, {3}). Den er ikke i bruk nå." edited="false" />
  <constant name="GMP_Ballistic.kTwist" value="Løpets tvinn" edited="false" />
  <constant name="GMP_Ballistic.kUseAltitude" value="Høyde over havet" edited="false" />
+ <constant name="GMP_Ballistic.kUseDatabaseBc" value="Bruk BC fra databasen" edited="false" />
  <constant name="GMP_Ballistic.kUsePressure" value="Stasjonstrykk" edited="false" />
+ <constant name="GMP_Ballistic.kUseTruedBc" value="Bruk justert BC" edited="false" />
  <constant name="GMP_Ballistic.kWeight" value="Kulevekt" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="Vind fra som klokkeslett (12 = motvind, 3 = fra høyre); fjern haken for grader" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="Vind fra" edited="false" />
  <constant name="GMP_Ballistic.kWindNote" value="Vindavdrift og sidekorreksjon tar med spinnavdrift når den er krysset av, og Coriolis når den er på, så de er ikke null i stille luft. Aerodynamisk hopp flytter fallet, og bare i sidevind. Venstrevridd rifling snur dem." edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="Vindhastighet" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="Innskytingsavstand" edited="false" />
+ <constant name="GMP_BcTruing.kAddUser" value="Legg også til en kopi av kulen med denne BC-en i mine kuler" edited="false" />
+ <constant name="GMP_BcTruing.kBadPoint" value="Linje {0}: et tall er utenfor området." edited="false" />
+ <constant name="GMP_BcTruing.kCalculate" value="Beregn" edited="false" />
+ <constant name="GMP_BcTruing.kCalculated" value="Beregnet" edited="false" />
+ <constant name="GMP_BcTruing.kDatabase" value="{0} BC fra databasen: {1} (justert {2})" edited="false" />
+ <constant name="GMP_BcTruing.kDistance" value="Avstand ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDistanceName" value="Avstand" edited="false" />
+ <constant name="GMP_BcTruing.kDrop" value="Fall ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDropCm" value="cm under siktelinjen" edited="false" />
+ <constant name="GMP_BcTruing.kDropInch" value="tommer under siktelinjen" edited="false" />
+ <constant name="GMP_BcTruing.kDropMil" value="mil (oppjustering på siktet)" edited="false" />
+ <constant name="GMP_BcTruing.kDropMoa" value="MOA (oppjustering på siktet)" edited="false" />
+ <constant name="GMP_BcTruing.kDropUnit" value="Fall i" edited="false" />
+ <constant name="GMP_BcTruing.kDrops" value="Fall forbi innskytingsavstanden" edited="false" />
+ <constant name="GMP_BcTruing.kEntryDescr" value="{0} BC {1} justert {2} den {3} (BC i databasen: {4})." edited="false" />
+ <constant name="GMP_BcTruing.kEntryName" value="{0} (justert BC)" edited="false" />
+ <constant name="GMP_BcTruing.kHintDrops" value="Skriv på én eller flere linjer forbi innskytingsavstanden en avstand og fallet målt der. Kalkulatorens munningshastighet og innskytingsavstand brukes. En BC justert etter fall tar også opp i seg alle feil i munningshastigheten, innskytingen og siktets knepp, så juster først munningshastigheten på middels avstand, og deretter BC på langt hold." edited="false" />
+ <constant name="GMP_BcTruing.kHintSpeeds" value="Skriv på to eller flere linjer en avstand og hastigheten målt der (radar, eller kronografer på to avstander). Avstand 0 er en hastighet ved munningen. Kalkulatorens munningshastighet brukes ikke." edited="false" />
+ <constant name="GMP_BcTruing.kIncomplete" value="Linje {0}: skriv både en avstand og et tall." edited="false" />
+ <constant name="GMP_BcTruing.kInsideZero" value="Linje {0}: avstanden må være forbi innskytingsavstanden ({1})." edited="false" />
+ <constant name="GMP_BcTruing.kIntro" value="Finner BC-en som får kalkulatorens kulebane til å stemme med det du har målt. Den bruker rifle, luft og vind slik de er i kalkulatoren nå. BC i databasen endres ikke: den justerte BC-en lagres i ladingen, merket som justert." edited="false" />
+ <constant name="GMP_BcTruing.kKeep" value="_Behold i ladingen" edited="false" />
+ <constant name="GMP_BcTruing.kNoSolution" value="Linje {0}: ingen BC fra {1} til {2} stemmer med dette. Sjekk tallene og kalkulatorens inndata." edited="false" />
+ <constant name="GMP_BcTruing.kNotBelow" value="Linje {0}: fallet må være under siktelinjen (et tall større enn 0)." edited="false" />
+ <constant name="GMP_BcTruing.kNotSlower" value="Linje {0}: hastigheten må være lavere enn på den kortere avstanden." edited="false" />
+ <constant name="GMP_BcTruing.kResult" value="Justert {0} BC: {1}" edited="false" />
+ <constant name="GMP_BcTruing.kRms" value="Gjennomsnittlig avvik i tilpasningen: {0}" edited="false" />
+ <constant name="GMP_BcTruing.kSameRange" value="Linje {0}: denne avstanden står allerede på en annen linje." edited="false" />
+ <constant name="GMP_BcTruing.kShotInvalid" value="Kalkulatorens inndata kan ikke brukes: sjekk de røde feltene der." edited="false" />
+ <constant name="GMP_BcTruing.kSpeed" value="Hastighet ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kSpeeds" value="Hastigheter på to eller flere avstander" edited="false" />
+ <constant name="GMP_BcTruing.kTitle" value="Juster BC etter målinger" edited="false" />
+ <constant name="GMP_BcTruing.kTooFewDrops" value="Skriv et fall på én eller flere avstander." edited="false" />
+ <constant name="GMP_BcTruing.kTooFewSpeeds" value="Skriv hastigheter på to eller flere avstander." edited="false" />
+ <constant name="GMP_BcTruing.kValueName" value="Målt verdi" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="Løpslengde" edited="false" />
  <constant name="GMP_BlackPowder.kBoreDiameter" value="Løpsdiameter" edited="false" />
  <constant name="GMP_BlackPowder.kBulletType" value="Kuletype" edited="false" />

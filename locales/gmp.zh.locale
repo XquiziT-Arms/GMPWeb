@@ -274,15 +274,58 @@
  <constant name="GMP_Ballistic.kTemperature" value="空气温度" edited="false" />
  <constant name="GMP_Ballistic.kTitle" value="弹道计算器" edited="false" />
  <constant name="GMP_Ballistic.kTooManyRows" value="行数过多: 请增大步长或缩短射程（最多 1000 行）。" edited="false" />
+ <constant name="GMP_Ballistic.kTrueBc" value="校准 BC…" edited="false" />
+ <constant name="GMP_Ballistic.kTrueBcTip" value="求出与您实测的速度或下坠相符的 BC; 数据库中的 BC 不会更改" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromDrops" value="按下坠" edited="false" />
+ <constant name="GMP_Ballistic.kTruedFromSpeeds" value="按速度" edited="false" />
+ <constant name="GMP_Ballistic.kTruedInUse" value="正在使用校准后的 {0} BC：{1}（{2}，{3}）。" edited="false" />
+ <constant name="GMP_Ballistic.kTruedNotInUse" value="此装药有校准后的 {0} BC：{1}（{2}，{3}）。当前未使用。" edited="false" />
  <constant name="GMP_Ballistic.kTwist" value="枪管缠距" edited="false" />
  <constant name="GMP_Ballistic.kUseAltitude" value="海拔" edited="false" />
+ <constant name="GMP_Ballistic.kUseDatabaseBc" value="使用数据库 BC" edited="false" />
  <constant name="GMP_Ballistic.kUsePressure" value="气象站气压" edited="false" />
+ <constant name="GMP_Ballistic.kUseTruedBc" value="使用校准 BC" edited="false" />
  <constant name="GMP_Ballistic.kWeight" value="弹头重量" edited="false" />
  <constant name="GMP_Ballistic.kWindClock" value="风向按钟点表示（12 = 迎面风，3 = 来自右侧）; 取消勾选则按角度" edited="false" />
  <constant name="GMP_Ballistic.kWindDirection" value="风向" edited="false" />
  <constant name="GMP_Ballistic.kWindNote" value="风偏和左右修正在勾选旋转偏移时包含旋转偏移，开启科里奥利力时也包含它，所以无风时也不为零。空气动力跳跃改变的是下坠，而且只在侧风时出现。左旋膛线会使它们方向相反。" edited="false" />
  <constant name="GMP_Ballistic.kWindSpeed" value="风速" edited="false" />
  <constant name="GMP_Ballistic.kZero" value="归零距离" edited="false" />
+ <constant name="GMP_BcTruing.kAddUser" value="同时将带此 BC 的弹头副本添加到我的弹头" edited="false" />
+ <constant name="GMP_BcTruing.kBadPoint" value="第 {0} 行：数值超出范围。" edited="false" />
+ <constant name="GMP_BcTruing.kCalculate" value="计算" edited="false" />
+ <constant name="GMP_BcTruing.kCalculated" value="计算值" edited="false" />
+ <constant name="GMP_BcTruing.kDatabase" value="数据库 {0} BC：{1}（校准后 {2}）" edited="false" />
+ <constant name="GMP_BcTruing.kDistance" value="距离 ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDistanceName" value="距离" edited="false" />
+ <constant name="GMP_BcTruing.kDrop" value="下坠 ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kDropCm" value="瞄准线以下的 cm 数" edited="false" />
+ <constant name="GMP_BcTruing.kDropInch" value="瞄准线以下的英寸数" edited="false" />
+ <constant name="GMP_BcTruing.kDropMil" value="mil（瞄准镜上调量）" edited="false" />
+ <constant name="GMP_BcTruing.kDropMoa" value="MOA（瞄准镜上调量）" edited="false" />
+ <constant name="GMP_BcTruing.kDropUnit" value="下坠单位" edited="false" />
+ <constant name="GMP_BcTruing.kDrops" value="归零距离以外的下坠" edited="false" />
+ <constant name="GMP_BcTruing.kEntryDescr" value="{0} BC {1}，{2}校准于 {3}（数据库 BC：{4}）。" edited="false" />
+ <constant name="GMP_BcTruing.kEntryName" value="{0}（校准 BC）" edited="false" />
+ <constant name="GMP_BcTruing.kHintDrops" value="在归零距离以外的一行或多行中输入距离和在该处测得的下坠。采用计算器中的初速和归零距离。按下坠校准的 BC 也会吸收初速、归零和瞄准镜点击值的任何误差，因此请先在中等距离校准初速，再在远距离校准 BC。" edited="false" />
+ <constant name="GMP_BcTruing.kHintSpeeds" value="在两行或更多行中输入距离和在该处测得的速度（雷达，或两个距离处的测速仪）。距离 0 表示枪口速度。不使用计算器中的初速。" edited="false" />
+ <constant name="GMP_BcTruing.kIncomplete" value="第 {0} 行：请同时输入距离和数值。" edited="false" />
+ <constant name="GMP_BcTruing.kInsideZero" value="第 {0} 行：距离必须超过归零距离（{1}）。" edited="false" />
+ <constant name="GMP_BcTruing.kIntro" value="求出使计算器的飞行结果与实测相符的 BC。采用计算器当前的步枪、空气和风的设置。数据库中的 BC 不会更改：校准后的 BC 保存在装药中，并标记为已校准。" edited="false" />
+ <constant name="GMP_BcTruing.kKeep" value="保存到装药(_K)" edited="false" />
+ <constant name="GMP_BcTruing.kNoSolution" value="第 {0} 行：从 {1} 到 {2} 没有与此相符的 BC。请检查数值和计算器的输入。" edited="false" />
+ <constant name="GMP_BcTruing.kNotBelow" value="第 {0} 行：下坠必须在瞄准线以下（大于 0 的数值）。" edited="false" />
+ <constant name="GMP_BcTruing.kNotSlower" value="第 {0} 行：速度必须低于较近距离处的速度。" edited="false" />
+ <constant name="GMP_BcTruing.kResult" value="校准后的 {0} BC：{1}" edited="false" />
+ <constant name="GMP_BcTruing.kRms" value="拟合平均偏差：{0}" edited="false" />
+ <constant name="GMP_BcTruing.kSameRange" value="第 {0} 行：该距离已在另一行中。" edited="false" />
+ <constant name="GMP_BcTruing.kShotInvalid" value="计算器的输入无法使用：请检查计算器中的红色字段。" edited="false" />
+ <constant name="GMP_BcTruing.kSpeed" value="速度 ({0})" edited="false" />
+ <constant name="GMP_BcTruing.kSpeeds" value="两个或更多距离处的速度" edited="false" />
+ <constant name="GMP_BcTruing.kTitle" value="校准 BC" edited="false" />
+ <constant name="GMP_BcTruing.kTooFewDrops" value="请输入一个或多个距离处的下坠。" edited="false" />
+ <constant name="GMP_BcTruing.kTooFewSpeeds" value="请输入两个或更多距离处的速度。" edited="false" />
+ <constant name="GMP_BcTruing.kValueName" value="实测值" edited="false" />
  <constant name="GMP_BlackPowder.kBarrelLength" value="枪管长度" edited="false" />
  <constant name="GMP_BlackPowder.kBoreDiameter" value="膛径" edited="false" />
  <constant name="GMP_BlackPowder.kBulletType" value="弹头类型" edited="false" />

@@ -940,6 +940,7 @@
  <constant name="GMP_Field.kDefault_Tip" value="Torna al valore standard" edited="false" />
  <constant name="GMP_Field.kDiameterMismatch" value="Attenzione: Canna ∅ (righe) e Proiettile ∅ differiscono di oltre 0.001 in (0.025 mm). Controllare entrambi i valori." edited="false" />
  <constant name="GMP_Field.kEdit" value="Modifica…" edited="false" />
+ <constant name="GMP_Field.kGjump_Active_Tip" value="Il salto da impulso dell'innesco si somma al volume effettivo del bossolo nel calcolo, quindi quel volume è mostrato in rosso con il salto aggiunto. Il rapporto di carico nel testo dei risultati resta quello della carica; le schede della scala lo mostrano con il salto." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Ask" value="Questa cartuccia non ha un bossolo a pareti dritte. Il salto da impulso dell'innesco è pensato per i bossoli a pareti dritte, ma anche cartucce con spalla poco accentuata come 7.62 x 39, 9.3 x 62 o .35 Whelen possono subirlo. Usarlo comunque per questa carica?" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Tip" value="Sbloccalo per usarlo comunque con questa cartuccia." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Yes" value="Usa comunque" edited="false" />

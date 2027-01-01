@@ -940,6 +940,7 @@
  <constant name="GMP_Field.kDefault_Tip" value="Znova uporabi standardno vrednost" edited="false" />
  <constant name="GMP_Field.kDiameterMismatch" value="Opozorilo: Cev ∅ (žlebovi) in Izstrelek ∅ se razlikujeta za več kot 0.001 in (0.025 mm). Preverite obe vrednosti." edited="false" />
  <constant name="GMP_Field.kEdit" value="Uredi…" edited="false" />
+ <constant name="GMP_Field.kGjump_Active_Tip" value="Skok zaradi impulza netilke se v izračunu prišteje efektivni prostornini tulca, zato je ta prostornina prikazana rdeče s prištetim skokom. Razmerje polnitve v besedilu rezultatov ostane kot naloženo; zavihki lestvice ga prikazujejo s skokom." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Ask" value="Ta naboj nima ravne stene. Skok zaradi impulza netilke je namenjen tulcem z ravno steno, vendar se lahko pojavi tudi pri nabojih s plitvim ramenom, kot so 7.62 x 39, 9.3 x 62 ali .35 Whelen. Ga kljub temu uporabim za to polnjenje?" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Tip" value="Odklenite ga, da ga kljub temu uporabite za ta naboj." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Yes" value="Kljub temu uporabi" edited="false" />

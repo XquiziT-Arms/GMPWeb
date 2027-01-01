@@ -940,6 +940,7 @@
  <constant name="GMP_Field.kDefault_Tip" value="Bruk standardverdien igjen" edited="false" />
  <constant name="GMP_Field.kDiameterMismatch" value="Advarsel: Løp ∅ (felt) og Prosjektil ∅ avviker med mer enn 0.001 in (0.025 mm). Kontroller begge verdiene." edited="false" />
  <constant name="GMP_Field.kEdit" value="Rediger…" edited="false" />
+ <constant name="GMP_Field.kGjump_Active_Tip" value="Primer Impulse Jump legges til det effektive hylsevolumet i beregningen, så det volumet vises i rødt med hoppet lagt til. Ladeforholdet i resultatteksten forblir som ladet; stigefanene viser det med hoppet." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Ask" value="Denne patronen har ikke rette vegger. Primer Impulse Jump er ment for hylser med rette vegger, men patroner med lav skulder som 7.62 x 39, 9.3 x 62 eller .35 Whelen kan også få det. Bruke det likevel for denne ladningen?" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Tip" value="Lås opp for å bruke det for denne patronen likevel." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Yes" value="Bruk likevel" edited="false" />

@@ -940,6 +940,7 @@
  <constant name="GMP_Field.kDefault_Tip" value="Utilizare din nou a valorii standard" edited="false" />
  <constant name="GMP_Field.kDiameterMismatch" value="Avertisment: Țeavă ∅ (canale) și Proiectil ∅ diferă cu mai mult de 0.001 in (0.025 mm). Verificați ambele valori." edited="false" />
  <constant name="GMP_Field.kEdit" value="Editare…" edited="false" />
+ <constant name="GMP_Field.kGjump_Active_Tip" value="Saltul de impuls al capsei se adaugă în calcul la volumul eficace al tubului, de aceea acest volum este afișat cu roșu, cu saltul adăugat. Raportul de încărcare din textul rezultatelor rămâne cel de la încărcare; filele scării îl arată cu saltul." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Ask" value="Acest cartuș nu are pereți drepți. Saltul de impuls al capsei este destinat tuburilor cu pereți drepți, dar îl pot avea și cartușele cu umăr puțin pronunțat, precum 7.62 x 39, 9.3 x 62 sau .35 Whelen. Îl folosiți totuși pentru această încărcătură?" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Tip" value="Deblocați pentru a-l folosi totuși la acest cartuș." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Yes" value="Folosește totuși" edited="false" />

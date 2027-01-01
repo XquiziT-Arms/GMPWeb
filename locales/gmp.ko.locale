@@ -940,6 +940,7 @@
  <constant name="GMP_Field.kDefault_Tip" value="표준 값을 다시 사용" edited="false" />
  <constant name="GMP_Field.kDiameterMismatch" value="경고: 총열 ∅ (강선 홈)과 탄두 ∅의 차이가 0.001 in (0.025 mm)를 넘습니다. 두 값을 모두 확인하십시오." edited="false" />
  <constant name="GMP_Field.kEdit" value="편집…" edited="false" />
+ <constant name="GMP_Field.kGjump_Active_Tip" value="뇌관 충격 점프는 계산에서 유효 탄피 용적에 더해지므로, 그 용적은 점프를 더한 값으로 빨간색으로 표시됩니다. 결과 텍스트의 충전율은 장전한 그대로입니다; 래더 탭은 점프를 포함해 보여 줍니다." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Ask" value="이 탄약은 직벽형이 아닙니다. 뇌관 충격 점프는 직벽형 탄피용이지만, 7.62 x 39, 9.3 x 62, .35 Whelen처럼 어깨가 완만한 탄약에서도 발생할 수 있습니다. 그래도 이 장전에 사용하시겠습니까?" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Tip" value="잠금을 해제하면 이 탄약에도 사용할 수 있습니다." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Yes" value="그래도 사용" edited="false" />

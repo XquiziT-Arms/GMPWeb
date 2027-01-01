@@ -653,7 +653,8 @@ function row(r, pre = "g") {
         oncontextmenu: r.table ? e => { e.preventDefault(); popup(e.clientX, e.clientY, [{ label: info?.addToDb || "Add to DB", run: () => tool.open("addtodb", { table: r.table }) }]); } : null },
         r.text || "Choose…"),
       r.reason && !r.kolbe && el("span", { class: "reason" }, r.reason));   // with Kolbe's model the reason is GMP's hover tip, not a warning
-    case "info": return el("div", { class: "row info-row", title: inspectorOn() ? null : r.info || null, "data-info": r.info || null, "data-ikey": r.id },
+    // GMP 1.1.73: r.warn (InfoRow.IsWarn) = the eff. case volume with a running Primer Impulse Jump added, in red
+    case "info": return el("div", { class: "row info-row" + (r.warn ? " warn" : ""), title: inspectorOn() ? null : r.info || null, "data-info": r.info || null, "data-ikey": r.id },
       // 01 W-9: as a field's label; 01 B-1: a row without an editor (r.tool) is worked out by GMP, its gray label says so
       // to screen readers with GMP's Field_Tone_Derived (InfoRow.ToneHelp)
       el("span", { class: "label", title: inspectorOn() ? r.label : r.info || r.label, "aria-describedby": r.tool ? null : TONE_IDS.Derived }, r.label),
@@ -719,7 +720,8 @@ function unit(text, ruler, key, before, id) {
 
 function field(f, pre) {
   const id = gridId(pre, f.key);   // the input; id-l its label text, id-u the unit, id-t the tip (G-03, G-18: the tip holds the measure state)
-  const cls = ["row", "tone-" + f.tone, f.child && "child", f.muted && "muted", f.flagged && "flagged",
+  // GMP 1.1.73 (FieldViewModel.Warning): a running Primer Impulse Jump's label is red, its tip says why
+  const cls = ["row", "tone-" + (f.warn ? "Danger" : f.tone), f.child && "child", f.muted && "muted", f.flagged && "flagged",
     f.locked && "locked", f.measure && "m-" + f.measure].filter(Boolean).join(" ");
   const label = el("span", { class: "label", title: inspectorOn() ? f.label : f.info || f.label },
     f.hasChildren && el("button", { class: "fold", "aria-label": f.expanded ? T("Meas_Collapse", "Collapse") : T("Meas_Expand", "Expand"),
@@ -758,7 +760,8 @@ function field(f, pre) {
   const mtext = f.measure && T({ Verified: "Field_Measure_TipVerified", Entered: "Field_Measure_TipEntered" }[f.measure] || "Field_Measure_Tip", "");
   const mstate = mtext && !(f.tip || "").includes(mtext) ? mtext : "";
   // 01 B-1: the label's colour in words (GMP's FieldViewModel.ToneHelp): a row that does not apply, else its tone
-  const tone = TONE_IDS[f.muted ? "Muted" : f.tone];
+  // (a warning's red is said by its tip: GMP's ToneHelp is null then)
+  const tone = f.muted ? TONE_IDS.Muted : f.warn ? null : TONE_IDS[f.tone];
   const described = [f.unit && id + "-u", f.tip && id + "-t", mstate && id + "-s", tone].filter(Boolean).join(" ");
   if (described) input.setAttribute("aria-describedby", described);
   if (f.flagged) input.setAttribute("aria-invalid", "true");

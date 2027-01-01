@@ -940,6 +940,7 @@
  <constant name="GMP_Field.kDefault_Tip" value="Znova použiť štandardnú hodnotu" edited="false" />
  <constant name="GMP_Field.kDiameterMismatch" value="Upozornenie: Priemer hlavne ∅ (drážky) a Priemer strely ∅ sa líšia o viac ako 0.001 in (0.025 mm). Skontrolujte obe hodnoty." edited="false" />
  <constant name="GMP_Field.kEdit" value="Upraviť…" edited="false" />
+ <constant name="GMP_Field.kGjump_Active_Tip" value="Skok impulzu zápalky sa vo výpočte pripočítava k efektívnemu objemu nábojnice, preto sa tento objem zobrazuje červenou aj so skokom. Pomer nálože v texte výsledkov zostáva podľa naloženia; záložky rebríčka ho ukazujú so skokom." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Ask" value="Tento náboj nemá priamu stenu. Skok impulzu zápalky je určený pre nábojnice s priamou stenou, ale môže sa vyskytnúť aj pri nábojoch s plytkým osadením, ako 7.62 x 39, 9.3 x 62 alebo .35 Whelen. Napriek tomu ho použiť pre túto náplň?" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Tip" value="Odomknite ho, ak ho chcete napriek tomu použiť pre tento náboj." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Yes" value="Napriek tomu použiť" edited="false" />

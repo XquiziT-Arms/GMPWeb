@@ -940,6 +940,7 @@
  <constant name="GMP_Field.kDefault_Tip" value="Volver al valor estándar" edited="false" />
  <constant name="GMP_Field.kDiameterMismatch" value="Advertencia: Cañón ∅ (estrías) y Proyectil ∅ difieren en más de 0.001 in (0.025 mm). Compruebe ambos valores." edited="false" />
  <constant name="GMP_Field.kEdit" value="Editar…" edited="false" />
+ <constant name="GMP_Field.kGjump_Active_Tip" value="El salto por impulso del pistón se suma al volumen efectivo de la vaina dentro del cálculo, por eso ese volumen se muestra en rojo con el salto sumado. La relación de llenado en el texto de resultados queda como se cargó; las pestañas de la escalera la muestran con el salto." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Ask" value="Este cartucho no es de pared recta. El salto por impulso del pistón está pensado para vainas de pared recta, pero los cartuchos con hombro poco pronunciado como el 7.62 x 39, el 9.3 x 62 o el .35 Whelen también pueden sufrirlo. ¿Usarlo igualmente para esta carga?" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Tip" value="Desbloquéelo para usarlo igualmente con este cartucho." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Yes" value="Usar igualmente" edited="false" />

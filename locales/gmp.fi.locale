@@ -940,6 +940,7 @@
  <constant name="GMP_Field.kDefault_Tip" value="Käytä taas vakioarvoa" edited="false" />
  <constant name="GMP_Field.kDiameterMismatch" value="Varoitus: Piipun ∅ (vaot) ja Luodin ∅ eroavat yli 0.001 in (0.025 mm). Tarkista molemmat arvot." edited="false" />
  <constant name="GMP_Field.kEdit" value="Muokkaa…" edited="false" />
+ <constant name="GMP_Field.kGjump_Active_Tip" value="Sytyttimen impulssihyppy lisätään laskennassa teholliseen hylsyn tilavuuteen, joten tilavuus näytetään punaisena hypyn kanssa. Tulostekstin täyttösuhde pysyy ladatun mukaisena; portaikon välilehdet näyttävät sen hypyn kanssa." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Ask" value="Tämä patruuna ei ole suoraseinäinen. Sytyttimen impulssihyppy on tarkoitettu suoraseinäisille hylsyille, mutta myös loivaolkaiset patruunat, kuten 7.62 x 39, 9.3 x 62 tai .35 Whelen, voivat kärsiä siitä. Käytetäänkö sitä silti tälle lataukselle?" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Tip" value="Avaa lukitus käyttääksesi sitä silti tälle patruunalle." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Yes" value="Käytä silti" edited="false" />

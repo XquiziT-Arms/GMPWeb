@@ -940,6 +940,7 @@
  <constant name="GMP_Field.kDefault_Tip" value="Usar o valor padrão novamente" edited="false" />
  <constant name="GMP_Field.kDiameterMismatch" value="Aviso: Cano ∅ (raias) e Projétil ∅ diferem em mais de 0.001 in (0.025 mm). Verifique os dois valores." edited="false" />
  <constant name="GMP_Field.kEdit" value="Editar…" edited="false" />
+ <constant name="GMP_Field.kGjump_Active_Tip" value="O salto por impulso da espoleta se soma ao volume efetivo do estojo dentro do cálculo, por isso esse volume aparece em vermelho com o salto somado. A razão de carga no texto dos resultados fica como carregada; as abas da escada a mostram com o salto." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Ask" value="Este cartucho não é de parede reta. O salto por impulso da espoleta é destinado a estojos de parede reta, mas cartuchos com ombro pouco pronunciado, como o 7.62 x 39, o 9.3 x 62 ou o .35 Whelen, também podem sofrê-lo. Usá-lo mesmo assim para esta carga?" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Tip" value="Desbloqueie para usá-lo mesmo assim com este cartucho." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Yes" value="Usar mesmo assim" edited="false" />

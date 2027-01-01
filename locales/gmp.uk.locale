@@ -940,6 +940,7 @@
  <constant name="GMP_Field.kDefault_Tip" value="Повернути стандартне значення" edited="false" />
  <constant name="GMP_Field.kDiameterMismatch" value="Попередження: ∅ ствола (по нарізах) і ∅ кулі відрізняються більш ніж на 0.001 in (0.025 mm). Перевірте обидва значення." edited="false" />
  <constant name="GMP_Field.kEdit" value="Редагувати…" edited="false" />
+ <constant name="GMP_Field.kGjump_Active_Tip" value="Стрибок кулі від імпульсу капсуля в розрахунку додається до ефективного об'єму гільзи, тому цей об'єм показано червоним з урахуванням стрибка. Коефіцієнт заповнення в тексті результатів лишається як при спорядженні; вкладки драбинки показують його з урахуванням стрибка." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Ask" value="Цей набій не має прямостінної гільзи. Стрибок кулі від імпульсу капсуля призначений для прямостінних гільз, але він буває й у набоїв із пологим плечем, як-от 7.62 x 39, 9.3 x 62 або .35 Whelen. Усе одно використати його для цього спорядження?" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Tip" value="Розблокуйте, щоб усе одно використати його для цього набою." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Yes" value="Усе одно використати" edited="false" />

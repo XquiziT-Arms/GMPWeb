@@ -940,6 +940,7 @@
  <constant name="GMP_Field.kDefault_Tip" value="Gebruik weer die standaardwaarde" edited="false" />
  <constant name="GMP_Field.kDiameterMismatch" value="Waarskuwing: Loop-∅ (groewe) en Projektiel-∅ verskil met meer as 0.001 in (0.025 mm). Kontroleer albei waardes." edited="false" />
  <constant name="GMP_Field.kEdit" value="Wysig…" edited="false" />
+ <constant name="GMP_Field.kGjump_Active_Tip" value="Die slagdop-impulssprong tel binne die berekening by die effektiewe dopvolume, daarom word daardie volume in rooi met die sprong bygetel gewys. Die ladingsverhouding in die resultate-teks bly soos gelaai; die leer-oortjies wys dit met die sprong." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Ask" value="Hierdie patroon het nie 'n reguitwand-dop nie. Die slagdop-impulssprong is bedoel vir reguitwand-doppe, maar patrone met 'n vlak skouer soos 7.62 x 39, 9.3 x 62 of .35 Whelen kan ook daaronder ly. Gebruik dit tog vir hierdie lading?" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Tip" value="Sluit oop om dit tog vir hierdie patroon te gebruik." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Yes" value="Gebruik tog" edited="false" />

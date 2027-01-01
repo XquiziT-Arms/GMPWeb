@@ -940,6 +940,7 @@
  <constant name="GMP_Field.kDefault_Tip" value="Wieder den Standardwert verwenden" edited="false" />
  <constant name="GMP_Field.kDiameterMismatch" value="Warnung: Lauf-∅ (Züge) und Geschoss-∅ weichen um mehr als 0.001 in (0.025 mm) voneinander ab. Bitte beide Werte prüfen." edited="false" />
  <constant name="GMP_Field.kEdit" value="Bearbeiten…" edited="false" />
+ <constant name="GMP_Field.kGjump_Active_Tip" value="Der Zündhütchen-Impulssprung erhöht in der Berechnung das effektive Hülsenvolumen, deshalb wird dieses Volumen rot mit dem Sprung angezeigt. Das Ladeverhältnis im Ergebnistext bleibt wie geladen; die Leiter-Reiter zeigen es mit dem Sprung." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Ask" value="Diese Patrone hat keine zylindrische Hülse. Der Zündhütchen-Impulssprung ist für zylindrische Hülsen gedacht, kann aber auch bei Patronen mit flacher Schulter wie 7.62 x 39, 9.3 x 62 oder .35 Whelen auftreten. Trotzdem für diese Ladung verwenden?" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Tip" value="Entsperren, um ihn trotzdem für diese Patrone zu verwenden." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Yes" value="Trotzdem verwenden" edited="false" />

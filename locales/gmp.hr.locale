@@ -940,6 +940,7 @@
  <constant name="GMP_Field.kDefault_Tip" value="Ponovno koristi standardnu vrijednost" edited="false" />
  <constant name="GMP_Field.kDiameterMismatch" value="Upozorenje: Cijev ∅ (žlijebovi) i Zrno ∅ razlikuju se za više od 0.001 in (0.025 mm). Provjerite obje vrijednosti." edited="false" />
  <constant name="GMP_Field.kEdit" value="Uredi…" edited="false" />
+ <constant name="GMP_Field.kGjump_Active_Tip" value="Skok impulsa kapisle u izračunu se dodaje efektivnom volumenu čahure, pa se taj volumen prikazuje crveno s dodanim skokom. Omjer punjenja u tekstu rezultata ostaje kao napunjen; kartice ljestvice prikazuju ga sa skokom." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Ask" value="Ovaj metak nema ravnu stijenku. Skok impulsa kapisle namijenjen je čahurama s ravnom stijenkom, ali se može pojaviti i kod metaka s plitkim ramenom, kao što su 7.62 x 39, 9.3 x 62 ili .35 Whelen. Ipak ga koristiti za ovo punjenje?" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Tip" value="Otključajte ga da biste ga ipak koristili za ovaj metak." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Yes" value="Ipak koristi" edited="false" />

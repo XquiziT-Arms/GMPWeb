@@ -940,6 +940,7 @@
  <constant name="GMP_Field.kDefault_Tip" value="Χρήση ξανά της τυπικής τιμής" edited="false" />
  <constant name="GMP_Field.kDiameterMismatch" value="Προειδοποίηση: Κάννη ∅ (αυλακώσεις) και Βλήμα ∅ διαφέρουν περισσότερο από 0.001 in (0.025 mm). Ελέγξτε και τις δύο τιμές." edited="false" />
  <constant name="GMP_Field.kEdit" value="Επεξεργασία…" edited="false" />
+ <constant name="GMP_Field.kGjump_Active_Tip" value="Το Primer Impulse Jump προστίθεται στον ενεργό όγκο κάλυκα μέσα στον υπολογισμό, γι' αυτό ο όγκος αυτός εμφανίζεται με κόκκινο μαζί με το άλμα. Ο λόγος πλήρωσης στο κείμενο των αποτελεσμάτων μένει όπως φορτώθηκε; οι καρτέλες της κλίμακας τον δείχνουν με το άλμα." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Ask" value="Αυτό το φυσίγγιο δεν έχει ευθύ τοίχωμα. Το Primer Impulse Jump προορίζεται για κάλυκες με ευθύ τοίχωμα, αλλά μπορεί να εμφανιστεί και σε φυσίγγια με ρηχό ώμο, όπως τα 7.62 x 39, 9.3 x 62 ή .35 Whelen. Να χρησιμοποιηθεί παρ' όλα αυτά για αυτή τη γόμωση?" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Tip" value="Ξεκλειδώστε το για να το χρησιμοποιήσετε παρ' όλα αυτά σε αυτό το φυσίγγιο." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Yes" value="Χρήση παρ' όλα αυτά" edited="false" />

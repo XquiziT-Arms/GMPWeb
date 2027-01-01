@@ -940,6 +940,7 @@
  <constant name="GMP_Field.kDefault_Tip" value="標準値に戻す" edited="false" />
  <constant name="GMP_Field.kDiameterMismatch" value="警告: バレル ∅ (グルーブ) と弾頭 ∅ の差が 0.001 in (0.025 mm) を超えています。両方の値を確認してください。" edited="false" />
  <constant name="GMP_Field.kEdit" value="編集…" edited="false" />
+ <constant name="GMP_Field.kGjump_Active_Tip" value="プライマーインパルスジャンプは計算内で有効ケース容積に加算されるため、その容積はジャンプを加えた値で赤く表示されます。結果テキストの装填率は装填時のままです; ラダーのタブはジャンプを含めて表示します。" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Ask" value="このカートリッジはストレートウォールではありません。プライマーインパルスジャンプはストレートウォールのケース向けですが、7.62 x 39、9.3 x 62、.35 Whelen のようにショルダーの浅いカートリッジでも起こることがあります。それでもこのロードで使用しますか？" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Tip" value="ロックを解除すると、このカートリッジでも使用できます。" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Yes" value="それでも使用" edited="false" />

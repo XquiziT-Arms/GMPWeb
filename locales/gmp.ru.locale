@@ -940,6 +940,7 @@
  <constant name="GMP_Field.kDefault_Tip" value="Вернуть стандартное значение" edited="false" />
  <constant name="GMP_Field.kDiameterMismatch" value="Предупреждение: ∅ ствола (по нарезам) и ∅ пули различаются более чем на 0.001 in (0.025 mm). Проверьте оба значения." edited="false" />
  <constant name="GMP_Field.kEdit" value="Правка…" edited="false" />
+ <constant name="GMP_Field.kGjump_Active_Tip" value="Скачок пули от импульса капсюля в расчёте добавляется к эффективному объёму гильзы, поэтому этот объём показан красным с учётом скачка. Коэффициент заполнения в тексте результатов остаётся как при снаряжении; вкладки лесенки показывают его с учётом скачка." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Ask" value="У этого патрона гильза не прямостенная. Скачок пули от импульса капсюля предназначен для прямостенных гильз, но он бывает и у патронов с пологим плечом, таких как 7.62 x 39, 9.3 x 62 или .35 Whelen. Всё равно использовать его для этого снаряжения?" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Tip" value="Разблокируйте, чтобы всё равно использовать его для этого патрона." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Yes" value="Всё равно использовать" edited="false" />

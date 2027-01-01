@@ -940,6 +940,7 @@
  <constant name="GMP_Field.kDefault_Tip" value="Przywróć wartość standardową" edited="false" />
  <constant name="GMP_Field.kDiameterMismatch" value="Ostrzeżenie: Lufa ∅ (bruzdy) i Pocisk ∅ różnią się o więcej niż 0.001 in (0.025 mm). Sprawdź obie wartości." edited="false" />
  <constant name="GMP_Field.kEdit" value="Edytuj…" edited="false" />
+ <constant name="GMP_Field.kGjump_Active_Tip" value="Skok pocisku od impulsu spłonki w obliczeniach zwiększa efektywną objętość łuski, dlatego ta objętość jest pokazana na czerwono z doliczonym skokiem. Współczynnik wypełnienia w tekście wyników pozostaje jak po załadowaniu; karty drabinki pokazują go ze skokiem." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Ask" value="Ten nabój nie ma łuski o prostych ściankach. Skok pocisku od impulsu spłonki jest przeznaczony dla łusek o prostych ściankach, ale może wystąpić także w nabojach z płytkim ramieniem, jak 7.62 x 39, 9.3 x 62 lub .35 Whelen. Mimo to użyć go dla tego ładunku?" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Tip" value="Odblokuj, aby mimo to użyć go dla tego naboju." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Yes" value="Użyj mimo to" edited="false" />

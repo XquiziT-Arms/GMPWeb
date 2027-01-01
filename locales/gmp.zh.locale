@@ -940,6 +940,7 @@
  <constant name="GMP_Field.kDefault_Tip" value="重新使用标准值" edited="false" />
  <constant name="GMP_Field.kDiameterMismatch" value="警告：枪管 ∅（阴线）与弹头 ∅ 相差超过 0.001 in (0.025 mm)。请检查这两个值。" edited="false" />
  <constant name="GMP_Field.kEdit" value="编辑…" edited="false" />
+ <constant name="GMP_Field.kGjump_Active_Tip" value="底火冲量跳跃在计算中会加到有效弹壳容积上，因此该容积以红色显示，并已加上跳跃。结果文本中的装填比保持装填时的值; 梯度标签页显示含跳跃的值。" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Ask" value="此枪弹不是直壁枪弹。底火冲量跳跃适用于直壁弹壳，但肩部平缓的枪弹（如 7.62 x 39、9.3 x 62 或 .35 Whelen）也可能出现这种情况。仍要用于此装药吗？" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Tip" value="解锁后即可仍用于此枪弹。" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Yes" value="仍然使用" edited="false" />

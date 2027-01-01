@@ -940,6 +940,7 @@
  <constant name="GMP_Field.kDefault_Tip" value="Använd standardvärdet igen" edited="false" />
  <constant name="GMP_Field.kDiameterMismatch" value="Varning: Pipa ∅ (räfflebotten) och Projektil ∅ skiljer sig med mer än 0.001 in (0.025 mm). Kontrollera båda värdena." edited="false" />
  <constant name="GMP_Field.kEdit" value="Redigera…" edited="false" />
+ <constant name="GMP_Field.kGjump_Active_Tip" value="Tändhattens impulshopp läggs till den effektiva hylsvolymen i beräkningen, så den volymen visas i rött med hoppet tillagt. Laddningsförhållandet i resultattexten förblir som laddat; stegflikarna visar det med hoppet." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Ask" value="Den här patronen har ingen rak hylsa. Tändhattens impulshopp är avsett för raka hylsor, men patroner med flack skuldra som 7.62 x 39, 9.3 x 62 eller .35 Whelen kan också drabbas. Använda det ändå för den här laddningen?" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Tip" value="Lås upp för att använda det för den här patronen ändå." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Yes" value="Använd ändå" edited="false" />

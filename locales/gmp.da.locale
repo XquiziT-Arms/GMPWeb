@@ -940,6 +940,7 @@
  <constant name="GMP_Field.kDefault_Tip" value="Brug standardværdien igen" edited="false" />
  <constant name="GMP_Field.kDiameterMismatch" value="Advarsel: Løb ∅ (træk) og Projektil ∅ afviger mere end 0.001 in (0.025 mm) fra hinanden. Kontroller begge værdier." edited="false" />
  <constant name="GMP_Field.kEdit" value="Rediger…" edited="false" />
+ <constant name="GMP_Field.kGjump_Active_Tip" value="Fænghættens impulsspring lægges til det effektive hylstervolumen i beregningen, så det volumen vises med rødt med springet lagt til. Fyldningsgraden i resultatteksten forbliver som ladet; stigefanerne viser den med springet." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Ask" value="Denne patron har ikke lige vægge. Fænghættens impulsspring er beregnet til patroner med lige vægge, men patroner med lav skulder som 7.62 x 39, 9.3 x 62 eller .35 Whelen kan også blive ramt af det. Brug det alligevel til denne ladning?" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Tip" value="Lås op for at bruge det til denne patron alligevel." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Yes" value="Brug alligevel" edited="false" />

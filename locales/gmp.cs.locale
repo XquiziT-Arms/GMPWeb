@@ -940,6 +940,7 @@
  <constant name="GMP_Field.kDefault_Tip" value="Znovu použít standardní hodnotu" edited="false" />
  <constant name="GMP_Field.kDiameterMismatch" value="Upozornění: Hlaveň ∅ (drážky) a Projektil ∅ se liší o více než 0.001 in (0.025 mm). Zkontrolujte obě hodnoty." edited="false" />
  <constant name="GMP_Field.kEdit" value="Upravit…" edited="false" />
+ <constant name="GMP_Field.kGjump_Active_Tip" value="Skok střely impulsem zápalky se ve výpočtu přičítá k účinnému objemu nábojnice, proto se tento objem zobrazuje červeně i se skokem. Poměr náplně v textu výsledků zůstává podle naložení; záložky žebříčku ho ukazují se skokem." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Ask" value="Tento náboj nemá válcovou nábojnici. Skok střely impulsem zápalky je určen pro válcové nábojnice, ale může se vyskytnout i u nábojů s mělkým osazením, jako 7.62 x 39, 9.3 x 62 nebo .35 Whelen. Přesto jej pro tuto náplň použít?" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Tip" value="Odemkněte jej, chcete-li ho přesto použít pro tento náboj." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Yes" value="Přesto použít" edited="false" />

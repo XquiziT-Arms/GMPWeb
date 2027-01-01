@@ -940,6 +940,7 @@
  <constant name="GMP_Field.kDefault_Tip" value="A szabványos érték újbóli használata" edited="false" />
  <constant name="GMP_Field.kDiameterMismatch" value="Figyelmeztetés: a Cső ∅ (huzagmélyedések) és a Lövedék ∅ több mint 0.001 in (0.025 mm) eltérést mutat. Ellenőrizze mindkét értéket." edited="false" />
  <constant name="GMP_Field.kEdit" value="Szerkesztés…" edited="false" />
+ <constant name="GMP_Field.kGjump_Active_Tip" value="A gyújtósapka-impulzusugrás a számításban hozzáadódik a hatásos hüvelytérfogathoz, ezért ez a térfogat pirossal, az ugrással együtt látszik. Az eredményszöveg töltési aránya a töltött állapot szerint marad; a létra fülei az ugrással mutatják." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Ask" value="Ez a lőszer nem egyenes falú. A gyújtósapka-impulzusugrás egyenes falú hüvelyekhez készült, de lapos vállú lőszereknél, például 7.62 x 39, 9.3 x 62 vagy .35 Whelen esetén is előfordulhat. Mégis használja ennél a töltetnél?" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Tip" value="Oldja fel, ha mégis használni szeretné ennél a lőszernél." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Yes" value="Használat mégis" edited="false" />

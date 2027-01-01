@@ -940,6 +940,7 @@
  <constant name="GMP_Field.kDefault_Tip" value="Weer de standaardwaarde gebruiken" edited="false" />
  <constant name="GMP_Field.kDiameterMismatch" value="Waarschuwing: Loop-∅ (groeven) en Kogel-∅ verschillen meer dan 0.001 in (0.025 mm). Controleer beide waarden." edited="false" />
  <constant name="GMP_Field.kEdit" value="Bewerken…" edited="false" />
+ <constant name="GMP_Field.kGjump_Active_Tip" value="De slaghoedje-impulssprong telt in de berekening op bij het effectieve hulsvolume, daarom wordt dat volume rood getoond met de sprong erbij. De laadratio in de resultatentekst blijft zoals geladen; de laddertabbladen tonen die met de sprong." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Ask" value="Deze patroon heeft geen rechtwandige huls. De slaghoedje-impulssprong is bedoeld voor rechtwandige hulzen, maar ook patronen met een vlakke schouder zoals 7.62 x 39, 9.3 x 62 of .35 Whelen kunnen er last van hebben. Toch gebruiken voor deze lading?" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Tip" value="Ontgrendel om hem toch voor deze patroon te gebruiken." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Yes" value="Toch gebruiken" edited="false" />

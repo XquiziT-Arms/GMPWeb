@@ -940,6 +940,7 @@
  <constant name="GMP_Field.kDefault_Tip" value="Revenir à la valeur standard" edited="false" />
  <constant name="GMP_Field.kDiameterMismatch" value="Avertissement : Canon ∅ (rayures) et Projectile ∅ diffèrent de plus de 0.001 in (0.025 mm). Vérifiez les deux valeurs." edited="false" />
  <constant name="GMP_Field.kEdit" value="Modifier…" edited="false" />
+ <constant name="GMP_Field.kGjump_Active_Tip" value="Le saut par impulsion de l'amorce s'ajoute au volume effectif de l'étui dans le calcul, ce volume est donc affiché en rouge avec le saut ajouté. Le rapport de chargement dans le texte des résultats reste tel que chargé ; les onglets de l'échelle l'affichent avec le saut." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Ask" value="Cette cartouche n'a pas un étui droit. Le saut par impulsion de l'amorce est prévu pour les étuis droits, mais les cartouches à épaulement peu marqué comme la 7.62 x 39, la 9.3 x 62 ou la .35 Whelen peuvent aussi le subir. L'utiliser quand même pour ce chargement ?" edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Tip" value="Déverrouillez-le pour l'utiliser quand même avec cette cartouche." edited="false" />
  <constant name="GMP_Field.kGjump_AnyCase_Yes" value="Utiliser quand même" edited="false" />

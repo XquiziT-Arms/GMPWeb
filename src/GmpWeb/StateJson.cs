@@ -76,7 +76,10 @@ public static class StateJson
                     spans = l.Spans.Select(sp => new { text = sp.Text, size = sp.Size, bold = sp.Bold, italic = sp.Italic, underline = sp.Underline, highlight = sp.Highlight }),
                 }),
                 // GMP's big line above the lists: peak pressure and muzzle velocity of the shown run
-                headline = vm.Headline.Select(r => new { label = r.Label, value = r.Value, kind = r.Kind.ToString() }),
+                // (GMP 1.1.77: each with its ruler, unit as in summary below)
+                headline = vm.Headline.Select(r => new { label = r.Label, value = r.Value, kind = r.Kind.ToString(), unit = r.Unit?.ToString() }),
+                // GMP 1.1.77: an exported picture shows the big line too when the lists leave its values out (the default lists do)
+                headlineInPicture = vm.HeadlineInPicture,
                 // unit: the result quantity a click on the value or its ruler cycles (GMP's SummaryList ChangeUnit)
                 summary = vm.Summary.Select(r => new { label = r.Label, value = r.Value, kind = r.Kind.ToString(), column = r.Column, unit = r.Unit?.ToString() }),
                 messages = vm.Messages,

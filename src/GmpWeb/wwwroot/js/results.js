@@ -163,6 +163,9 @@
         band = $("rhead").cloneNode(true);
         const img = band.querySelector("img");
         band.removeAttribute("id"); band.style.width = `${W - 16}px`;
+        // GMP 1.1.77: the picture has the big line only when the lists leave its values out, and never its rulers
+        if (!s.results.headlineInPicture) band.querySelectorAll(".big").forEach(b => b.remove());
+        band.querySelectorAll(".big .ruler").forEach(b => b.remove());
         host.append(band);
         // the propellant picture beside the summary, sized like the page's place() (ChartBesidePanel) at this width
         if (img) {

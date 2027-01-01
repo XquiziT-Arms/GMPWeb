@@ -826,9 +826,13 @@ function results(r) {
         style: sp.size ? `font-size:${100 + sp.size * 15}%` : null }, sp.text))))
     : [el("div", { class: "title" }, r.title), ...[r.line1, r.line2].map(line => el("div", {}, line.map(p =>
       el("span", { class: "part" }, p.label ? `${p.label}: ` : "", el("i", {}, p.value), p.tail)))), el("hr")]),
-    // GMP's big line: peak pressure and muzzle velocity, in the quantity's color
+    // GMP's big line: peak pressure and muzzle velocity, in the quantity's color. GMP 1.1.77: each value has its ruler,
+    // shown while the mouse is over it (its place kept, so the line doesn't move); value + ruler are one target, as in the summary
     r.headline?.length ? el("div", { class: "big" }, r.headline.map(x =>
-      el("span", { class: "k-" + x.kind }, `${x.label}: `, el("b", {}, x.value)))) : null].filter(Boolean));
+      el("span", { class: "k-" + x.kind }, `${x.label}: `, x.unit
+        ? el("button", { type: "button", class: "uval", title: T("Field_ChangeUnit", "Change unit"), "data-key": "head:" + x.label,
+            onclick: () => change("units", { key: "cycle:" + x.unit }) }, el("b", {}, x.value), el("i", { class: "ruler", "aria-hidden": "true" }, "⇄"))
+        : el("b", {}, x.value)))) : null].filter(Boolean));
 
   // GMP 1.1.22's SummaryList: a row with a changeable unit is one target, the value and its ruler (shown while the
   // mouse is over the row): a hand, a tint, and a click cycles that result quantity's unit (ChangeResultUnit, as the

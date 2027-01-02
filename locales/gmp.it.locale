@@ -1624,6 +1624,8 @@
  <constant name="GMP_Rd.kDown" value="Giù" edited="false" />
  <constant name="GMP_Rd.kDrawing" value="Disegno della cartuccia" edited="false" />
  <constant name="GMP_Rd.kDuplicate" value="Duplica" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPage" value="Inizia ogni scheda su una nuova pagina" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPageTip" value="Quando si stampa o si salva in PDF, ogni scheda contrassegnata dopo la prima inizia su una nuova pagina. Il report sullo schermo non cambia." edited="false" />
  <constant name="GMP_Rd.kFailed" value="Impossibile modificare {0}: {1}" edited="false" />
  <constant name="GMP_Rd.kFileName" value="Nome del file" edited="false" />
  <constant name="GMP_Rd.kFilePath" value="Percorso del file" edited="false" />

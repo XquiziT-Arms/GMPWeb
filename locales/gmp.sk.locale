@@ -1624,6 +1624,8 @@
  <constant name="GMP_Rd.kDown" value="Nadol" edited="false" />
  <constant name="GMP_Rd.kDrawing" value="Výkres náboja" edited="false" />
  <constant name="GMP_Rd.kDuplicate" value="Duplikovať" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPage" value="Každú kartu začať na novej strane" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPageTip" value="Pri tlači alebo uložení do PDF sa každá označená karta po prvej začne na novej strane. Správa na obrazovke sa nezmení." edited="false" />
  <constant name="GMP_Rd.kFailed" value="{0} sa nepodarilo zmeniť: {1}" edited="false" />
  <constant name="GMP_Rd.kFileName" value="Názov súboru" edited="false" />
  <constant name="GMP_Rd.kFilePath" value="Cesta k súboru" edited="false" />

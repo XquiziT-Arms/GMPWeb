@@ -1624,6 +1624,8 @@
  <constant name="GMP_Rd.kDown" value="Ned" edited="false" />
  <constant name="GMP_Rd.kDrawing" value="Patronritning" edited="false" />
  <constant name="GMP_Rd.kDuplicate" value="Duplicera" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPage" value="Börja varje flik på en ny sida" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPageTip" value="Vid utskrift eller när den sparas som PDF börjar varje markerad flik efter den första på en ny sida. Rapporten på skärmen ändras inte." edited="false" />
  <constant name="GMP_Rd.kFailed" value="Kunde inte ändra {0}: {1}" edited="false" />
  <constant name="GMP_Rd.kFileName" value="Filnamn" edited="false" />
  <constant name="GMP_Rd.kFilePath" value="Filsökväg" edited="false" />

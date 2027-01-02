@@ -1624,6 +1624,8 @@
  <constant name="GMP_Rd.kDown" value="Af" edited="false" />
  <constant name="GMP_Rd.kDrawing" value="Patroontekening" edited="false" />
  <constant name="GMP_Rd.kDuplicate" value="Dupliseer" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPage" value="Begin elke oortjie op 'n nuwe bladsy" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPageTip" value="Wanneer dit gedruk of as PDF gestoor word, begin elke gemerkte oortjie na die eerste een op 'n nuwe bladsy. Die verslag op die skerm verander nie." edited="false" />
  <constant name="GMP_Rd.kFailed" value="Kon nie {0} verander nie: {1}" edited="false" />
  <constant name="GMP_Rd.kFileName" value="Lêernaam" edited="false" />
  <constant name="GMP_Rd.kFilePath" value="Lêerpad" edited="false" />

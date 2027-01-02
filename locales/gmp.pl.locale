@@ -1624,6 +1624,8 @@
  <constant name="GMP_Rd.kDown" value="Do dołu" edited="false" />
  <constant name="GMP_Rd.kDrawing" value="Rysunek naboju" edited="false" />
  <constant name="GMP_Rd.kDuplicate" value="Duplikuj" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPage" value="Zacznij każdą zakładkę na nowej stronie" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPageTip" value="Przy drukowaniu lub zapisie do PDF każda oznaczona zakładka po pierwszej zaczyna się na nowej stronie. Raport na ekranie się nie zmienia." edited="false" />
  <constant name="GMP_Rd.kFailed" value="Nie można zmienić {0}: {1}" edited="false" />
  <constant name="GMP_Rd.kFileName" value="Nazwa pliku" edited="false" />
  <constant name="GMP_Rd.kFilePath" value="Ścieżka pliku" edited="false" />

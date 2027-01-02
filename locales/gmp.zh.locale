@@ -1624,6 +1624,8 @@
  <constant name="GMP_Rd.kDown" value="下移" edited="false" />
  <constant name="GMP_Rd.kDrawing" value="枪弹图纸" edited="false" />
  <constant name="GMP_Rd.kDuplicate" value="复制" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPage" value="每个标签页从新页面开始" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPageTip" value="打印或保存为 PDF 时，第一个之后的每个已标记标签页都从新的一页开始。屏幕上的报告不变。" edited="false" />
  <constant name="GMP_Rd.kFailed" value="无法更改 {0}: {1}" edited="false" />
  <constant name="GMP_Rd.kFileName" value="文件名" edited="false" />
  <constant name="GMP_Rd.kFilePath" value="文件路径" edited="false" />

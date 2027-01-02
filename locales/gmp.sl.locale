@@ -1624,6 +1624,8 @@
  <constant name="GMP_Rd.kDown" value="Navzdol" edited="false" />
  <constant name="GMP_Rd.kDrawing" value="Risba naboja" edited="false" />
  <constant name="GMP_Rd.kDuplicate" value="Podvoji" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPage" value="Vsak zavihek začni na novi strani" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPageTip" value="Pri tiskanju ali shranjevanju v PDF se vsak označen zavihek za prvim začne na novi strani. Poročilo na zaslonu se ne spremeni." edited="false" />
  <constant name="GMP_Rd.kFailed" value="Elementa {0} ni bilo mogoče spremeniti: {1}" edited="false" />
  <constant name="GMP_Rd.kFileName" value="Ime datoteke" edited="false" />
  <constant name="GMP_Rd.kFilePath" value="Pot datoteke" edited="false" />

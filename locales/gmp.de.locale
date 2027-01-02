@@ -1624,6 +1624,8 @@
  <constant name="GMP_Rd.kDown" value="Nach unten" edited="false" />
  <constant name="GMP_Rd.kDrawing" value="Patronenzeichnung" edited="false" />
  <constant name="GMP_Rd.kDuplicate" value="Duplizieren" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPage" value="Jeden Tab auf neuer Seite beginnen" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPageTip" value="Beim Drucken oder Speichern als PDF beginnt jeder markierte Tab nach dem ersten auf einer neuen Seite. Der Report auf dem Bildschirm ändert sich nicht." edited="false" />
  <constant name="GMP_Rd.kFailed" value="{0} konnte nicht geändert werden: {1}" edited="false" />
  <constant name="GMP_Rd.kFileName" value="Dateiname" edited="false" />
  <constant name="GMP_Rd.kFilePath" value="Dateipfad" edited="false" />

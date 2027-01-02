@@ -1624,6 +1624,8 @@
  <constant name="GMP_Rd.kDown" value="Dolje" edited="false" />
  <constant name="GMP_Rd.kDrawing" value="Crtež metka" edited="false" />
  <constant name="GMP_Rd.kDuplicate" value="Dupliciraj" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPage" value="Svaku karticu počni na novoj stranici" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPageTip" value="Pri ispisu ili spremanju u PDF svaka označena kartica nakon prve počinje na novoj stranici. Izvješće na zaslonu se ne mijenja." edited="false" />
  <constant name="GMP_Rd.kFailed" value="Nije bilo moguće promijeniti {0}: {1}" edited="false" />
  <constant name="GMP_Rd.kFileName" value="Naziv datoteke" edited="false" />
  <constant name="GMP_Rd.kFilePath" value="Putanja datoteke" edited="false" />

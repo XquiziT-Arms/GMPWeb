@@ -1624,6 +1624,8 @@
  <constant name="GMP_Rd.kDown" value="Κάτω" edited="false" />
  <constant name="GMP_Rd.kDrawing" value="Σχέδιο φυσιγγίου" edited="false" />
  <constant name="GMP_Rd.kDuplicate" value="Διπλότυπο" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPage" value="Έναρξη κάθε καρτέλας σε νέα σελίδα" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPageTip" value="Κατά την εκτύπωση ή την αποθήκευση ως PDF, κάθε σημειωμένη καρτέλα μετά την πρώτη ξεκινά σε νέα σελίδα. Η αναφορά στην οθόνη δεν αλλάζει." edited="false" />
  <constant name="GMP_Rd.kFailed" value="Δεν ήταν δυνατή η αλλαγή του {0}: {1}" edited="false" />
  <constant name="GMP_Rd.kFileName" value="Όνομα αρχείου" edited="false" />
  <constant name="GMP_Rd.kFilePath" value="Διαδρομή αρχείου" edited="false" />

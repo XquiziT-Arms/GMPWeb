@@ -1624,6 +1624,8 @@
  <constant name="GMP_Rd.kDown" value="Dolů" edited="false" />
  <constant name="GMP_Rd.kDrawing" value="Nákres náboje" edited="false" />
  <constant name="GMP_Rd.kDuplicate" value="Duplikovat" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPage" value="Každý panel začít na nové stránce" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPageTip" value="Při tisku nebo uložení do PDF začne každý označený panel po prvním na nové stránce. Zpráva na obrazovce se nezmění." edited="false" />
  <constant name="GMP_Rd.kFailed" value="Nelze změnit {0}: {1}" edited="false" />
  <constant name="GMP_Rd.kFileName" value="Název souboru" edited="false" />
  <constant name="GMP_Rd.kFilePath" value="Cesta k souboru" edited="false" />

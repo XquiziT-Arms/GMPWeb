@@ -1624,6 +1624,8 @@
  <constant name="GMP_Rd.kDown" value="Ned" edited="false" />
  <constant name="GMP_Rd.kDrawing" value="Patrontegning" edited="false" />
  <constant name="GMP_Rd.kDuplicate" value="Dupliser" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPage" value="Start hver fane på en ny side" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPageTip" value="Ved utskrift eller lagring som PDF starter hver merkede fane etter den første på en ny side. Rapporten på skjermen endres ikke." edited="false" />
  <constant name="GMP_Rd.kFailed" value="Kunne ikke endre {0}: {1}" edited="false" />
  <constant name="GMP_Rd.kFileName" value="Filnavn" edited="false" />
  <constant name="GMP_Rd.kFilePath" value="Filsti" edited="false" />

@@ -1624,6 +1624,8 @@
  <constant name="GMP_Rd.kDown" value="Descendre" edited="false" />
  <constant name="GMP_Rd.kDrawing" value="Dessin de la cartouche" edited="false" />
  <constant name="GMP_Rd.kDuplicate" value="Dupliquer" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPage" value="Commencer chaque onglet sur une nouvelle page" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPageTip" value="À l'impression ou en PDF, chaque onglet marqué après le premier commence sur une nouvelle page. Le rapport à l'écran ne change pas." edited="false" />
  <constant name="GMP_Rd.kFailed" value="Impossible de modifier {0} : {1}" edited="false" />
  <constant name="GMP_Rd.kFileName" value="Nom du fichier" edited="false" />
  <constant name="GMP_Rd.kFilePath" value="Chemin du fichier" edited="false" />

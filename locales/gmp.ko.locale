@@ -1624,6 +1624,8 @@
  <constant name="GMP_Rd.kDown" value="아래로" edited="false" />
  <constant name="GMP_Rd.kDrawing" value="탄약 도면" edited="false" />
  <constant name="GMP_Rd.kDuplicate" value="복제" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPage" value="각 탭을 새 페이지에서 시작" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPageTip" value="인쇄하거나 PDF로 저장할 때 첫 번째 다음의 지정한 탭은 각각 새 페이지에서 시작됩니다. 화면의 보고서는 바뀌지 않습니다." edited="false" />
  <constant name="GMP_Rd.kFailed" value="{0}을(를) 변경할 수 없습니다: {1}" edited="false" />
  <constant name="GMP_Rd.kFileName" value="파일 이름" edited="false" />
  <constant name="GMP_Rd.kFilePath" value="파일 경로" edited="false" />

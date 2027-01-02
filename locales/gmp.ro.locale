@@ -1624,6 +1624,8 @@
  <constant name="GMP_Rd.kDown" value="Jos" edited="false" />
  <constant name="GMP_Rd.kDrawing" value="Desenul cartușului" edited="false" />
  <constant name="GMP_Rd.kDuplicate" value="Duplicare" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPage" value="Începe fiecare filă pe o pagină nouă" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPageTip" value="La tipărire sau la salvarea ca PDF, fiecare filă marcată după prima începe pe o pagină nouă. Raportul de pe ecran nu se schimbă." edited="false" />
  <constant name="GMP_Rd.kFailed" value="{0} nu a putut fi modificat: {1}" edited="false" />
  <constant name="GMP_Rd.kFileName" value="Nume fișier" edited="false" />
  <constant name="GMP_Rd.kFilePath" value="Calea fișierului" edited="false" />

@@ -1624,6 +1624,8 @@
  <constant name="GMP_Rd.kDown" value="Omlaag" edited="false" />
  <constant name="GMP_Rd.kDrawing" value="Patroontekening" edited="false" />
  <constant name="GMP_Rd.kDuplicate" value="Dupliceren" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPage" value="Elk tabblad op een nieuwe pagina beginnen" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPageTip" value="Bij afdrukken of opslaan als pdf begint elk gemarkeerd tabblad na het eerste op een nieuwe pagina. Het rapport op het scherm verandert niet." edited="false" />
  <constant name="GMP_Rd.kFailed" value="{0} kon niet worden gewijzigd: {1}" edited="false" />
  <constant name="GMP_Rd.kFileName" value="Bestandsnaam" edited="false" />
  <constant name="GMP_Rd.kFilePath" value="Bestandspad" edited="false" />

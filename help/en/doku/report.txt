@@ -28,6 +28,7 @@ A design says which sections the standard report has, what their headings are, h
   * The Report Designer is opened from the report window.
   * Tick "Start on a new page" on a section to start it on a new page when the report is printed or saved as a PDF. The report on screen does not change.
   * The same tick is there for a single value: select it in the section's list and tick "Start on a new page". The values before it end that page and the rest of the section carries on from the top of the next one. The list shows the value with "· Start on a new page" after it.
+  * The value "Tabs marked Show in report" has one more tick, "Start each tab on a new page": in print and PDF every tab after the first then begins on its own page.
   * A printed page never ends right after a heading. The heading goes over to the next page with at least the first two lines under it.
 
 ===== Pages =====

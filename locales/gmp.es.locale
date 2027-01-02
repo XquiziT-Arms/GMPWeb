@@ -1624,6 +1624,8 @@
  <constant name="GMP_Rd.kDown" value="Abajo" edited="false" />
  <constant name="GMP_Rd.kDrawing" value="Dibujo del cartucho" edited="false" />
  <constant name="GMP_Rd.kDuplicate" value="Duplicar" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPage" value="Empezar cada pestaña en una página nueva" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPageTip" value="Al imprimir o guardar como PDF, cada pestaña marcada después de la primera empieza en una página nueva. El informe en pantalla no cambia." edited="false" />
  <constant name="GMP_Rd.kFailed" value="No se pudo cambiar {0}: {1}" edited="false" />
  <constant name="GMP_Rd.kFileName" value="Nombre de archivo" edited="false" />
  <constant name="GMP_Rd.kFilePath" value="Ruta del archivo" edited="false" />

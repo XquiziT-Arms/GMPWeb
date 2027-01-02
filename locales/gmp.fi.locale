@@ -1624,6 +1624,8 @@
  <constant name="GMP_Rd.kDown" value="Alas" edited="false" />
  <constant name="GMP_Rd.kDrawing" value="Patruunapiirros" edited="false" />
  <constant name="GMP_Rd.kDuplicate" value="Monista" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPage" value="Aloita jokainen välilehti uudelta sivulta" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPageTip" value="Tulostettaessa tai PDF-tiedostoksi tallennettaessa jokainen merkitty välilehti ensimmäisen jälkeen alkaa uudelta sivulta. Näytön raportti ei muutu." edited="false" />
  <constant name="GMP_Rd.kFailed" value="Kohdetta {0} ei voitu muuttaa: {1}" edited="false" />
  <constant name="GMP_Rd.kFileName" value="Tiedostonimi" edited="false" />
  <constant name="GMP_Rd.kFilePath" value="Tiedostopolku" edited="false" />

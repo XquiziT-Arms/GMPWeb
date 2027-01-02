@@ -1624,6 +1624,8 @@
  <constant name="GMP_Rd.kDown" value="Вниз" edited="false" />
  <constant name="GMP_Rd.kDrawing" value="Чертёж патрона" edited="false" />
  <constant name="GMP_Rd.kDuplicate" value="Дублировать" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPage" value="Начинать каждую вкладку с новой страницы" edited="false" />
+ <constant name="GMP_Rd.kEachTabNewPageTip" value="При печати или сохранении в PDF каждая отмеченная вкладка после первой начинается с новой страницы. Отчёт на экране не меняется." edited="false" />
  <constant name="GMP_Rd.kFailed" value="Не удалось изменить {0}: {1}" edited="false" />
  <constant name="GMP_Rd.kFileName" value="Имя файла" edited="false" />
  <constant name="GMP_Rd.kFilePath" value="Путь к файлу" edited="false" />

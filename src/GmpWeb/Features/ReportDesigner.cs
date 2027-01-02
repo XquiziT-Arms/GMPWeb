@@ -121,6 +121,9 @@ public sealed class ReportDesignerTool : ITool
                 else mid.Add(ToolRow.Input("decimals", S("Rd_Decimals"), item.Decimals, error: item.DecimalsInvalid ? S("Rd_Decimals") : null, readOnly: ro || !item.HasDecimals, maxLength: 1));   // GMP's DecimalsBox MaxLength 1
                 // GMP 1.1.78's ItemNewPageBox: a new printed (PDF) page starts at this item
                 mid.Add(ToolRow.Check("itemNewPage", S("Rd_NewPage"), item.NewPage, readOnly: ro, tip: S("Rd_ItemNewPageTip")));
+                // GMP 1.1.80's EachTabNewPageBox: under the item's tick, only for the marked tabs
+                if (item.IsMarkedTabs)
+                    mid.Add(ToolRow.Check("eachTabNewPage", S("Rd_EachTabNewPage"), item.EachTabNewPage, readOnly: ro, tip: S("Rd_EachTabNewPageTip")));
             }
             mid.Add(ToolRow.Button(S("Rd_Up"), ro || ii < 1 ? "" : "item-up", "ib:ib"));
             mid.Add(ToolRow.Button(S("Rd_Down"), ro || ii < 0 || ii >= s2.Items.Count - 1 ? "" : "item-down", "ib:ib"));
@@ -189,6 +192,7 @@ public sealed class ReportDesignerTool : ITool
             case "valueWidth": if (_vm.SelectedSection is { } vw && input.Text != null) vw.ValueWidth = text; break;
             case "newPage": if (_vm.SelectedSection is { } np && input.Checked is { } on) np.NewPage = on; break;
             case "itemNewPage": if (_vm.SelectedItem is { } inp && input.Checked is { } ion) inp.NewPage = ion; break;
+            case "eachTabNewPage": if (_vm.SelectedItem is { IsMarkedTabs: true } etn && input.Checked is { } eon) etn.EachTabNewPage = eon; break;
             case "label": if (_vm.SelectedItem is { } l && input.Text != null) l.Label = text; break;
             case "decimals": if (_vm.SelectedItem is { } d && input.Text != null) d.Decimals = text; break;
             case "text": if (_vm.SelectedItem is { IsText: true } t && input.Text != null) t.Text = text; break;
